@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageView from '../../components/PageView.astro';
 import ProductGrid from '../../components/ProductGrid.astro';
+import ArticleGrid from '../../components/ArticleGrid.astro';
 import { ZH_PAGES } from '../../data/pages-zh';
 
 export function getStaticPaths() {
@@ -31,4 +32,5 @@ const path = `/zh/${pageKey}/`;
 >
   <PageView page={page} lang="zh" pageKey={pageKey} />
   {pageKey === 'products' && <ProductGrid lang="zh" />}
+  {pageKey === 'resources' && <ArticleGrid lang="zh" />}
 </BaseLayout>

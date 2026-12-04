@@ -1,6 +1,7 @@
 ---
 import type { PageContent, Lang } from '../data/types';
 import ReferenceLinks from './ReferenceLinks.astro';
+import ContactPanel from './ContactPanel.astro';
 
 interface Props {
   page: PageContent;
@@ -70,6 +71,7 @@ const products = isZh ? '/zh/products/' : '/en/products/';
     )}
 
     <ReferenceLinks lang={lang} pageKey={pageKey} />
+    {pageKey === 'contact' && <ContactPanel lang={lang} />}
 
     {page.cta && (
       <section class="cta-band">

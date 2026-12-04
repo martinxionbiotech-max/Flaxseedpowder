@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticleView from '../../../components/ArticleView.astro';
+import { ZH_ARTICLES } from '../../../data/articles-zh';
+
+export function getStaticPaths() {
+  return Object.values(ZH_ARTICLES).map((article) => ({ params: { slug: article.slug }, props: { article } }));
+}
+
+const { article } = Astro.props;
+const path = `/zh/resources/${article.slug}/`;
+const faqSchema = article.faqs?.length ? {
+  '@type': 'FAQPage',
+  mainEntity: article.faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
+} : null;
+const articleSchema = {
+  '@type': 'Article',
+  headline: article.title,
+  description: article.description,
+  datePublished: '2026-12-04',
+  dateModified: '2026-12-04',
+  author: { '@type': 'Organization', name: 'DINWEYS' },
+  publisher: { '@type': 'Organization', name: 'DINWEYS' },
+  inLanguage: 'zh-CN',
+};
+---
+
+<BaseLayout
+  lang="zh"
+  title={article.title}
+  description={article.description}
+  path={path}
+  alts={[
+    { hreflang: 'en', href: `/en/resources/${article.slug}/` },
+    { hreflang: 'zh-CN', href: path },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[
+    { name: '首页', href: '/zh/' },
+    { name: '行业知识', href: '/zh/resources/' },
+    { name: article.title, href: path },
+  ]}
+  jsonLd={[articleSchema, ...(faqSchema ? [faqSchema] : [])]}
+  ogType="article"
+>
+  <ArticleView article={article} lang="zh" />
+</BaseLayout>

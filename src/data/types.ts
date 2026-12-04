@@ -39,3 +39,15 @@ export type ProductContent = {
   sections: Section[];
   faqs?: FAQ[];
 };
+
+export type ArticleContent = {
+  slug: string;
+  title: string;
+  description: string;
+  h1: string;
+  eyebrow: string;
+  intro: string;
+  sections: Section[];
+  faqs?: FAQ[];
+  related: string[];
+};

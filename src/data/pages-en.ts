@@ -443,9 +443,9 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'Guides in preparation',
+        heading: 'First five guides',
         body: [
-          'The first articles will cover full-fat powder versus meal, reading a flaxseed COA, key specifications, press cake versus expeller-pressed meal, and a China supplier checklist. They will be published only after the product and source review is complete.',
+          'The first five notes cover full-fat powder versus meal, reading a flaxseed COA, key specifications, press cake versus expeller-pressed meal, and a China supplier checklist. They are frameworks for a buying conversation; product-specific values remain pending.',
         ],
         bullets: [
           'Full-fat flaxseed powder vs. flaxseed meal',

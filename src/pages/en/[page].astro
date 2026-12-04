@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageView from '../../components/PageView.astro';
 import ProductGrid from '../../components/ProductGrid.astro';
+import ArticleGrid from '../../components/ArticleGrid.astro';
 import { EN_PAGES } from '../../data/pages-en';
 
 export function getStaticPaths() {
@@ -31,4 +32,5 @@ const path = `/en/${pageKey}/`;
 >
   <PageView page={page} lang="en" pageKey={pageKey} />
   {pageKey === 'products' && <ProductGrid lang="en" />}
+  {pageKey === 'resources' && <ArticleGrid lang="en" />}
 </BaseLayout>

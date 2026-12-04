@@ -1,0 +1,29 @@
+---
+import { EN_ARTICLES } from '../data/articles-en';
+import { ZH_ARTICLES } from '../data/articles-zh';
+import type { Lang } from '../data/types';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const articles = Object.values(isZh ? ZH_ARTICLES : EN_ARTICLES);
+---
+
+<section class="article-catalog">
+  <div class="container">
+    <div class="catalog-head">
+      <p class="eyebrow">{isZh ? '首批文章' : 'First notes'}</p>
+      <h2>{isZh ? '从采购问题开始读' : 'Start with a buying question'}</h2>
+      <p>{isZh ? '五篇短文对应产品区别、COA、规格、压榨形态和供应商提问。' : 'Five short notes on product form, COA, specification, pressed solids and supplier questions.'}</p>
+    </div>
+    <div class="article-grid">
+      {articles.map((article) => (
+        <a class="article-card" href={`${isZh ? '/zh' : '/en'}/resources/${article.slug}/`}>
+          <span class="catalog-form">{article.eyebrow}</span>
+          <strong>{article.title}</strong>
+          <span>{article.description}</span>
+          <span class="read-more">{isZh ? '阅读全文' : 'Read the note'} →</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

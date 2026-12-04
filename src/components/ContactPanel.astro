@@ -1,0 +1,22 @@
+---
+import { SITE } from '../data/site';
+import type { Lang } from '../data/types';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const email = SITE.contactEmail;
+const phone = SITE.contactPhone;
+const subject = encodeURIComponent(isZh ? '亚麻籽原料询盘' : 'Flaxseed ingredient enquiry');
+---
+
+{(email || phone) && (
+  <section class="contact-panel">
+    <p class="eyebrow">{isZh ? '直接联系' : 'Direct contact'}</p>
+    <h2>{isZh ? '把产品形态和目的国写给 DINWEYS' : 'Send the product form and destination to DINWEYS'}</h2>
+    <p>{isZh ? '请在邮件中写清产品形态、应用、数量、目的国和需要的资料。' : 'Include the product form, application, quantity, destination and the documents you need.'}</p>
+    <div class="hero-actions">
+      {email && <a class="btn" href={`mailto:${email}?subject=${subject}`}>{isZh ? '发送邮件' : 'Send an email'}</a>}
+      {phone && <a class="text-link" href={`tel:${phone.replace(/[^\d+]/g, '')}`}>{isZh ? '电话联系' : 'Call DINWEYS'}</a>}
+    </div>
+  </section>
+)}

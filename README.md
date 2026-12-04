@@ -49,7 +49,7 @@ PUBLIC_REVIEW=true
 PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL=... npm run build
 ```
 
-设置 `PUBLIC_SITE_URL` 后，布局才会输出 canonical、hreflang 和绝对 OG URL。生产环境还需要补 sitemap、llms.txt、真实联系方式、RFQ 后端和隐私流程，详见 `docs/EXECUTION_PLAN.md`。
+设置 `PUBLIC_SITE_URL` 后，布局才会输出 canonical、hreflang 和绝对 OG URL；`npm run build` 会生成 sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt。生产环境还需要真实联系方式、RFQ 后端和隐私流程，详见 `docs/EXECUTION_PLAN.md`。
 
 ## Routes
 
@@ -64,6 +64,17 @@ PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL
 /en/about/  /zh/about/
 /en/resources/  /zh/resources/
 /en/contact/  /zh/contact/
+/en/resources/<slug>/  /zh/resources/<slug>/
+```
+
+5 篇资源文章（英中独立写作）：
+
+```text
+flaxseed-powder-vs-meal
+read-flaxseed-coa
+full-fat-flaxseed-specifications
+press-cake-vs-meal
+china-flaxseed-supplier-checklist
 ```
 
 7 个产品：
@@ -92,15 +103,19 @@ flaxseed-gum
 ## Current checks
 
 ```text
-HTML pages: 31
+HTML pages: 41 (+ 404 = 42 files)
+Articles: 10 (5 EN + 5 ZH)
 Languages: en / zh-CN
 Broken internal links: 0
 Unreachable pages: 0
 H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-Review noindex: 31
+Review noindex: 41
+Article / FAQPage schema: 10 / 10
 ```
+
+生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt；没有 `PUBLIC_SITE_URL` 时自动跳过。
 
 中文页面的搜索引擎描述按中文字符写作，不使用英文 140–155 字符的阈值；英文页面的 description 已按 140–155 字符校验。
 

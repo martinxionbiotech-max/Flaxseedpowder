@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticleView from '../../../components/ArticleView.astro';
+import { EN_ARTICLES } from '../../../data/articles-en';
+
+export function getStaticPaths() {
+  return Object.values(EN_ARTICLES).map((article) => ({ params: { slug: article.slug }, props: { article } }));
+}
+
+const { article } = Astro.props;
+const path = `/en/resources/${article.slug}/`;
+const faqSchema = article.faqs?.length ? {
+  '@type': 'FAQPage',
+  mainEntity: article.faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
+} : null;
+const articleSchema = {
+  '@type': 'Article',
+  headline: article.title,
+  description: article.description,
+  datePublished: '2026-12-04',
+  dateModified: '2026-12-04',
+  author: { '@type': 'Organization', name: 'DINWEYS' },
+  publisher: { '@type': 'Organization', name: 'DINWEYS' },
+  inLanguage: 'en',
+};
+---
+
+<BaseLayout
+  lang="en"
+  title={article.title}
+  description={article.description}
+  path={path}
+  alts={[
+    { hreflang: 'en', href: path },
+    { hreflang: 'zh-CN', href: `/zh/resources/${article.slug}/` },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[
+    { name: 'Home', href: '/en/' },
+    { name: 'Resources', href: '/en/resources/' },
+    { name: article.title, href: path },
+  ]}
+  jsonLd={[articleSchema, ...(faqSchema ? [faqSchema] : [])]}
+  ogType="article"
+>
+  <ArticleView article={article} lang="en" />
+</BaseLayout>
