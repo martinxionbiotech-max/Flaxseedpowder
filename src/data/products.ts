@@ -173,7 +173,7 @@ export const PRODUCTS: Product[] = [
     ],
     buyerNotesZh: [
       '亚麻籽皮是分离出来的组分，第一个问题是到底分离了什么、纯度如何。还夹带籽仁的皮壳流，和干净的种皮不是同一种原料。',
-      '纤维是 headline 数字，但粒度、杂质和分离方式决定它能否进入买方的生产流程。',
+      '纤维是最显眼的数字，但粒度、杂质和分离方式决定它能否进入买方的生产流程。',
     ],
     applications: ['Fibre-focused formulations', 'Further processing subject to specification', 'Other uses subject to destination rules'],
     applicationsZh: ['以纤维为重点的配方', '按规格进一步加工', '按目的国规则评估的其他用途'],
