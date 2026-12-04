@@ -58,7 +58,7 @@ Near-duplicate pairs: 31 (max 0.496); 7 product pages and 5 article pages share 
 - RFQ backend: no receiving inbox, no mail provider, no privacy workflow.
 - Real product specifications, COA, packaging, MOQ, lead time, certificates, factory or export claims.
 - Product photos: no licensed factory/product photos were supplied; no stock or AI photos were used.
-- 5 resource articles × 2 languages: published; further articles are planned.
+- Further resource articles beyond the first five are planned.
 - Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
 
 ## Next build step
@@ -66,5 +66,5 @@ Near-duplicate pairs: 31 (max 0.496); 7 product pages and 5 article pages share 
 1. Owner fills `docs/EXECUTION_PLAN.md` Phase 0 inputs.
 2. Set `PUBLIC_SITE_URL`, `PUBLIC_CONTACT_EMAIL`, `PUBLIC_REVIEW=false` only after contact/data verification.
 3. Add real product data and expand the resource library beyond the first five notes.
-5. Add RFQ Function, Turnstile, privacy page and delivery test.
-6. Rebuild and run full link/meta/schema/translation checks.
+4. Add RFQ Function, Turnstile, privacy page and delivery test.
+5. Rebuild and run full link/meta/schema/translation checks.
