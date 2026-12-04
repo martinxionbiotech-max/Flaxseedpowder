@@ -532,4 +532,192 @@ export const EN_PAGES: Record<string, PageContent> = {
       href: '/en/products/',
     },
   },
+
+  'quality-assurance': {
+    title: 'Flaxseed Quality Assurance and Documentation',
+    description:
+      'How a flaxseed ingredient quality file should be read: raw material, process controls, finished testing, batch records and certificate limits.',
+    h1: 'Quality assurance is an evidence chain, not a logo',
+    eyebrow: 'Quality assurance',
+    intro:
+      'A quality page is useful only when it shows how a product is controlled from raw material to batch record. A certificate alone does not tell a buyer what was tested, on which lot, by which method, or what happens when a result is out of specification.',
+    sections: [
+      {
+        heading: 'What the buyer is actually evaluating',
+        body: [
+          'For a flaxseed ingredient, the quality question is product-specific. A full-fat powder, a pressed meal and a defatted meal have different oil, moisture and microbial risks. The control plan should follow the product and the process, not a generic checklist copied across the range.',
+          'A supplier should be able to explain what is checked at receiving, what is controlled during processing, what is tested on the finished product, and how the lot is linked to the records.',
+        ],
+      },
+      {
+        heading: 'The evidence chain',
+        body: ['A credible file connects four layers. If one layer is missing, the others are harder to rely on.'],
+        bullets: [
+          'Raw material: identity, supplier approval, moisture and foreign-material checks.',
+          'Process: the parameters that affect the product, including grinding, pressing or defatting.',
+          'Finished product: the agreed analytical, physical, microbiological and contaminant tests.',
+          'Records: sampling, lot link, COA issue, deviations and corrective action.',
+        ],
+      },
+      {
+        heading: 'Documents buyers may request',
+        body: ['The document set should match the product and the destination. It is not a universal package.'],
+        table: {
+          head: ['Document', 'What it should answer', 'What it does not prove'],
+          rows: [
+            ['TDS', 'Product identity and typical specification', 'Every future lot will match'],
+            ['Specification', 'Agreed limits or range', 'The process route is correct'],
+            ['COA', 'Results for a specific lot or sample', 'Market approval or product suitability'],
+            ['Quality statement', 'How the control system is organised', 'That a certificate exists'],
+            ['Traceability record', 'How a lot links to raw material and dispatch', 'That every test was performed'],
+          ],
+        },
+      },
+      {
+        heading: 'What this review build does not claim',
+        body: [
+          'No factory address, certificate number, laboratory scope, production capacity or “every batch tested” claim is published here. Those statements need original documents and a defined scope. The page explains how to read the evidence, not what DINWEYS has already been certified for.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does a COA prove the product is safe?',
+        a: 'No. A COA records the results of the tests it covers. Safety and suitability depend on the product, the process, the intended use and the destination requirements. A COA is one part of the evidence chain.',
+      },
+      {
+        q: 'Can I request a quality questionnaire?',
+        a: 'The site does not use a form. Once the receiving email is published, send the product form, destination and the specific questionnaire or document list you need.',
+      },
+    ],
+    cta: {
+      heading: 'Reviewing a supplier quality file?',
+      body: 'Start with the product identity and the process route, then check the specification, the batch record and the documents against each other.',
+      label: 'Ask a quality question',
+      href: '/en/contact/',
+    },
+  },
+
+  'packaging-logistics': {
+    title: 'Flaxseed Packaging and Logistics',
+    description:
+      'Packaging and logistics for flaxseed ingredients: barrier needs, bag and liner choices, pallet and container planning, storage and destination.',
+    h1: 'Packaging has no universal default',
+    eyebrow: 'Packaging & logistics',
+    intro:
+      'A flaxseed powder, a press cake and an oil do not have the same packaging requirement. Oil content, moisture sensitivity, particle size and the buyer’s handling system decide the format. A fixed 20 kg or 25 kg bag is a quotation detail, not a product truth.',
+    sections: [
+      {
+        heading: 'Start with the product, not the bag',
+        body: [
+          'A high-oil powder needs protection from oxygen, light and moisture; a press cake may need a different physical support; an oil needs a container and closure compatible with the grade. The packaging proposal should follow the product specification, not a catalogue default.',
+        ],
+      },
+      {
+        heading: 'What to confirm in the packaging proposal',
+        body: ['Ask for the format in writing, including the parts that are easy to leave vague.'],
+        bullets: [
+          'Net weight and the unit actually quoted.',
+          'Inner liner or barrier material, if used.',
+          'Bag, carton, drum or bulk format.',
+          'Pallet pattern and container-loading plan.',
+          'Storage temperature, humidity and light protection.',
+          'Opening, resealing and handling instructions.',
+        ],
+      },
+      {
+        heading: 'Storage and shelf life',
+        body: [
+          'Shelf life should be supported by the product, the packaging and a stability basis. It should not be copied from another flaxseed product or stated as a round number without evidence. The same applies to storage conditions: “cool and dry” is a direction, not a specification.',
+        ],
+      },
+      {
+        heading: 'From factory to destination',
+        body: [
+          'Transport planning starts with the origin, the port or delivery point, the Incoterm and the importer’s requirements. A port relationship does not guarantee a transit time, and a container plan does not replace a destination check. The export page explains the document sequence.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Do you supply 20 kg or 25 kg bags?',
+        a: 'Those are examples, not confirmed DINWEYS packaging specifications. The actual format must be confirmed per product and per order before it is published or quoted.',
+      },
+      {
+        q: 'Can packaging be customised?',
+        a: 'Customisation depends on the product, the supplier’s actual capability and the order volume. It should be confirmed with the sample and the packaging proposal, not assumed from a catalogue.',
+      },
+    ],
+    cta: {
+      heading: 'Need a packaging proposal?',
+      body: 'Send the product form, destination, quantity and handling constraints. The format can then be checked against the actual product rather than a generic bag size.',
+      label: 'Discuss packaging',
+      href: '/en/contact/',
+    },
+  },
+
+  'technical-data': {
+    title: 'Flaxseed Technical Data and COA Requests',
+    description:
+      'How to request and compare flaxseed TDS, specifications and COAs: what each document answers, what to include in an email and what is still pending.',
+    h1: 'TDS, specification and COA: three different documents',
+    eyebrow: 'Technical data',
+    intro:
+      'A technical data sheet, a product specification and a certificate of analysis answer different questions. Mixing them is one of the fastest ways to compare two suppliers on the wrong basis.',
+    sections: [
+      {
+        heading: 'What each document does',
+        body: ['Use the document that matches the decision you are making.'],
+        table: {
+          head: ['Document', 'Question it answers', 'Typical use'],
+          rows: [
+            ['TDS', 'What is the product and what are its typical characteristics?', 'Early technical screening'],
+            ['Specification', 'What limits or range has been agreed?', 'Purchase contract and QA review'],
+            ['COA', 'What were the results for this lot or sample?', 'Batch release and incoming inspection'],
+          ],
+        },
+      },
+      {
+        heading: 'What to put in a request',
+        body: [
+          'The site does not use a form. When the receiving email is published, include the product form, the application, the destination and the document you need. A request that names the product identity and the decision is easier to answer than “send me your specification”.',
+        ],
+        bullets: [
+          'Product form: powder, cake, meal, oil, hulls or gum.',
+          'Process route, if already known.',
+          'Application and destination market.',
+          'Document needed: TDS, specification, sample COA or packaging proposal.',
+          'Any customer-specific test method or questionnaire.',
+        ],
+      },
+      {
+        heading: 'What is available in this review build',
+        body: [
+          'No product-specific TDS, COA, certificate or laboratory result is published here. Those documents must come from the actual product and lot. This page explains the request and comparison logic; it does not substitute a real document.',
+        ],
+      },
+      {
+        heading: 'How to compare two documents',
+        body: [
+          'Check the product identity, the analytical basis, the method, the specification type and the date. If one supplier reports a typical value and another reports a guarantee, the numbers are not on the same footing. If one result is as-is and the other is dry-matter, convert or ask for the same basis before comparing.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I download a COA from the site?',
+        a: 'Not in this review build. A COA must correspond to a real lot or sample; publishing a generic COA would be misleading. Request the document for the product and lot you are evaluating.',
+      },
+      {
+        q: 'Is a TDS enough to place an order?',
+        a: 'No. A TDS describes the product, but the purchase specification, the lot-specific COA, the packaging and the delivery terms still need to be agreed.',
+      },
+    ],
+    cta: {
+      heading: 'Need a technical document?',
+      body: 'Prepare the product form, application, destination and the exact document you need. The request can then be routed without a form.',
+      label: 'Contact DINWEYS',
+      href: '/en/contact/',
+    },
+  },
 };

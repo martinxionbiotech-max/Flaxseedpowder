@@ -6,7 +6,8 @@
 - 源文档 SHA-256：`b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
 - 文档数量：11；37,783 words
 - 方案版本：V1（2026-12-04）
-- 当前阶段：文档已上传、解压、读取；网站代码尚未开始
+- 当前阶段：文档已上传、解压、读取；第一版审核站已建立
+- 联系方式决定（2026-12-04）：**不做网站表单**。只使用已验证的邮箱/电话链接；不收集表单数据，不接 Turnstile、D1 或邮件 API。
 
 ---
 
@@ -77,9 +78,9 @@
 |---|---|---|
 | 框架 | **Astro 5** static | 内容站、默认零 JS、构建期生成 SEO 页面 |
 | 样式 | Tailwind CSS | 与现有站点体系一致，便于快速做 B2B 设计系统 |
-| 部署 | **Cloudflare Pages** | 静态托管、Preview/Production 分离、Pages Functions 可做 RFQ |
+| 部署 | **Cloudflare Pages** | 静态托管、Preview/Production 分离；不做表单后端 |
 | 内容 | Markdown/MDX content collections | 9 个核心页 + 产品 + 资源文章可版本化 |
-| 表单 | Pages Function + Turnstile + 邮件服务/D1 | 密钥只在服务端；前端不暴露 SMTP/API key |
+| 联系 | **邮箱/电话链接** | 业主决定不做表单；未确认渠道不发布 |
 | 分析 | GA4 或 Cloudflare Web Analytics | 只记录事件，不发送姓名/邮箱/电话 |
 
 ### 3.2 语言与路由
@@ -100,7 +101,7 @@ src/
 │   ├── ProductCard.astro
 │   ├── SpecTable.astro
 │   ├── EvidenceNote.astro
-│   ├── RFQForm.astro
+│   ├── ContactPanel.astro
 │   └── SEO.astro
 ├── layouts/
 │   ├── BaseLayout.astro
@@ -225,7 +226,7 @@ type Product = {
 - `docs/00-decisions/DOMAIN_AND_HOSTING.md`
 - `docs/00-decisions/LEGAL_ENTITY.md`
 - `docs/00-decisions/PRODUCT_SUPPLY_STATUS.md`
-- `docs/00-decisions/CONTACT_AND_RFQ.md`
+- `docs/00-decisions/CONTACT_CHANNEL.md`
 - `docs/00-decisions/PHOTO_AND_EVIDENCE.md`
 
 必须回答：
@@ -234,7 +235,7 @@ type Product = {
 - 法定主体、地址、出口主体
 - 7 类产品各自供应状态
 - 可公开的邮箱/电话/WhatsApp
-- 表单收件人与数据保存方式
+- 可公开邮箱/电话；明确不做网站表单
 - 哪些工厂/产品/包装照片有授权
 
 **门禁：** 没有这些决定，可以开发和做审核版，但不能发布带对应声明的生产页。
@@ -321,7 +322,7 @@ type Product = {
 
 验收：5 篇 P1 可读、可引用、无关键词堆砌；0 孤儿文章。
 
-### Phase 7 — SEO、Schema、RFQ、分析（2–3 天）
+### Phase 7 — SEO、Schema、联系链接、分析（2–3 天）
 
 动作：
 
@@ -329,10 +330,10 @@ type Product = {
 - robots.txt；Preview 环境 noindex。
 - 每页 canonical / hreflang / OG / Twitter card。
 - Organization、WebSite、BreadcrumbList、Product（真实字段）、Article。
-- RFQ：Pages Function + Turnstile + 邮件/数据库；服务端校验、速率限制、成功/失败状态。
-- GA4 事件：`generate_lead`、`rfq_form_start`、`sample_request`、`specification_request`、`click_email`；不发送 PII。
+- 联系：只使用已验证的邮箱/电话链接；**不建表单**、不收集表单数据、不接 Turnstile/D1/邮件 API。
+- 分析事件：`click_email`、`click_phone`；不发送姓名、邮箱、电话等 PII。
 
-验收：sitemap 集合 = 可索引页面；hreflang 双向；表单真实可提交；无密钥进前端。
+验收：sitemap 集合 = 可索引页面；hreflang 双向；邮箱/电话链接可用且不伪造；无表单端点。
 
 ### Phase 8 — QA 与上线（2 天）
 
@@ -340,7 +341,7 @@ type Product = {
 
 - `npm run build`；全量 HTML 扫描；title/description/H1/canonical/hreflang。
 - 0 broken internal links；0 orphan；0 placeholder in indexable pages。
-- 移动端、表单、404、301、OG 图、图片尺寸。
+- 移动端、邮箱/电话链接、404、301、OG 图、图片尺寸。
 - 事实核验：工厂/产地/产能/认证/出口/COA/包装/保质期。
 - 部署 Preview → 人工审核 → Production。
 
@@ -407,7 +408,7 @@ type Product = {
 - [ ] www/apex 唯一
 - [ ] OG 图 1200×630 且可访问
 - [ ] Schema 可解析且与可见内容一致
-- [ ] 移动端表单可用
+- [ ] 移动端邮箱/电话链接可用
 - [ ] 无密钥/个人信息进入前端或分析事件
 
 ### 7.3 内容门禁
@@ -433,7 +434,7 @@ type Product = {
 | 把研究数据当 COA | P0 | 研究/检测分栏；COA 只来自真实批次 |
 | 中英文事实不一致 | P1 | 术语表 + 双语逐页校对 |
 | 9 个页面互相抢词 | P1 | URL/主词锁定；首页不抢 powder 主词 |
-| 表单收集 PII 无隐私依据 | P0 | 隐私政策 + 最小字段 + 服务端存储 |
+| 误加表单收集 PII | P0 | **不做表单**；只保留邮箱/电话链接，不建表单端点 |
 | 用网络图冒充工厂/产品 | P0 | 只使用授权实拍；否则用明确示意/占位 |
 | 文章批量生成、无证据 | P1 | 先 5 篇 P1；每篇有来源和人工审核 |
 
@@ -452,7 +453,7 @@ type Product = {
 | Phase 4 | 3–4 天 | 产品数据/技术文件/产品页 |
 | Phase 5 | 2–3 天 | 质量/产地/包装/出口 |
 | Phase 6 | 3–5 天 | 5 篇 P1 文章 |
-| Phase 7 | 2–3 天 | SEO/Schema/RFQ/分析 |
+| Phase 7 | 2–3 天 | SEO/Schema/邮箱链接/分析 |
 | Phase 8 | 2 天 | QA/Preview/上线 |
 
 **总计：约 19–27 个工作日**；若资料延迟，网站可以先做审核版，但不能带未核实声明上线。
@@ -466,7 +467,7 @@ type Product = {
 3. **建立 Evidence Register 空表**，把 7 类产品和公司声明逐条列入。
 4. **初始化 Astro 骨架**：`/`, `/en/`, `/zh/`, Layout, Header/Footer, SEO 组件；不填入未核实数据。
 5. **先做首页 + Product Range + Flaxseed Powder 三页的英文审核版**，作为设计/结构样板。
-6. **把 Phase 0 资料请求发给业主**：域名、主体、产品供应状态、规格、COA、照片、联系方式、表单收件人。
+6. **把 Phase 0 资料请求发给业主**：域名、主体、产品供应状态、规格、COA、照片、可公开邮箱/电话（不做表单）。
 
 完成标准：仓库中出现可构建的 Astro 骨架、3 个英文样板页、审计表和证据空表；所有未确认字段显示 `[待确认]`，不会被误发布。
 
@@ -477,5 +478,5 @@ type Product = {
 - 本方案不替代业主对工厂、产品、法规和出口资质的确认。
 - 不承诺搜索排名、流量或询盘数量。
 - 不在没有真实数据时生成 COA、检测值、客户案例、认证或工厂产能。
-- 不在没有表单后端和隐私流程时上线 RFQ 收集。
+- 不建网站表单；只用已验证的邮箱/电话链接。
 - 不把 `data.daoismhub.com` 或其他项目的组件/数据直接复用到本项目。

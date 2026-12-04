@@ -49,7 +49,7 @@ PUBLIC_REVIEW=true
 PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL=... npm run build
 ```
 
-设置 `PUBLIC_SITE_URL` 后，布局才会输出 canonical、hreflang 和绝对 OG URL；`npm run build` 会生成 sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt。生产环境还需要真实联系方式、RFQ 后端和隐私流程，详见 `docs/EXECUTION_PLAN.md`。
+设置 `PUBLIC_SITE_URL` 后，布局才会输出 canonical、hreflang 和绝对 OG URL；`npm run build` 会生成 sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt。生产环境还需要真实联系方式；本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
 
 ## Routes
 
@@ -64,6 +64,9 @@ PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL
 /en/about/  /zh/about/
 /en/resources/  /zh/resources/
 /en/contact/  /zh/contact/
+/en/quality-assurance/  /zh/quality-assurance/
+/en/packaging-logistics/  /zh/packaging-logistics/
+/en/technical-data/  /zh/technical-data/
 /en/resources/<slug>/  /zh/resources/<slug>/
 ```
 
@@ -103,7 +106,7 @@ flaxseed-gum
 ## Current checks
 
 ```text
-HTML pages: 41 (+ 404 = 42 files)
+HTML pages: 47 (+ 404 = 48 files)
 Articles: 10 (5 EN + 5 ZH)
 Languages: en / zh-CN
 Broken internal links: 0
@@ -111,7 +114,7 @@ Unreachable pages: 0
 H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-Review noindex: 41
+Review noindex: 47
 Article / FAQPage schema: 10 / 10
 ```
 
@@ -128,7 +131,7 @@ Article / FAQPage schema: 10 / 10
 - 认证、出口备案、目的国准入
 - 工厂/产品/包装实拍
 - 官方邮箱、电话、WhatsApp、工作时间
-- RFQ 收件人和后端
+- 可公开邮箱/电话（不做网站表单）
 - 隐私/Cookie/数据保存流程
 
 ## Project structure

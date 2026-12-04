@@ -52,9 +52,8 @@
    - 不能使用网络图片冒充 DINWEYS 实拍。
    - 没有真实客户案例，不应创建 Case Study；可先做 Technical Application Note。
 
-6. **表单后端未定**
-   - Contact 文档只有字段和流程，没有服务端实现。
-   - 需要选择 Cloudflare Pages Functions / Worker + Turnstile + 邮件服务或数据库方案；密钥不得进前端。
+6. **联系页源文档含表单设计，但业主已决定不做表单**
+   - 生产版本只使用已验证的邮箱/电话链接，不建表单端点、不接 Turnstile/D1/邮件 API。
 
 7. **产品详情页缺口**
    - 现有文档只有 Flaxseed Powder 一个完整产品页。

@@ -32,6 +32,18 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: 'FEDIAF — Nutritional guidelines', href: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/' },
     ],
   },
+    'quality-assurance': [
+      { label: 'FDA — Animal food and pet food', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
+      { label: 'AAFCO — Ingredient definitions', href: 'https://www.aafco.org/' },
+    ],
+    'packaging-logistics': [
+      { label: 'FDA — Animal food and pet food', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
+      { label: 'CFIA — Canadian feed ingredients', href: 'https://inspection.canada.ca/en/animal-health/livestock-feeds/documents-incorporated-reference/canadian-feed-ingredients-table' },
+    ],
+    'technical-data': [
+      { label: 'AAFCO — Ingredient definitions', href: 'https://www.aafco.org/' },
+      { label: 'FDA — Animal food and pet food', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
+    ],
   zh: {
     home: [
       { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
@@ -62,5 +74,18 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: 'AAFCO — 原料定义', href: 'https://www.aafco.org/' },
       { label: 'FEDIAF — 营养指南', href: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/' },
     ],
+    'quality-assurance': [
+      { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
+      { label: 'AAFCO — 原料定义', href: 'https://www.aafco.org/' },
+    ],
+    'packaging-logistics': [
+      { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
+      { label: 'CFIA — 加拿大饲料原料', href: 'https://inspection.canada.ca/en/animal-health/livestock-feeds/documents-incorporated-reference/canadian-feed-ingredients-table' },
+    ],
+    'technical-data': [
+      { label: 'AAFCO — 原料定义', href: 'https://www.aafco.org/' },
+      { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
+    ],
+
   },
 };
