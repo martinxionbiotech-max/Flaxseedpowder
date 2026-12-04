@@ -7,7 +7,7 @@ import { ZH_PAGES } from '../../data/pages-zh';
 
 export function getStaticPaths() {
   return Object.entries(ZH_PAGES)
-    .filter(([key]) => key !== 'home')
+    .filter(([key]) => key !== 'home' && key !== 'food-applications')
     .map(([key, page]) => ({ params: { page: key }, props: { page, pageKey: key } }));
 }
 

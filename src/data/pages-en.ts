@@ -2,24 +2,27 @@ import type { PageContent } from './types';
 
 export const EN_PAGES: Record<string, PageContent> = {
   home: {
-    title: 'Flaxseed Ingredients for Pet Food Manufacturing',
+    title: 'Flaxseed Ingredients for Pet Food and Food Use',
     description:
-      'DINWEYS supplies flaxseed ingredients for pet food manufacturing, including full-fat powder, pressed meal and defatted meal, with documentation support.',
-    h1: 'Flaxseed ingredients for pet food manufacturing',
+      'DINWEYS supplies brown and golden flaxseed, 40/80/120 mesh powders, hulls, cake, oil and gum for pet food and food-grade buyers with documentation.',
+    h1: 'Flaxseed ingredients for pet food and food-grade use',
     eyebrow: 'DINWEYS · Flaxseed ingredient supply',
     intro:
-      'A flaxseed ingredient is not one product with one specification. The form, the oil-removal route and the documentation behind a lot change what a pet food manufacturer can actually evaluate. DINWEYS is built around that distinction.',
+      'A flaxseed ingredient is not one product with one specification. Brown or golden seed, a 40, 80 or 120 mesh powder, hulls, cake, oil and gum are different ingredient forms, and each one needs its own specification and documentation.',
     sections: [
       {
-        heading: 'Start with the product form, not the label',
+        heading: 'Start with the form and the mesh',
         body: [
-          '“Flaxseed powder” and “flaxseed meal” are often used as if they were interchangeable. They are not. Whole-seed grinding keeps the natural oil in the powder. Mechanical pressing removes part of the oil and produces a press cake; further grinding produces an expeller-pressed meal. A defatted meal has had oil removed by a route that must be stated, not inferred.',
-          'For a pet food project, the useful first question is therefore not “which flaxseed product is cheapest?” but “which form fits the process, the label and the nutritional target?” That answer changes the specification you should request.',
+          '“Flaxseed powder” can mean a 40, 80 or 120 mesh product, and the mesh number is only one part of the specification. Brown and golden flaxseed are sold as whole seed; hulls, cake, oil and gum are separate fractions with different handling and analytical questions.',
+          'For a pet food or food-grade project, the useful first question is therefore not “which flaxseed product is cheapest?” but “which form, seed colour and mesh fit the process, the label and the intended use?” That answer changes the specification you should request.',
         ],
         bullets: [
-          'Full-fat powder: whole flaxseed is ground; natural oil remains in the ingredient.',
-          'Expeller-pressed meal: mechanical pressing removes oil; the solid fraction is further processed.',
-          'Defatted meal: oil is removed by a defined process; the method must be confirmed before the name is used.',
+          'Brown or golden flaxseed: whole-seed identity, cleaning, purity and moisture.',
+          '40, 80 or 120 mesh powder: grinding route, particle size, oil retention and oxidation control.',
+          'Flaxseed hulls: separation route, fibre, purity and foreign-material control.',
+          'Flaxseed cake: pressed solid; residual oil, moisture and downstream handling.',
+          'Flaxseed oil: extraction, refining, fatty-acid profile and oxidation indicators.',
+          'Flaxseed gum: extraction, purity, viscosity method and microbiology.',
         ],
       },
       {
@@ -37,13 +40,15 @@ export const EN_PAGES: Record<string, PageContent> = {
         table: {
           head: ['Product', 'Form', 'Primary buying question'],
           rows: [
-            ['Full-Fat Flaxseed Powder', 'Powder', 'Oil content, particle size and oxidation control'],
-            ['Expeller-Pressed Flaxseed Meal', 'Meal', 'Residual oil, protein and pressing route'],
-            ['Flaxseed Press Cake', 'Cake', 'Press form, residual oil and further processing'],
-            ['Defatted Flaxseed Meal', 'Meal', 'Defatting method and residual fat'],
-            ['Flaxseed Oil', 'Oil', 'Extraction, refining and oxidation indicators'],
-            ['Flaxseed Hulls', 'Hulls', 'Separation route, fibre and foreign-material control'],
-            ['Flaxseed Gum', 'Gum', 'Extraction, purity and functional specification'],
+            ['Brown Flaxseed', 'Whole seed', 'Colour identity, cleaning, purity and moisture'],
+            ['Golden Flaxseed', 'Whole seed', 'Colour consistency, cleaning and moisture'],
+            ['40 Mesh Flaxseed Powder', 'Powder', 'Mesh, grinding route, oil and moisture'],
+            ['80 Mesh Flaxseed Powder', 'Powder', 'Mesh, particle distribution and oxidation'],
+            ['120 Mesh Flaxseed Powder', 'Powder', 'Fineness, dispersion and oxidation control'],
+            ['Flaxseed Hulls', 'Hulls', 'Separation route, fibre and foreign material'],
+            ['Flaxseed Cake', 'Cake', 'Press form, residual oil and handling'],
+            ['Flaxseed Oil', 'Oil', 'Extraction, refining, PV and AV'],
+            ['Flaxseed Gum', 'Gum', 'Extraction, purity and viscosity method'],
           ],
         },
       },
@@ -78,36 +83,38 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   products: {
-    title: 'Flaxseed Ingredients by Processing Route',
+    title: 'Flaxseed Ingredients by Form and Mesh',
     description:
-      'Compare DINWEYS flaxseed ingredient forms by processing route: full-fat powder, press cake, expeller-pressed meal, defatted meal, oil, hulls and gum.',
-    h1: 'Flaxseed ingredients, organised by process',
+      'Compare DINWEYS brown and golden flaxseed, 40/80/120 mesh powders, hulls, cake, oil and gum by product identity, process and buying questions.',
+    h1: 'Flaxseed ingredients, organised by form and mesh',
     eyebrow: 'Product range',
     intro:
-      'The range is a set of process-defined ingredient forms, not a list of interchangeable names. Use the table to identify the form you need; use the individual page to see what must be confirmed before a quotation.',
+      'The range is a set of distinct ingredient forms, not a list of interchangeable names. Use the table to identify the seed, powder mesh or fraction you need; use the individual page to see what must be confirmed before a quotation.',
     sections: [
       {
-        heading: 'Seven forms, seven specifications',
+        heading: 'Nine product identities, not one generic powder',
         body: [
-          'Each product has a different physical form and a different set of analytical questions. The same seed can become powder, cake, meal, oil, hulls or gum; the process route decides which one. A buyer should not accept a single “flaxseed” specification across all seven.',
+          'The owner-supplied range contains nine product identities: two seed colours, three powder meshes, hulls, cake, oil and gum. Each has a different physical form and a different set of analytical questions. A buyer should not accept a single “flaxseed” specification across all nine.',
         ],
         table: {
           head: ['Product', 'Process route', 'Typical buying focus'],
           rows: [
-            ['Full-Fat Flaxseed Powder', 'Whole-seed grinding', 'Fat, moisture, particle size, oxidation'],
-            ['Flaxseed Press Cake', 'Mechanical pressing', 'Cake form, residual oil, moisture'],
-            ['Expeller-Pressed Flaxseed Meal', 'Mechanical pressing + grinding', 'Residual fat, protein, fibre, particle size'],
-            ['Defatted Flaxseed Meal', 'Defined defatting route', 'Defatting method, residual fat, protein'],
-            ['Flaxseed Oil', 'Extraction / pressing', 'Fatty acid profile, PV, AV, refining'],
+            ['Brown Flaxseed', 'Cleaning and sorting', 'Colour, purity, moisture, foreign material'],
+            ['Golden Flaxseed', 'Cleaning and sorting', 'Colour consistency, purity, moisture'],
+            ['40 Mesh Flaxseed Powder', 'Milling route TBC; 40 mesh', 'Mesh, oil, moisture, oxidation'],
+            ['80 Mesh Flaxseed Powder', 'Milling route TBC; 80 mesh', 'Mesh, distribution, oxidation'],
+            ['120 Mesh Flaxseed Powder', 'Milling route TBC; 120 mesh', 'Fineness, dispersion, oxidation'],
             ['Flaxseed Hulls', 'Hull separation', 'Fibre, purity, foreign material'],
-            ['Flaxseed Gum', 'Gum extraction', 'Purity, viscosity, microbiology'],
+            ['Flaxseed Cake', 'Mechanical pressing', 'Cake form, residual oil, moisture'],
+            ['Flaxseed Oil', 'Pressing / extraction', 'Fatty acid profile, PV, AV, refining'],
+            ['Flaxseed Gum', 'Mucilage extraction', 'Purity, viscosity, microbiology'],
           ],
         },
       },
       {
         heading: 'What the product name must tell you',
         body: [
-          'A product name should answer three questions: what part of the seed is used, what was removed, and what physical form is supplied. “Flaxseed meal” alone does not answer them. “Expeller-pressed” describes a mechanical route; “solvent-extracted” describes a different route and must not be used unless it is confirmed.',
+          'A product name should answer four questions: which seed colour, what physical form, which mesh (for powders), and what was removed or separated. “Flaxseed powder” alone answers none of them. “40 mesh” and “120 mesh” are different products until the specification proves otherwise.',
           'Where a product is made to order, partner-supplied or not yet confirmed, the page must say so. A catalogue can include a product without pretending it is a regularly stocked, own-produced line.',
         ],
       },
@@ -127,11 +134,11 @@ export const EN_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: 'Which flaxseed product should a pet food manufacturer start with?',
-        a: 'Start with the form the process can handle and the nutritional role the formula needs. A full-fat powder, an expeller-pressed meal and a defatted meal are different ingredients; the choice should be made with the formulation and quality teams, not from a product name alone.',
+        a: 'Start with the form and the mesh the process can handle, then confirm the seed colour and the analytical basis. A 40 mesh powder, a 120 mesh powder, a cake and an oil are different ingredients; the choice should be made with the formulation and quality teams, not from a product name alone.',
       },
       {
-        q: 'Are all seven products always available?',
-        a: 'No. Supply status must be confirmed product by product. The site marks product data as pending where the owner has not yet supplied a verified specification or supply status.',
+        q: 'Are all nine products always available?',
+        a: 'Supply status, stock and lead time must be confirmed product by product. The owner has listed nine products; the site does not treat that list as a stock guarantee.',
       },
       {
         q: 'Can you send a sample?',
@@ -147,9 +154,9 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   applications: {
-    title: 'Flaxseed Ingredients for Pet Food Applications',
+    title: 'Flaxseed Applications in Pet Food and Food',
     description:
-      'How flaxseed ingredients may be evaluated for dry pet food, wet food, treats and baked snacks, and which product-form questions to settle before a trial.',
+      'How flaxseed forms may be evaluated in dry pet food, wet food, treats and baked snacks, plus the product-form and mesh questions to settle before a trial.',
     h1: 'Flaxseed ingredients in pet food: where they fit, and where they do not',
     eyebrow: 'Applications',
     intro:
@@ -158,7 +165,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Dry pet food',
         body: [
-          'In extrusion and drying, the form affects how the ingredient mixes, how it disperses and how it behaves through the line. A full-fat powder brings the seed’s natural oil; an expeller-pressed or defatted meal changes the oil load and the analytical contribution. The buyer should compare the forms on the same moisture and fat basis.',
+          'In extrusion and drying, the form and the mesh affect how the ingredient mixes, disperses and moves through the line. A 40 mesh powder, an 80 mesh powder and a 120 mesh powder can behave differently even when they come from the same seed. The buyer should compare them on the same moisture, fat and particle-size basis.',
           'High-oil ingredients also raise storage and oxidation questions. The packaging, the holding time and the point of addition matter as much as the starting specification.',
         ],
       },
@@ -181,11 +188,11 @@ export const EN_PAGES: Record<string, PageContent> = {
         table: {
           head: ['Formulation need', 'Form to compare', 'Data to request'],
           rows: [
-            ['Retain the seed’s natural oil', 'Full-fat powder', 'Fat, moisture, particle size, oxidation indicators'],
-            ['Use a mechanically pressed solid', 'Expeller-pressed meal', 'Residual fat, protein, fibre, moisture'],
-            ['Reduce residual oil', 'Defatted meal', 'Defatting method, residual fat, protein'],
+            ['Retain the seed’s natural oil', '40 / 80 / 120 mesh powder', 'Mesh, fat, moisture, particle distribution, oxidation'],
+            ['Use a pressed solid', 'Flaxseed cake', 'Cake form, residual oil, moisture, handling'],
             ['Add a liquid oil', 'Flaxseed oil', 'Fatty acid profile, PV, AV, refining'],
-            ['Increase fibre or study gum function', 'Hulls / gum', 'Fibre, purity, viscosity, microbiology'],
+            ['Increase fibre', 'Flaxseed hulls', 'Fibre, purity, particle size, foreign material'],
+            ['Study gum function', 'Flaxseed gum', 'Purity, viscosity method, microbiology'],
           ],
         },
       },
@@ -217,38 +224,50 @@ export const EN_PAGES: Record<string, PageContent> = {
   'manufacturing-quality': {
     title: 'Flaxseed Processing and Quality Control',
     description:
-      'The process routes behind full-fat powder, press cake, expeller-pressed meal and defatted meal, plus the quality questions a buyer should ask.',
+      'The process routes behind brown and golden seed, 40/80/120 mesh powder, hulls, cake, oil and gum, plus the quality questions a buyer should ask.',
     h1: 'How flaxseed ingredient forms are made — and what to verify',
     eyebrow: 'Manufacturing & quality',
     intro:
       'The process route is the product identity. This page explains the common routes and the quality questions they create. It does not claim that every route is operated at a DINWEYS facility; the verified capability statement is still pending.',
     sections: [
       {
-        heading: 'Route 1 — whole-seed grinding',
+        heading: 'Route 1 — seed preparation',
         body: [
-          'Cleaning and grinding whole flaxseed without prior oil extraction produces a full-fat powder. The natural oil remains in the matrix, which makes particle size, moisture and oxidation control central. The buyer should ask whether the seed is dehulled, whether any heat treatment is applied and how the powder is cooled and packed.',
+          'Brown and golden flaxseed are cleaned and sorted before sale or further processing. Colour is an identity, not a substitute for a cleaning standard. The buyer should confirm the seed lot, foreign-material control, moisture and whether the seed will be sold whole or milled.',
         ],
       },
       {
-        heading: 'Route 2 — mechanical pressing',
+        heading: 'Route 2 — milling to 40, 80 or 120 mesh',
         body: [
-          'Mechanical pressing separates part of the oil from the seed. The solid fraction is a press cake; further grinding produces an expeller-pressed meal. Residual oil, moisture and the pressing conditions determine the analytical result. “Expeller-pressed” should not be used for a solvent route.',
+          'If the defined route is whole-seed grinding, the natural oil remains in the powder; if the powder is partially defatted, that is a different identity and must be stated. The mesh number describes the screen specification, not the whole particle-size distribution; the sieve stack, milling temperature, cooling and sieving step should be documented. A 40, 80 or 120 mesh product is a separate identity, not a grade of the same powder.',
         ],
       },
       {
-        heading: 'Route 3 — defatting',
+        heading: 'Route 3 — hull separation',
         body: [
-          'A defatted meal has had oil removed by a defined route. The method matters: mechanical pressing, solvent extraction and other routes are not interchangeable. The supplier should state the method before the product name is used in a quotation or on a label.',
+          'Hull separation produces the seed-coat fraction. Purity, fibre, particle size and foreign material are the relevant questions. The supplier should state whether the stream is a clean hull fraction or a partly separated material, and how the separation is controlled.',
+        ],
+      },
+      {
+        heading: 'Route 4 — mechanical pressing: cake and oil',
+        body: [
+          'Mechanical pressing separates part of the oil from the seed. The solid fraction is flaxseed cake; the liquid fraction is oil. If the cake is later ground, the delivered product should be described as a milled product, not as cake. Residual oil, moisture and pressing conditions determine the analytical result.',
+        ],
+      },
+      {
+        heading: 'Route 5 — gum extraction',
+        body: [
+          'Flaxseed gum is a mucilage fraction separated from the seed. Extraction and purification determine its functional behaviour. Purity, viscosity method, microbial status and the intended use are product-specific and should be documented before the gum is presented as a standard offering.',
         ],
       },
       {
         heading: 'Quality control that can be audited',
         body: [
-          'A credible quality conversation covers raw-material receipt, in-process checks, finished-product testing, sampling, batch records and non-conforming material. The exact tests should follow the product, the process, the customer specification and the destination market — not one generic checklist copied across all seven products.',
+          'A credible quality conversation covers raw-material receipt, in-process checks, finished-product testing, sampling, batch records and non-conforming material. The exact tests should follow the product, the process, the customer specification and the destination market — not one generic checklist copied across all nine products.',
         ],
         bullets: [
           'Raw material: identity, moisture, foreign material and supplier approval.',
-          'Process: grinding, pressing, defatting and handling parameters that affect the product.',
+          'Process: cleaning, milling, hull separation, pressing, extraction and handling parameters that affect the product.',
           'Finished product: the agreed nutritional, physical, microbiological and contaminant tests.',
           'Records: lot link, sample retention, COA issue and deviation handling.',
         ],
@@ -267,7 +286,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Does every product need the same tests?',
-        a: 'No. The test set should follow the product form, the process, the customer’s specification and the destination market. A full-fat powder and a defatted meal do not carry the same risk profile.',
+        a: 'No. The test set should follow the product form, the process, the customer’s specification and the destination market. A 40 mesh powder, a 120 mesh powder, a cake and an oil do not carry the same risk profile.',
       },
     ],
     cta: {
@@ -409,7 +428,7 @@ export const EN_PAGES: Record<string, PageContent> = {
   resources: {
     title: 'Flaxseed Ingredient Knowledge Hub',
     description:
-      'Practical notes on flaxseed powder, meal, press cake, specification reading, COA interpretation and supplier questions for pet food ingredient buyers.',
+      'Practical notes on flaxseed powder, cake, oil, specification reading, COA interpretation and supplier questions for pet food and food-grade buyers.',
     h1: 'Flaxseed ingredient notes for buyers and formulators',
     eyebrow: 'Resources',
     intro:
@@ -485,7 +504,7 @@ export const EN_PAGES: Record<string, PageContent> = {
           'You do not need a finished specification to start. You do need enough information to identify the product family and the commercial route.',
         ],
         bullets: [
-          'Product form: full-fat powder, press cake, expeller-pressed meal, defatted meal, oil, hulls or gum.',
+          'Product form: brown or golden seed, 40/80/120 mesh powder, hulls, cake, oil or gum.',
           'Application: dry pet food, wet food, treats, baked snacks or another use.',
           'Quantity and packaging: trial quantity, target order and preferred format.',
           'Destination: country, port or delivery location and the importer, if known.',
@@ -545,7 +564,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What the buyer is actually evaluating',
         body: [
-          'For a flaxseed ingredient, the quality question is product-specific. A full-fat powder, a pressed meal and a defatted meal have different oil, moisture and microbial risks. The control plan should follow the product and the process, not a generic checklist copied across the range.',
+          'For a flaxseed ingredient, the quality question is product-specific. A 40 mesh powder, a 120 mesh powder, a cake, an oil and a gum have different oil, moisture and microbial risks. The control plan should follow the product and the process, not a generic checklist copied across the range.',
           'A supplier should be able to explain what is checked at receiving, what is controlled during processing, what is tested on the finished product, and how the lot is linked to the records.',
         ],
       },
@@ -605,12 +624,12 @@ export const EN_PAGES: Record<string, PageContent> = {
     h1: 'Packaging has no universal default',
     eyebrow: 'Packaging & logistics',
     intro:
-      'A flaxseed powder, a press cake and an oil do not have the same packaging requirement. Oil content, moisture sensitivity, particle size and the buyer’s handling system decide the format. A fixed 20 kg or 25 kg bag is a quotation detail, not a product truth.',
+      'A flaxseed powder, a flaxseed cake and an oil do not have the same packaging requirement. Oil content, moisture sensitivity, particle size and the buyer’s handling system decide the format. A fixed 20 kg or 25 kg bag is a quotation detail, not a product truth.',
     sections: [
       {
         heading: 'Start with the product, not the bag',
         body: [
-          'A high-oil powder needs protection from oxygen, light and moisture; a press cake may need a different physical support; an oil needs a container and closure compatible with the grade. The packaging proposal should follow the product specification, not a catalogue default.',
+          'A high-oil powder needs protection from oxygen, light and moisture; a cake may need a different physical support; an oil needs a container and closure compatible with the grade. The packaging proposal should follow the product specification, not a catalogue default.',
         ],
       },
       {
@@ -717,6 +736,76 @@ export const EN_PAGES: Record<string, PageContent> = {
       heading: 'Need a technical document?',
       body: 'Prepare the product form, application, destination and the exact document you need. The request can then be routed without a form.',
       label: 'Contact DINWEYS',
+      href: '/en/contact/',
+    },
+  },
+
+  'food-applications': {
+    title: 'Food-Grade Flaxseed Ingredients',
+    description:
+      'Food-grade flaxseed from DINWEYS: brown and golden seed, 40/80/120 mesh powder, hulls, cake, oil and gum. What to verify before a food use quote.',
+    h1: 'Food grade is a use context, not a single certificate',
+    eyebrow: 'Food-grade applications',
+    intro:
+      'The owner-supplied range covers brown and golden flaxseed, 40, 80 and 120 mesh powder, hulls, cake, oil and gum, for food-grade use as well as pet food ingredients. That statement is a starting point for specification and evidence, not a substitute for destination-specific approval.',
+    sections: [
+      {
+        heading: 'What “food grade” has to establish',
+        body: [
+          'There is no single global food-grade certificate that makes every flaxseed product acceptable in every market. The buyer needs the product identity, the intended food use, the applicable specification, the contaminants and microbiology relevant to that use, and the documents the destination authority or customer requires.',
+          'A supplier statement that a product is “food grade” should therefore be followed by the evidence behind it. This page separates the claim from the documents instead of treating the phrase as a label.',
+        ],
+      },
+      {
+        heading: 'The forms in the current range',
+        body: ['The food use discussion should start with the exact form and specification, not with a generic “flaxseed” request.'],
+        table: {
+          head: ['Product', 'Food-use starting point', 'What remains product-specific'],
+          rows: [
+            ['Brown / golden flaxseed', 'Whole seed for milling or blending', 'Cleaning, purity, moisture, colour consistency'],
+            ['40 mesh powder', 'Coarser milled powder', 'Mesh distribution, oil, moisture, oxidation'],
+            ['80 mesh powder', 'General milled powder', 'Mesh distribution, flow, oxidation'],
+            ['120 mesh powder', 'Finer milled powder', 'Fineness, dispersion, dusting, oxidation'],
+            ['Flaxseed hulls', 'Fibre-focused fraction', 'Purity, fibre, particle size, foreign material'],
+            ['Flaxseed cake', 'Pressed solid for further processing', 'Cake form, residual oil, moisture'],
+            ['Flaxseed oil', 'Liquid oil', 'Extraction, refining, fatty acids, PV, AV'],
+            ['Flaxseed gum', 'Functional mucilage fraction', 'Purity, viscosity method, microbiology'],
+          ],
+        },
+      },
+      {
+        heading: 'Documents to request before a food quotation',
+        body: ['The exact list depends on the product and the destination, but the conversation should not stop at a price.'],
+        bullets: [
+          'Product specification with units, basis and test methods.',
+          'Lot-specific COA, not a generic certificate.',
+          'Process description, including any heat treatment or extraction step.',
+          'Packaging and storage proposal for the actual product.',
+          'Food-safety and regulatory documents required by the destination or customer.',
+          'Allergen, cross-contact and shared-line information where relevant to the buyer’s risk assessment.',
+        ],
+      },
+      {
+        heading: 'What this page does not claim',
+        body: [
+          'It does not claim organic, non-GMO, halal, kosher, FDA approval or any other certification. It does not claim that every product in the list is automatically food grade in every market. Those are evidence-based statuses that must be confirmed product by product and destination by destination.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Are all nine products food grade?',
+        a: 'The owner lists food-grade use alongside pet food ingredients. The specific grade, specification and destination documents still need to be confirmed for each product and each lot; a generic range statement is not a lot-specific certificate.',
+      },
+      {
+        q: 'Can the same product be used in pet food and food?',
+        a: 'The intended use changes the specification, the contaminants and microbiology to review, the labelling and the destination requirements. Do not assume that a pet-food specification automatically satisfies a food-grade requirement.',
+      },
+    ],
+    cta: {
+      heading: 'Evaluating a food-grade flaxseed form?',
+      body: 'Name the product, mesh, intended food use and destination. The document request can then be matched to the actual product instead of a generic grade claim.',
+      label: 'Discuss a food use',
       href: '/en/contact/',
     },
   },

@@ -20,7 +20,7 @@ const isZh = lang === 'zh';
           <strong>{isZh ? product.nameZh : product.name}</strong>
           <span class="catalog-process">{product.process}</span>
           <span class:list={['status-pill', product.status === 'pending' ? 'pending' : 'core']}>
-            {product.status === 'pending' ? (isZh ? '资料待确认' : 'Data pending') : (isZh ? '核心产品' : 'Core')}
+            {product.status === 'pending' ? (isZh ? '资料待确认' : 'Data pending') : (isZh ? '已列出 · 规格待确认' : 'Listed · spec pending')}
           </span>
         </a>
       ))}

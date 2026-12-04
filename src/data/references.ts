@@ -44,6 +44,10 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: 'AAFCO — Ingredient definitions', href: 'https://www.aafco.org/' },
       { label: 'FDA — Animal food and pet food', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
     ],
+    'food-applications': [
+      { label: 'FDA — Food', href: 'https://www.fda.gov/food' },
+      { label: 'European Commission — Food safety', href: 'https://food.ec.europa.eu/food-safety_en' },
+    ],
   zh: {
     home: [
       { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
@@ -85,6 +89,11 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     'technical-data': [
       { label: 'AAFCO — 原料定义', href: 'https://www.aafco.org/' },
       { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
+    ],
+
+    'food-applications': [
+      { label: 'FDA — 食品', href: 'https://www.fda.gov/food' },
+      { label: '欧盟委员会 — 食品安全', href: 'https://food.ec.europa.eu/food-safety_en' },
     ],
 
   },

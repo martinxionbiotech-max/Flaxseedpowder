@@ -4,6 +4,8 @@ export type Product = {
   nameZh: string;
   form: string;
   process: string;
+  mesh?: string;
+  grades: string[];
   summary: string;
   summaryZh: string;
   description: string;
@@ -18,139 +20,152 @@ export type Product = {
 
 export const PRODUCTS: Product[] = [
   {
-    slug: 'flaxseed-powder',
-    name: 'Full-Fat Flaxseed Powder',
-    nameZh: '全脂亚麻籽粉',
-    form: 'Powder',
-    process: 'Whole-seed grinding',
+    slug: 'brown-flaxseed',
+    name: 'Brown Flaxseed',
+    nameZh: '棕色亚麻籽',
+    form: 'Whole seed',
+    process: 'Cleaning and sorting',
+    grades: ['Pet food ingredient', 'Food grade'],
     summary:
-      'A flaxseed ingredient made by milling whole flaxseed without removing the natural oil first. The form keeps the seed matrix and its oil together, which makes fat, moisture, particle size and oxidation control the central buying questions.',
+      'Whole brown flaxseed supplied as a seed ingredient for milling, blending or further processing. The buying questions are cleanliness, purity, moisture and the actual seed lot, not colour alone.',
     summaryZh:
-      '整粒亚麻籽经清理和研磨得到的粉体，未预先去除天然油脂。产品把籽实基质与油脂保留在一起，因此脂肪、水分、粒度和氧化控制是采购时最需要确认的四件事。',
-    description: 'Full-fat flaxseed powder for pet food manufacturing: whole-seed ground, natural oil retained, evaluated on fat, moisture, particle size and oxidation.',
+      '以整粒形式供应的棕色亚麻籽，可用于研磨、复配或进一步加工。采购时要确认清理、纯度、水分和实际批次，颜色本身不能代替规格。',
+    description:
+      'Brown flaxseed for milling, blending and ingredient evaluation. Confirm cleaning, purity, moisture and whether the seed is sold whole or further processed.',
     processNote:
-      'The commercial definition is whole-seed grinding. Whether the seed is dehulled, heat-treated, cooled or sieved must be confirmed for the actual production route; those steps change the specification and the application fit.',
+      'The listed process is cleaning and sorting. Whether the lot is further milled, heat-treated or packaged under a modified atmosphere must be confirmed for the actual supply route.',
     processNoteZh:
-      '商业定义是整粒研磨。原料是否去壳、是否热处理、如何冷却和筛分，都要按实际生产线确认；这些步骤会改变规格和适用场景。',
+      '当前列出的工艺是清理和分选。这批原料是否还要研磨、热处理或采用气调包装，要按实际供应路线确认。',
     buyerNotes: [
-      'The easiest mistake with a full-fat powder is to compare it with a meal on protein alone. Because the natural oil remains, the fat figure and the oxidation history are part of the product identity, not side details.',
-      "If a buyer needs a lower-oil solid, this is the wrong starting point. If the formula is designed around the seed's own oil, the useful specification is the one that describes how that oil is protected through grinding, cooling and packing.",
+      'Brown and golden flaxseed are colour identities, not complete specifications. Ask for the seed lot, cleaning standard, moisture and foreign-material control before comparing price.',
+      'If the product will be milled, confirm whether the buyer or the supplier performs that step; whole-seed and powder specifications are not interchangeable.',
     ],
     buyerNotesZh: [
-      '全脂粉最容易犯的比较错误，是拿蛋白数字去和粕类比。天然油脂还在粉里，脂肪和氧化历史就是产品身份的一部分，不是备注。',
-      '如果配方需要的是低残油固体，这一类不是起点；如果配方本来就要保留亚麻籽自身的油脂，那么真正要看的，是研磨、冷却和包装过程中如何保护这部分油脂。',
+      '棕色和黄金色是颜色身份，不是完整规格。比价前应确认批次、清理标准、水分和杂质控制。',
+      '如果后续要研磨，要确认这一步由买方还是供应商完成；整粒和粉体的规格不能互换。',
     ],
-    applications: ['Dry pet food', 'Pet treats and baked snacks', 'Formulations where the seed oil is retained'],
-    applicationsZh: ['干性宠物食品', '宠物零食与烘焙', '希望保留亚麻籽天然油脂的配方'],
+    applications: ['Milling', 'Ingredient blending', 'Further processing'],
+    applicationsZh: ['研磨', '原料复配', '进一步加工'],
     status: 'core',
   },
   {
-    slug: 'expeller-pressed-flaxseed-meal',
-    name: 'Expeller-Pressed Flaxseed Meal',
-    nameZh: '压榨亚麻籽粕',
-    form: 'Meal',
-    process: 'Mechanical pressing, then grinding',
+    slug: 'golden-flaxseed',
+    name: 'Golden Flaxseed',
+    nameZh: '黄金亚麻籽',
+    form: 'Whole seed',
+    process: 'Cleaning and sorting',
+    grades: ['Pet food ingredient', 'Food grade'],
     summary:
-      'A meal produced after mechanical pressing removes part of the oil from flaxseed. The solid fraction is further broken or milled. Residual oil, protein, fibre and moisture are the first specification points to compare.',
+      'Whole golden flaxseed with a lighter seed coat, supplied for milling, blending or further processing. Colour is a visual identity; the specification still depends on the lot and the process.',
     summaryZh:
-      '亚麻籽经机械压榨分离部分油脂后，固体部分再经破碎或研磨形成的粕状原料。比较时先看残油、蛋白、纤维和水分，而不是只看“亚麻籽粕”这个名称。',
-    description: 'Expeller-pressed flaxseed meal for pet food: a mechanically pressed, ground solid evaluated on residual oil, protein, fibre, moisture and pressing route.',
+      '以整粒形式供应的黄金亚麻籽，种皮颜色较浅，可用于研磨、复配或进一步加工。颜色是外观身份，规格仍取决于批次和工艺。',
+    description:
+      'Golden flaxseed for milling, blending and ingredient evaluation. Confirm cleaning, purity, moisture, colour consistency and whole-seed or milled use.',
     processNote:
-      '“Expeller-pressed” describes a mechanical route. It is not a synonym for solvent extraction, and the actual pressing and grinding sequence should be stated before the product is quoted.',
+      'The listed process is cleaning and sorting. Colour sorting, milling, heat treatment and packaging are separate steps that should be stated in the actual product specification.',
     processNoteZh:
-      '“压榨”描述的是机械路线，不等同于溶剂提取。报价前应说明实际压榨和研磨顺序，不能用一个名称代替工艺。',
+      '当前列出的工艺是清理和分选。色选、研磨、热处理和包装是另外的步骤，应在实际产品规格中分别说明。',
     buyerNotes: [
-      'This is a pressed solid that has been ground, so the buyer should ask for both the pressing history and the grinding step. A cake that was never milled is a different physical product from a meal that was milled after pressing.',
-      'Residual oil is the number that separates this form from a defatted meal, but it should be read with moisture and particle size. A low residual-oil figure does not by itself make the meal suitable for a given extrusion line.',
+      'Golden flaxseed is often chosen for visual reasons, but appearance does not replace the analytical specification. Ask how colour consistency is controlled and whether the lot is colour-sorted.',
+      'If the product is intended for a light-coloured food or pet food application, confirm the colour and particle appearance on a real sample, not from a stock photograph.',
     ],
     buyerNotesZh: [
-      '这是压榨后经过研磨的固体，采购时要同时问清压榨历史和研磨步骤。没有研磨的饼与压榨后再研磨的粕，是两个不同的物理产品。',
-      '残油是它与脱脂粕区分的关键数字，但必须和水分、粒度一起看。残油低，并不自动说明它适合某条挤压生产线。',
+      '黄金亚麻籽常因外观被选择，但外观不能替代检测规格。要确认颜色一致性如何控制、批次是否经过色选。',
+      '如果用于浅色食品或宠物食品，应在真实样品上确认颜色和颗粒外观，不能只看图库照片。',
     ],
-    applications: ['Dry pet food', 'Baked treats', 'Formulations comparing residual oil and protein'],
-    applicationsZh: ['干性宠物食品', '烘焙零食', '需要比较残油与蛋白的配方'],
-    status: 'pending',
+    applications: ['Milling', 'Light-coloured formulations', 'Further processing'],
+    applicationsZh: ['研磨', '浅色配方', '进一步加工'],
+    status: 'core',
   },
   {
-    slug: 'flaxseed-press-cake',
-    name: 'Flaxseed Press Cake',
-    nameZh: '亚麻籽压榨饼',
-    form: 'Cake',
-    process: 'Mechanical pressing',
+    slug: 'flaxseed-powder-40-mesh',
+    name: '40 Mesh Flaxseed Powder',
+    nameZh: '40目亚麻籽粉',
+    form: 'Powder',
+    process: 'Milling route to be confirmed; 40 mesh',
+    mesh: '40 mesh',
+    grades: ['Pet food ingredient', 'Food grade'],
     summary:
-      'The solid cake left after mechanical oil extraction. It is a distinct physical form, not the same as a milled meal; the buyer should confirm cake size, residual oil, moisture and the next processing step.',
+      'A flaxseed powder specified at 40 mesh. The coarser particle size can suit applications where a bigger granulation is preferred; whether the powder is full-fat or partially defatted, and which grinding and sieving route is used, still require confirmation.',
     summaryZh:
-      '机械提油后留下的饼状固体，是一种独立的物理形态，不等同于研磨后的粕。采购时要确认饼体大小、残油、水分以及后续是否还要破碎或研磨。',
-    description: 'Flaxseed press cake: the solid fraction left after mechanical oil extraction. Confirm cake size, residual oil, moisture and whether it is milled.',
+      '按 40 目规格供应的亚麻籽粉。较粗的粒度适合需要较大颗粒感的配方；是否全脂或部分脱脂、采用什么研磨和筛分路线，仍要确认。',
+    description:
+      '40 mesh flaxseed powder for pet food and food-grade use. Confirm the grinding route, natural oil retention, moisture, particle size and oxidation.',
     processNote:
-      'Press cake is defined by the pressing step. If it is subsequently ground, the resulting product should be described as a meal rather than continuing to call it press cake.',
+      'The owner-supplied product identity specifies 40 mesh. Whether the powder is full-fat, the grinding equipment, sieving method, cooling step and actual particle-size distribution should still be documented in the product specification.',
     processNoteZh:
-      '压榨饼由压榨步骤定义；如果后续再破碎或研磨，产品名称应改为粕，不能继续用“压榨饼”描述最终交付形态。',
+      '业主提供的产品身份是 40 目。是否全脂、研磨设备、筛分方法、冷却步骤和实际粒度分布，仍应在产品规格中说明。',
     buyerNotes: [
-      'Press cake is a form, not a grade. Its value depends on whether the buyer can handle a cake, or whether the cake will be milled before use. That decision changes the packaging, the sampling and the specification.',
-      'Do not assume a press cake is interchangeable with a meal just because both come from the same pressing line. The physical form and the downstream handling are different.',
+      'Mesh is a screen reference, not a full particle-size distribution. Ask for the sieve method and the share of material passing or retained on the stated screen.',
+      'A coarser powder can behave differently in mixing and hydration from an 80 or 120 mesh product. Compare the form on the actual process, not by mesh number alone.',
     ],
     buyerNotesZh: [
-      '压榨饼是一种形态，不是一个等级。它的价值取决于买方能否直接处理饼状物，还是会在使用前再研磨；这会改变包装、取样和规格。',
-      '不要因为压榨饼和粕来自同一条压榨线，就认为两者可以互换。物理形态和下游处理方式不同。',
+      '目数是一个筛网口径，不等同于完整粒度分布。应索取筛分方法和通过/保留比例。',
+      '较粗粉在混合和吸水上的表现可能与 80 目或 120 目不同，要按实际工艺比较，不能只看目数。',
     ],
-    applications: ['Further processing', 'Ruminant or other feed uses subject to market rules', 'Formulations that need a pressed solid'],
-    applicationsZh: ['后续加工', '按目的国规则评估的其他饲料用途', '需要压榨固体的配方'],
-    status: 'pending',
+    applications: ['Dry pet food', 'Food-grade dry blends', 'Applications needing a coarser powder'],
+    applicationsZh: ['干性宠物食品', '食品级干混', '需要较粗粉体的应用'],
+    status: 'core',
   },
   {
-    slug: 'defatted-flaxseed-meal',
-    name: 'Defatted Flaxseed Meal',
-    nameZh: '脱脂亚麻籽粕',
-    form: 'Meal',
-    process: 'Defined defatting route',
+    slug: 'flaxseed-powder-80-mesh',
+    name: '80 Mesh Flaxseed Powder',
+    nameZh: '80目亚麻籽粉',
+    form: 'Powder',
+    process: 'Milling route to be confirmed; 80 mesh',
+    mesh: '80 mesh',
+    grades: ['Pet food ingredient', 'Food grade'],
     summary:
-      'A flaxseed meal with oil removed by a defined route. The method is part of the product identity: mechanical pressing, solvent extraction and other routes are not interchangeable, and the route must be confirmed before the name is used.',
+      'A flaxseed powder specified at 80 mesh. It sits between the coarser 40 mesh and the finer 120 mesh products; whether it is full-fat or partially defatted, and the actual milling route, still need confirmation.',
     summaryZh:
-      '经明确脱脂工序处理后的亚麻籽粕。脱脂方法是产品身份的一部分：机械压榨、溶剂提取和其他路线不能互换，未确认前不得使用“溶剂提取”这一名称。',
-    description: 'Defatted flaxseed meal for pet food: an oil-reduced ingredient whose defatting method, residual fat, protein and fibre must be confirmed before use.',
+      '按 80 目规格供应的亚麻籽粉，介于较粗的 40 目和较细的 120 目之间。是否全脂或部分脱脂、实际研磨路线如何，仍要确认；适用性不能只看目数。',
+    description:
+      '80 mesh flaxseed powder for pet food and food-grade use. Confirm the grinding and sieving method, oil retention, moisture and particle distribution.',
     processNote:
-      '“Defatted” states that oil was removed; it does not state how. The supplier should document the method, the residual-fat target and any solvent-related controls before a buyer can evaluate the product.',
+      'The owner-supplied product identity specifies 80 mesh. Whether the powder is full-fat, the actual sieve stack, milling temperature and particle-size distribution should be stated, because two 80 mesh products can still behave differently.',
     processNoteZh:
-      '“脱脂”只说明油被去除，没有说明用什么方法。供应商应先提供脱脂方式、残油目标和相关控制，采购方才能评估这个产品。',
+      '业主提供的产品身份是 80 目。是否全脂、实际筛网组合、研磨温度和粒度分布应写入规格，因为两个都叫 80 目的产品也可能表现不同。',
     buyerNotes: [
-      'The word “defatted” says what was removed, not how. A solvent-extracted meal and a mechanically pressed meal can both be described as defatted, but they are not the same product, and the difference belongs in the supplier’s written process description.',
-      'Ask for the residual-fat target and the method before comparing protein. A protein figure from a solvent route cannot be used to price a mechanical route.',
+      'Do not choose 80 mesh simply because it is “in the middle”. Compare the dispersion, dusting and oil exposure against the actual mixing or baking step.',
+      'Ask whether the powder is sieved after milling and how the oversize fraction is handled; that answer affects yield and consistency.',
     ],
     buyerNotesZh: [
-      '“脱脂”说明去掉了油，却没有说明怎么去。溶剂提取和机械压榨都可以叫脱脂，但它们是不同产品；这个差别必须写进供应商的工艺说明。',
-      '比较蛋白之前，先问残油目标和脱脂方法。溶剂路线的蛋白数字，不能拿来给机械压榨路线定价。',
+      '不要因为 80 目“在中间”就直接选择。应结合实际混合或烘焙步骤比较分散性、扬尘和油脂暴露。',
+      '要确认研磨后是否筛分、筛上物如何处理；这会影响到成率和批次一致性。',
     ],
-    applications: ['Dry pet food', 'Formulations targeting lower residual oil', 'Applications where protein and fibre are the focus'],
-    applicationsZh: ['干性宠物食品', '希望降低残油的配方', '以蛋白和纤维为主要考量的应用'],
-    status: 'pending',
+    applications: ['Dry pet food', 'Food-grade dry blends', 'General powder applications'],
+    applicationsZh: ['干性宠物食品', '食品级干混', '通用粉体应用'],
+    status: 'core',
   },
   {
-    slug: 'flaxseed-oil',
-    name: 'Flaxseed Oil',
-    nameZh: '亚麻籽油',
-    form: 'Oil',
-    process: 'Pressing or extraction; refining to be confirmed',
+    slug: 'flaxseed-powder-120-mesh',
+    name: '120 Mesh Flaxseed Powder',
+    nameZh: '120目亚麻籽粉',
+    form: 'Powder',
+    process: 'Milling route to be confirmed; 120 mesh',
+    mesh: '120 mesh',
+    grades: ['Pet food ingredient', 'Food grade'],
     summary:
-      'Oil separated from flaxseed. The buying questions are the extraction route, refining status, fatty-acid profile and oxidation indicators. A food or feed use claim must be matched to the actual grade and destination rules.',
+      'A finer flaxseed powder specified at 120 mesh. Finer particles can improve dispersion but may increase dusting and oxidation exposure; whether it is full-fat or partially defatted, and the actual milling route, must be confirmed.',
     summaryZh:
-      '从亚麻籽中分离出的油脂。采购时要确认提取方式、是否精炼、脂肪酸组成和氧化指标；食品或饲料用途必须与实际等级及目的国规则匹配。',
-    description: 'Flaxseed oil for industrial evaluation: confirm the extraction route, refining status, fatty-acid profile and oxidation indicators before comparing grades.',
+      '按 120 目规格供应的亚麻籽粉。更细的颗粒可能改善分散，也可能增加扬尘和氧化暴露；是否全脂或部分脱脂、实际研磨路线如何，必须确认。',
+    description:
+      '120 mesh flaxseed powder for pet food and food-grade use. Confirm the milling and sieving route, natural oil, moisture and oxidation control.',
     processNote:
-      'The source does not confirm whether the oil is pressed, solvent-extracted, filtered or refined. Those steps should be stated per product rather than inferred from the word “flaxseed oil”.',
+      'The owner-supplied product identity specifies 120 mesh. Whether the powder is full-fat and how it is milled still need confirmation; finer milling increases surface area, so cooling, holding time and the oxidation sampling point should also be documented.',
     processNoteZh:
-      '现有资料没有确认油脂是压榨、溶剂提取、过滤还是精炼。应按实际产品说明这些步骤，不能从“亚麻籽油”这个名称反推。',
+      '业主提供的产品身份是 120 目。是否全脂、如何研磨仍要确认；更细的研磨增加比表面积，冷却、暂存时间和氧化指标取样点也应说明。',
     buyerNotes: [
-      'Oil is the product where refining status matters most. Crude, filtered and refined oils can share a fatty-acid profile while behaving differently in storage and application.',
-      'For a technical evaluation, ask for peroxide value and acid value together with the extraction route. A fatty-acid table alone does not describe the oxidation state of the lot.',
+      'Finer is not automatically better. Check whether the process can handle the dusting, flow and hydration behaviour of a 120 mesh powder before choosing it over 80 mesh.',
+      'Because the surface area is higher, the packaging and storage proposal matter as much as the mesh number. Ask how the powder is protected after milling.',
     ],
     buyerNotesZh: [
-      '油脂最需要确认的是精炼状态。原油、过滤油和精炼油可能有相近的脂肪酸组成，却在储存和应用中表现不同。',
-      '技术评估要把过氧化值、酸价和提取方式放在一起看。只有脂肪酸表，不能说明这一批油的氧化状态。',
+      '更细不一定更好。选择 120 目前，要确认工艺能否处理它的扬尘、流动和吸水行为。',
+      '比表面积更高，包装和储存方案与目数同样重要。要问清研磨后如何保护粉体。',
     ],
-    applications: ['Formulations requiring a liquid oil', 'Further processing subject to specification', 'Other uses subject to destination rules'],
-    applicationsZh: ['需要液态油脂的配方', '按规格进一步加工', '按目的国规则评估的其他用途'],
-    status: 'pending',
+    applications: ['Fine dry blends', 'Food-grade powder applications', 'Coatings or suspensions where dispersion matters'],
+    applicationsZh: ['精细干混', '食品级粉体应用', '重视分散性的包覆或悬浮体系'],
+    status: 'core',
   },
   {
     slug: 'flaxseed-hulls',
@@ -158,26 +173,86 @@ export const PRODUCTS: Product[] = [
     nameZh: '亚麻籽皮',
     form: 'Hulls',
     process: 'Hull separation; method to be confirmed',
+    grades: ['Pet food ingredient', 'Food grade'],
     summary:
-      'The hull or seed-coat fraction produced by separation. Fibre content, purity, particle size and foreign-material control are the relevant questions; the separation route and the exact fraction must be confirmed.',
+      'The hull or seed-coat fraction separated from flaxseed. Fibre, purity, particle size and foreign-material control are the relevant questions; the separation route and exact fraction must be confirmed.',
     summaryZh:
-      '亚麻籽经分离得到的皮壳部分。需要确认纤维、纯度、粒度和杂质控制，也要说明分离方式和最终交付的准确部位。',
-    description: 'Flaxseed hulls: a separated seed-coat fraction evaluated on fibre, purity, particle size and foreign material. Confirm the separation route and fraction.',
+      '从亚麻籽中分离出的皮壳部分。纤维、纯度、粒度和杂质控制是关键问题；分离方式和最终交付的准确部位必须确认。',
+    description:
+      'Flaxseed hulls for fibre-focused pet food and food-grade use. Confirm the separation route, fibre, purity, particle size and foreign material.',
     processNote:
-      'Hulls are a fraction, not a whole-seed product. The supplier should state whether the material is a pure hull fraction or a partly separated stream and how the separation is controlled.',
+      'Hulls are a separated fraction, not whole seed. The supplier should state whether the material is a pure hull fraction or a partly separated stream and how the separation is controlled.',
     processNoteZh:
-      '亚麻籽皮是一个分离组分，不是整粒产品。供应商应说明是纯皮壳还是部分分离物料，以及分离过程如何控制。',
+      '亚麻籽皮是分离组分，不是整粒种子。供应商应说明是纯皮壳还是部分分离物料，以及分离过程如何控制。',
     buyerNotes: [
-      'Hulls are a separated fraction, so the first question is what exactly was separated and how pure the fraction is. A hull stream that still carries kernel is not the same ingredient as a clean seed coat.',
-      'Fibre is the headline number, but particle size, foreign material and the separation method decide whether the material can be handled in the buyer’s process.',
+      'Ask what remains attached to the hull. A fraction that still carries kernel is not the same ingredient as a clean seed coat, even if both are called flaxseed hulls.',
+      'Fibre is the headline value, but particle size and foreign material decide whether the material can be handled in the buyer’s line.',
     ],
     buyerNotesZh: [
-      '亚麻籽皮是分离出来的组分，第一个问题是到底分离了什么、纯度如何。还夹带籽仁的皮壳流，和干净的种皮不是同一种原料。',
-      '纤维是最显眼的数字，但粒度、杂质和分离方式决定它能否进入买方的生产流程。',
+      '要问清皮壳上还附着什么。夹带籽仁的组分与干净种皮不是同一种原料，即使都叫亚麻籽皮。',
+      '纤维是最显眼的指标，但粒度和杂质决定它能否进入买方的生产线。',
     ],
-    applications: ['Fibre-focused formulations', 'Further processing subject to specification', 'Other uses subject to destination rules'],
-    applicationsZh: ['以纤维为重点的配方', '按规格进一步加工', '按目的国规则评估的其他用途'],
-    status: 'pending',
+    applications: ['Fibre-focused pet food', 'Food-grade fibre blends', 'Further processing'],
+    applicationsZh: ['纤维型宠物食品', '食品级纤维复配', '进一步加工'],
+    status: 'core',
+  },
+  {
+    slug: 'flaxseed-cake',
+    name: 'Flaxseed Cake (Press Cake)',
+    nameZh: '亚麻籽饼',
+    form: 'Cake',
+    process: 'Mechanical pressing',
+    grades: ['Pet food ingredient', 'Food grade'],
+    summary:
+      'The solid cake left after mechanical oil extraction. It is a distinct physical form, not a milled meal; confirm cake size, residual oil, moisture and the next processing step.',
+    summaryZh:
+      '机械提油后留下的饼状固体，是独立的物理形态，不是研磨后的粕。要确认饼体大小、残油、水分和后续加工步骤。',
+    description:
+      'Flaxseed cake from mechanical pressing for pet food and food-grade use. Confirm cake size, residual oil, moisture and the downstream handling route.',
+    processNote:
+      'The cake is defined by the pressing step. If it is subsequently ground, the delivered product should be described as a milled product rather than continuing to call it cake.',
+    processNoteZh:
+      '亚麻籽饼由压榨步骤定义。如果后续再研磨，交付产品应描述为研磨品，不能继续叫饼。',
+    buyerNotes: [
+      'Cake is a form, not a grade. Its value depends on whether the buyer can handle a cake or will mill it before use; that changes packaging and sampling.',
+      'Do not assume cake and powder are interchangeable just because they come from the same seed. The physical form and the downstream process are different.',
+    ],
+    buyerNotesZh: [
+      '饼是一种形态，不是等级。它的价值取决于买方能否直接处理饼状物，还是会先研磨；这会改变包装和取样。',
+      '不要因为饼和粉来自同一批种子就认为可以互换。物理形态和下游工艺不同。',
+    ],
+    applications: ['Further processing', 'Pet food ingredient blends', 'Food-grade processing subject to specification'],
+    applicationsZh: ['进一步加工', '宠物食品原料复配', '按规格评估的食品级加工'],
+    status: 'core',
+  },
+  {
+    slug: 'flaxseed-oil',
+    name: 'Flaxseed Oil',
+    nameZh: '亚麻籽油',
+    form: 'Oil',
+    process: 'Pressing or extraction; refining to be confirmed',
+    grades: ['Pet food ingredient', 'Food grade'],
+    summary:
+      'Oil separated from flaxseed. The buying questions are the extraction route, refining status, fatty-acid profile and oxidation indicators. Food or feed use must match the actual grade and destination rules.',
+    summaryZh:
+      '从亚麻籽中分离出的油脂。采购时要确认提取方式、精炼状态、脂肪酸组成和氧化指标；食品或饲料用途必须与实际等级及目的国规则匹配。',
+    description:
+      'Flaxseed oil for pet food and food-grade use. Confirm the extraction route, refining status, fatty-acid profile, peroxide value and acid value.',
+    processNote:
+      'The source does not confirm whether the oil is pressed, solvent-extracted, filtered or refined. Those steps should be stated per product rather than inferred from the name.',
+    processNoteZh:
+      '现有资料尚未确认油脂是压榨、溶剂提取、过滤还是精炼。应按实际产品说明，不能从名称反推。',
+    buyerNotes: [
+      'Refining status matters as much as the fatty-acid profile. Crude, filtered and refined oils can share a profile while behaving differently in storage and application.',
+      'Ask for peroxide value and acid value together with the extraction route; a fatty-acid table alone does not describe the oxidation state of the lot.',
+    ],
+    buyerNotesZh: [
+      '精炼状态与脂肪酸组成同样重要。原油、过滤油和精炼油可能有相近的脂肪酸表，却在储存和应用中表现不同。',
+      '要把过氧化值、酸价和提取方式放在一起问；只有脂肪酸表不能说明这一批油的氧化状态。',
+    ],
+    applications: ['Pet food oil blends', 'Food-grade oil applications', 'Further processing subject to specification'],
+    applicationsZh: ['宠物食品油脂复配', '食品级油脂应用', '按规格进一步加工'],
+    status: 'core',
   },
   {
     slug: 'flaxseed-gum',
@@ -185,25 +260,27 @@ export const PRODUCTS: Product[] = [
     nameZh: '亚麻籽胶',
     form: 'Gum',
     process: 'Mucilage extraction; method to be confirmed',
+    grades: ['Pet food ingredient', 'Food grade'],
     summary:
       'A gum or mucilage fraction separated from flaxseed. Purity, viscosity, microbiology and the extraction route are product-specific; a generic “flaxseed gum” description is not enough for a technical evaluation.',
     summaryZh:
-      '从亚麻籽中分离出的胶质或黏液质组分。纯度、黏度、微生物和提取路线都随产品而变；仅写“亚麻籽胶”不足以支持技术评估。',
-    description: 'Flaxseed gum: a mucilage fraction evaluated on purity, viscosity, microbiology and extraction route. A generic name is not a functional specification.',
+      '从亚麻籽中分离出的胶质或黏液质组分。纯度、黏度、微生物和提取路线都随产品而变，仅写“亚麻籽胶”不足以支持技术评估。',
+    description:
+      'Flaxseed gum for pet food and food-grade use. Confirm the extraction route, purity, viscosity method, microbiology and intended functional use.',
     processNote:
-      'Extraction and purification determine the functional behaviour. The supplier should document the route, the specification and the intended use before the product is presented as a standard offering.',
+      'Extraction and purification determine functional behaviour. The supplier should document the route, the specification and the intended use before the product is presented as a standard offering.',
     processNoteZh:
       '提取和纯化决定胶质的功能表现。供应商应先说明路线、规格和预期用途，再把产品作为标准供应项介绍。',
     buyerNotes: [
-      'Gum is a functional fraction, not a generic flaxseed powder. Viscosity, purity and microbiology are the specification, and they depend on how the mucilage was separated and purified.',
-      'A buyer should not accept a viscosity number without the concentration, temperature and method used to measure it. Those conditions are part of the result.',
+      'Gum is a functional fraction, not a generic powder. Viscosity, purity and microbiology are the specification, and they depend on how the mucilage was separated and purified.',
+      'Do not compare viscosity values without the concentration, temperature and measurement method. Those conditions are part of the result.',
     ],
     buyerNotesZh: [
-      '胶质是功能性组分，不是普通亚麻籽粉。黏度、纯度和微生物就是规格本身，取决于黏液质如何分离和纯化。',
-      '黏度数字必须连同浓度、温度和测定方法一起看；脱离条件的一个黏度值，不能作为比较依据。',
+      '胶质是功能性组分，不是普通粉。黏度、纯度和微生物就是规格本身，取决于黏液质如何分离和纯化。',
+      '比较黏度必须同时看浓度、温度和测定方法；脱离条件的数值不能作为依据。',
     ],
-    applications: ['Texture and viscosity studies', 'Formulations requiring a gum fraction', 'Other uses subject to destination rules'],
-    applicationsZh: ['质构与黏度研究', '需要胶质组分的配方', '按目的国规则评估的其他用途'],
-    status: 'pending',
+    applications: ['Texture and viscosity studies', 'Food-grade functional blends', 'Pet food ingredient development'],
+    applicationsZh: ['质构与黏度研究', '食品级功能复配', '宠物食品原料开发'],
+    status: 'core',
   },
 ];

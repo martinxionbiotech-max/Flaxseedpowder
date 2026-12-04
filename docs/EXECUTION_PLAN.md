@@ -8,6 +8,7 @@
 - 方案版本：V1（2026-12-04）
 - 当前阶段：文档已上传、解压、读取；第一版审核站已建立
 - 联系方式决定（2026-12-04）：**不做网站表单**。只使用已验证的邮箱/电话链接；不收集表单数据，不接 Turnstile、D1 或邮件 API。
+- 产品范围决定（2026-12-04，业主提供）：**9 项产品身份**——棕色亚麻籽、黄金亚麻籽、40/80/120 目亚麻籽粉、亚麻籽皮、亚麻籽饼、亚麻籽油、亚麻籽胶；除宠物食品配料外，也面向食品级用途。详见 `docs/PRODUCT_RANGE.md`。
 
 ---
 
@@ -15,11 +16,12 @@
 
 把现有 9 份页面草稿 + SEO 规范 + Agent 指导书，落成一个可审核、可部署、可扩展的中英文 B2B 网站：
 
-> **DINWEYS — Specialized Flaxseed Ingredients for Pet Food Manufacturing**
+> **DINWEYS — Specialized Flaxseed Ingredients for Pet Food and Food-Grade Use**
 
 不是宠物品牌站，也不是综合农产品商城。核心读者是：
 
 - 宠物食品生产商（干粮、湿粮、零食、烘焙）
+- 食品级亚麻籽原料采购与配方团队
 - 宠物食品原料经销商
 - 配方/研发、QA/QC、法规与采购团队
 
@@ -47,13 +49,13 @@
 |---:|---|---|
 | 1 | About 草稿 `/en/about-dinweys/` vs SEO 规范 `/en/about/` | **锁定 `/en/about/`**；中文 `/zh/about/` |
 | 2 | Applications 草稿 `/en/applications/flaxseed-ingredients-for-pet-food/` vs 规范 `/en/applications/pet-food/` | **锁定 `/en/applications/pet-food/`**；中文对应 `/zh/applications/pet-food/` |
-| 3 | 首页产品区 6 类 vs Product Range 7 类 | 统一为 7 个标准名称；`Flaxseed Meal` 只作为解释性统称，不作为产品名 |
-| 4 | Homepage title 是 `Flaxseed Powder`，与产品页抢同一主词 | 首页改为 `Flaxseed Ingredients for Pet Food Manufacturing`；产品页保留 `Flaxseed Powder` |
+| 3 | 源文档 Product Range 7 类 vs 业主最新清单 9 项 | **以业主 9 项为准**：棕色/黄金亚麻籽、40/80/120 目粉、皮、饼、油、胶；`Meal` 不再作为本店产品名 |
+| 4 | Homepage title 是 `Flaxseed Powder`，与产品页抢同一主词 | 首页改为 `Flaxseed Ingredients for Pet Food and Food Use`；产品页按 9 项独立命名 |
 | 5 | 9 个核心页 description 172–228 字符 | 全部重写为 140–155；title 30–60；不套同一句尾巴 |
 | 6 | 包装 `20 kg / 25 kg` 只是示例 | 未经企业确认，不进入可发布页面；保留 `[待确认]` 或改为“按订单确认” |
 | 7 | Contact 的邮箱/电话/地址/WhatsApp 是占位 | 上线前必须替换；否则只能发布不含联系方式的审核版 |
 | 8 | 工厂/产地/天津港/认证/产能 | 每条都要证据；没有证据就使用中性表述或不发布 |
-| 9 | 6 个产品详情页尚未写 | 先确认供应状态和规格，再建页；不要用产品总览页冒充详情页 |
+| 9 | 9 个产品详情页尚未写 | 9 项产品各建一页；身份和目数已确认，规格/COA 仍标 pending |
 
 ### 2.3 资料缺口（P0，阻塞发布）
 
@@ -61,11 +63,10 @@
 - DINWEYS 是品牌、公司还是贸易主体；对外签约/开票主体
 - 工厂实际地址；原料产地与工厂地址分开
 - 工厂/车间/设备/原料/包装/检测实拍
-- 7 类产品的真实工艺、规格、检测方法、COA、供应状态
+- 9 项产品的真实工艺、规格、检测方法、COA、供应状态；食品级证据与目的国准入
 - 包装规格、MOQ、交期、月供应量
 - 认证/注册/出口备案的真实范围与有效期
 - 官方邮箱、电话、WhatsApp、工作时间
-- 表单后端与收件邮箱
 - 隐私政策、Cookie/分析方案、数据保存期限
 
 ---
@@ -252,7 +253,7 @@ type Product = {
 动作：
 
 - 逐页审计 9 份页面草稿（内容/事实/SEO/中英文一致性）。
-- 锁定 7 个产品标准名称。
+- 锁定 9 项产品标准名称（见 `docs/PRODUCT_RANGE.md`）。
 - 锁定 URL、H1、title、description、主词。
 - 输出缺失资料清单，不覆盖原文件。
 
@@ -273,7 +274,7 @@ type Product = {
 
 - 每条声明有来源或 `pending`。
 - 不把“用户曾说已准备”当成已核验。
-- 7 类产品各建数据档案，空缺保留，不猜。
+- 9 项产品各建数据档案，空缺保留，不猜。
 
 ### Phase 3 — 站点骨架与 9 个核心页（3–4 天）
 
@@ -285,7 +286,7 @@ type Product = {
 - 先英文，再中文；中文不做逐句直译。
 - 生成 `/` 语言选择页；不强制重定向。
 - 页面 metadata 按 30–60 title、140–155 description 重写。
-- 每页加入 RFQ CTA、相关产品/资源内链。
+- 每页加入联系 CTA（邮箱/电话，不做表单）、相关产品/资源内链。
 
 验收：18 个核心页可构建；无占位符进入 `indexable` 页面；移动端可读。
 
@@ -293,12 +294,13 @@ type Product = {
 
 动作：
 
-- 产品总览页绑定 7 类产品数据。
-- 全脂粉页先完成；其余 6 页按证据状态发布或保持 `noindex`/草稿。
+- 产品总览页绑定 9 项产品数据。
+- 40/80/120 目粉、棕色/黄金亚麻籽、皮、饼、油、胶分别建页；缺规格的字段保留 pending。
+- 建食品级应用页，与宠物食品应用分开表述。
 - 建 TDS 模板、COA 空白模板、产品比较矩阵、质量声明、包装储存指南。
 - 不生成虚构 COA；不把典型值写成保证值。
 
-验收：产品命名 0 冲突；每个数值有来源/待确认；7 个产品页均有数据档案。
+验收：产品命名 0 冲突；每个数值有来源/待确认；9 个产品页均有数据档案。
 
 ### Phase 5 — 质量、产地、包装、出口文件（2–3 天）
 
@@ -414,7 +416,7 @@ type Product = {
 ### 7.3 内容门禁
 
 - [ ] 9 个核心页英中齐全
-- [ ] 7 个产品数据档案齐全（可含 pending）
+- [ ] 9 项产品数据档案齐全（可含 pending）
 - [ ] 5 篇 P1 文章完成
 - [ ] 所有工厂/产地/出口声明有证据或中性表述
 - [ ] 所有法规内容有官方来源和访问日期
@@ -462,9 +464,9 @@ type Product = {
 
 ## 10. 立即执行（未来 48 小时）
 
-1. **锁定 URL 与术语**（Phase 1 的前半）：About `/en/about/`、Applications `/en/applications/pet-food/`；7 个产品标准名。
+1. **锁定 URL 与术语**（Phase 1 的前半）：About `/en/about/`、Applications `/en/applications/pet-food/`；9 项产品标准名（`docs/PRODUCT_RANGE.md`）。
 2. **生成文档审计表**：9 份页面 × 内容/事实/SEO/双语/内链。
-3. **建立 Evidence Register 空表**，把 7 类产品和公司声明逐条列入。
+3. **建立 Evidence Register 空表**，把 9 项产品和公司声明逐条列入。
 4. **初始化 Astro 骨架**：`/`, `/en/`, `/zh/`, Layout, Header/Footer, SEO 组件；不填入未核实数据。
 5. **先做首页 + Product Range + Flaxseed Powder 三页的英文审核版**，作为设计/结构样板。
 6. **把 Phase 0 资料请求发给业主**：域名、主体、产品供应状态、规格、COA、照片、可公开邮箱/电话（不做表单）。

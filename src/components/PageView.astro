@@ -13,6 +13,7 @@ const isZh = lang === 'zh';
 const home = isZh ? '/zh/' : '/en/';
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const products = isZh ? '/zh/products/' : '/en/products/';
+const foodApplications = isZh ? '/zh/applications/food/' : '/en/applications/food/';
 ---
 
 <section class="page-hero">
@@ -72,6 +73,12 @@ const products = isZh ? '/zh/products/' : '/en/products/';
 
     <ReferenceLinks lang={lang} pageKey={pageKey} />
     {pageKey === 'contact' && <ContactPanel lang={lang} />}
+
+    {(pageKey === 'applications' || pageKey === 'products') && (
+      <section class="content-section">
+        <p><a class="text-link" href={foodApplications}>{isZh ? '查看食品级应用' : 'See food-grade applications'} →</a></p>
+      </section>
+    )}
 
     {page.cta && (
       <section class="cta-band">

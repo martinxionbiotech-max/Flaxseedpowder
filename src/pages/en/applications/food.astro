@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageView from '../../../components/PageView.astro';
+import { EN_PAGES } from '../../../data/pages-en';
+const page = EN_PAGES['food-applications'];
+---
+<BaseLayout
+  lang="en"
+  title={page.title}
+  description={page.description}
+  path="/en/applications/food/"
+  alts={[
+    { hreflang: 'en', href: '/en/applications/food/' },
+    { hreflang: 'zh-CN', href: '/zh/applications/food/' },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[
+    { name: 'Home', href: '/en/' },
+    { name: 'Applications', href: '/en/applications/' },
+    { name: 'Food-grade applications', href: '/en/applications/food/' },
+  ]}
+>
+  <PageView page={page} lang="en" pageKey="food-applications" />
+</BaseLayout>

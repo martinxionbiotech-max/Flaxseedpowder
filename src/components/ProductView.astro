@@ -8,7 +8,47 @@ const { product, lang } = Astro.props;
 const isZh = lang === 'zh';
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const range = isZh ? '/zh/products/' : '/en/products/';
+const foodApplications = isZh ? '/zh/applications/food/' : '/en/applications/food/';
 const related = PRODUCTS.filter((item) => item.slug !== product.slug).slice(0, 3);
+const detailNotes: Record<string, { en: string; zh: string }> = {
+  'brown-flaxseed': {
+    en: 'Brown flaxseed is a whole-seed identity. It is not a substitute for a powder specification, and the colour does not tell the buyer the moisture, cleaning standard or lot history. If the next step is milling, decide whether that step belongs to the supplier or to the buyer before requesting a powder price.',
+    zh: '棕色亚麻籽是整粒身份，不能代替粉体规格；颜色也不能说明水分、清理标准或批次历史。如果下一步要研磨，先确认这一步由供应商还是买方完成，再谈粉体价格。',
+  },
+  'golden-flaxseed': {
+    en: 'Golden flaxseed is selected for its lighter seed coat. Colour consistency can matter in a visible food or pet food application, but it is not a nutritional specification. Ask for a real sample and a colour-control description rather than choosing from a stock photograph.',
+    zh: '黄金亚麻籽因种皮颜色较浅而被选择。在可见食品或宠物食品中，颜色一致性可能重要，但它不是营养规格。应索取真实样品和颜色控制说明，不能只凭图库照片选择。',
+  },
+  'flaxseed-powder-40-mesh': {
+    en: 'Choose 40 mesh when the process can handle a coarser granulation and the buyer wants less dusting than a fine powder. Do not treat 40 mesh as a lower grade of 80 mesh: the screen specification, flow and hydration behaviour are different, and the analytical basis still has to be agreed. In a dry blend, the coarse fraction may separate from smaller ingredients if the mixer is not matched to it. Ask for the sieve method and the oversize fraction, then run a small trial with the actual recipe rather than choosing the number in isolation. A 40 mesh product may be the right starting point for a dry blend that cannot tolerate a very fine dust, but it is not automatically the cheapest or the best yield. Test the actual lot in the mixer before setting a purchase specification.',
+    zh: '如果工艺能处理较粗颗粒、且希望比细粉少一些扬尘，可以优先考虑 40 目。不要把 40 目当成 80 目的低等级；筛网规格、流动性和吸水行为不同，检测口径仍要单独约定。在干混体系中，如果混合机不匹配，粗颗粒还可能与其他小料分离。应索取筛分方法和筛上物比例，再用实际配方做小试，而不是孤立地选一个目数。如果干混体系不能承受很细的扬尘，40 目可能是合适起点，但它不自动等于最低成本或最高得率；在定采购规格前，应把实际批次放进混合机试验。',
+  },
+  'flaxseed-powder-80-mesh': {
+    en: 'The 80 mesh product is a middle granulation, not a default answer for every formula. Compare its flow, dispersion and dusting against the actual mixing or baking step. Ask whether the powder is sieved after milling and what happens to the oversize fraction. A supplier may call two lots “80 mesh” while their distributions differ at the fine and coarse ends; the sieve stack and the test method are therefore part of the comparison, not paperwork that can be skipped.',
+    zh: '80 目是中间粒度，不是所有配方的默认答案。应结合实际混合或烘焙步骤比较流动性、分散性和扬尘；同时确认研磨后是否筛分、筛上物如何处理。两个批次都可能叫“80 目”，但细端和粗端分布不同，因此筛网组合和检测方法也是比较内容，不是可以跳过的纸面工作。',
+  },
+  'flaxseed-powder-120-mesh': {
+    en: 'A 120 mesh powder has more surface area per unit of weight than a 40 or 80 mesh product. That can help dispersion, but it also increases exposure to oxygen and makes dust control more important. The packaging and holding time belong in the same conversation as the mesh number. If the buyer’s line cannot contain fine dust or the packing does not exclude oxygen and moisture, a finer powder can create a new problem rather than solve the old one.',
+    zh: '120 目粉的单位重量比表面积高于 40 目或 80 目，可能有利于分散，但也增加氧气暴露，让扬尘控制更重要。包装和暂存时间应与目数一起讨论。如果买方产线无法控制细粉扬尘，或包装不能阻隔氧气和水分，更细的粉可能制造新问题，而不是解决旧问题。',
+  },
+  'flaxseed-hulls': {
+    en: 'Hulls are a separated fraction, not a whole-seed powder with a different label. The buyer should ask what remains attached to the hull, how the fraction is screened and whether the fibre value is measured on the delivered material or on a different basis.',
+    zh: '亚麻籽皮是分离组分，不是换了一个标签的整粒粉。买方要问清皮壳上还附着什么、如何筛分，以及纤维数值是按交付物料还是按其他基准测定。',
+  },
+  'flaxseed-cake': {
+    en: 'Cake is the solid form that leaves the press. It is not a milled meal, and it should not be priced as one. If the buyer will grind the cake, the sampling plan and the particle-size specification belong to the buyer’s process, not to the cake supplier’s catalogue.',
+    zh: '亚麻籽饼是压榨后离开设备的固体，不是研磨后的粕，也不应按粕来定价。如果买方会自行研磨，取样计划和粒度规格属于买方工艺，不应套用供应商目录。',
+  },
+  'flaxseed-oil': {
+    en: 'Flaxseed oil is not interchangeable with whole seed or powder on a price-per-kilogram basis. The extraction route, refining status, peroxide value and acid value describe a different product. Ask for the oxidation indicators for the actual lot, not a fatty-acid table alone.',
+    zh: '亚麻籽油不能和整粒或粉体按每公斤价格直接互换。提取方式、精炼状态、过氧化值和酸价描述的是另一种产品；应索取实际批次的氧化指标，而不是只看脂肪酸表。',
+  },
+  'flaxseed-gum': {
+    en: 'Gum is a functional fraction, not a drop-in thickener with a universal viscosity. The concentration, temperature and measurement method are part of the result. A food or pet food application also needs the microbial and purity documents that belong to that use.',
+    zh: '亚麻籽胶是功能性组分，不是带一个通用黏度值的即用增稠剂。浓度、温度和测定方法是结果的一部分；食品或宠物食品用途还需要对应的微生物和纯度文件。',
+  },
+};
+const detailNote = detailNotes[product.slug];
 ---
 
 <section class="page-hero product-hero">
@@ -19,12 +59,17 @@ const related = PRODUCTS.filter((item) => item.slug !== product.slug).slice(0, 3
       <p class="lede">{isZh ? product.summaryZh : product.summary}</p>
       <div class="product-meta">
         <span>{isZh ? '加工路线' : 'Process'}: {product.process}</span>
+        {product.mesh && <span>{isZh ? '目数' : 'Mesh'}: {product.mesh}</span>}
         <span class:list={['status-pill', product.status === 'pending' ? 'pending' : 'core']}>
           {product.status === 'pending'
             ? (isZh ? '资料待确认' : 'Data pending')
-            : (isZh ? '核心产品' : 'Core product')}
+            : (isZh ? '已列入产品范围' : 'Listed product')}
         </span>
       </div>
+      <ul class="grade-list" aria-label={isZh ? '适用等级' : 'Available grades'}>
+        {product.grades.map((grade) => <li>{grade}</li>)}
+      </ul>
+      <p class="micro"><a class="text-link" href={foodApplications}>{isZh ? '食品级用途说明' : 'Food-grade use notes'} →</a></p>
       <div class="hero-actions">
         <a class="btn" href={contact}>{isZh ? '提出产品问题' : 'Ask about this product'}</a>
         <a class="text-link" href={range}>{isZh ? '返回产品中心' : 'Back to the range'} →</a>
@@ -55,6 +100,13 @@ const related = PRODUCTS.filter((item) => item.slug !== product.slug).slice(0, 3
       {(isZh ? product.buyerNotesZh : product.buyerNotes).map((note) => <p>{note}</p>)}
     </section>
 
+    {detailNote && (
+      <section class="content-section">
+        <h2>{isZh ? '这个形态的边界' : 'What this form is not'}</h2>
+        <p>{isZh ? detailNote.zh : detailNote.en}</p>
+      </section>
+    )}
+
     <section class="content-section">
       <h2>{isZh ? '采购方通常在哪里评估' : 'Where buyers evaluate it'}</h2>
       <ul class="check-list">
@@ -79,7 +131,7 @@ const related = PRODUCTS.filter((item) => item.slug !== product.slug).slice(0, 3
           <tbody>
             <tr>
               <td>{isZh ? '加工路线' : 'Process route'}</td>
-              <td>{isZh ? '原料是否去壳、热处理、压榨或脱脂？' : 'Is the seed dehulled, heat-treated, pressed or defatted?'}</td>
+              <td>{isZh ? '清理、研磨、压榨、提取或精炼中，哪一步适用于该产品？' : 'Which steps apply: cleaning, milling, pressing, extraction or refining?'}</td>
               <td>{isZh ? '按产品确认' : 'Product-specific'}</td>
             </tr>
             <tr>
@@ -142,12 +194,14 @@ const related = PRODUCTS.filter((item) => item.slug !== product.slug).slice(0, 3
       <dl class="mini-spec">
         <dt>{isZh ? '形态' : 'Form'}</dt><dd>{product.form}</dd>
         <dt>{isZh ? '工艺' : 'Process'}</dt><dd>{product.process}</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{product.status === 'pending' ? (isZh ? '待确认' : 'Pending') : (isZh ? '核心产品' : 'Core')}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{product.status === 'pending' ? (isZh ? '待确认' : 'Pending') : (isZh ? '已列出 · 规格待确认' : 'Listed · specification pending')}</dd>
+        {product.mesh && <><dt>{isZh ? '目数' : 'Mesh'}</dt><dd>{product.mesh}</dd></>}
+        <dt>{isZh ? '等级' : 'Grades'}</dt><dd>{product.grades.join(' · ')}</dd>
       </dl>
     </div>
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '证据边界' : 'Evidence boundary'}</span>
-      <p>{isZh ? '未提供真实规格时不写数字；未提供证书时不写认证。' : 'No number without a real specification; no certificate claim without a certificate.'}</p>
+      <p>{isZh ? '产品名称和目数来自业主提供的产品清单；脂肪、水分、蛋白、微生物、包装和食品级合规文件仍未确认。未提供证书时不写认证。' : 'Product names and mesh values come from the owner-supplied range. Fat, moisture, protein, microbiology, packaging and food-grade compliance documents remain unconfirmed. No certificate claim without a certificate.'}</p>
     </div>
   </aside>
 </div>

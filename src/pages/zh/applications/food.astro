@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageView from '../../../components/PageView.astro';
+import { ZH_PAGES } from '../../../data/pages-zh';
+const page = ZH_PAGES['food-applications'];
+---
+<BaseLayout
+  lang="zh"
+  title={page.title}
+  description={page.description}
+  path="/zh/applications/food/"
+  alts={[
+    { hreflang: 'en', href: '/en/applications/food/' },
+    { hreflang: 'zh-CN', href: '/zh/applications/food/' },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[
+    { name: '首页', href: '/zh/' },
+    { name: '应用领域', href: '/zh/applications/' },
+    { name: '食品级应用', href: '/zh/applications/food/' },
+  ]}
+>
+  <PageView page={page} lang="zh" pageKey="food-applications" />
+</BaseLayout>

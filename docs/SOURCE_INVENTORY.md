@@ -18,7 +18,7 @@
 | 4 | `DINWEYS_Manufacturing_Quality_Page_v1.md` | 4,607 | 加工与质量页 | 双语；工艺/检测需证据 |
 | 5 | `DINWEYS_Export_Supply_Page_v1.md` | 3,044 | 出口供应与物流页 | 双语；天津港/出口注册需证据 |
 | 6 | `DINWEYS_About_Us_Page_v1.md` | 2,452 | 关于 DINWEYS | 双语；主体/地址/资质待确认 |
-| 7 | `DINWEYS_Product_Range_Page_v1.md` | 4,378 | 7 类产品总览 | 双语；产品供应状态待确认 |
+| 7 | `DINWEYS_Product_Range_Page_v1.md` | 4,378 | 源文档 7 类产品总览（已被 9 项业主清单取代） | 双语；产品供应状态待确认 |
 | 8 | `DINWEYS_Contact_RFQ_Page_v1.md` | 3,277 | 联系与 RFQ | 双语；邮箱/电话/地址/表单方案待确认 |
 | 9 | `DINWEYS_Resources_Knowledge_Hub_v1.md` | 3,154 | 知识库枢纽页 | 双语；文章尚未创建 |
 | 10 | `DINWEYS_SEO_Website_Integration_Spec_v1.md` | 3,396 | 全站 SEO/技术规范 | 中文；域名/主体/产品数据占位 |
