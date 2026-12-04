@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageView from '../../components/PageView.astro';
+import { EN_PAGES } from '../../data/pages-en';
+const page = EN_PAGES.home;
+---
+
+<BaseLayout
+  lang="en"
+  title={page.title}
+  description={page.description}
+  path="/en/"
+  alts={[{ hreflang: 'en', href: '/en/' }, { hreflang: 'zh-CN', href: '/zh/' }, { hreflang: 'x-default', href: '/' }]}
+  breadcrumbs={[{ name: 'Home', href: '/en/' }]}
+>
+  <PageView page={page} lang="en" pageKey="home" />
+</BaseLayout>

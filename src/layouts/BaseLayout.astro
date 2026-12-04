@@ -1,0 +1,113 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE, REVIEW_NOTICE } from '../data/site';
+import type { Lang } from '../data/types';
+
+interface Breadcrumb { name: string; href: string }
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  path: string;
+  noindex?: boolean;
+  alts?: { hreflang: string; href: string }[];
+  breadcrumbs?: Breadcrumb[];
+  jsonLd?: Record<string, unknown>[];
+}
+
+const { lang, title, description, path, noindex = false, alts = [], breadcrumbs = [], jsonLd = [] } = Astro.props;
+const isZh = lang === 'zh';
+const fullTitle = title.includes(SITE.brand)
+  ? title
+  : title.length + SITE.brand.length + 3 <= 60
+    ? `${title} | ${SITE.brand}`
+    : title;
+const base = SITE.url;
+const canonical = base ? `${base}${path}` : undefined;
+const robots = SITE.reviewMode || noindex ? 'noindex,nofollow' : 'index,follow';
+const home = isZh ? '/zh/' : '/en/';
+const breadcrumbItems = [
+  { name: isZh ? '首页' : 'Home', href: home },
+  ...breadcrumbs.filter((item) => item.href !== path),
+];
+const orgId = base ? `${base}/#organization` : undefined;
+const websiteId = base ? `${base}/#website` : undefined;
+const schema = [
+  {
+    '@type': 'Organization',
+    ...(orgId ? { '@id': orgId } : {}),
+    name: SITE.brand,
+    ...(base ? { url: base, logo: `${base}/logo.svg` } : {}),
+    description: SITE.description,
+  },
+  {
+    '@type': 'WebSite',
+    ...(websiteId ? { '@id': websiteId } : {}),
+    name: `${SITE.brand} — Flaxseed ingredients`,
+    ...(base ? { url: base } : {}),
+    inLanguage: isZh ? 'zh-CN' : 'en',
+  },
+  {
+    '@type': 'WebPage',
+    name: fullTitle,
+    description,
+    ...(canonical ? { url: canonical } : {}),
+    inLanguage: isZh ? 'zh-CN' : 'en',
+    ...(websiteId ? { isPartOf: { '@id': websiteId } } : {}),
+    ...(orgId ? { publisher: { '@id': orgId } } : {}),
+  },
+  ...(breadcrumbItems.length > 1
+    ? [{
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbItems.map((item, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: item.name,
+          ...(base ? { item: `${base}${item.href}` } : {}),
+        })),
+      }]
+    : []),
+  ...jsonLd,
+];
+---
+
+<!doctype html>
+<html lang={isZh ? 'zh-CN' : 'en'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {base && alts.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={`${base}${alt.href}`} />)}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.brand} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={`${base || ''}/og-dinweys.svg`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#20352b" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': schema })} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{isZh ? '跳到正文' : 'Skip to content'}</a>
+    {SITE.reviewMode && (
+      <div class="review-bar">
+        <div class="container">
+          <strong>{isZh ? '审核版' : 'Review build'}</strong>
+          <span>{REVIEW_NOTICE[lang]}</span>
+        </div>
+      </div>
+    )}
+    <Header lang={lang} path={path} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer lang={lang} path={path} />
+  </body>
+</html>

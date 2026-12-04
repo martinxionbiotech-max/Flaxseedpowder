@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ProductView from '../../../components/ProductView.astro';
+import { PRODUCTS } from '../../../data/products';
+
+export function getStaticPaths() {
+  return PRODUCTS.map((product) => ({ params: { product: product.slug }, props: { product } }));
+}
+
+const { product } = Astro.props;
+const path = `/en/products/${product.slug}/`;
+const pending = product.status === 'pending';
+const description = product.description;
+---
+
+<BaseLayout
+  lang="en"
+  title={`${product.name} | DINWEYS`}
+  description={description}
+  path={path}
+  noindex={pending}
+  alts={[
+    { hreflang: 'en', href: path },
+    { hreflang: 'zh-CN', href: `/zh/products/${product.slug}/` },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[
+    { name: 'Home', href: '/en/' },
+    { name: 'Products', href: '/en/products/' },
+    { name: product.name, href: path },
+  ]}
+>
+  <ProductView product={product} lang="en" />
+</BaseLayout>

@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageView from '../../components/PageView.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import { EN_PAGES } from '../../data/pages-en';
+
+export function getStaticPaths() {
+  return Object.entries(EN_PAGES)
+    .filter(([key]) => key !== 'home')
+    .map(([key, page]) => ({ params: { page: key }, props: { page, pageKey: key } }));
+}
+
+const { page, pageKey } = Astro.props;
+const path = `/en/${pageKey}/`;
+---
+
+<BaseLayout
+  lang="en"
+  title={page.title}
+  description={page.description}
+  path={path}
+  alts={[
+    { hreflang: 'en', href: path },
+    { hreflang: 'zh-CN', href: `/zh/${pageKey}/` },
+    { hreflang: 'x-default', href: `/` },
+  ]}
+  breadcrumbs={[
+    { name: 'Home', href: '/en/' },
+    { name: page.eyebrow, href: path },
+  ]}
+>
+  <PageView page={page} lang="en" pageKey={pageKey} />
+  {pageKey === 'products' && <ProductGrid lang="en" />}
+</BaseLayout>

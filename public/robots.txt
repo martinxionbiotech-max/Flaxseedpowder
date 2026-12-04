@@ -1,0 +1,4 @@
+# Review build. The site is noindex until the owner confirms the domain,
+# company details, product data and contact channel.
+User-agent: *
+Allow: /

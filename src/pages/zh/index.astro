@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageView from '../../components/PageView.astro';
+import { ZH_PAGES } from '../../data/pages-zh';
+const page = ZH_PAGES.home;
+---
+
+<BaseLayout
+  lang="zh"
+  title={page.title}
+  description={page.description}
+  path="/zh/"
+  alts={[{ hreflang: 'en', href: '/en/' }, { hreflang: 'zh-CN', href: '/zh/' }, { hreflang: 'x-default', href: '/' }]}
+  breadcrumbs={[{ name: '首页', href: '/zh/' }]}
+>
+  <PageView page={page} lang="zh" pageKey="home" />
+</BaseLayout>

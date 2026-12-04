@@ -1,49 +1,135 @@
-# Flaxseedpowder — DINWEYS 文档包
+# Flaxseedpowder — DINWEYS website
 
-本仓库用于 DINWEYS（亚麻籽宠物食品原料）中英文 B2B 网站的实施。当前提交只包含**原始文档包、展开后的 Markdown 源文件、来源清单和执行方案**，尚未生成网站代码，也没有把任何未经核实的工厂、产品、认证或出口声明发布到生产环境。
+DINWEYS 中英文 B2B 网站，面向宠物食品加工用亚麻籽原料。
 
-## Source pack
+当前版本是 **review build**：公司、产品规格、包装、认证、出口和联系方式仍需核实。站点默认 `noindex`，不会把未核实信息当作已发布事实。
 
-- 原始压缩包：`source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
-- 文件大小：155,962 bytes
-- SHA-256：`b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
-- 解压目录：`source/unpacked/`
-- 文档数量：11 个 Markdown
-- 总词数：37,783
-- 源文档版本：V1（2026-12-04 交付）
+## Source documents
 
-## 当前状态
+原始文档包、展开文件和审计记录：
 
-| 项目 | 状态 |
-|---|---|
-| 文档包上传 | 已完成 |
-| 解压与来源核对 | 已完成 |
-| 页面内容阅读 | 已完成 |
-| 执行方案 | `docs/EXECUTION_PLAN.md` |
-| 网站代码 | 尚未开始 |
-| 生产部署 | 未进行 |
-| 最终域名 | 待确认 |
-| 法定主体/地址/联系方式 | 待确认 |
-| 产品规格/COA/工厂实拍 | 待确认 |
+- `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
+- `source/unpacked/` — 11 个 Markdown
+- `docs/SOURCE_INVENTORY.md`
+- `docs/EXECUTION_PLAN.md`
 
-## 重要约束
+压缩包 SHA-256：
 
-- 不编造工厂地址、产能、设备、认证、检测值、客户、出口国家、库存、价格或交期。
-- 全脂粉、压榨饼、压榨粕、脱脂粕必须分开命名和建数据档案；脱脂方式未确认时不得写 `Solvent-Extracted`。
-- 没有真实证据时，不得使用 `FDA Approved`、`Certified`、`Pet Food Grade`、`Organic`、`Non-GMO` 等状态词。
-- 英文与中文分别编辑；所有核心页面使用独立 URL、互相指向的 hreflang 和自引用 canonical。
-- 未经人工审核不部署生产环境。
+```text
+b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f
+```
 
-## 目录
+## Local build
+
+```bash
+npm install
+npm run build
+npm run dev
+```
+
+构建产物在 `dist/`。本地预览：
+
+```bash
+npm run preview
+```
+
+## Review / production flags
+
+默认是 review build：
+
+```bash
+PUBLIC_REVIEW=true
+```
+
+所有页面带 `noindex,nofollow`，不输出 canonical/hreflang，且不会生成生产 sitemap。
+
+正式域名、联系方式和资料核实后：
+
+```bash
+PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL=... npm run build
+```
+
+设置 `PUBLIC_SITE_URL` 后，布局才会输出 canonical、hreflang 和绝对 OG URL。生产环境还需要补 sitemap、llms.txt、真实联系方式、RFQ 后端和隐私流程，详见 `docs/EXECUTION_PLAN.md`。
+
+## Routes
+
+```text
+/                          language selector
+/en/  /zh/                 home
+/en/products/  /zh/products/
+/en/products/<slug>/  /zh/products/<slug>/
+/en/applications/  /zh/applications/
+/en/manufacturing-quality/  /zh/manufacturing-quality/
+/en/export-supply/  /zh/export-supply/
+/en/about/  /zh/about/
+/en/resources/  /zh/resources/
+/en/contact/  /zh/contact/
+```
+
+7 个产品：
+
+```text
+flaxseed-powder
+expeller-pressed-flaxseed-meal
+flaxseed-press-cake
+defatted-flaxseed-meal
+flaxseed-oil
+flaxseed-hulls
+flaxseed-gum
+```
+
+`flaxseed-powder` 是核心产品页；其余页面当前标记为 `Data pending`，不输出 indexable 信号。
+
+## Content rules
+
+- 中文和英文分别写作，不做逐句直译。
+- 不写没有来源的工厂地址、产能、设备、认证、检测值、客户、价格、库存、交期或保质期。
+- `Flaxseed Powder`、`Flaxseed Meal`、`Press Cake`、`Defatted Meal` 不混用。
+- 脱脂方式未确认时，不写 `Solvent-Extracted`。
+- `FDA`、`AAFCO`、`FEDIAF`、`CFIA` 只作为公开参考机构，不写成 DINWEYS 的认证。
+- 没有真实规格时不填数字；没有真实 COA 时不展示 COA。
+
+## Current checks
+
+```text
+HTML pages: 31
+Languages: en / zh-CN
+Broken internal links: 0
+Unreachable pages: 0
+H1 != 1: 0
+Duplicate titles: 0
+Duplicate descriptions: 0
+Review noindex: 31
+```
+
+中文页面的搜索引擎描述按中文字符写作，不使用英文 140–155 字符的阈值；英文页面的 description 已按 140–155 字符校验。
+
+## Pending owner inputs
+
+- 正式域名与 www 策略
+- 法定主体、地址、签约/开票主体
+- 7 类产品供应状态、规格、检测方法、COA
+- 包装、MOQ、交期、月供应量
+- 认证、出口备案、目的国准入
+- 工厂/产品/包装实拍
+- 官方邮箱、电话、WhatsApp、工作时间
+- RFQ 收件人和后端
+- 隐私/Cookie/数据保存流程
+
+## Project structure
 
 ```text
 Flaxseedpowder/
 ├── README.md
-├── source/
-│   ├── DINWEYS_Flaxseed_Powder_Documents_v1.zip
-│   └── unpacked/                  # 11 份原始 Markdown
-├── docs/
-│   ├── SOURCE_INVENTORY.md        # 文件用途、词数、版本
-│   └── EXECUTION_PLAN.md          # 分阶段执行方案
-└── src/                           # 待建立
+├── package.json
+├── astro.config.mjs
+├── public/                  # logo, OG image, favicon, robots, headers
+├── src/
+│   ├── components/          # Header, Footer, PageView, ProductView, ...
+│   ├── data/                # site, pages-en, pages-zh, products, references
+│   ├── layouts/BaseLayout.astro
+│   ├── pages/               # /, /en/*, /zh/*, 404
+│   └── styles/global.css
+├── source/                  # original document pack + unpacked Markdown
+└── docs/                    # inventory, execution plan, audit notes
 ```

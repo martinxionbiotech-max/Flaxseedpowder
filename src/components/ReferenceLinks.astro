@@ -1,0 +1,24 @@
+---
+import { REFERENCES } from '../data/references';
+import type { Lang } from '../data/types';
+interface Props { lang: Lang; pageKey: string }
+const { lang, pageKey } = Astro.props;
+const refs = REFERENCES[lang]?.[pageKey] || [];
+const isZh = lang === 'zh';
+---
+
+{refs.length > 0 && (
+  <section class="reference-block">
+    <h2>{isZh ? '参考机构' : 'Reference bodies'}</h2>
+    <ul>
+      {refs.map((ref) => (
+        <li><a href={ref.href} rel="noopener noreferrer">{ref.label}</a></li>
+      ))}
+    </ul>
+    <p class="micro">
+      {isZh
+        ? '这些链接用于核对公开规则与行业背景，不代表 DINWEYS 持有认证、批准或市场准入。'
+        : 'These links are provided for checking public rules and industry context. They do not mean that DINWEYS holds a certificate, approval or market authorisation.'}
+    </p>
+  </section>
+)}

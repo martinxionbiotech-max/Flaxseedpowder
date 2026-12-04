@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout
+  lang="en"
+  title="DINWEYS — Flaxseed ingredients for pet food"
+  description="DINWEYS is a flaxseed ingredient brand for pet food manufacturers. Choose English or Chinese to explore product forms, processing and sourcing."
+  path="/"
+  alts={[{ hreflang: 'en', href: '/en/' }, { hreflang: 'zh-CN', href: '/zh/' }]}
+>
+  <section class="language-hero">
+    <div class="container language-grid">
+      <div>
+        <p class="eyebrow">DINWEYS</p>
+        <h1>Flaxseed ingredients for pet food manufacturing</h1>
+        <p class="lede">
+          A focused B2B reference for buyers, formulators and quality teams. Choose a language to continue.
+        </p>
+        <p class="micro">Review build · company, product and regulatory details are being verified.</p>
+      </div>
+      <div class="language-cards">
+        <a class="language-card" href="/en/">
+          <span class="lang-code">EN</span>
+          <strong>English</strong>
+          <span>Products, processing, applications and sourcing for international buyers.</span>
+        </a>
+        <a class="language-card" href="/zh/">
+          <span class="lang-code">中文</span>
+          <strong>简体中文</strong>
+          <span>面向宠物食品加工与采购团队的中文产品与资料说明。</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

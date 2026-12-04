@@ -1,0 +1,41 @@
+export type Lang = 'en' | 'zh';
+
+export type Table = {
+  head: string[];
+  rows: string[][];
+};
+
+export type Section = {
+  heading: string;
+  body: string[];
+  bullets?: string[];
+  table?: Table;
+};
+
+export type FAQ = { q: string; a: string };
+
+export type PageContent = {
+  title: string;
+  description: string;
+  h1: string;
+  eyebrow: string;
+  intro: string;
+  sections: Section[];
+  faqs?: FAQ[];
+  cta?: { heading: string; body: string; label: string; href: string };
+};
+
+export type ProductContent = {
+  slug: string;
+  name: string;
+  nameZh: string;
+  form: string;
+  process: string;
+  summary: string;
+  summaryZh: string;
+  applications: string[];
+  applicationsZh: string[];
+  status: 'core' | 'pending';
+  sections: Section[];
+  faqs?: FAQ[];
+};

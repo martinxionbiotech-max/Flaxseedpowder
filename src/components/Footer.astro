@@ -1,0 +1,45 @@
+---
+import { SITE, NAV } from '../data/site';
+import type { Lang } from '../data/types';
+
+interface Props { lang: Lang; path: string }
+const { lang, path } = Astro.props;
+const home = lang === 'en' ? '/en/' : '/zh/';
+const other = lang === 'en' ? 'zh' : 'en';
+const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${other}/`) : `/${other}/`;
+---
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="footer-brand" href={home}>{SITE.brand}</a>
+      <p>
+        {lang === 'en'
+          ? 'Flaxseed ingredients for pet food manufacturing. Product forms, process routes and documentation, explained without inventing a factory or a specification.'
+          : '宠物食品加工用亚麻籽原料。讲清产品形态、加工路线与资料边界，不虚构工厂或规格。'}
+      </p>
+      <p class="micro">
+        {lang === 'en' ? 'Review build. Details pending verification.' : '审核版。资料待核实。'}
+      </p>
+    </div>
+    <div>
+      <h2>{lang === 'en' ? 'Explore' : '浏览'}</h2>
+      <ul>
+        {NAV[lang].slice(0, 4).map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+      </ul>
+    </div>
+    <div>
+      <h2>{lang === 'en' ? 'Company' : '项目'}</h2>
+      <ul>
+        <li><a href={lang === 'en' ? '/en/about/' : '/zh/about/'}>{lang === 'en' ? 'About DINWEYS' : '关于 DINWEYS'}</a></li>
+        <li><a href={lang === 'en' ? '/en/resources/' : '/zh/resources/'}>{lang === 'en' ? 'Resources' : '行业知识'}</a></li>
+        <li><a href={lang === 'en' ? '/en/contact/' : '/zh/contact/'}>{lang === 'en' ? 'Contact' : '联系询盘'}</a></li>
+        <li><a href={otherPath} hreflang={other}>{other === 'zh' ? '中文' : 'English'}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {new Date().getFullYear()} DINWEYS</span>
+    <span>{lang === 'en' ? 'No price, stock, certificate or factory claim is published without verification.' : '未经核实，不发布价格、库存、证书或工厂声明。'}</span>
+  </div>
+</footer>

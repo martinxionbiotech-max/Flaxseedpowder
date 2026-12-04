@@ -1,0 +1,68 @@
+# Build status — DINWEYS Flaxseedpowder
+
+- Date: 2026-12-04
+- Build: `npm run build` → 32 files (31 content pages + 404), Astro 5.18.2
+- Mode: review build (`PUBLIC_REVIEW=true`) — all pages `noindex,nofollow`
+- Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
+- Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
+
+## Implemented
+
+- Language selector `/`
+- English and Chinese homes
+- 9 core pages × 2 languages:
+  - products
+  - applications
+  - manufacturing-quality
+  - export-supply
+  - about
+  - resources
+  - contact
+  - home
+  - flaxseed-powder product detail
+- 7 product detail routes × 2 languages (powder core; six marked `Data pending`)
+- Header, footer, language switch, mobile navigation
+- PageView, ProductView, ProductGrid, ReferenceLinks
+- Responsive CSS design system
+- Organization / WebSite / WebPage / Breadcrumb JSON-LD
+- Review banner and production flag (`PUBLIC_REVIEW`)
+- `public/robots.txt`, `public/_headers`, `favicon.svg`, `logo.svg`, `og-dinweys.svg`
+- 404 page
+
+## Verified
+
+```text
+HTTP routes: /, /en/, /zh/, all core pages, all product pages = 200
+Unknown route = 404
+HTML pages (site audit): 31
+Broken internal links: 0
+Unreachable pages: 0
+Orphan pages: 0
+H1 != 1: 0
+Title out of range: 0
+Duplicate titles: 0
+Duplicate descriptions: 0
+English descriptions: 140–155 characters
+Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
+Pages with external links: 26/31
+Near-duplicate pairs: 21 (max 0.496); all 7 product pages share a product template, but each has product-specific buyer notes
+```
+
+## Deliberately not done
+
+- Production domain / canonical / hreflang: `PUBLIC_SITE_URL` is empty.
+- Sitemap / llms.txt: production-only until a domain is confirmed.
+- RFQ backend: no receiving inbox, no mail provider, no privacy workflow.
+- Real product specifications, COA, packaging, MOQ, lead time, certificates, factory or export claims.
+- Product photos: no licensed factory/product photos were supplied; no stock or AI photos were used.
+- 5 resource articles: hub describes the planned topics; not yet published.
+- Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
+
+## Next build step
+
+1. Owner fills `docs/EXECUTION_PLAN.md` Phase 0 inputs.
+2. Set `PUBLIC_SITE_URL`, `PUBLIC_CONTACT_EMAIL`, `PUBLIC_REVIEW=false` only after contact/data verification.
+3. Add sitemap + llms.txt generation.
+4. Add real product data and the 5 P1 resource articles.
+5. Add RFQ Function, Turnstile, privacy page and delivery test.
+6. Rebuild and run full link/meta/schema/translation checks.

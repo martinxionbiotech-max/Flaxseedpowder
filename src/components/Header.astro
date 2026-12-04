@@ -1,0 +1,53 @@
+---
+import { SITE, NAV } from '../data/site';
+import type { Lang } from '../data/types';
+
+interface Props {
+  lang: Lang;
+  path: string;
+}
+
+const { lang, path } = Astro.props;
+const otherLang: Lang = lang === 'en' ? 'zh' : 'en';
+const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${otherLang}/`) : `/${otherLang}/`;
+const nav = NAV[lang];
+const home = lang === 'en' ? '/en/' : '/zh/';
+const switchLabel = lang === 'en' ? '中文' : 'EN';
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href={home} aria-label="DINWEYS home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44" role="img"><circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 25c7-1 9-5 12-12 4 6 7 13 10 20-8-1-15-3-22-8Z" fill="currentColor" opacity=".9"/><path d="M17 29c3-5 6-8 10-11" fill="none" stroke="var(--paper)" stroke-width="1.4"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>{SITE.brand}</strong>
+        <small>{lang === 'en' ? 'Flaxseed ingredients' : '亚麻籽原料'}</small>
+      </span>
+    </a>
+
+    <details class="mobile-nav">
+      <summary aria-label={lang === 'en' ? 'Open navigation' : '打开导航'}>
+        <span></span><span></span><span></span>
+      </summary>
+      <nav aria-label={lang === 'en' ? 'Primary navigation' : '主导航'}>
+        {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+        <a class="nav-cta" href={lang === 'en' ? '/en/contact/' : '/zh/contact/'}>
+          {lang === 'en' ? 'Request a quote' : '获取报价'}
+        </a>
+      </nav>
+    </details>
+
+    <nav class="desktop-nav" aria-label={lang === 'en' ? 'Primary navigation' : '主导航'}>
+      {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+    </nav>
+
+    <div class="header-actions">
+      <a class="lang-switch" href={otherPath} hreflang={otherLang}>{switchLabel}</a>
+      <a class="btn btn-small" href={lang === 'en' ? '/en/contact/' : '/zh/contact/'}>
+        {lang === 'en' ? 'Request a quote' : '获取报价'}
+      </a>
+    </div>
+  </div>
+</header>

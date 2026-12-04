@@ -1,0 +1,29 @@
+---
+import { PRODUCTS } from '../data/products';
+import type { Lang } from '../data/types';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+---
+
+<section class="product-catalog">
+  <div class="container">
+    <div class="catalog-head">
+      <p class="eyebrow">{isZh ? '产品详情' : 'Product pages'}</p>
+      <h2>{isZh ? '按形态进入产品页' : 'Open the product form you need'}</h2>
+      <p>{isZh ? '每一页都把产品身份、加工路线和待确认资料分开写。' : 'Each page separates product identity, process route and the data that is still pending.'}</p>
+    </div>
+    <div class="catalog-grid">
+      {PRODUCTS.map((product) => (
+        <a class="catalog-card" href={`${isZh ? '/zh' : '/en'}/products/${product.slug}/`}>
+          <span class="catalog-form">{product.form}</span>
+          <strong>{isZh ? product.nameZh : product.name}</strong>
+          <span class="catalog-process">{product.process}</span>
+          <span class:list={['status-pill', product.status === 'pending' ? 'pending' : 'core']}>
+            {product.status === 'pending' ? (isZh ? '资料待确认' : 'Data pending') : (isZh ? '核心产品' : 'Core')}
+          </span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
