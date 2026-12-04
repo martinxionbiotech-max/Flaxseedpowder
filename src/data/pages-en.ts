@@ -757,6 +757,13 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
+        heading: 'Direct-edible seed and powder in China',
+        body: [
+          'The NHC interpretation of 2017 states that directly edible flaxseed applies GB 19300-2014, the national food-safety standard for nuts and seeds, and recommends a label statement such as “consume after cooking”. The same document notes that heat treatment reduces cyanogenic glycosides; this is a handling and labelling point, not a health claim.',
+          'The 40, 80 and 120 mesh powders do not have a dedicated published GB product standard. A food-grade specification therefore has to combine GB 19300-2014, the contaminant, mycotoxin and pesticide limits, a defined product specification and the customer’s destination requirements. That is why the site does not treat “food grade” as a single certificate.',
+        ],
+      },
+      {
         heading: 'The forms in the current range',
         body: ['The food use discussion should start with the exact form and specification, not with a generic “flaxseed” request.'],
         table: {
@@ -806,6 +813,92 @@ export const EN_PAGES: Record<string, PageContent> = {
       heading: 'Evaluating a food-grade flaxseed form?',
       body: 'Name the product, mesh, intended food use and destination. The document request can then be matched to the actual product instead of a generic grade claim.',
       label: 'Discuss a food use',
+      href: '/en/contact/',
+    },
+  },
+
+  standards: {
+    title: 'Flaxseed Standards and Compliance Map',
+    description:
+      'A product-by-product map of Chinese standards for flaxseed, 40/80/120 mesh powder, hulls, cake, oil and gum, with GB, LS/T and NY/T distinctions.',
+    h1: 'Which standard applies to which flaxseed product?',
+    eyebrow: 'Standards & compliance',
+    intro:
+      'Not every product in this range is covered by one GB product standard. Flaxseed, flaxseed oil and flaxseed gum have distinct standards; flaxseed cake is covered by a grain-industry standard and, for feed use, an agriculture-industry standard. The 40/80/120 mesh powders do not have a dedicated published GB product standard and need a product specification plus the applicable food-safety or feed requirements.',
+    sections: [
+      {
+        heading: 'First, separate the kinds of standard',
+        body: [
+          'A GB or GB/T number is not automatically a “food-grade certificate”. A mandatory food-safety standard, a recommended product standard and an industry standard answer different questions. The product page should say which one it is using and what that standard actually covers.',
+        ],
+        bullets: [
+          'GB: mandatory national standard, often a food-safety limit or test method.',
+          'GB/T: recommended national standard, often a product grade, quality or test method.',
+          'LS/T: grain-industry recommended standard; not a GB.',
+          'NY/T: agriculture-industry recommended standard; used for feed ingredients.',
+          'NHC letter / MOA catalogue: an official interpretation or listing, not a product certificate.',
+        ],
+      },
+      {
+        heading: 'Product-to-standard map',
+        body: ['Use this as a starting point for the specification conversation, not as a claim that a particular lot has passed.'],
+        table: {
+          head: ['Product', 'Primary reference', 'Also check', 'Scope note'],
+          rows: [
+            ['Brown / golden flaxseed', 'GB/T 15681-2022', 'GB 19300-2014; GB 2761; GB 2762; GB 2763', 'GB/T 15681 covers raw oilseed trade/processing; direct-edible use follows GB 19300 and the NHC letter.'],
+            ['40 mesh powder', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'No dedicated published GB for a mesh-specific powder; the product specification must define identity, mesh, process and tests.'],
+            ['80 mesh powder', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'Same caveat as 40 mesh; mesh alone is not a complete food specification.'],
+            ['120 mesh powder', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'Finer powder needs a defined particle distribution, oxidation and packaging basis.'],
+            ['Flaxseed hulls', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'No dedicated published GB for the separated hull fraction; define purity and fibre basis.'],
+            ['Flaxseed cake', 'LS/T 3317-2019', 'NY/T 216-2023; GB 13078-2017', 'LS/T is a grain-industry standard, not a GB; feed use follows NY/T 216 and feed hygiene rules.'],
+            ['Flaxseed oil', 'GB/T 8235-2019', 'GB 2716-2018; GB 2760-2024; GB 2761; GB 2762; GB 2763', 'Crude and finished oil have different quality and trade requirements; refining status must be stated.'],
+            ['Flaxseed gum', 'GB 1886.175-2016', 'GB 2760-2024; GB 2762-2025', 'Food-additive identity; use levels and permitted categories are set by GB 2760.'],
+          ],
+        },
+      },
+      {
+        heading: 'Reference values buyers often ask about',
+        body: [
+          'The values below are limits or grades from the named standards, not DINWEYS lot results. A quotation should still be tied to a product specification and a lot-specific COA.',
+        ],
+        table: {
+          head: ['Reference', 'Value', 'Read it as'],
+          rows: [
+            ['LS/T 3317-2019 — flaxseed cake', 'Crude fat ≤7.0% (dry basis); crude protein ≥30.0% (dry basis); crude fibre ≤9.0%; total ash ≤6.0%; moisture ≤12.0%', 'Industry quality limits for cake; not a food-grade certificate'],
+            ['GB 1886.175-2016 — flaxseed gum', 'Viscosity ≥6000 mPa·s; drying loss ≤12.0%; ash ≤12.0%; arsenic ≤1.0 mg/kg; lead ≤1.0 mg/kg', 'Food-additive technical requirements; confirm test method and grade'],
+            ['GB/T 8235-2019 — flaxseed oil', 'Acid value: grade 1 ≤1.0, grade 2 ≤3.0 mg KOH/g; moisture and volatile matter ≤0.20%; insoluble impurities ≤0.05%', 'Oil quality grades; check the full current table and the crude/finished status'],
+            ['GB 19300-2014 — seeds', 'Acid value (fat) ≤3 mg KOH/g; peroxide value depends on the category (raw seeds / other)', 'Food-safety reference for direct-edible seeds; confirm the product category'],
+          ],
+        },
+      },
+      {
+        heading: 'Food, pet food and food additive are three different paths',
+        body: [
+          'Direct-edible flaxseed and flaxseed powder in China are handled under GB 19300-2014, following the NHC interpretation; the label should advise “consume after cooking” or a similar handling statement. Pet-food ingredient use follows the feed route, including the MOA feed ingredient catalogue and GB 13078 hygiene limits. Flaxseed gum used as a food additive follows GB 1886.175 and the permitted uses in GB 2760.',
+          'A product cannot be called food grade merely because it is also sold as a pet-food ingredient, and a food-additive grade is not the same as a food ingredient grade. The intended use determines the standard path. The new labelling standards GB 7718-2025 and GB 28050-2025 have been published but take effect on 16 March 2027; check the transition with the buyer before printing a retail label.',
+        ],
+      },
+      {
+        heading: 'What DINWEYS still has to document',
+        body: [
+          'The site can now show the correct standard map, but it cannot claim that a plant, process or lot has passed. Still needed: product specifications for all nine identities, lot COAs, the applicable food-production or feed licence, the actual process route, packaging and shelf-life basis, and the destination-specific documents.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Are all nine products covered by a GB standard?',
+        a: 'No. Flaxseed, flaxseed oil and flaxseed gum have distinct national standards; flaxseed cake uses LS/T 3317 (grain industry) and NY/T 216 for feed; the 40/80/120 mesh powders have no dedicated published GB product standard. A product specification and the applicable food-safety or feed requirements are still needed.',
+      },
+      {
+        q: 'Does citing GB/T 15681-2022 mean the product is food grade?',
+        a: 'No. GB/T 15681-2022 is a recommended standard for raw flaxseed trade and processing. Direct-edible use is assessed under GB 19300-2014 and the NHC interpretation; food grade also depends on the product specification, contaminants, microbiology and destination requirements.',
+      },
+    ],
+    cta: {
+      heading: 'Need the standard path for a product?',
+      body: 'Name the product, mesh, intended use and destination. The correct standard set can then be separated from the marketing claim.',
+      label: 'Discuss standards',
       href: '/en/contact/',
     },
   },

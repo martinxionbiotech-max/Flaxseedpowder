@@ -1,7 +1,7 @@
 # Build status — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-04
-- Build: `npm run build` → 54 files (53 HTML pages + 404), Astro 5.18.2
+- Build: `npm run build` → 56 files (55 HTML pages + 404), Astro 5.18.2
 - Mode: review build (`PUBLIC_REVIEW=true`) — all pages `noindex,nofollow`
 - Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
 - Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
@@ -24,6 +24,7 @@
 - 5 resource articles × 2 languages (10 pages), each with Article + FAQPage JSON-LD
 - 3 support pages × 2 languages: Quality Assurance, Packaging & Logistics, Technical Data
 - 1 food-grade applications page × 2 languages (`/en/applications/food/`, `/zh/applications/food/`)
+- 1 standards matrix page × 2 languages (`/en/standards/`, `/zh/standards/`) with product-level standard links
 - Header, footer, language switch, mobile navigation
 - PageView, ProductView, ProductGrid, ReferenceLinks
 - Responsive CSS design system
@@ -37,7 +38,7 @@
 ```text
 HTTP routes: /, /en/, /zh/, all core pages, all product pages = 200
 Unknown route = 404
-HTML pages (site audit): 53
+HTML pages (site audit): 55
 Article pages: 10
 FAQPage pages: 10
 Broken internal links: 0
@@ -49,8 +50,8 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 English descriptions: 140–155 characters
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
-Pages with external links: 44/53
-Near-duplicate pairs: 46 (max 0.494); product and article families share templates, but each has product- or topic-specific notes
+Pages with external links: 45/55
+Near-duplicate pairs: 46 (max 0.486); product and article families share templates, but each has product- or topic-specific notes
 ```
 
 ## Deliberately not done

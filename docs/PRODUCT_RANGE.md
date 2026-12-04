@@ -3,6 +3,7 @@
 - Source of truth: owner message, 2026-12-04
 - Supersedes the seven-form list in the source document pack and `docs/EXECUTION_PLAN.md`
 - Status: product identity confirmed; analytical and commercial fields still pending
+- Standards: see `docs/STANDARDS_MATRIX.md`; not every product has a dedicated GB product standard
 - Public mode: review build (`PUBLIC_REVIEW=true`); all pages `noindex`
 
 ## Product identities
@@ -50,6 +51,8 @@ This is a use context, not a certification. No `FDA Approved`, `Certified`, `Org
 /en/products/flaxseed-oil/                    /zh/products/flaxseed-oil/
 /en/products/flaxseed-gum/                    /zh/products/flaxseed-gum/
 ```
+
+Standards page: `/en/standards/` / `/zh/standards/`
 
 Food-grade application page:
 

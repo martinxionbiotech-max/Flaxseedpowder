@@ -48,6 +48,14 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: 'FDA — Food', href: 'https://www.fda.gov/food' },
       { label: 'European Commission — Food safety', href: 'https://food.ec.europa.eu/food-safety_en' },
     ],
+    standards: [
+      { label: 'GB/T 15681-2022 — Flaxseed', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=92988A8B8B108232B0F8FD1D908B31E4' },
+      { label: 'GB/T 8235-2019 — Flaxseed oil', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=11AF26617BCDD0A38FD2C8C902F86A56' },
+      { label: 'LS/T 3317-2019 — Flaxseed cake and meal', href: 'https://www.lswz.gov.cn/html/ywpd/bzzl/2024-01/26/275402/files/99f07d773fd7401daab891f0de437ead.pdf' },
+      { label: 'GB 1886.175-2016 — Flaxseed gum', href: 'https://www.nhc.gov.cn/sps/c100088/201609/3e5986f39db14d43b476973dd28cbe72.shtml' },
+      { label: 'NHC 2017 letter — edible flaxseed', href: 'https://www.nhc.gov.cn/sps/c100088/201712/c3ed1ffd4b8f4ae5a72e450487e41f58.shtml' },
+      { label: 'MOA — Feed ingredient catalogue', href: 'https://www.moa.gov.cn/ztzl/sqxzjcgs/xzjcbz/202506/t20250630_6475262.htm' },
+    ],
   zh: {
     home: [
       { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
@@ -94,6 +102,15 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     'food-applications': [
       { label: 'FDA — 食品', href: 'https://www.fda.gov/food' },
       { label: '欧盟委员会 — 食品安全', href: 'https://food.ec.europa.eu/food-safety_en' },
+    ],
+
+    standards: [
+      { label: 'GB/T 15681-2022 — 亚麻籽', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=92988A8B8B108232B0F8FD1D908B31E4' },
+      { label: 'GB/T 8235-2019 — 亚麻籽油', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=11AF26617BCDD0A38FD2C8C902F86A56' },
+      { label: 'LS/T 3317-2019 — 亚麻籽饼粕', href: 'https://www.lswz.gov.cn/html/ywpd/bzzl/2024-01/26/275402/files/99f07d773fd7401daab891f0de437ead.pdf' },
+      { label: 'GB 1886.175-2016 — 亚麻籽胶', href: 'https://www.nhc.gov.cn/sps/c100088/201609/3e5986f39db14d43b476973dd28cbe72.shtml' },
+      { label: '卫健委 2017 年函件 — 食用亚麻籽', href: 'https://www.nhc.gov.cn/sps/c100088/201712/c3ed1ffd4b8f4ae5a72e450487e41f58.shtml' },
+      { label: '农业农村部 — 饲料原料目录', href: 'https://www.moa.gov.cn/ztzl/sqxzjcgs/xzjcbz/202506/t20250630_6475262.htm' },
     ],
 
   },

@@ -68,6 +68,7 @@ PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL
 /en/packaging-logistics/  /zh/packaging-logistics/
 /en/technical-data/  /zh/technical-data/
 /en/applications/food/  /zh/applications/food/
+/en/standards/  /zh/standards/
 /en/resources/<slug>/  /zh/resources/<slug>/
 ```
 
@@ -95,7 +96,7 @@ flaxseed-oil
 flaxseed-gum
 ```
 
-九项产品均已列入业主提供的产品范围；目数和产品身份已写入页面，脂肪、水分、蛋白、微生物、包装和 COA 仍待确认。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
+九项产品均已列入业主提供的产品范围；目数和产品身份已写入页面，脂肪、水分、蛋白、微生物、包装和 COA 仍待确认。产品页与 `/standards/` 标准页已接入中国标准路径。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
 
 ## Content rules
 
@@ -104,12 +105,13 @@ flaxseed-gum
 - `Brown/Golden Flaxseed`、`40/80/120 Mesh Powder`、`Flaxseed Hulls`、`Flaxseed Cake`、`Flaxseed Oil`、`Flaxseed Gum` 分开命名。
 - 不把 `Food grade` 写成认证；食品级声称必须匹配产品、批次、用途和目的国文件。
 - `FDA`、`AAFCO`、`FEDIAF`、`CFIA` 只作为公开参考机构，不写成 DINWEYS 的认证。
+- 中国标准要区分 GB、GB/T、LS/T、NY/T；不把行业标准写成国标，不把标准限值写成批次结果。
 - 没有真实规格时不填数字；没有真实 COA 时不展示 COA。
 
 ## Current checks
 
 ```text
-HTML pages: 53 (+ 404 = 54 files)
+HTML pages: 55 (+ 404 = 56 files)
 Articles: 10 (5 EN + 5 ZH)
 Languages: en / zh-CN
 Broken internal links: 0
@@ -117,7 +119,7 @@ Unreachable pages: 0
 H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-Review noindex: 53
+Review noindex: 55
 Article / FAQPage schema: 10 / 10
 ```
 
@@ -129,13 +131,14 @@ Article / FAQPage schema: 10 / 10
 
 - 正式域名与 www 策略
 - 法定主体、地址、签约/开票主体
-- 9 项产品供应状态、规格、检测方法、COA；食品级证据与目的国准入
+- 9 项产品供应状态、规格、检测方法、COA；食品级证据、食品/饲料生产资质与目的国准入
 - 包装、MOQ、交期、月供应量
 - 认证、出口备案、目的国准入
 - 工厂/产品/包装实拍
 - 官方邮箱、电话、WhatsApp、工作时间
 - 可公开邮箱/电话（不做网站表单）
 - 隐私/Cookie/数据保存流程
+- 标准版本更新记录（GB 2762、GB 2763、GB 7718/28050 等）
 
 ## Project structure
 

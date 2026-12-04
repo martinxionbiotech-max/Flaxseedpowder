@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../data/types';
 import { PRODUCTS, type Product } from '../data/products';
+import { PRODUCT_STANDARDS, STANDARDS } from '../data/standards';
 import ReferenceLinks from './ReferenceLinks.astro';
 
 interface Props { product: Product; lang: Lang }
@@ -9,26 +10,28 @@ const isZh = lang === 'zh';
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const range = isZh ? '/zh/products/' : '/en/products/';
 const foodApplications = isZh ? '/zh/applications/food/' : '/en/applications/food/';
+const standardsPath = isZh ? '/zh/standards/' : '/en/standards/';
+const productStandards = (PRODUCT_STANDARDS[product.slug] || []).map((key) => STANDARDS[key]).filter(Boolean);
 const related = PRODUCTS.filter((item) => item.slug !== product.slug).slice(0, 3);
 const detailNotes: Record<string, { en: string; zh: string }> = {
   'brown-flaxseed': {
-    en: 'Brown flaxseed is a whole-seed identity. It is not a substitute for a powder specification, and the colour does not tell the buyer the moisture, cleaning standard or lot history. If the next step is milling, decide whether that step belongs to the supplier or to the buyer before requesting a powder price.',
+    en: 'Brown flaxseed is a whole-seed identity. It is not a substitute for a powder specification, and the colour does not tell the buyer the moisture, cleaning standard or lot history. If the next step is milling, decide whether that step belongs to the supplier or to the buyer before requesting a powder price. The same seed lot may be sold for feed or food use, but the evidence is different. Confirm the intended path before approval; a feed declaration does not become a food specification because the seed looks clean.',
     zh: '棕色亚麻籽是整粒身份，不能代替粉体规格；颜色也不能说明水分、清理标准或批次历史。如果下一步要研磨，先确认这一步由供应商还是买方完成，再谈粉体价格。',
   },
   'golden-flaxseed': {
-    en: 'Golden flaxseed is selected for its lighter seed coat. Colour consistency can matter in a visible food or pet food application, but it is not a nutritional specification. Ask for a real sample and a colour-control description rather than choosing from a stock photograph.',
+    en: 'Golden flaxseed is selected for its lighter seed coat. Colour consistency can matter in a visible food or pet food application, but it is not a nutritional specification. Ask for a real sample and a colour-control description rather than choosing from a stock photograph. Colour sorting is a process claim, not a lab result. Ask for the actual lot’s colour-control description and keep a retained sample; the buyer’s visible standard can differ from the supplier’s catalogue photo.',
     zh: '黄金亚麻籽因种皮颜色较浅而被选择。在可见食品或宠物食品中，颜色一致性可能重要，但它不是营养规格。应索取真实样品和颜色控制说明，不能只凭图库照片选择。',
   },
   'flaxseed-powder-40-mesh': {
-    en: 'Choose 40 mesh when the process can handle a coarser granulation and the buyer wants less dusting than a fine powder. Do not treat 40 mesh as a lower grade of 80 mesh: the screen specification, flow and hydration behaviour are different, and the analytical basis still has to be agreed. In a dry blend, the coarse fraction may separate from smaller ingredients if the mixer is not matched to it. Ask for the sieve method and the oversize fraction, then run a small trial with the actual recipe rather than choosing the number in isolation. A 40 mesh product may be the right starting point for a dry blend that cannot tolerate a very fine dust, but it is not automatically the cheapest or the best yield. Test the actual lot in the mixer before setting a purchase specification.',
+    en: 'Choose 40 mesh when the process can handle a coarser granulation and the buyer wants less dusting than a fine powder. Do not treat 40 mesh as a lower grade of 80 mesh: the screen specification, flow and hydration behaviour are different, and the analytical basis still has to be agreed. In a dry blend, the coarse fraction may separate from smaller ingredients if the mixer is not matched to it. Ask for the sieve method and the oversize fraction, then run a small trial with the actual recipe rather than choosing the number in isolation. A 40 mesh product may be the right starting point for a dry blend that cannot tolerate a very fine dust, but it is not automatically the cheapest or the best yield. Test the actual lot in the mixer before setting a purchase specification. For food use, the specification should name the applicable GB 19300 tests and the contaminant, mycotoxin and pesticide checks; for pet food, the feed route and label values apply. The mesh number alone does not choose the regulatory path.',
     zh: '如果工艺能处理较粗颗粒、且希望比细粉少一些扬尘，可以优先考虑 40 目。不要把 40 目当成 80 目的低等级；筛网规格、流动性和吸水行为不同，检测口径仍要单独约定。在干混体系中，如果混合机不匹配，粗颗粒还可能与其他小料分离。应索取筛分方法和筛上物比例，再用实际配方做小试，而不是孤立地选一个目数。如果干混体系不能承受很细的扬尘，40 目可能是合适起点，但它不自动等于最低成本或最高得率；在定采购规格前，应把实际批次放进混合机试验。',
   },
   'flaxseed-powder-80-mesh': {
-    en: 'The 80 mesh product is a middle granulation, not a default answer for every formula. Compare its flow, dispersion and dusting against the actual mixing or baking step. Ask whether the powder is sieved after milling and what happens to the oversize fraction. A supplier may call two lots “80 mesh” while their distributions differ at the fine and coarse ends; the sieve stack and the test method are therefore part of the comparison, not paperwork that can be skipped.',
+    en: 'The 80 mesh product is a middle granulation, not a default answer for every formula. Compare its flow, dispersion and dusting against the actual mixing or baking step. Ask whether the powder is sieved after milling and what happens to the oversize fraction. A supplier may call two lots “80 mesh” while their distributions differ at the fine and coarse ends; the sieve stack and the test method are therefore part of the comparison, not paperwork that can be skipped. If the buyer intends direct edible use, the NHC interpretation and the “consume after cooking” label point belong in the approval; if the powder is an ingredient for further processing, the customer’s process and finished-product rules still control.',
     zh: '80 目是中间粒度，不是所有配方的默认答案。应结合实际混合或烘焙步骤比较流动性、分散性和扬尘；同时确认研磨后是否筛分、筛上物如何处理。两个批次都可能叫“80 目”，但细端和粗端分布不同，因此筛网组合和检测方法也是比较内容，不是可以跳过的纸面工作。',
   },
   'flaxseed-powder-120-mesh': {
-    en: 'A 120 mesh powder has more surface area per unit of weight than a 40 or 80 mesh product. That can help dispersion, but it also increases exposure to oxygen and makes dust control more important. The packaging and holding time belong in the same conversation as the mesh number. If the buyer’s line cannot contain fine dust or the packing does not exclude oxygen and moisture, a finer powder can create a new problem rather than solve the old one.',
+    en: 'A 120 mesh powder has more surface area per unit of weight than a 40 or 80 mesh product. That can help dispersion, but it also increases exposure to oxygen and makes dust control more important. The packaging and holding time belong in the same conversation as the mesh number. If the buyer’s line cannot contain fine dust or the packing does not exclude oxygen and moisture, a finer powder can create a new problem rather than solve the old one. The finer powder is not automatically the better food ingredient. Dust, static and oxidation can change the handling and the analytical result; ask for a sample that represents the production lot, not a hand-sieved laboratory sample.',
     zh: '120 目粉的单位重量比表面积高于 40 目或 80 目，可能有利于分散，但也增加氧气暴露，让扬尘控制更重要。包装和暂存时间应与目数一起讨论。如果买方产线无法控制细粉扬尘，或包装不能阻隔氧气和水分，更细的粉可能制造新问题，而不是解决旧问题。',
   },
   'flaxseed-hulls': {
@@ -44,7 +47,7 @@ const detailNotes: Record<string, { en: string; zh: string }> = {
     zh: '亚麻籽油不能和整粒或粉体按每公斤价格直接互换。提取方式、精炼状态、过氧化值和酸价描述的是另一种产品；应索取实际批次的氧化指标，而不是只看脂肪酸表。',
   },
   'flaxseed-gum': {
-    en: 'Gum is a functional fraction, not a drop-in thickener with a universal viscosity. The concentration, temperature and measurement method are part of the result. A food or pet food application also needs the microbial and purity documents that belong to that use.',
+    en: 'Gum is a functional fraction, not a drop-in thickener with a universal viscosity. The concentration, temperature and measurement method are part of the result. A food or pet food application also needs the microbial and purity documents that belong to that use. If the intended use is a food additive, the buyer also needs the GB 2760 food category and maximum use level, not only the gum specification; the additive route is not the same as a generic food-ingredient route.',
     zh: '亚麻籽胶是功能性组分，不是带一个通用黏度值的即用增稠剂。浓度、温度和测定方法是结果的一部分；食品或宠物食品用途还需要对应的微生物和纯度文件。',
   },
 };
@@ -164,6 +167,23 @@ const detailNote = detailNotes[product.slug];
         <li>{isZh ? '出口文件：按目的国与进口商确认' : 'Export documents: destination and importer-specific'}</li>
       </ul>
     </section>
+
+    {productStandards.length > 0 && (
+      <section class="content-section">
+        <h2>{isZh ? '对应标准与检验路径' : 'Standards to check'}</h2>
+        <p>{isZh ? '以下标准用于定义产品身份、检验项目和合规路径，不代表本批次已经符合或已取得证书。具体版本、适用范围和判定以合同及批次 COA 为准。' : 'These standards define product identity, test routes and compliance paths. They do not state that this lot has passed or that a certificate has been issued. The contract and the lot COA control the actual claim.'}</p>
+        <ul class="check-list">
+          {productStandards.map((standard) => (
+            <li>
+              <a href={standard.href} target="_blank" rel="noopener noreferrer">{standard.code}</a>
+              {' — '}
+              <span class="micro">{standard.kind}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="micro"><a class="text-link" href={standardsPath}>{isZh ? '查看完整标准矩阵和适用范围' : 'See the full matrix and scope'} →</a></p>
+      </section>
+    )}
 
     <section class="content-section">
       <h2>{isZh ? '相关产品' : 'Related products'}</h2>
