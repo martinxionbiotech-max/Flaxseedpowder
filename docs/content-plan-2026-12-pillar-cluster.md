@@ -10,8 +10,9 @@
 
 - **Wave 1, Pillar 1 is live:** `/en/resources/flaxseed-powder-guide/` and its Chinese counterpart, with four new cluster pages and the two existing powder articles attached as chapters.
 - **Wave 1, Pillar 2 is live:** `/en/resources/flaxseed-quality-safety-guide/` and its Chinese counterpart, with contaminants, COA, sampling and food/feed-path chapters.
-- Current build after these two pillars: **137 HTML pages + 404**; 137 sitemap URLs; 137 Markdown sidecars.
-- Remaining P0 pillar: China Sourcing; then P1 and P2 as planned below.
+- **Wave 1, Pillar 3 is live:** `/en/resources/china-flaxseed-sourcing-guide/` and its Chinese counterpart, with document-pack, factory-audit and MOQ/packaging/lead-time chapters.
+- Current build after P0: **145 HTML pages + 404**; 145 sitemap URLs; 145 Markdown sidecars.
+- P0 is complete. Next: P1 (Cake/Meal/Oil and Pet Food), then P2 (Fractions).
 
 ## 1. Executive verdict
 
