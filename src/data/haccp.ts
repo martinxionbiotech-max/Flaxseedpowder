@@ -86,7 +86,7 @@ export const HACCP_EN: HaccpText = {
     {
       heading: 'CCP logic — review plan',
       body: [
-        'The table below is the review plan’s CCP schedule. The values are review limits for the nine products; a real plant must validate its own line, equipment and customer requirements.',
+        'The vertical flow below combines the review plan’s CCP schedule with the hazard, control, limit, monitoring, corrective-action and verification fields. The values are review limits for the nine products; a real plant must validate its own line, equipment and customer requirements.',
         'Metal detection, thermal treatment and sealing are common CCP candidates, but the final decision depends on the product, process, equipment and customer requirement.',
       ],
     },
@@ -172,7 +172,7 @@ export const HACCP_ZH: HaccpText = {
     {
       heading: 'CCP 判定逻辑 — 审核计划',
       body: [
-        '下表是审核计划的 CCP 表。数值是九项产品的审核限值；真实工厂必须按自己的产线、设备和客户要求验证。',
+        '下方纵向流程图把审核计划的 CCP 安排与危害、控制、限值、监控、纠偏和验证字段合在一起。数值是九项产品的审核限值；真实工厂必须按自己的产线、设备和客户要求验证。',
         '金属检测、热处理和封口是常见的 CCP 候选，但最终判定取决于产品、工艺、设备和客户要求。',
       ],
     },

@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../data/types';
-import { HACCP_EN, HACCP_ZH, CCP_ROWS } from '../data/haccp';
+import { HACCP_EN, HACCP_ZH } from '../data/haccp';
+import HaccpFlow from './HaccpFlow.astro';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const isZh = lang === 'zh';
@@ -8,6 +9,8 @@ const page = isZh ? HACCP_ZH : HACCP_EN;
 const specs = isZh ? '/zh/specifications/' : '/en/specifications/';
 const process = isZh ? '/zh/process/' : '/en/process/';
 const standards = isZh ? '/zh/standards/' : '/en/standards/';
+const isCcpSection = (heading: string) => heading.includes('CCP logic') || heading.includes('CCP 判定');
+const sectionId = (heading: string, index: number) => isCcpSection(heading) ? 'ccp-flow' : `haccp-section-${index + 1}`;
 ---
 <section class="page-hero">
   <div class="container hero-grid">
@@ -48,7 +51,7 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
     </section>
 
     {page.sections.map((section, index) => (
-      <section class="content-section">
+      <section class="content-section" id={sectionId(section.heading, index)}>
         <h2>{section.heading}</h2>
         {section.body.map((paragraph) => <p>{paragraph}</p>)}
         {section.bullets && (
@@ -56,42 +59,7 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
             {section.bullets.map((item) => <li>{item}</li>)}
           </ul>
         )}
-        {section.heading.includes('CCP logic') || section.heading.includes('CCP 判定') ? (
-          <>
-            <figure class="process-figure">
-              <img src="/diagrams/haccp-flow.svg" alt={isZh ? 'HACCP 工艺流程图，标注 CCP 候选点' : 'HACCP process flow with CCP candidates'} loading="lazy" />
-              <figcaption>{isZh ? 'CCP 候选点不是最终判定；限值和监控频率须由工厂验证。' : 'CCP candidates are not final decisions; limits and monitoring frequencies require plant validation.'}</figcaption>
-            </figure>
-            <div class="table-wrap">
-              <table class="spec-table ccp-table">
-                <thead>
-                  <tr>
-                    <th>{isZh ? '步骤' : 'Step'}</th>
-                    <th>{isZh ? '显著危害' : 'Significant hazard'}</th>
-                    <th>{isZh ? '控制措施' : 'Control measure'}</th>
-                    <th>{isZh ? '关键限值' : 'Critical limit'}</th>
-                    <th>{isZh ? '监控' : 'Monitoring'}</th>
-                    <th>{isZh ? '纠偏' : 'Corrective action'}</th>
-                    <th>{isZh ? '验证' : 'Verification'}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {CCP_ROWS.map((row) => (
-                    <tr>
-                      <td><strong>{isZh ? row.stepZh : row.step}</strong></td>
-                      <td>{isZh ? row.hazardZh : row.hazard}</td>
-                      <td>{isZh ? row.controlZh : row.control}</td>
-                      <td>{isZh ? row.limitZh : row.limit}</td>
-                      <td>{isZh ? row.monitoringZh : row.monitoring}</td>
-                      <td>{isZh ? row.correctiveZh : row.corrective}</td>
-                      <td>{isZh ? row.verificationZh : row.verification}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </>
-        ) : null}
+        {isCcpSection(section.heading) && <HaccpFlow lang={lang} />}
       </section>
     ))}
 
@@ -120,7 +88,9 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '本页导航' : 'On this page'}</span>
       <ol class="rail-index">
-        {page.sections.map((section) => <li>{section.heading}</li>)}
+        {page.sections.map((section, index) => (
+          <li><a href={`#${sectionId(section.heading, index)}`}>{section.heading}</a></li>
+        ))}
       </ol>
     </div>
     <div class="rail-card">

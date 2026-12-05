@@ -1,0 +1,79 @@
+---
+import type { Lang } from '../data/types';
+import { CCP_ROWS } from '../data/haccp';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+
+const copy = isZh
+  ? {
+      legend: '六个 CCP 候选点按工艺顺序排列。储存、筛分和发运仍保留在工艺路线中，但在本审核计划中不作为单独的 CCP。',
+      caveat: 'CCP 候选点不是最终判定；限值和监控频率须由工厂验证。',
+      step: (index: number) => `第 ${index + 1} 步，共 ${CCP_ROWS.length} 步`,
+    }
+  : {
+      legend: 'Six CCP candidates in process order. Storage, sieving and dispatch remain in the process routes but are not separate CCPs in this review plan.',
+      caveat: 'CCP candidates are not final decisions; limits and monitoring frequencies require plant validation.',
+      step: (index: number) => `Step ${index + 1} of ${CCP_ROWS.length}`,
+    };
+
+const labels = isZh
+  ? {
+      hazard: '显著危害',
+      control: '控制措施',
+      limit: '关键限值',
+      monitoring: '监控',
+      corrective: '纠偏',
+      verification: '验证',
+    }
+  : {
+      hazard: 'Significant hazard',
+      control: 'Control measure',
+      limit: 'Critical limit',
+      monitoring: 'Monitoring',
+      corrective: 'Corrective action',
+      verification: 'Verification',
+    };
+---
+
+<div class="haccp-flow">
+  <p class="haccp-flow-note">{copy.legend}</p>
+  <ol class="haccp-flow-list">
+    {CCP_ROWS.map((row, index) => {
+      const headingId = `ccp-step-${index + 1}`;
+      const fields = [
+        { label: labels.hazard, value: isZh ? row.hazardZh : row.hazard },
+        { label: labels.control, value: isZh ? row.controlZh : row.control },
+        { label: labels.limit, value: isZh ? row.limitZh : row.limit },
+        { label: labels.monitoring, value: isZh ? row.monitoringZh : row.monitoring },
+        { label: labels.corrective, value: isZh ? row.correctiveZh : row.corrective },
+        { label: labels.verification, value: isZh ? row.verificationZh : row.verification },
+      ];
+
+      return (
+        <li class="haccp-flow-item">
+          <div class="haccp-flow-rail" aria-hidden="true">
+            <span class="haccp-flow-node">{String(index + 1).padStart(2, '0')}</span>
+          </div>
+          <article class="haccp-flow-card" aria-labelledby={headingId}>
+            <header class="haccp-flow-card-head">
+              <span class="haccp-flow-badge">CCP {index + 1}</span>
+              <span class="haccp-flow-step-no">{copy.step(index)}</span>
+            </header>
+            <h3 id={headingId}>{isZh ? row.stepZh : row.step}</h3>
+            <dl class="haccp-flow-fields">
+              {fields.map((field) => (
+                <div class="haccp-flow-field">
+                  <dt>{field.label}</dt>
+                  <dd>{field.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </article>
+        </li>
+      );
+    })}
+  </ol>
+  <p class="haccp-flow-caveat">{copy.caveat}</p>
+</div>
