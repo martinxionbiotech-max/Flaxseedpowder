@@ -51,33 +51,77 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       {
         heading: 'The short answer',
         body: [
-          'Full-fat flaxseed powder is normally whole flaxseed that has been cleaned and milled without prior oil extraction. “Flaxseed meal” is a broader trade term: it may mean a full-fat ground product, a mechanically pressed solid that has been milled, or a defatted product. The name alone does not tell you which one you are buying.',
-          'Ask for the process route before comparing protein, fat or price. If the supplier cannot say whether oil was removed, the two quotes are not for the same ingredient.',
+          'Full-fat flaxseed powder is normally whole flaxseed that has been cleaned and milled without prior oil extraction. “Flaxseed meal” is a broader trade term: it may mean a full-fat ground product, a mechanically pressed solid that has been milled, or a defatted product. The name alone does not tell you which one you are buying or define a release specification.',
+          'Start with the process route. Ask what entered the mill, whether oil was removed, how the solid was handled after pressing or extraction, and how the final particle size is demonstrated. If the supplier cannot answer those questions in writing, two quotations are not yet comparable; they may be prices for different ingredients.',
+          'The route changes fat and moisture exposure, bulk behaviour, oxidation risk, sampling, packaging and the questions a laboratory should answer. A useful comparison therefore begins with product identity and only then moves to analysis, sample performance and price.'
         ],
       },
       {
-        heading: 'Where the difference shows up',
-        body: ['The same seed can produce different analytical profiles and different handling requirements depending on the route.'],
+        heading: 'Decision table: three routes, three different purchases',
+        body: [
+          'The same seed can produce different analytical profiles and different handling requirements depending on the route. Use the table below to separate the purchase before asking for a certificate or a best price. It describes what must be evidenced, not a grade or a performance ranking.'
+        ],
         table: {
-          head: ['Product', 'Typical process', 'Oil status', 'First question'],
+          head: ['Route', 'Process evidence', 'Oil status', 'Mesh claim', 'First question'],
           rows: [
-            ['Full-fat flaxseed powder', 'Whole-seed grinding', 'Natural oil retained', 'Was the seed dehulled or heat-treated?'],
-            ['Expeller-pressed meal', 'Mechanical pressing, then grinding', 'Part of the oil removed', 'What is the residual oil target?'],
-            ['Defatted meal', 'Defined defatting route', 'Oil removed by a stated method', 'Which defatting method was used?'],
+            ['Whole-seed ground', 'Cleaning, dehulling if used, milling, sieving; no extraction', 'Natural seed oil retained', 'Aperture, stack, residue basis, production sample', 'Was only whole seed milled?'],
+            ['Press-cake ground', 'Press record, cake break or milling, sieving', 'Part pressed out; residual oil on agreed basis', 'Cake size or milled size, method, sample point', 'Which solid entered the mill?'],
+            ['Defatted', 'Declared removal route, drying, milling, sieving', 'Named removal method; not inferred from name', 'Milling/sieving record; mesh does not show route', 'Which method, and how is residual oil tested?'],
           ],
         },
       },
       {
-        heading: 'What to put in the specification',
+        heading: 'What the name cannot tell you',
         body: [
-          'For a full-fat powder, the useful specification should identify fat, moisture, protein, fibre, particle size and the oxidation indicators relevant to the product. For a pressed or defatted meal, residual oil and the process route move to the front.',
-          'Every value needs a unit, a basis (as-is or dry matter), a method and a specification type (typical, range, guarantee or batch result). Without those fields, a number is not comparable across suppliers.',
+          '“Powder”, “ground flaxseed” and “meal” are names, not evidence. Before a sample is approved, six checks should be answerable from the supplier’s documents and the sample label.'
+        ],
+        bullets: [
+          'Whether the starting material was whole seed, a dehulled fraction, press cake or another extracted solid.',
+          'Whether any oil was removed, by which route, and whether the claimed oil status is typical, guaranteed or only a batch observation.',
+          'How residual oil is expressed, including method, unit, analytical basis and sampling point.',
+          'What the mesh number means in practice: aperture standard, sieve stack, sample preparation, motion, time and residue calculation.',
+          'Whether heating, cooling, holding or conditioning occurred before packing, because those steps can change moisture, aroma and oxidation indicators.',
+          'Which specification version, lot ID and COA connect to the exact sample being offered, rather than to another product in the catalogue.',
+        ],
+      },
+      {
+        heading: 'Evidence to request with a quotation',
+        body: [
+          'A quotation becomes useful when every claim can be tied to the product being sold. The following evidence does not need to be elaborate, but it does need to connect. Ask for the same identifiers on the sample, quotation and batch document.'
+        ],
+        table: {
+          head: ['Evidence', 'What it should connect to', 'Why it matters'],
+          rows: [
+            ['Process flow', 'Quoted identity and sample', 'Shows oil removal and origin'],
+            ['Specification version', 'Units, methods, limit types', 'Prevents typical-as-guarantee'],
+            ['Sieve report', 'Offered sample or lot', 'Makes mesh testable'],
+            ['Lot COA', 'Lot ID and sample date', 'Separates batch from sheet'],
+            ['Packaging', 'Fat, form, handling', 'Links barrier to material'],
+            ['Change control', 'Future lots', 'Shows whether route may change'],
+          ],
+        },
+      },
+      {
+        heading: 'The sample and specification handoff',
+        body: [
+          'A useful handoff is short: one sample ID, one product identity, one specification version, one quotation line and one COA. The supplier should label the sample with the route, oil status, lot or production date, sieve method and packaging condition. The buyer should record receipt date, seal condition and storage location. If the sample was split, both parts should trace back to the same identifier.',
+          'When the trial succeeds, convert the observations into specification language rather than adjectives. “Flows well” can become a defined bulk-density method and handling observation; “fine” can become an aperture standard, sieve stack and residue basis; “fresh” can become a stated oxidation indicator, method and sampling point. Keep the trial sample as the reference for the next lot and ask the supplier which specification field corresponds to each observed difference.',
+          'This handoff also exposes a weak offer early. A supplier who can provide one sample but cannot connect it to a specification or lot document has supplied a demonstration, not a controlled ingredient. That may still be useful for exploration, but it is not enough for a first production order.'
+        ],
+      },
+      {
+        heading: 'How to compare powder and meal without false equivalence',
+        body: [
+          'Compare like documents before comparing results. Use the same analytical methods where possible, report every value on the stated basis, and keep the sampling point visible. If one supplier reports fat on an as-is basis and another on a dry basis, do not place the numbers side by side without the calculation and method that explain the difference. Do not silently normalise a result to make a comparison look tidy; record the conversion and have both parties accept it.',
+          'Protein can appear higher after oil is removed because the other components have changed, not because the ingredient has become the same product. Compare fat, moisture, protein, fibre and particle size as a set. Then compare what the buyer must do with the delivered form: break cake, mill, sieve, dry, blend, convey or protect it after opening. A lower material price can disappear behind extra handling, yield loss or a rejected trial.',
+          'Ask for matched sample quantities and a sealed reference sample. Run the comparison in the intended process, not only in a beaker or on a photograph. Record dust, flow, mixing, dispersion, visible particles, clean-down and any change after storage under the proposed pack. Those observations help define the next specification revision without pretending that a laboratory result alone predicts factory performance.'
         ],
       },
       {
         heading: 'A note on “meal” in pet food',
         body: [
-          'A pet food formulator may use “meal” loosely when talking about a ground ingredient. That is a conversation, not a purchase specification. The written product identity should still say whether the material is full-fat, expeller-pressed or defatted, and whether it is a cake or a milled meal.',
+          'A pet food formulator may use “meal” loosely when talking about a ground ingredient. That is a conversation, not a purchase specification. The written product identity should still say whether the material is full-fat, expeller-pressed or defatted, and whether it is a cake or a milled meal. It should also make clear whether the product contains the whole seed or a separated fraction.',
+          'If the intended use is regulated as feed, the destination and species may bring additional identity or labelling questions. Those questions belong with the agreed product definition and the applicable rulebook, not with an assumption based on the word “meal”. The buyer should keep the commercial description, technical description and regulatory description aligned.',
         ],
       },
     ],
@@ -108,49 +152,86 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       'A COA is a record of results for a particular lot or sample. It is not a product specification, a certificate of approval or a guarantee that every future lot will match. The reading order matters.',
     sections: [
       {
-        heading: 'Start with identity, not the number',
+        heading: 'First, decide what document you are holding',
         body: [
-          'First check the product name, the process route and the lot or sample identifier. A COA for “flaxseed meal” is not enough if the quotation is for full-fat powder. The document should point to the same product identity as the specification and the invoice.',
-        ],
-        bullets: [
-          'Product name and form: powder, cake, meal, oil, hulls or gum.',
-          'Lot or sample ID and the date of sampling or testing.',
-          'The specification or limit the result is being compared with.',
+          'The first check is not whether a result looks attractive. It is whether the document is a COA at all. A technical data sheet may describe typical properties across production. A specification may define the limits the parties agreed. A certificate of analysis should report results for an identified lot or sample and compare them with a stated specification. Those documents serve different purposes and should not be used interchangeably.',
+          'Next, connect the document to the commercial product. Check the product name, physical form and process route. A COA for “flaxseed meal” is not enough if the quotation is for whole-seed full-fat powder, and a result for press cake is not evidence for a milled meal unless the sample link and process description support that claim. The product identity on the COA, specification, quotation and invoice should agree before a result is discussed.',
+          'A COA may also be issued for a development sample. That can be legitimate, but it is not release evidence for a later delivery unless the subject is made clear.',
         ],
       },
       {
-        heading: 'Read the method and the basis',
+        heading: 'Release fields to read in order',
         body: [
-          'A result without a method is difficult to compare. Fat can be measured by different procedures; moisture and protein also depend on the method and the calculation basis. Check whether the result is reported as-is or on a dry-matter basis, and whether the specification uses the same basis.',
+          'A usable release record should allow another person to understand what was tested, how it was tested and why the batch was accepted or held. The following fields are not decoration. Each one closes a different gap between a number and a decision.',
         ],
         table: {
-          head: ['Field', 'Why it matters'],
+          head: ['Field', 'Verify', 'Can block release when'],
           rows: [
-            ['Result', 'The measured value for the lot or sample'],
-            ['Unit', '%, mg/kg, g/100 g or another unit; not interchangeable'],
-            ['Basis', 'As-is or dry matter'],
-            ['Method', 'The analytical procedure used'],
-            ['Specification type', 'Typical value, range, guarantee or batch result'],
-            ['Laboratory', 'In-house or third-party; scope should be stated'],
+            ['Identity', 'Name, form and route match the order', 'It describes another material'],
+            ['Lot ID', 'COA, bag, pack and shipping documents agree', 'The delivered lot cannot be linked'],
+            ['Sample date', 'Sampling or production date is stated', 'The sample is stale or untraceable'],
+            ['Method', 'A named procedure is shown', 'Methods differ without explanation'],
+            ['Unit and basis', 'Unit, basis and calculation are explicit', 'The limit uses another basis'],
+            ['Result', 'Value belongs to the identified sample', 'It is only a generic typical value'],
+            ['Limit type', 'Typical, range, guarantee or release limit is identified', 'A typical value is treated as enforceable'],
+            ['Release decision', 'Pass, hold, re-test or reject is recorded', 'No disposition is established'],
+          ],
+        },
+      },
+      {
+        heading: 'A result is not a release decision',
+        body: [
+          'A list of passing results becomes meaningful only when the decision rule is known. Which specification version applies? Is every parameter a release parameter, or are some included for information? What happens if a result is outside a limit but still within an agreed retest allowance? Who decides whether a lot is held? The purchase specification and quality agreement should answer those questions before the first delivery.',
+          'The four common documents should not be blended into one. A TDS describes the product category or typical properties. A specification states agreed requirements. A COA records results for a lot or sample. A retained sample preserves material for comparison or investigation. None of them alone proves every future lot, market suitability or certification.',
+        ],
+        table: {
+          head: ['Document', 'Purpose', 'Boundary'],
+          rows: [
+            ['Technical data sheet', 'Describe usual characteristics', 'Does not prove a lot matches'],
+            ['Agreed specification', 'Define requirements and rules', 'Does not report a lot result'],
+            ['Lot COA', 'Report identified batch results', 'Does not guarantee future lots'],
+            ['Retained sample', 'Preserve a controlled reference', 'Does not replace sampling records'],
           ],
         },
       },
       {
         heading: 'What a COA cannot prove',
         body: [
-          'It cannot prove that every future lot will have the same result. It cannot prove that the product is suitable for a particular animal, formula or destination market. It also cannot replace a process description, a packaging specification or a regulatory review.',
-          'Treat a COA as one layer of evidence. The product identity, the specification, the sampling plan and the batch record have to agree with it.',
+          'A COA is evidence about a defined sample or lot, not a universal certificate. It cannot establish that every future lot will have the same result, that the supplier’s process is consistently controlled, or that the material is suitable for a particular animal, formula, processing step or destination market. It also cannot replace a process description, packaging specification, sampling plan, regulatory review or customer qualification.',
+        ],
+        bullets: [
+          'It does not prove that the sample was representative of the entire lot unless the sampling method supports that claim.',
+          'It does not prove that the product is certified, approved or accepted in the buyer’s market.',
+          'It does not prove that the process route or specification will remain unchanged.',
+          'It does not preserve the evidence by itself; the underlying sample and records still need a chain.',
+        ],
+      },
+      {
+        heading: 'Retained sample and re-test handoff',
+        body: [
+          'Before the first shipment, agree what will be retained, how much, in what pack, at what condition and for how long. Record where the sample came from, when it was taken, who sealed it and how it was split. Both buyer and supplier may keep portions from the same controlled sample so that a later dispute starts from comparable material rather than from two unrelated bags.',
+          'A re-test should have a trigger, a method and a decision rule. A result outside a limit might lead to a check of the sample identity and method, a second test on the retained portion, a referee laboratory or a formal rejection. The agreement should say which route applies and who bears the cost. It should also prevent a re-test from becoming an unlimited search for a passing number.',
+          'When a new lot arrives, compare its COA and retained sample with the approved reference. If the identity, method, basis or limit type has changed, stop and clarify the specification before comparing the result. Re-testing can resolve an analytical question; it cannot repair a missing product identity or an unapproved process change.',
         ],
       },
       {
         heading: 'Questions to send back',
-        body: ['If the COA is incomplete, ask for the missing fields before moving to price.'],
+        body: ['If the COA is incomplete, ask for the missing fields before moving to price. Make the release logic visible.'],
         bullets: [
-          'Which product identity and lot does this COA belong to?',
-          'Is this a batch result or a typical-value sheet?',
-          'What method and basis were used for each result?',
-          'Which laboratory performed the test, and is it in-house or third-party?',
-          'Which specification limit is the result being compared with?',
+          'Which product identity and lot does this COA belong to, and does that identity match the quotation?',
+          'Is this a batch result, a sample result or a typical-value sheet?',
+          'What method and analytical basis were used for each result?',
+          'Which laboratory performed the test, and was it in-house or third-party?',
+          'Which specification version and limit type is each result being compared with?',
+          'What is the release decision, and what happens if a result falls outside the limit?',
+          'Where is the retained sample, and what is the agreed re-test route?',
+        ],
+      },
+      {
+        heading: 'Do not treat a COA as a certificate',
+        body: [
+          'The word “certificate” in a document title does not turn a batch analysis into market approval or a formal certification. A COA is not a certificate of conformity, a regulatory registration, an organic certificate or a customer approval. Those documents, where they exist, have their own issuer, scope and validity period. A buyer should not accept a COA as evidence for a claim it was never designed to support.',
+          'Use the COA to connect the lot to the agreed specification and release decision. Use other, properly scoped documents for claims about management systems, product certification or destination requirements. If a supplier cannot explain which document supports which claim, the file is not ready for approval.',
         ],
       },
     ],
@@ -181,44 +262,78 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       'A full-fat powder is not defined by protein alone. Because the natural oil remains in the product, fat, moisture, particle size and oxidation control belong in the same specification conversation.',
     sections: [
       {
-        heading: 'The core analytical set',
+        heading: 'A specification is an agreement, not a catalogue headline',
         body: [
-          'A buyer should be able to see the values, units, basis and method for the parameters that matter to the application. The exact limits are product- and customer-specific; this page does not invent a universal specification.',
+          'A full-fat flaxseed powder specification has to describe the material the supplier intends to deliver and the evidence the buyer will use to accept it. Words such as “premium”, “fine” or “food grade” do not do that work. The document should identify the process route, the physical form, the analytical fields that matter, the test methods, the reporting basis and the action taken when a result sits outside the agreed limit.',
+          'No single set of limits applies to every seed supply, milling line, application or destination. The exact values must be confirmed in the agreed specification or the applicable standard. The purpose of this page is to show the fields that should travel together, so a buyer can ask whether the proposed limit is a typical value, a range, a guarantee or a result from one lot.',
+          'Record the source and version of every proposed value. A figure copied from a brochure without its method and basis is not yet a specification; it is a starting point for the technical conversation.',
+        ],
+      },
+      {
+        heading: 'The specification fields that travel together',
+        body: [
+          'The following table is a field guide, not a proposed universal limit. For every row, ask for the value or range, unit, method, analytical basis and document type. A field without that context is difficult to compare and almost impossible to enforce.'
         ],
         table: {
-          head: ['Parameter', 'Why it matters', 'What to confirm'],
+          head: ['Field', 'State in the specification', 'Why it matters'],
           rows: [
-            ['Crude fat', 'The main difference from a pressed or defatted meal', 'Method and as-is/dry basis'],
-            ['Moisture', 'Storage stability and microbial risk', 'Method and limit'],
-            ['Crude protein', 'Nutritional contribution', 'Method and basis'],
-            ['Crude fibre', 'Formulation and handling', 'Method and basis'],
-            ['Particle size', 'Mixing, dispersion and mouthfeel', 'Sieve or test method'],
-            ['PV / AV', 'Oxidation state of the oil fraction', 'Method and sampling point'],
+            ['Fat', 'Value/range, method, unit, basis', 'Identity, oxidation, handling'],
+            ['Moisture', 'Limit/range, method, basis', 'Caking, flow, microbial risk'],
+            ['Protein', 'Method, factor, unit, basis', 'Nutritional comparison'],
+            ['Fibre', 'Measure, method, unit, basis', 'Formulation and labelling'],
+            ['Particle size', 'Aperture, stack, residue, sample method', 'Makes mesh testable'],
+            ['Bulk density', 'Method, condition, unit', 'Conveying and filling'],
+            ['Oxidation indicators', 'Indicator, method, sampling point', 'Packing versus storage'],
+            ['Contaminants', 'Agreed scope and destination', 'Avoids generic approval'],
+            ['Method, basis and type', 'Method, unit, basis, status', 'Repeatable and auditable'],
           ],
         },
       },
       {
-        heading: 'Typical value, range or guarantee?',
+        heading: 'Typical value, range, guarantee and lot COA',
         body: [
-          'A typical value describes what the producer usually sees; it is not a minimum or maximum. A range defines an accepted band. A guarantee is a contractual commitment. A batch result belongs to one lot. These are different documents and should not be mixed in a quotation.',
+          'These four terms are often used as if they mean the same thing. They do not. A typical value describes what the producer usually sees; it is not a minimum or maximum. A range defines a band the parties accept. A guarantee is a contractual commitment. A lot COA records results for a particular batch or sample. A quotation that mixes them without labels leaves the buyer unsure what will be enforced at receiving.',
+          'The same number can also mean different things depending on the basis. Moisture measured as-is and fat reported on a dry basis are not interchangeable. Protein calculated with different factors may not be directly comparable. The agreed specification should say how each result is expressed and which method will be used if a result is disputed. If the supplier cannot name the status, treat the value as descriptive until the contract or specification makes it enforceable.'
+        ],
+        table: {
+          head: ['Statement', 'Supports', 'Does not establish'],
+          rows: [
+            ['Typical value', 'Producer’s usual result', 'Release limit or lot promise'],
+            ['Range', 'Accepted operating band', 'Compliance without sampling rule'],
+            ['Guarantee', 'Contractual obligation', 'Lot result without batch evidence'],
+            ['Lot COA', 'Identified batch results', 'Future consistency or approval'],
+          ],
+        },
+      },
+      {
+        heading: 'Oxidation, handling and the receiving condition',
+        body: [
+          'A full-fat powder contains an oil fraction that is exposed when the seed structure is opened. The supplier should explain when the oxidation sample is taken, how the powder is cooled or held before packing, what barrier and headspace are proposed, and what the buyer is expected to do after opening. A result from a sample that sat in a warehouse is not the same evidence as a result taken at the packing line.',
+          'Ask which oxidation indicators are relevant to the agreed product and how they are measured. Do not choose an indicator simply because it appears on another supplier’s sheet. The specification should connect the indicator, method, unit, sampling point and limit type. If no limit has been agreed, record the result as information and confirm the release rule in the current specification or standard.',
+          'Particle size and bulk density also belong in the receiving conversation. A powder can pass a named screen yet still contain a broad distribution of coarse particles and fines. Those differences may alter dust, flow, mixing and clean-down even when the mesh label is unchanged. A production-style sample and a defined test method are more useful than a single adjective.'
         ],
       },
       {
-        heading: 'Oxidation is a process question',
+        heading: 'Receiving and sampling checklist',
         body: [
-          'A high-oil powder is exposed to oxygen after grinding. The supplier should describe cooling, holding time, packaging and the sampling point for oxidation indicators. A peroxide value from a stored sample is not the same as a value measured at packing.',
+          'The receiving plan should be agreed before the first delivery. It does not need to turn every truck into a research project, but it should define what is checked, where the sample comes from and what happens when evidence is missing. The buyer can then record each checkpoint against the same lot and specification version used in the order.',
+          'The record should be dated and linked to the lot rather than left as an informal note. That is what allows a later reviewer to see whether the release decision followed the agreed plan.',
         ],
         bullets: [
-          'When was the sample taken?',
-          'How was the powder cooled and stored before packing?',
-          'What packaging and headspace conditions are proposed?',
-          'Which oxidation indicators are relevant to this product?',
+          'Identity and labels: product, route, lot ID, pack count and seal condition agree across the delivery.',
+          'Packaging integrity: record damage, staining, odour, insects, moisture and the opening condition.',
+          'Sampling: state tool, points, sample size, splitting, date and operator; keep the sample representative.',
+          'Moisture and appearance: compare the method, result, colour, caking, foreign material and visible particles with the specification.',
+          'Particle-size verification: link the sieve method, stack, residue and sample to the lot, so the mesh claim can be reproduced.',
+          'Oxidation check: record the indicator, method, sampling point, result and limit type.',
+          'Retained sample: store a sealed reference portion with a location and retrieval record.',
         ],
       },
       {
-        heading: 'What this page does not provide',
+        heading: 'Do not turn a field guide into a universal limit',
         body: [
-          'It does not provide a universal fat, moisture or particle-size limit, and it does not claim that a specification from one supplier applies to another. Those values must come from the actual product specification and the customer’s formulation requirements.',
+          'This page does not provide a universal fat, moisture, particle-size, oxidation or contaminant limit. It does not claim that one supplier’s specification applies to another, and it does not treat a food or feed description as market approval. Those values and permissions must come from the actual product specification, the intended use and the applicable destination requirements.',
+          'Before approving a supplier, confirm how specification changes are notified, which version governs the order and which lot evidence will accompany the delivery. A clear specification is not a guarantee that every lot will comply; it is the basis on which compliance can be checked. The receiving plan, retained sample and change-control record make that basis operational.',
         ],
       },
     ],
@@ -251,39 +366,82 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       {
         heading: 'One process, two physical forms',
         body: [
-          'Press cake is the solid fraction left after oil is pressed from the seed. If that solid is subsequently broken or milled, the result is an expeller-pressed meal. The input may be the same; the delivered product is not.',
+          'Press cake is the solid fraction left after oil is pressed from the seed. If that solid is subsequently broken or milled, the result is an expeller-pressed meal. The input may be the same; the delivered product is not. One leaves the press as a coherent or broken solid and is packed that way. The other has passed through an additional size-reduction step before packing.',
+          'That difference is not cosmetic. It changes how the buyer samples, conveys, stores, breaks, mills, blends and tests the material. It also changes what a supplier can reasonably claim about uniformity. A cake can vary across its thickness as well as between pieces, while a milled meal can vary across particle sizes and fines. One result may describe the sample, not every piece or particle without a supporting sampling plan.',
+          'For purchasing, the safest starting point is to treat press cake and expeller-pressed meal as two delivered identities. They may share a press and a process family, but they should not share a quotation line unless the commercial description makes the form unambiguous.'
+        ],
+      },
+      {
+        heading: 'Residual oil and the analytical basis',
+        body: [
+          'Both forms are pressed solids, so neither is fully defatted merely because the name includes “pressed”. Residual oil depends on seed, pressing and downstream treatment. This page publishes no value; a universal figure would be fabricated. Ask for the offered lot result and the basis for comparison.',
+          'The basis matters as much as the number. An as-is result includes moisture; a dry-basis result excludes it. Different methods or sampling points may prevent comparison even when both values are percentages. Put basis, method and sampling point into the specification before the result becomes a release criterion.'
         ],
         table: {
-          head: ['Question', 'Press cake', 'Expeller-pressed meal'],
+          head: ['Item', 'Expression', 'Supplier question', 'Why it matters'],
           rows: [
-            ['Physical form', 'Cake or press solid', 'Ground or milled solid'],
-            ['Handling', 'May need breaking or milling', 'Designed for mixing or further processing'],
-            ['Sampling', 'Cake heterogeneity matters', 'Particle distribution matters'],
-            ['Specification focus', 'Residual oil, moisture, cake size', 'Residual oil, moisture, particle size, protein'],
+            ['Residual oil', 'Value/range, unit, basis', 'Which sample or lot?', 'Pressed versus defatted'],
+            ['Analytical basis', 'As-is or dry matter', 'Same basis on spec and COA?', 'Moisture can mislead'],
+            ['Method', 'Named procedure and lab', 'Which method?', 'Allows reproduction'],
+            ['Sampling point', 'Press, mill or packed lot', 'Where sampled and split?', 'Representativeness'],
+            ['Limit type', 'Typical, range, guarantee, batch', 'Enforced at receiving?', 'Observation versus obligation'],
+            ['Oil status', 'Full-fat, partial, declared route', 'Oil removed after pressing?', 'Avoids product confusion'],
           ],
         },
       },
       {
         heading: 'Why the distinction affects the quote',
         body: [
-          'A cake that must be milled by the buyer carries a different handling cost from a meal that is ready to use. The packaging may also differ. If the quotation does not state which form is being supplied, the unit price cannot be compared with a milled product.',
+          'A cake that must be broken or milled by the buyer carries a different handling cost from a meal that is ready to use. The packaging may also differ. A milled meal can settle, generate dust or segregate during transport, while a cake may need protection against breakage and moisture uptake. Both can oxidise because both retain an oil fraction, but the exposed surface and the sampling challenge are not the same.',
+          'If the quotation does not state which form is being supplied, the unit price cannot be compared with a milled product. The buyer needs to account for freight density, storage volume, milling yield, dust control, sampling loss and the cost of rejected or reworked material. Those are real parts of the delivered cost even when they do not appear on the price line.',
         ],
       },
       {
-        heading: 'What to confirm',
-        body: ['Ask for the process sequence and the final physical form in writing.'],
+        heading: 'Handling and packaging comparison',
+        body: [
+          'The following comparison is a set of questions for the trial, not a universal handling rule. Actual behaviour depends on the press, cake size, residual oil, moisture, milling equipment, temperature and package. Test the offered form in the receiving and production environment.'
+        ],
+        table: {
+          head: ['Dimension', 'Cake', 'Meal', 'Receiving question'],
+          rows: [
+            ['Bulk density', 'Cake size and compression', 'Particles and settling', 'Method and planned volume?'],
+            ['Breakage', 'Fractures in handling', 'Further fines possible', 'Packaging test?'],
+            ['Milling', 'Buyer may mill', 'Already reduced', 'Who controls size?'],
+            ['Dust', 'At buyer breakage', 'At opening and transfer', 'Dust controls?'],
+            ['Sampling', 'Piece variation', 'Distribution and segregation', 'Representative sample?'],
+            ['Packaging', 'Breakage and moisture', 'Barrier and headspace', 'Protect delivered identity?'],
+          ],
+        },
+      },
+      {
+        heading: 'Same press, different delivered identity',
+        body: [
+          'The phrase “same press, different delivered identity” is a useful way to separate the shared origin from the commercial product. The press is upstream. The delivered identity is the combination of starting seed, pressing route, any post-press treatment, final physical form, particle or cake size, and packing. If any one of those changes, the buyer should not assume that the old specification, sample or COA still applies.',
+          'Ask the supplier to write the sequence without relying on the product name alone: seed selection and cleaning, pressing, cake handling, optional milling, sieving if used, metal detection or other controls where applicable, and packing. Then place the QC sample and certificate alongside that sequence. A document that says only “expeller-pressed flaxseed” leaves the buyer unable to tell whether the material is cake, meal or a further-processed solid.',
+          'This is also where a supplier change can hide. A quotation may remain structurally similar while the supplier switches from cake to meal, changes the mill or adds a downstream screening step. A change-control clause and a requirement to re-approve the sample and specification can prevent a substitution that the invoice does not reveal.'
+        ],
+      },
+      {
+        heading: 'What to confirm before ordering',
+        body: [
+          'Ask for the process sequence and the final physical form in writing. Then make those answers part of the purchase description rather than a note in an email.'
+        ],
         bullets: [
-          'Is the product sold as cake or after milling?',
-          'What is the residual-oil target and the analytical basis?',
-          'What is the particle size or cake-size range?',
-          'How is the product sampled and packed?',
-          'Which downstream handling does the buyer need to provide?',
+          'Is the product sold as cake, as a milled meal, or in another declared form?',
+          'What residual-oil result and basis belong to the offered sample or lot, and what limit type applies?',
+          'What cake-size or particle-size range is specified, and how is it measured?',
+          'Where and how is the product sampled, split, sealed and retained?',
+          'What packaging protects the delivered form through the actual transport route?',
+          'Which downstream steps, equipment and dust controls must the buyer provide?',
+          'What changes would require a new sample and specification?',
         ],
       },
       {
         heading: 'Where each form may fit',
         body: [
-          'A buyer with a mill and a formulation step may prefer cake; a buyer without that step may prefer a meal. Neither is universally better. The decision depends on the plant, the recipe and the documentation available.',
+          'A buyer with a suitable mill and a formulation step may prefer cake; a buyer without that step may prefer a meal. Neither is universally better. The decision depends on the plant, the recipe, the receiving system, the packaging route and the documentation available.',
+          'A cake may reduce the supplier-side milling step but transfer work and variation to the buyer. A meal may reduce buyer-side handling but introduce dust, settling and a different sampling burden. The correct choice is the one the buyer can receive repeatedly and verify against an agreed specification, not the one with the simplest name.',
+          'If the intended use is food or feed, confirm the applicable identity and documentation expectations for that route. It does not declare a product suitable for a particular market, species or application.',
         ],
       },
     ],
@@ -319,47 +477,81 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       'A supplier call should produce evidence, not reassurance. These questions are designed to separate a product-specific answer from a category-level sales reply.',
     sections: [
       {
-        heading: 'Product identity',
+        heading: 'Use the first call to create a traceable file',
         body: [
-          'Ask the supplier to name the product by process and form, not only by the trade name. “Flaxseed meal” can mean several products; the answer should identify whether the material is full-fat, expeller-pressed or defatted, and whether it is a cake or a milled meal.',
+          'A first supplier conversation should end with a small, consistent file rather than a folder of disconnected attachments. The file needs one product identity, one process route, one specification version and, where available, one sample lot with its COA. It also needs the legal seller, the proposed packing format and the destination being quoted. If those elements do not agree, the supplier is not yet ready for a sample request or a price comparison.',
+          'Ask the supplier to name the product by process and form, not only by the trade name. “Flaxseed meal” can mean several products; the answer should identify whether the material is full-fat, expeller-pressed or defatted, and whether it is a cake or a milled meal. A product described as “food grade” or “premium” still needs that technical identity. The same discipline applies whether the seller is a factory or a trading company: the responsibility for the documents should be clear.'
         ],
       },
       {
-        heading: 'Ten questions worth asking',
-        body: ['Use the answers to decide whether a sample and a specification are worth pursuing.'],
-        bullets: [
-          'What exactly was removed from the seed, and by which process?',
-          'Is the product made from whole seed, press cake or a defatted solid?',
-          'What are the specification values, units, basis and methods?',
-          'Which TDS and COA can you send before we discuss price?',
-          'Is the COA a batch result or a typical-value sheet?',
-          'What packaging formats are actually available?',
-          'What is the supply status: regular, made to order, partner-supplied or unconfirmed?',
-          'Which destination markets have you shipped this product to, and with which documents?',
-          'Who checks the destination requirements, and what is still open?',
-          'What are the sample terms and the lead time for a trial quantity?',
-        ],
-      },
-      {
-        heading: 'Documents to request',
+        heading: 'Document consistency table',
         body: [
-          'The document set should follow the product and the destination. A TDS, a specification, a sample COA and a packaging proposal are a useful starting point. Certificates and destination-specific documents should be requested only when their scope and applicability are clear.',
+          'Do not assess each document in isolation. Lay them side by side and look for the same product identity, seller, process route, specification version and, where relevant, lot identifier. The table below is intentionally narrow: it covers the documents that usually determine whether a first call can advance.',
+          'The legal seller deserves its own check. A trading company may legitimately sell a product made by another entity, but it should be able to explain that relationship and the scope of the documents it holds. A licence or registration does not automatically cover every product in the catalogue. Ask which entity, product and activity the document covers, and compare that answer with the quotation. A vague statement that “all documents are available” is not a consistency check.'
         ],
         table: {
-          head: ['Document', 'What it should tell you', 'What it does not prove'],
+          head: ['Document', 'Check', 'Supports', 'Does not settle'],
           rows: [
-            ['TDS', 'Product identity and typical specification', 'That a future lot will match'],
-            ['COA', 'Results for a specific lot or sample', 'That the product is approved in your market'],
-            ['Specification', 'The agreed limits or range', 'That the process route is correct'],
-            ['Certificate of Origin', 'Origin declaration', 'Food-safety or market approval'],
-            ['Packaging proposal', 'Format and materials', 'Shelf life without stability evidence'],
+            ['Quotation', 'Seller, product, form, route, packing and validity', 'Offer being compared', 'Matches sample or lot?'],
+            ['TDS', 'Identity and typical properties agree', 'Product description', 'Lot release result'],
+            ['Specification', 'Version, limits, methods, basis, types', 'Agreed requirements', 'Lot conformity'],
+            ['Sample COA', 'Sample ID, lot, date, method, basis, result', 'Sample evidence', 'Future consistency'],
+            ['Licence and scope', 'Issuer, entity, scope, validity', 'Named permission', 'Quality or market approval'],
+            ['Packing list', 'Product, lot, packs and weights agree', 'Order traceability', 'Protection without storage basis'],
           ],
         },
       },
       {
+        heading: 'Five-stage qualification sequence',
+        body: [
+          'A concise first call should follow a sequence. Each stage either produces evidence for the next one or exposes a gap worth resolving before more time is spent. This is not a substitute for a full supplier audit or a complete document pack; it is the short route from an enquiry to a controlled sample.',
+          'The sequence also prevents a common mistake: asking for prices before the product identity is stable. If two quotes use different routes, packing or destinations, comparing them rewards the seller who wrote the shortest description, not the one offering the lower delivered cost. Hold the price conversation until the earlier stages produce a consistent file, then compare like with like.'
+        ],
+        table: {
+          head: ['Stage', 'Question', 'Evidence', 'Stop when'],
+          rows: [
+            ['1. Identify seller', 'Who is legally responsible?', 'Legal name and manufacturer link', 'Entities conflict'],
+            ['2. Fix identity', 'Starting material, route, form, oil?', 'Written identity and process', 'Story changes'],
+            ['3. Align specification', 'Fields, methods, units, bases?', 'Versioned spec and matching COA', 'Incompatible documents'],
+            ['4. Verify sample', 'Production-representative and traceable?', 'Sample, lot, date, retention', 'No route or spec link'],
+            ['5. Test and close', 'Works in process and repeatable?', 'Trial, revised spec, change terms', 'Unexplained sample'],
+          ],
+        },
+      },
+      {
+        heading: 'Red flags to record, not argue about',
+        body: [
+          'A red flag is not proof of a bad supplier. It is a reason to pause and ask for evidence in a form that can be checked. Record the issue, the date and the document version so the next conversation starts from the same facts.'
+        ],
+        bullets: [
+          'The product name changes between the quotation, TDS, specification and COA.',
+          'The seller cannot identify who manufactures the product or who is responsible for the specification.',
+          'The COA has no lot or sample ID, no method, no basis or no limit comparison.',
+          'The specification mixes typical values and guaranteed limits without saying which is which.',
+          'A claimed certificate or licence is presented as product approval without a visible scope and issuer.',
+          'Packaging or supply terms are confirmed only verbally and conflict with the packing list or quotation.',
+          'The supplier answers a question about one product with a generic category statement instead of lot-level evidence.',
+        ],
+      },
+      {
+        heading: 'Six questions for the first call',
+        body: ['Keep the first call short enough to finish, but ask for answers that can be attached to the file.'],
+        bullets: [
+          'What exactly is the product, including starting material, process route, physical form and oil status?',
+          'Which specification fields are typical, ranged or guaranteed, and what methods and bases apply?',
+          'Which TDS, specification and sample COA can you send before we discuss price?',
+          'Does this sample come from a production lot, and how can we identify that lot later?',
+          'What packaging is actually available, and how is the product protected during storage and transport?',
+          'Which destination requirements are you claiming to support, with which document and scope?'
+        ],
+      },
+      {
         heading: 'What to do with the answers',
         body: [
-          'Put the answers into a comparison table and mark every unverified claim. A supplier that can separate “confirmed”, “typical” and “still being checked” is easier to audit than one that answers every question with a confident sentence.',
+          'Put the answers into a comparison table and mark every unverified claim. A supplier that can separate “confirmed”, “typical” and “still being checked” is easier to audit than one that answers every question with a confident sentence. For each open item, record who will provide the evidence and by when. Do not treat a friendly response as verification.',
+          'A buyer should be able to see what was claimed, what was shown and what remains open. Keep those answers factual and dated.',
+          'Use the first call to decide whether a sample, a specification discussion and an audit are worth pursuing. A full document pack and a factory audit have their own questions; this checklist should remain the concise gate at the start. If the supplier can pass this gate without changing the product story, the buyer has a clearer basis for the next round.',
+          'The call does not need to end with a supplier approval. A more useful outcome is a short list of confirmed facts, open items and the evidence that would close them. That record tells the buyer whether to request a sample, ask for a specification revision or stop. It also gives the next colleague a file that can be checked without replaying the entire sales conversation. Date and version that file so later changes remain visible.'
         ],
       },
     ],
