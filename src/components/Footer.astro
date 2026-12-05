@@ -38,6 +38,9 @@ const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${o
         <li><a href={lang === 'en' ? '/en/technical-data/' : '/zh/technical-data/'}>{lang === 'en' ? 'Technical data' : '技术资料'}</a></li>
         <li><a href={lang === 'en' ? '/en/applications/food/' : '/zh/applications/food/'}>{lang === 'en' ? 'Food-grade applications' : '食品级应用'}</a></li>
         <li><a href={lang === 'en' ? '/en/standards/' : '/zh/standards/'}>{lang === 'en' ? 'Standards & compliance' : '标准与合规'}</a></li>
+        <li><a href={lang === 'en' ? '/en/specifications/' : '/zh/specifications/'}>{lang === 'en' ? 'Specifications' : '产品规格书'}</a></li>
+        <li><a href={lang === 'en' ? '/en/process/' : '/zh/process/'}>{lang === 'en' ? 'Process routes' : '工艺路线'}</a></li>
+        <li><a href={lang === 'en' ? '/en/haccp/' : '/zh/haccp/'}>{lang === 'en' ? 'HACCP' : 'HACCP 管理'}</a></li>
         <li><a href={lang === 'en' ? '/en/contact/' : '/zh/contact/'}>{lang === 'en' ? 'Contact' : '联系询盘'}</a></li>
         <li><a href={otherPath} hreflang={other}>{other === 'zh' ? '中文' : 'English'}</a></li>
       </ul>

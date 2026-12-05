@@ -69,6 +69,10 @@ PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL
 /en/technical-data/  /zh/technical-data/
 /en/applications/food/  /zh/applications/food/
 /en/standards/  /zh/standards/
+/en/specifications/  /zh/specifications/
+/en/specifications/<slug>/  /zh/specifications/<slug>/
+/en/process/  /zh/process/
+/en/haccp/  /zh/haccp/
 /en/resources/<slug>/  /zh/resources/<slug>/
 ```
 
@@ -96,7 +100,7 @@ flaxseed-oil
 flaxseed-gum
 ```
 
-九项产品均已列入业主提供的产品范围；目数和产品身份已写入页面，脂肪、水分、蛋白、微生物、包装和 COA 仍待确认。产品页与 `/standards/` 标准页已接入中国标准路径。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
+九项产品均已列入业主提供的产品范围；目数和产品身份已写入页面，脂肪、水分、蛋白、微生物、包装和 COA 仍待确认。产品页与 `/standards/` 标准页已接入中国标准路径；新增 9 份规格书、9 张工艺矢量图、HACCP 管理框架。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
 
 ## Content rules
 
@@ -111,7 +115,7 @@ flaxseed-gum
 ## Current checks
 
 ```text
-HTML pages: 55 (+ 404 = 56 files)
+HTML pages: 79 (+ 404 = 80 files)
 Articles: 10 (5 EN + 5 ZH)
 Languages: en / zh-CN
 Broken internal links: 0
@@ -119,8 +123,10 @@ Unreachable pages: 0
 H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-Review noindex: 55
+Review noindex: 79
 Article / FAQPage schema: 10 / 10
+Pages with external links: 45/79
+Near-duplicate pairs: 82 (max 0.496)
 ```
 
 生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt；没有 `PUBLIC_SITE_URL` 时自动跳过。
@@ -139,6 +145,8 @@ Article / FAQPage schema: 10 / 10
 - 可公开邮箱/电话（不做网站表单）
 - 隐私/Cookie/数据保存流程
 - 标准版本更新记录（GB 2762、GB 2763、GB 7718/28050 等）
+- 工厂实际工艺、设备清单、HACCP 验证记录与 CCP 限值
+- 9 份规格书的 DINWEYS 实测值、COA 与生产许可
 
 ## Project structure
 

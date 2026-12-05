@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HaccpPage from '../../../components/HaccpPage.astro';
+---
+<BaseLayout
+  lang="en"
+  title="HACCP Management Framework | DINWEYS"
+  description="Flaxseed HACCP management framework: hazard analysis, CCP candidates, monitoring, corrective actions, verification and records; plant validation pending."
+  path="/en/haccp/"
+  alts={[
+    { hreflang: 'en', href: '/en/haccp/' },
+    { hreflang: 'zh-CN', href: '/zh/haccp/' },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[{ name: 'Home', href: '/en/' }, { name: 'HACCP', href: '/en/haccp/' }]}
+>
+  <HaccpPage lang="en" />
+</BaseLayout>

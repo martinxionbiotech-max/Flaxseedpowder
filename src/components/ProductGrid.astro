@@ -16,9 +16,9 @@ const isZh = lang === 'zh';
     <div class="catalog-grid">
       {PRODUCTS.map((product) => (
         <a class="catalog-card" href={`${isZh ? '/zh' : '/en'}/products/${product.slug}/`}>
-          <span class="catalog-form">{product.form}</span>
+          <span class="catalog-form">{isZh ? product.formZh : product.form}</span>
           <strong>{isZh ? product.nameZh : product.name}</strong>
-          <span class="catalog-process">{product.process}</span>
+          <span class="catalog-process">{isZh ? product.processZh : product.process}</span>
           <span class:list={['status-pill', product.status === 'pending' ? 'pending' : 'core']}>
             {product.status === 'pending' ? (isZh ? '资料待确认' : 'Data pending') : (isZh ? '已列出 · 规格待确认' : 'Listed · spec pending')}
           </span>

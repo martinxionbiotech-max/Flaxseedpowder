@@ -238,3 +238,34 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
 .article-card span:not(.catalog-form):not(.read-more) { color: var(--ink-soft); font-size: .86rem; line-height: 1.5; }
 .read-more { margin-top: auto; font-family: var(--mono); font-size: .7rem; letter-spacing: .05em; color: var(--clay); text-transform: uppercase; }
 @media (max-width: 700px) { .article-grid { grid-template-columns: 1fr; } .article-catalog { padding-bottom: 56px; } }
+
+/* Specifications and process diagrams */
+.spec-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.spec-table th:first-child, .spec-table td:first-child { width: 20%; }
+.spec-table th:nth-child(2), .spec-table td:nth-child(2) { width: 34%; }
+.spec-table th:nth-child(3), .spec-table td:nth-child(3) { width: 26%; }
+.spec-table .pending-cell { color: var(--clay); font-family: var(--mono); font-size: .76rem; }
+.process-block { border-top: 1px solid var(--line); padding-top: 34px; }
+.process-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
+.process-head h2 { margin: 4px 0 6px; }
+.process-head p { margin: 0; color: var(--ink-soft); }
+.process-figure { margin: 22px 0; border: 1px solid var(--line); background: #fbf8f0; padding: 10px; }
+.process-figure img { display: block; width: 100%; height: auto; }
+.process-figure figcaption { margin-top: 8px; font-size: .76rem; color: var(--ink-soft); }
+.process-steps { list-style: none; padding: 0; margin: 18px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.process-steps li { border-left: 2px solid var(--flax); padding: 7px 10px; background: #fff; display: grid; gap: 3px; }
+.process-steps li.optional { border-left-style: dashed; border-left-color: var(--clay); }
+.process-steps li strong { font-size: .86rem; }
+.process-steps li span { font-size: .76rem; color: var(--ink-soft); }
+.process-meta { display: grid; gap: 4px; margin: 12px 0; font-size: .82rem; color: var(--ink-soft); }
+.process-meta p { margin: 0; }
+.rail-index { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 7px; font-size: .82rem; }
+@media (max-width: 720px) {
+  .process-figure { margin-left: -6px; margin-right: -6px; }
+  .spec-table { min-width: 720px; }
+}
+.ccp-table { min-width: 1180px; }
+.ccp-table th, .ccp-table td { font-size: .72rem; vertical-align: top; }
+.check-list.numbered { counter-reset: haccp; }
+.check-list.numbered li { counter-increment: haccp; }
+.check-list.numbered li::before { content: counter(haccp) '.'; font-family: var(--mono); }

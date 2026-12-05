@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SpecIndex from '../../../components/SpecIndex.astro';
+---
+<BaseLayout
+  lang="en"
+  title="Product Specifications | DINWEYS"
+  description="Nine standard-based specification sheets for flaxseed, mesh powders, hulls, cake, oil and gum, with test methods and pending DINWEYS lot values."
+  path="/en/specifications/"
+  alts={[
+    { hreflang: 'en', href: '/en/specifications/' },
+    { hreflang: 'zh-CN', href: '/zh/specifications/' },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[{ name: 'Home', href: '/en/' }, { name: 'Specifications', href: '/en/specifications/' }]}
+>
+  <SpecIndex lang="en" />
+</BaseLayout>

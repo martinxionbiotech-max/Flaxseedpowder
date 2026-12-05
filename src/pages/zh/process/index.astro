@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ProcessPage from '../../../components/ProcessPage.astro';
+---
+<BaseLayout
+  lang="zh"
+  title="亚麻籽工艺路线 | DINWEYS"
+  description="棕色/黄金亚麻籽、40/80/120 目粉、亚麻籽皮、饼、油和胶的参考工艺路线、矢量图和文字说明。"
+  path="/zh/process/"
+  alts={[
+    { hreflang: 'en', href: '/en/process/' },
+    { hreflang: 'zh-CN', href: '/zh/process/' },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[{ name: '首页', href: '/zh/' }, { name: '工艺路线', href: '/zh/process/' }]}
+>
+  <ProcessPage lang="zh" />
+</BaseLayout>

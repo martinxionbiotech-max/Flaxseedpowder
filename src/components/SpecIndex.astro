@@ -1,0 +1,62 @@
+---
+import type { Lang } from '../data/types';
+import { SPECIFICATIONS } from '../data/specifications';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+---
+<section class="page-hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">{isZh ? '产品规格书' : 'Product specifications'}</p>
+      <h1>{isZh ? '9 项产品的标准依据规格书' : 'Nine standard-based specification sheets'}</h1>
+      <p class="lede">{isZh ? '每份文件把产品身份、标准依据、检测方法、待确认的 DINWEYS 批次值和包装要求分开列示。它们是审核用受控模板，不是 COA，也不是已签发的合同规格。' : 'Each sheet separates product identity, standard basis, test methods, pending DINWEYS lot values and packaging requirements. These are controlled review templates, not COAs or signed contract specifications.'}</p>
+      <div class="hero-actions">
+        <a class="btn" href={isZh ? '/zh/standards/' : '/en/standards/'}>{isZh ? '查看标准矩阵' : 'See the standards matrix'}</a>
+        <a class="text-link" href={isZh ? '/zh/process/' : '/en/process/'}>{isZh ? '查看工艺路线' : 'See process routes'} →</a>
+      </div>
+    </div>
+    <aside class="hero-note">
+      <span class="note-kicker">{isZh ? '文件状态' : 'Document status'}</span>
+      <p>{isZh ? '标准限值来自公开标准；DINWEYS 批次值仍待工厂提供。未确认的字段不会被一个看起来合理的数字填满。' : 'Reference limits come from public standards; DINWEYS lot values remain pending. Unconfirmed fields are not filled with a plausible-looking number.'}</p>
+      <span class="status-dot">{isZh ? '审核模板 · 非 COA' : 'Review template · not a COA'}</span>
+    </aside>
+  </div>
+</section>
+
+<div class="container page-body">
+  <div class="content-column">
+    <section class="content-section">
+      <h2>{isZh ? '按产品进入规格书' : 'Open a specification'}</h2>
+      <p>{isZh ? '九份文件使用同一套字段，便于横向比较；每一份仍按自己的产品形态和标准路径填写。' : 'All nine use the same fields so they can be compared, while each follows its own product form and standard path.'}</p>
+      <div class="related-grid spec-grid">
+        {SPECIFICATIONS.map((spec) => (
+          <a class="related-card" href={`${isZh ? '/zh' : '/en'}/specifications/${spec.slug}/`}>
+            <span>{spec.docNo} · {isZh ? spec.formZh : spec.form}</span>
+            <strong>{isZh ? spec.productZh : spec.product}</strong>
+            <small>{isZh ? spec.standardNoteZh : spec.standardNote}</small>
+          </a>
+        ))}
+      </div>
+    </section>
+    <section class="content-section">
+      <h2>{isZh ? '这些文件能做什么，不能做什么' : 'What these documents can and cannot do'}</h2>
+      <p>{isZh ? '能做：明确产品身份、标准路径、检测方法和待补字段；不能做：替代批次 COA、食品生产许可、合同规格或目的国准入判断。' : 'They can define product identity, standard path, test methods and open fields. They cannot replace a lot COA, food-production licence, contract specification or destination approval.'}</p>
+    </section>
+  </div>
+  <aside class="side-rail">
+    <div class="rail-card">
+      <span class="note-kicker">{isZh ? '文件控制' : 'Document control'}</span>
+      <dl class="mini-spec">
+        <dt>{isZh ? '版本' : 'Version'}</dt><dd>{isZh ? '0.1-审核' : '0.1-review'}</dd>
+        <dt>{isZh ? '数量' : 'Sheets'}</dt><dd>9</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '待工厂数据' : 'Pending plant data'}</dd>
+      </dl>
+    </div>
+    <div class="rail-card">
+      <span class="note-kicker">{isZh ? '相关页面' : 'Related'}</span>
+      <p><a class="text-link" href={isZh ? '/zh/haccp/' : '/en/haccp/'}>{isZh ? 'HACCP 管理框架' : 'HACCP management'} →</a></p>
+      <p><a class="text-link" href={isZh ? '/zh/standards/' : '/en/standards/'}>{isZh ? '标准与合规矩阵' : 'Standards matrix'} →</a></p>
+    </div>
+  </aside>
+</div>

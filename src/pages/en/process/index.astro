@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ProcessPage from '../../../components/ProcessPage.astro';
+---
+<BaseLayout
+  lang="en"
+  title="Flaxseed Process Routes | DINWEYS"
+  description="Reference process routes and vector diagrams for brown and golden flaxseed, 40/80/120 mesh powder, hulls, cake, oil and gum, with control notes."
+  path="/en/process/"
+  alts={[
+    { hreflang: 'en', href: '/en/process/' },
+    { hreflang: 'zh-CN', href: '/zh/process/' },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[{ name: 'Home', href: '/en/' }, { name: 'Process routes', href: '/en/process/' }]}
+>
+  <ProcessPage lang="en" />
+</BaseLayout>

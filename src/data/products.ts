@@ -3,7 +3,11 @@ export type Product = {
   name: string;
   nameZh: string;
   form: string;
+  formZh: string;
   process: string;
+  processZh: string;
+  grades: string[];
+  gradesZh: string[];
   mesh?: string;
   grades: string[];
   summary: string;
@@ -24,8 +28,11 @@ export const PRODUCTS: Product[] = [
     name: 'Brown Flaxseed',
     nameZh: '棕色亚麻籽',
     form: 'Whole seed',
+    formZh: '整粒',
     process: 'Cleaning and sorting',
+    processZh: '清理与分选',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'Whole brown flaxseed supplied as a seed ingredient for milling, blending or further processing. The buying questions are cleanliness, purity, moisture and the actual seed lot, not colour alone.',
     summaryZh:
@@ -53,8 +60,11 @@ export const PRODUCTS: Product[] = [
     name: 'Golden Flaxseed',
     nameZh: '黄金亚麻籽',
     form: 'Whole seed',
+    formZh: '整粒',
     process: 'Cleaning and sorting',
+    processZh: '清理与分选',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'Whole golden flaxseed with a lighter seed coat, supplied for milling, blending or further processing. Colour is a visual identity; the specification still depends on the lot and the process.',
     summaryZh:
@@ -82,9 +92,12 @@ export const PRODUCTS: Product[] = [
     name: '40 Mesh Flaxseed Powder',
     nameZh: '40目亚麻籽粉',
     form: 'Powder',
+    formZh: '粉体',
     process: 'Milling route to be confirmed; 40 mesh',
+    processZh: '研磨路线待确认；40 目',
     mesh: '40 mesh',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'A flaxseed powder specified at 40 mesh. The coarser particle size can suit applications where a bigger granulation is preferred; whether the powder is full-fat or partially defatted, and which grinding and sieving route is used, still require confirmation.',
     summaryZh:
@@ -112,9 +125,12 @@ export const PRODUCTS: Product[] = [
     name: '80 Mesh Flaxseed Powder',
     nameZh: '80目亚麻籽粉',
     form: 'Powder',
+    formZh: '粉体',
     process: 'Milling route to be confirmed; 80 mesh',
+    processZh: '研磨路线待确认；80 目',
     mesh: '80 mesh',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'A flaxseed powder specified at 80 mesh. It sits between the coarser 40 mesh and the finer 120 mesh products; whether it is full-fat or partially defatted, and the actual milling route, still need confirmation.',
     summaryZh:
@@ -142,9 +158,12 @@ export const PRODUCTS: Product[] = [
     name: '120 Mesh Flaxseed Powder',
     nameZh: '120目亚麻籽粉',
     form: 'Powder',
+    formZh: '粉体',
     process: 'Milling route to be confirmed; 120 mesh',
+    processZh: '研磨路线待确认；120 目',
     mesh: '120 mesh',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'A finer flaxseed powder specified at 120 mesh. Finer particles can improve dispersion but may increase dusting and oxidation exposure; whether it is full-fat or partially defatted, and the actual milling route, must be confirmed.',
     summaryZh:
@@ -172,8 +191,11 @@ export const PRODUCTS: Product[] = [
     name: 'Flaxseed Hulls',
     nameZh: '亚麻籽皮',
     form: 'Hulls',
+    formZh: '皮壳',
     process: 'Hull separation; method to be confirmed',
+    processZh: '皮壳分离；方式待确认',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'The hull or seed-coat fraction separated from flaxseed. Fibre, purity, particle size and foreign-material control are the relevant questions; the separation route and exact fraction must be confirmed.',
     summaryZh:
@@ -201,8 +223,11 @@ export const PRODUCTS: Product[] = [
     name: 'Flaxseed Cake (Press Cake)',
     nameZh: '亚麻籽饼',
     form: 'Cake',
+    formZh: '饼状',
     process: 'Mechanical pressing',
+    processZh: '机械压榨',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'The solid cake left after mechanical oil extraction. It is a distinct physical form, not a milled meal; confirm cake size, residual oil, moisture and the next processing step.',
     summaryZh:
@@ -230,8 +255,11 @@ export const PRODUCTS: Product[] = [
     name: 'Flaxseed Oil',
     nameZh: '亚麻籽油',
     form: 'Oil',
+    formZh: '油脂',
     process: 'Pressing or extraction; refining to be confirmed',
+    processZh: '压榨或提取；精炼方式待确认',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'Oil separated from flaxseed. The buying questions are the extraction route, refining status, fatty-acid profile and oxidation indicators. Food or feed use must match the actual grade and destination rules.',
     summaryZh:
@@ -259,8 +287,11 @@ export const PRODUCTS: Product[] = [
     name: 'Flaxseed Gum',
     nameZh: '亚麻籽胶',
     form: 'Gum',
+    formZh: '胶质',
     process: 'Mucilage extraction; method to be confirmed',
+    processZh: '黏液质提取；方式待确认',
     grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
     summary:
       'A gum or mucilage fraction separated from flaxseed. Purity, viscosity, microbiology and the extraction route are product-specific; a generic “flaxseed gum” description is not enough for a technical evaluation.',
     summaryZh:

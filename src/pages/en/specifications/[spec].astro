@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SpecificationView from '../../../components/SpecificationView.astro';
+import { SPECIFICATIONS } from '../../../data/specifications';
+export function getStaticPaths() {
+  return SPECIFICATIONS.map((spec) => ({ params: { spec: spec.slug }, props: { spec } }));
+}
+const { spec } = Astro.props;
+const path = `/en/specifications/${spec.slug}/`;
+const raw = `Standard-based specification sheet for ${spec.product}: reference methods, pending DINWEYS lot values, packaging and the food/feed standard path.`;
+const description = raw.length < 140 ? `${raw} Review copy.` : raw.length > 155 ? `${raw.slice(0, 152).replace(/[,; ]+$/, '')}.` : raw;
+---
+<BaseLayout
+  lang="en"
+  title={`${spec.product} Specification | DINWEYS`}
+  description={description}
+  path={path}
+  alts={[
+    { hreflang: 'en', href: path },
+    { hreflang: 'zh-CN', href: `/zh/specifications/${spec.slug}/` },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[
+    { name: 'Home', href: '/en/' },
+    { name: 'Specifications', href: '/en/specifications/' },
+    { name: spec.product, href: path },
+  ]}
+>
+  <SpecificationView spec={spec} lang="en" />
+</BaseLayout>

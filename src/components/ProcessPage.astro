@@ -1,0 +1,87 @@
+---
+import type { Lang } from '../data/types';
+import { PROCESS_ROUTES } from '../data/processRoutes';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const specs = isZh ? '/zh/specifications/' : '/en/specifications/';
+const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
+---
+<section class="page-hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">{isZh ? '工艺路线' : 'Process routes'}</p>
+      <h1>{isZh ? '9 项产品的参考工艺路线' : 'Reference process routes for nine products'}</h1>
+      <p class="lede">{isZh ? '以下矢量图把清理、研磨、皮壳分离、压榨、油脂和胶质提取分开表达。它们是行业参考路线，不是对某家工厂设备、顺序或产能的声称；实际路线需由工厂确认。' : 'These vector diagrams separate cleaning, milling, hull separation, pressing, oil and gum extraction. They are industry-reference routes, not a claim about a specific plant’s equipment, sequence or capacity; the actual route must be confirmed by the plant.'}</p>
+      <div class="hero-actions">
+        <a class="btn" href={specs}>{isZh ? '查看产品规格书' : 'See product specifications'}</a>
+        <a class="text-link" href={haccp}>{isZh ? '查看 HACCP 管理' : 'See HACCP management'} →</a>
+      </div>
+    </div>
+    <aside class="hero-note">
+      <span class="note-kicker">{isZh ? '怎么读这些图' : 'How to read these diagrams'}</span>
+      <p>{isZh ? '实线是常规步骤，虚线是可选或条件步骤。图下的“控制点”是质量讨论的入口，不等于已经设置了 CCP。CCP 判定见 HACCP 页面。' : 'Solid boxes are normal steps; dashed boxes are optional or conditional. The control notes below each diagram are quality discussion points, not automatically CCPs. CCP decisions belong on the HACCP page.'}</p>
+      <span class="status-dot">{isZh ? '行业参考 · 工厂待确认' : 'Industry reference · plant to confirm'}</span>
+    </aside>
+  </div>
+</section>
+
+<div class="container page-body">
+  <div class="content-column">
+    <section class="content-section">
+      <h2>{isZh ? '先区分三类路线' : 'Three route families, not one generic line'}</h2>
+      <p>{isZh ? '整粒路线以清理、去石、磁选、分级和包装为主；粉体路线增加研磨和筛分；皮壳、饼、油和胶则各自有分离或提取步骤。把九项产品画成一条线，会掩盖真正的质量风险。' : 'Whole-seed routes focus on cleaning, destoning, magnetic separation, grading and packing; powder routes add milling and sieving; hulls, cake, oil and gum each have their own separation or extraction steps. Drawing all nine as one line would hide the real quality risks.'}</p>
+    </section>
+
+    {PROCESS_ROUTES.map((route, index) => (
+      <section class="content-section process-block" id={route.slug}>
+        <div class="process-head">
+          <div>
+            <p class="eyebrow">{isZh ? '路线' : 'Route'} {String(index + 1).padStart(2, '0')}</p>
+            <h2>{isZh ? route.titleZh : route.title}</h2>
+            <p>{isZh ? route.subtitleZh : route.subtitle}</p>
+          </div>
+          <a class="text-link" href={`${isZh ? '/zh' : '/en'}/specifications/${route.slug}/`}>{isZh ? '规格书' : 'Specification'} →</a>
+        </div>
+        <figure class="process-figure">
+          <img src={route.diagram} alt={isZh ? `${route.titleZh}参考工艺路线图` : `${route.title} reference process route diagram`} loading="lazy" />
+          <figcaption>{isZh ? '矢量工艺图。虚线代表可选或条件步骤；设备、顺序和限值需工厂确认。' : 'Vector process diagram. Dashed steps are optional or conditional; equipment, sequence and limits require plant confirmation.'}</figcaption>
+        </figure>
+        <ol class="process-steps">
+          {route.steps.map((step) => (
+            <li class:list={{ optional: step.optional }}>
+              <strong>{isZh ? step.zh : step.en}</strong>
+              <span>{isZh ? step.noteZh : step.noteEn}</span>
+            </li>
+          ))}
+        </ol>
+        <div class="process-meta">
+          <p><strong>{isZh ? '联产品：' : 'Co-product: '}</strong>{isZh ? route.coProductZh : route.coProduct}</p>
+          <p><strong>{isZh ? '质量控制：' : 'Quality control: '}</strong>{isZh ? route.controlZh : route.control}</p>
+        </div>
+        <p class="micro">{isZh ? route.noteZh : route.note}</p>
+      </section>
+    ))}
+
+    <section class="content-section">
+      <h2>{isZh ? '从工艺图到 HACCP' : 'From the diagram to HACCP'}</h2>
+      <p>{isZh ? '工艺图只说明步骤，不说明哪个步骤是 CCP。是否设为 CCP，要看危害分析、暴露、严重性和可验证的控制措施。HACCP 页面给出判定框架和待验证字段。' : 'A process diagram shows steps, not which step is a CCP. That decision depends on hazard analysis, exposure, severity and a verifiable control measure. The HACCP page sets out the framework and the fields that still need validation.'}</p>
+      <a class="btn" href={haccp}>{isZh ? '进入 HACCP 管理框架' : 'Open the HACCP framework'}</a>
+    </section>
+  </div>
+
+  <aside class="side-rail">
+    <div class="rail-card">
+      <span class="note-kicker">{isZh ? '路线索引' : 'Route index'}</span>
+      <ol class="rail-index">
+        {PROCESS_ROUTES.map((route) => (
+          <li><a href={`#${route.slug}`}>{isZh ? route.titleZh : route.title}</a></li>
+        ))}
+      </ol>
+    </div>
+    <div class="rail-card">
+      <span class="note-kicker">{isZh ? '证据边界' : 'Evidence boundary'}</span>
+      <p>{isZh ? '本页不声称这些设备已经安装、这些顺序已经验证，或这些步骤已经通过 HACCP 认证。' : 'This page does not claim that the equipment is installed, the sequence is validated, or the steps are HACCP-certified.'}</p>
+    </div>
+  </aside>
+</div>

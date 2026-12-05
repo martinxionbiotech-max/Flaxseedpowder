@@ -1,0 +1,131 @@
+---
+import type { Lang } from '../data/types';
+import { HACCP_EN, HACCP_ZH, CCP_ROWS } from '../data/haccp';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const page = isZh ? HACCP_ZH : HACCP_EN;
+const specs = isZh ? '/zh/specifications/' : '/en/specifications/';
+const process = isZh ? '/zh/process/' : '/en/process/';
+const standards = isZh ? '/zh/standards/' : '/en/standards/';
+---
+<section class="page-hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">{page.eyebrow}</p>
+      <h1>{page.h1}</h1>
+      <p class="lede">{page.intro}</p>
+      <div class="product-meta">
+        <span class="status-pill pending">{page.status}</span>
+        <span>{isZh ? '依据 GB/T 27341-2009 框架' : 'GB/T 27341-2009 framework'}</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href={process}>{isZh ? '查看工艺路线' : 'See process routes'}</a>
+        <a class="text-link" href={specs}>{isZh ? '查看产品规格书' : 'See specifications'} →</a>
+      </div>
+    </div>
+    <aside class="hero-note">
+      <span class="note-kicker">{isZh ? '文件性质' : 'Document status'}</span>
+      <p>{isZh ? '这是管理框架和审核模板，不是 HACCP 认证证书，也不是某家工厂已经批准的计划。工厂特定危害分析、CCP 判定和限值必须现场完成。' : 'This is a management framework and review template, not a HACCP certificate or an approved plant plan. The plant-specific hazard analysis, CCP decisions and limits must be completed on site.'}</p>
+      <span class="status-dot">{isZh ? '仅框架 · 工厂待验证' : 'Framework · plant validation pending'}</span>
+    </aside>
+  </div>
+</section>
+
+<div class="container page-body">
+  <div class="content-column">
+    <section class="content-section">
+      <h2>{isZh ? 'HACCP 七项原则' : 'The seven HACCP principles'}</h2>
+      <ol class="check-list numbered">
+        <li>{isZh ? '进行危害分析并建立控制措施。' : 'Conduct hazard analysis and establish control measures.'}</li>
+        <li>{isZh ? '确定关键控制点（CCP）。' : 'Determine critical control points (CCPs).'}</li>
+        <li>{isZh ? '建立关键限值。' : 'Establish critical limits.'}</li>
+        <li>{isZh ? '建立 CCP 监控系统。' : 'Establish CCP monitoring.'}</li>
+        <li>{isZh ? '建立纠偏措施。' : 'Establish corrective actions.'}</li>
+        <li>{isZh ? '建立验证程序。' : 'Establish verification procedures.'}</li>
+        <li>{isZh ? '建立文件和记录保持系统。' : 'Establish documentation and record keeping.'}</li>
+      </ol>
+    </section>
+
+    {page.sections.map((section, index) => (
+      <section class="content-section">
+        <h2>{section.heading}</h2>
+        {section.body.map((paragraph) => <p>{paragraph}</p>)}
+        {section.bullets && (
+          <ul class="check-list">
+            {section.bullets.map((item) => <li>{item}</li>)}
+          </ul>
+        )}
+        {section.heading.includes('CCP logic') || section.heading.includes('CCP 判定') ? (
+          <>
+            <figure class="process-figure">
+              <img src="/diagrams/haccp-flow.svg" alt={isZh ? 'HACCP 工艺流程图，标注 CCP 候选点' : 'HACCP process flow with CCP candidates'} loading="lazy" />
+              <figcaption>{isZh ? 'CCP 候选点不是最终判定；限值和监控频率须由工厂验证。' : 'CCP candidates are not final decisions; limits and monitoring frequencies require plant validation.'}</figcaption>
+            </figure>
+            <div class="table-wrap">
+              <table class="spec-table ccp-table">
+                <thead>
+                  <tr>
+                    <th>{isZh ? '步骤' : 'Step'}</th>
+                    <th>{isZh ? '显著危害' : 'Significant hazard'}</th>
+                    <th>{isZh ? '控制措施' : 'Control measure'}</th>
+                    <th>{isZh ? '关键限值' : 'Critical limit'}</th>
+                    <th>{isZh ? '监控' : 'Monitoring'}</th>
+                    <th>{isZh ? '纠偏' : 'Corrective action'}</th>
+                    <th>{isZh ? '验证' : 'Verification'}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {CCP_ROWS.map((row) => (
+                    <tr>
+                      <td><strong>{isZh ? row.stepZh : row.step}</strong></td>
+                      <td>{isZh ? row.hazardZh : row.hazard}</td>
+                      <td>{isZh ? row.controlZh : row.control}</td>
+                      <td>{isZh ? row.limitZh : row.limit}</td>
+                      <td>{isZh ? row.monitoringZh : row.monitoring}</td>
+                      <td>{isZh ? row.correctiveZh : row.corrective}</td>
+                      <td>{isZh ? row.verificationZh : row.verification}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
+        ) : null}
+      </section>
+    ))}
+
+    <section class="content-section">
+      <h2>{isZh ? '记录清单' : 'Records to maintain'}</h2>
+      <ul class="check-list">
+        {page.records.map((record) => <li>{record}</li>)}
+      </ul>
+    </section>
+
+    <section class="content-section">
+      <h2>{isZh ? '从框架到现场计划' : 'From framework to plant plan'}</h2>
+      <p>{isZh ? '现场计划至少需要：工厂平面图、设备清单、工艺参数、CCP 验证报告、监控表格、纠偏记录、校准记录、供应商批准、追溯/召回程序和年度验证。缺少这些，页面只能作为审核清单，不能作为认证证据。' : 'A plant plan needs at least: a site layout, equipment list, process parameters, CCP validation reports, monitoring forms, corrective-action records, calibration records, supplier approval, traceability/recall procedures and annual verification. Without them, this page is a review checklist, not certification evidence.'}</p>
+      <p><a class="text-link" href={standards}>{isZh ? '查看标准依据' : 'See the standards basis'} →</a></p>
+    </section>
+
+    <section class="cta-band">
+      <p class="eyebrow">{isZh ? '下一步' : 'Next step'}</p>
+      <h2>{isZh ? '把工厂字段补上' : 'Fill the plant-specific fields'}</h2>
+      <p>{isZh ? '需要工厂名称、生产线、设备、经验证的限值、监控频率和记录责任人。没有这些，不能写成“已通过 HACCP”。' : 'The plant name, line, equipment, validated limits, monitoring frequency and record owners are still needed. Without them, the site cannot say “HACCP certified”.'}</p>
+      <a class="btn btn-light" href={isZh ? '/zh/contact/' : '/en/contact/'}>{isZh ? '提出 HACCP 问题' : 'Ask a HACCP question'}</a>
+    </section>
+  </div>
+
+  <aside class="side-rail">
+    <div class="rail-card">
+      <span class="note-kicker">{isZh ? '本页导航' : 'On this page'}</span>
+      <ol class="rail-index">
+        {page.sections.map((section) => <li>{section.heading}</li>)}
+      </ol>
+    </div>
+    <div class="rail-card">
+      <span class="note-kicker">{isZh ? '关键边界' : 'Critical boundary'}</span>
+      <p>{isZh ? '没有工厂验证数据，就没有 CCP 限值；没有监控记录，就没有控制证据。' : 'No plant validation data means no CCP limit; no monitoring record means no evidence of control.'}</p>
+    </div>
+  </aside>
+</div>

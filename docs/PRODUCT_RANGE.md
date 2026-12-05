@@ -53,6 +53,9 @@ This is a use context, not a certification. No `FDA Approved`, `Certified`, `Org
 ```
 
 Standards page: `/en/standards/` / `/zh/standards/`
+Specification index: `/en/specifications/` / `/zh/specifications/`
+Process routes: `/en/process/` / `/zh/process/`
+HACCP framework: `/en/haccp/` / `/zh/haccp/`
 
 Food-grade application page:
 

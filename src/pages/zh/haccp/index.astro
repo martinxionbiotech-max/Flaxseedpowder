@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import HaccpPage from '../../../components/HaccpPage.astro';
+---
+<BaseLayout
+  lang="zh"
+  title="HACCP 管理框架 | DINWEYS"
+  description="亚麻籽原料 HACCP 管理框架：危害分析、CCP 候选点、监控、纠偏、验证和记录；工厂特定限值与记录仍待现场确认。"
+  path="/zh/haccp/"
+  alts={[
+    { hreflang: 'en', href: '/en/haccp/' },
+    { hreflang: 'zh-CN', href: '/zh/haccp/' },
+    { hreflang: 'x-default', href: '/' },
+  ]}
+  breadcrumbs={[{ name: '首页', href: '/zh/' }, { name: 'HACCP', href: '/zh/haccp/' }]}
+>
+  <HaccpPage lang="zh" />
+</BaseLayout>
