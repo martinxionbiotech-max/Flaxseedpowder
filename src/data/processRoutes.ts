@@ -10,7 +10,8 @@ export type ProcessRoute = {
   slug: string;
   title: string;
   titleZh: string;
-  diagram: string;
+  diagramEn: string;
+  diagramZh: string;
   subtitle: string;
   subtitleZh: string;
   steps: ProcessStep[];
@@ -60,7 +61,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     slug: 'brown-flaxseed',
     title: 'Brown flaxseed',
     titleZh: '棕色亚麻籽',
-    diagram: '/diagrams/route-brown-flaxseed.svg',
+    diagramEn: '/diagrams/en/route-brown-flaxseed.svg',
+    diagramZh: '/diagrams/zh/route-brown-flaxseed.svg',
     subtitle: 'Cleaning, destoning, grading and packing',
     subtitleZh: '清理、去石、分级和包装',
     steps: seedSteps(),
@@ -75,7 +77,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     slug: 'golden-flaxseed',
     title: 'Golden flaxseed',
     titleZh: '黄金亚麻籽',
-    diagram: '/diagrams/route-golden-flaxseed.svg',
+    diagramEn: '/diagrams/en/route-golden-flaxseed.svg',
+    diagramZh: '/diagrams/zh/route-golden-flaxseed.svg',
     subtitle: 'Cleaning, colour sorting and packing',
     subtitleZh: '清理、色选和包装',
     steps: seedSteps(),
@@ -90,7 +93,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     slug: `flaxseed-powder-${mesh}-mesh`,
     title: `${mesh} mesh flaxseed powder`,
     titleZh: `${mesh}目亚麻籽粉`,
-    diagram: `/diagrams/route-flaxseed-powder-${mesh}-mesh.svg`,
+    diagramEn: `/diagrams/en/route-flaxseed-powder-${mesh}-mesh.svg`,
+    diagramZh: `/diagrams/zh/route-flaxseed-powder-${mesh}-mesh.svg`,
     subtitle: `Milling and sieving to ${mesh} mesh`,
     subtitleZh: `研磨并筛分到 ${mesh} 目`,
     steps: powderSteps(mesh),
@@ -105,7 +109,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     slug: 'flaxseed-hulls',
     title: 'Flaxseed hulls',
     titleZh: '亚麻籽皮',
-    diagram: '/diagrams/route-flaxseed-hulls.svg',
+    diagramEn: '/diagrams/en/route-flaxseed-hulls.svg',
+    diagramZh: '/diagrams/zh/route-flaxseed-hulls.svg',
     subtitle: 'Dehulling and hull-fraction separation',
     subtitleZh: '脱壳和皮壳组分分离',
     steps: [
@@ -128,7 +133,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     slug: 'flaxseed-cake',
     title: 'Flaxseed cake',
     titleZh: '亚麻籽饼',
-    diagram: '/diagrams/route-flaxseed-cake.svg',
+    diagramEn: '/diagrams/en/route-flaxseed-cake.svg',
+    diagramZh: '/diagrams/zh/route-flaxseed-cake.svg',
     subtitle: 'Mechanical pressing and cake handling',
     subtitleZh: '机械压榨和饼体处理',
     steps: [
@@ -151,7 +157,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     slug: 'flaxseed-oil',
     title: 'Flaxseed oil',
     titleZh: '亚麻籽油',
-    diagram: '/diagrams/route-flaxseed-oil.svg',
+    diagramEn: '/diagrams/en/route-flaxseed-oil.svg',
+    diagramZh: '/diagrams/zh/route-flaxseed-oil.svg',
     subtitle: 'Pressing or extraction, filtration and filling',
     subtitleZh: '压榨或浸出、过滤和灌装',
     steps: [
@@ -174,7 +181,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     slug: 'flaxseed-gum',
     title: 'Flaxseed gum',
     titleZh: '亚麻籽胶',
-    diagram: '/diagrams/route-flaxseed-gum.svg',
+    diagramEn: '/diagrams/en/route-flaxseed-gum.svg',
+    diagramZh: '/diagrams/zh/route-flaxseed-gum.svg',
     subtitle: 'Aqueous extraction, purification and drying',
     subtitleZh: '水提、纯化和干燥',
     steps: [

@@ -44,14 +44,34 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
           <a class="text-link" href={`${isZh ? '/zh' : '/en'}/specifications/${route.slug}/`}>{isZh ? '规格书' : 'Specification'} →</a>
         </div>
         <figure class="process-figure">
-          <img src={route.diagram} alt={isZh ? `${route.titleZh}工艺路线图` : `${route.title} process route diagram`} loading="lazy" />
-          <figcaption>{isZh ? '矢量工艺图。虚线代表可选或条件步骤；本页为工艺数据。' : 'Vector process diagram. Dashed steps are optional or conditional; this is process data.'}</figcaption>
+          <div class="process-figure-frame">
+            <img
+              src={isZh ? route.diagramZh : route.diagramEn}
+              width="1000"
+              height="620"
+              alt={isZh
+                ? `${route.titleZh}工艺路线：${route.steps.map((step) => step.zh).join('、')}。`
+                : `${route.title} process route: ${route.steps.map((step) => step.en).join(', ')}.`}
+              loading="lazy"
+            />
+          </div>
+          <div class="process-figure-foot">
+            <figcaption>{isZh ? '实线箭头表示常规步骤；虚线表示可选或条件步骤。' : 'Solid arrows = normal steps; dashed = optional/conditional.'}</figcaption>
+            <a
+              class="process-figure-link"
+              href={isZh ? route.diagramZh : route.diagramEn}
+              target="_blank"
+              rel="noopener"
+            >{isZh ? '打开完整尺寸 SVG' : 'Open full-size SVG'} <span aria-hidden="true">↗</span></a>
+          </div>
         </figure>
         <ol class="process-steps">
-          {route.steps.map((step) => (
+          {route.steps.map((step, stepIndex) => (
             <li class:list={{ optional: step.optional }}>
+              <span class="process-step-number" aria-hidden="true">{String(stepIndex + 1).padStart(2, '0')}</span>
               <strong>{isZh ? step.zh : step.en}</strong>
-              <span>{isZh ? step.noteZh : step.noteEn}</span>
+              <span class="process-step-note">{isZh ? step.noteZh : step.noteEn}</span>
+              {step.optional && <span class="process-step-optional">{isZh ? '可选' : 'Optional'}</span>}
             </li>
           ))}
         </ol>

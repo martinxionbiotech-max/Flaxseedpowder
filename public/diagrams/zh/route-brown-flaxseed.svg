@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-label="棕色亚麻籽工艺路线图" lang="zh-CN">
+  <title>棕色亚麻籽工艺路线图</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a65f3d"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="620" fill="#fbf8f0"/>
+  <text x="40" y="50" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" fill="#1f3b2c">棕色亚麻籽</text>
+  <line x1="40" y1="77" x2="960" y2="77" stroke="#1f3b2c" stroke-opacity=".18" stroke-width="1"/>
+  <line x1="425" y1="154" x2="574" y2="154" stroke="#a65f3d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="735" y1="203" x2="735" y2="232" stroke="#a65f3d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="575" y1="282" x2="426" y2="282" stroke="#a65f3d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="265" y1="331" x2="265" y2="360" stroke="#a65f3d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="425" y1="410" x2="574" y2="410" stroke="#a65f3d" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <line x1="735" y1="459" x2="735" y2="488" stroke="#a65f3d" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <line x1="575" y1="538" x2="426" y2="538" stroke="#a65f3d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="110" y="110" width="310" height="88" rx="10" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
+  <text x="126" y="132" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">01</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1f3b2c"><tspan x="265" y="167">接收</tspan></text>
+  <rect x="580" y="110" width="310" height="88" rx="10" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
+  <text x="596" y="132" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">02</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1f3b2c"><tspan x="735" y="167">初清</tspan></text>
+  <rect x="580" y="238" width="310" height="88" rx="10" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
+  <text x="596" y="260" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">03</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1f3b2c"><tspan x="735" y="295">去石</tspan></text>
+  <rect x="110" y="238" width="310" height="88" rx="10" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
+  <text x="126" y="260" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">04</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1f3b2c"><tspan x="265" y="295">磁选</tspan></text>
+  <rect x="110" y="366" width="310" height="88" rx="10" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
+  <text x="126" y="388" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">05</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1f3b2c"><tspan x="265" y="423">分级/色选</tspan></text>
+  <rect x="580" y="366" width="310" height="88" rx="10" fill="#ffffff" stroke="#a65f3d" stroke-width="2.4" stroke-dasharray="8 6"/>
+  <text x="596" y="388" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">06</text>
+  <text x="874" y="388" text-anchor="end" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#a65f3d">可选</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" fill="#1f3b2c"><tspan x="735" y="423">可选热处理</tspan></text>
+  <rect x="580" y="494" width="310" height="88" rx="10" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
+  <text x="596" y="516" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">07</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1f3b2c"><tspan x="735" y="551">金属检测</tspan></text>
+  <rect x="110" y="494" width="310" height="88" rx="10" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
+  <text x="126" y="516" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#6d6558">08</text>
+  <text text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1f3b2c"><tspan x="265" y="551">包装</tspan></text>
+</svg>
