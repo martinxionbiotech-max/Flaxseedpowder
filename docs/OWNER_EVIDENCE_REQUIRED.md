@@ -56,7 +56,7 @@ The current `AggregateOffer` is an indicative site-wide range (CNY 4,000–7,500
 - Whether tax is included
 - Whether the price is public or only a schema signal
 
-Until then, keep the visible “not a quotation” wording and do not add availability or delivery promises.
+The current implementation is schema-only: the price range is not displayed on product pages. Do not add availability or delivery promises. If a visible price is later approved, it must match the schema and carry the same unit and basis.
 
 ## 5. What can be published without owner input
 

@@ -76,7 +76,7 @@ Chinese descriptions: written in Chinese; character length is not compared with 
 True external citations: 80/87 English pages, 80/87 Chinese pages; legal/contact pages intentionally have none
 Markdown sidecars: 175; HTML pages with rel=alternate markdown: 175
 Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; all WebP, no AI substitutes
-Product schema image URLs: 10 English + 10 Chinese (brown-seed gallery moved to hulls; kernel image added from owner library); offers: AggregateOffer CNY 4,000–7,500 on all product pages, labelled indicative
+Product schema image URLs: 10 English + 10 Chinese (brown-seed gallery moved to hulls; kernel image added from owner library); offers: AggregateOffer CNY 4,000–7,500 in schema only; the range is not displayed on product pages
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
 Near-duplicate pairs: 157 (max 0.485); product, article and specification families share templates, but each has product- or topic-specific notes
 ```

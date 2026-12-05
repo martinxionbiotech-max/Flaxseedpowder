@@ -312,9 +312,8 @@ Estimated post-repair site score: **93.8 / 100**; E-E-A-T remains evidence-limit
 ### Round 7 — indicative price range
 
 - Added `AggregateOffer` to every Product schema: `priceCurrency: CNY`, `lowPrice: 4000`, `highPrice: 7500`.
-- Added a visible “Indicative range / 指示性价格区间” band on all product pages, with “not a quotation” language.
-- Applied to all 13 product identities per language. This is a site-wide indicative range, not a per-SKU quote or a price per unit.
-- The schema price and visible price now match; no fake `Offer.price` or availability was added.
+- Added `AggregateOffer` to all 13 product identities per language. The range is site-wide and indicative, not a per-SKU quote or a price per unit.
+- The owner later requested that the range be **schema-only**. The visible price band was removed; no visible price, availability or delivery promise is shown.
 
 ## Round 8 — content-quality audit (final scope)
 
@@ -332,7 +331,7 @@ Estimated post-repair site score: **93.8 / 100**; E-E-A-T remains evidence-limit
 - Product pages now link to two contextual articles each; articles link to relevant product and specification pages.
 - Max same-language similarity **0.485**; no pair above 0.50. New pillar pages do not compete with the product head terms.
 - Claims scan found no unsupported treatment/certification claims; pet-food content explicitly avoids veterinary and disease claims.
-- Price schema and visible price now match: `AggregateOffer`, CNY 4,000–7,500 on every product page.
+- Price schema is `AggregateOffer`, CNY 4,000–7,500 on every product page; it is **not displayed** on the product page, per owner instruction.
 
 ### Content-quality findings
 
