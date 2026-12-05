@@ -1,6 +1,8 @@
 import type { ArticleContent } from './types';
 import { QUALITY_ARTICLES_ZH } from './articles-quality-zh';
 import { SOURCING_ARTICLES_ZH } from './articles-sourcing-zh';
+import { PROCESSING_ARTICLES_ZH } from './articles-processing-zh';
+import { PETFOOD_ARTICLES_ZH } from './articles-petfood-zh';
 
 const SOURCE_FLAXSEED = {
   label: '国家标准全文公开系统 — GB/T 15681-2022《亚麻籽》',
@@ -295,7 +297,14 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
         a: '两者都是压榨固体，残油取决于压榨条件，而不是名称本身。应索取实际残油结果和检测方法。',
       },
     ],
-    related: ['flaxseed-powder-vs-meal', 'read-flaxseed-coa'],
+    related: [
+      'flaxseed-cake-meal-oil-guide',
+      'expeller-pressed-vs-defatted-flaxseed-meal',
+      'flaxseed-oil-av-pv-ala',
+    ],
+    relatedProducts: ['flaxseed-cake', 'flaxseed-powder-40-mesh'],
+    pillar: 'flaxseed-processing',
+    order: 1,
     sources: [SOURCE_MEAL, SOURCE_NHC, SOURCE_MOA],
   },
 
@@ -727,6 +736,8 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
     order: 5,
     sources: [SOURCE_OIL, SOURCE_MEAL, SOURCE_NHC, SOURCE_FEDIAF],
   },
+  ...PROCESSING_ARTICLES_ZH,
+  ...PETFOOD_ARTICLES_ZH,
   ...QUALITY_ARTICLES_ZH,
   ...SOURCING_ARTICLES_ZH,
 };

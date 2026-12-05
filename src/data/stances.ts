@@ -106,6 +106,60 @@ export const EN_STANCES: Record<string, Stance> = {
       'We would compare the delivered pack and total handling burden, not the smallest headline MOQ. A pallet or container term can force unwanted stock, while a larger pack can shift work to the buyer. Lead time should be defined by trigger, milestone and exclusions, and any change should refreeze the specification. The exception is a short trial where higher handling is acceptable if it reduces inventory risk.',
     ],
   },
+  'flaxseed-cake-meal-oil-guide': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would make the product route the first line of any flaxseed solid or oil specification. “Cake”, “meal” and “oil” are not enough until the pressing, additional defatting, milling and finishing steps are named. Then fix the analytical basis and the sampling point before comparing values. The exception is a legacy product with a locked, audited route; even then, a route change should trigger a new approval, not a silent substitution.',
+    ],
+  },
+  'expeller-pressed-vs-defatted-flaxseed-meal': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would verify “defatted” with a target, method, basis and lot link, not a headline protein percentage. The protein number can rise simply because oil was removed, while the handling and oxidation profile still depends on the whole process. Put the extraction route and residual-oil target into change control. The exception is an exploratory sample for comparison; it still needs a method, and it cannot become a release specification without the full evidence.',
+    ],
+  },
+  'flaxseed-oil-av-pv-ala': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would never choose a flaxseed oil from AV, PV or ALA alone. Read the grade and process route first, then the method, unit, sampling point and limit for each result. A certificate with a polished average but no lot or sample history is not a release document. The exception is a screening comparison between crude oils using one agreed method; it can rank a shortlist, but it should not authorize a shipment.',
+    ],
+  },
+  'flaxseed-oil-storage-packaging': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would treat packaging as one control in a chain that runs from filling to the buyer’s open container. Oxygen, light, temperature, headspace and holding time need named limits and records, even when a nitrogen blanket or barrier pack is used. Do not accept a shelf life that is detached from those conditions. The exception is a sealed, tested trial pack under a fixed protocol; it still needs a defined end point and retained reference sample.',
+    ],
+  },
+  'flaxseed-for-pet-food-guide': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would let the formula role choose the flaxseed form, then let the process and label check that choice. Ground seed, defatted meal, oil and fibre fractions are not interchangeable inputs, and an ALA value is not a complete nutrition claim. Ask for a production-style sample and a measured trial record. The exception is an early concept screen; it can narrow the forms, but it cannot replace nutrition-team review or destination clearance.',
+    ],
+  },
+  'flaxseed-in-dog-food-formulation': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would separate three questions in a dog-food trial: what the form contributes analytically, how it runs on the line, and what the animals actually did under the test protocol. A palatability or stool observation is a result for that trial, not a product promise. Keep the control, actual addition rate and process settings attached. The exception is a single-batch feasibility run; it can reveal handling problems, not support a market claim.',
+    ],
+  },
+  'flaxseed-in-cat-food-formulation': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would not copy a dog-food flaxseed decision into cat food. Species, life stage, aroma, texture and the complete diet change the problem, especially in wet systems where dispersion and heat exposure differ. Test the chosen form in the real product and record palatability and texture under defined methods. The exception is a bench compatibility check; it can reject an obviously poor form, but it cannot establish nutritional adequacy.',
+    ],
+  },
+  'flaxseed-oil-vs-ground-flaxseed-in-pet-food': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would compare oil and ground flaxseed by the whole contribution, not by a slogan about concentration or naturalness. Oil brings a concentrated fat stream; ground seed brings fibre, bulk and particle handling as well. Match the form to the dosing stage, package and label, then trial it at the planned rate. The exception is a formula with no meaningful fibre or bulk constraint; even there, oxidation and label identity still need review.',
+    ],
+  },
+  'flaxseed-fiber-in-pet-food': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would make the fibre source explicit before comparing a single number. Hulls, whole powder and blends differ in oil, protein, particle size and water behaviour, and crude fibre is not total dietary fibre. Test water holding and texture in the real process, with a defined addition rate. The exception is a supplier screen using one agreed fibre method; it can narrow options, but it cannot promise a digestive outcome or set a universal inclusion level.',
+    ],
+  },
   methodology: {
     heading: 'In our view',
     paragraphs: [
@@ -215,6 +269,60 @@ export const ZH_STANCES: Record<string, Stance> = {
     heading: '我们的看法',
     paragraphs: [
       '比较时应看交付包装和全部搬运负担，而不是最低的 MOQ 标题。托盘或整柜条件可能带来不需要的库存，更大的包装则可能把工作转给买方。交期要由触发点、节点和除外情形定义，任何变更都应重新锁定规格。例外是短周期试单；即使搬运负担较高，只要降低库存风险仍可接受。',
+    ],
+  },
+  'flaxseed-cake-meal-oil-guide': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们主张把工艺路线写在亚麻籽固体或油规格的第一行。只写饼、粕或油还不够，必须说明压榨、额外脱脂、研磨和精加工步骤；随后再固定分析基准和取样点，数字才有比较意义。例外是路线已锁定并审核过的长期产品；即便如此，路线变更也应重新批准，不能悄悄替换。',
+    ],
+  },
+  'expeller-pressed-vs-defatted-flaxseed-meal': {
+    heading: '我们的看法',
+    paragraphs: [
+      '核验“脱脂”要看目标、方法、基准和批次关联，而不是一个醒目的蛋白百分比。去油后蛋白数字可能自然上升，但搬运和氧化表现仍取决于整条工艺。应把提取路线和残油目标纳入变更控制。例外是用于比较的探索性样品；它仍需具名方法，缺少完整证据时不能变成放行规格。',
+    ],
+  },
+  'flaxseed-oil-av-pv-ala': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们不会只凭 AV、PV 或 ALA 选亚麻籽油。先看等级和工艺路线，再逐项核对方法、单位、取样点和限值。一张数字漂亮却没有批次或样品历史的证书，不是放行文件。例外是用同一方法筛选原油的初步比较；它可以缩小候选范围，但不能据此批准发货。',
+    ],
+  },
+  'flaxseed-oil-storage-packaging': {
+    heading: '我们的看法',
+    paragraphs: [
+      '包装是从灌装延伸到买方开封容器的一条控制链中的一环。即使使用充氮或高阻隔包装，氧气、光照、温度、顶空和停留时间也都需要明确限值和记录。脱离这些条件的保质期不应被接受。例外是密封、受控方案下的验证包装试验；它仍要定义终点并保留参考样。',
+    ],
+  },
+  'flaxseed-for-pet-food-guide': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们主张先让配方角色选择亚麻籽形态，再让工艺和标签检验这个选择。研磨种子、脱脂粕、油和纤维组分不能互换，ALA 数值也不等于完整营养声称。应索取生产型样品和可测量试验记录。例外是早期概念筛选；它能缩小形态范围，但不能替代营养团队审查和目的国核对。',
+    ],
+  },
+  'flaxseed-in-dog-food-formulation': {
+    heading: '我们的看法',
+    paragraphs: [
+      '狗粮试验要分开三个问题：形态在分析上贡献什么、在产线上如何运行、动物在试验方案下实际表现如何。适口性或粪便观察是这次试验的结果，不是产品承诺。对照、实际添加量和工艺设定必须一并保存。例外是单批可行性试机；它能暴露搬运问题，不能支持市场声称。',
+    ],
+  },
+  'flaxseed-in-cat-food-formulation': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们不会把狗粮的亚麻籽决定照搬到猫粮。物种、生命阶段、气味、质构和完整日粮都会改变问题，湿粮中的分散与受热尤其不同。应在真实产品中测试选定形态，并按明确方法记录适口性和质构。例外是台面相容性检查；它可以排除明显不合适的形态，但不能证明营养完整。',
+    ],
+  },
+  'flaxseed-oil-vs-ground-flaxseed-in-pet-food': {
+    heading: '我们的看法',
+    paragraphs: [
+      '比较油和研磨亚麻籽要看整体贡献，而不是“更浓缩”或“更天然”的口号。油带来集中脂肪流，研磨种子则同时带来纤维、体积和颗粒搬运问题。应让形态匹配添加阶段、包装和标签，再按计划比例试验。例外是配方没有明显纤维或体积约束；即便如此，氧化和标签身份仍要审查。',
+    ],
+  },
+  'flaxseed-fiber-in-pet-food': {
+    heading: '我们的看法',
+    paragraphs: [
+      '比较单一数字之前，必须写明纤维来源。皮壳、整粉和复配物在油、蛋白、粒度和持水行为上不同，粗纤维也不是总膳食纤维。应在真实工艺中按明确添加量测试持水和质构。例外是用同一纤维方法筛选供应商；它能缩小选项，但不能承诺消化道结果或设定通用添加量。',
     ],
   },
   methodology: {

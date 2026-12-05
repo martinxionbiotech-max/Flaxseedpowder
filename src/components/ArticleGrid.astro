@@ -31,7 +31,7 @@ const articleLabel = (article: typeof articles[number]) => {
     <div class="catalog-head">
       <p class="eyebrow">{isZh ? '知识库' : 'Resource library'}</p>
       <h2>{isZh ? '先读支柱，再按章节深入' : 'Start with the pillar, then follow the chapters'}</h2>
-      <p>{isZh ? '已上线的支柱按决策顺序组织章节；尚未归入支柱的采购笔记单独列出。' : 'Live pillars organize their chapters in decision order. Buyer notes not yet assigned to a pillar remain separate.'}</p>
+      <p>{isZh ? '已上线的支柱按决策顺序组织章节；卡片和数量由知识库数据生成。' : 'Live pillars organize their chapters in decision order; cards and counts are generated from the library.'}</p>
     </div>
     {pillarGroups.map((group) => (
       <section class="catalog-group" aria-labelledby={`resource-group-${group.key}`}>

@@ -1,6 +1,8 @@
 import type { ArticleContent } from './types';
 import { QUALITY_ARTICLES_EN } from './articles-quality-en';
 import { SOURCING_ARTICLES_EN } from './articles-sourcing-en';
+import { PROCESSING_ARTICLES_EN } from './articles-processing-en';
+import { PETFOOD_ARTICLES_EN } from './articles-petfood-en';
 
 const SOURCE_FLAXSEED = {
   label: 'SAMR/openstd — GB/T 15681-2022 Flaxseed',
@@ -295,7 +297,14 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         a: 'Both are pressed solids, so the residual oil depends on the pressing conditions rather than the name alone. Ask for the actual residual-oil result and the method used.',
       },
     ],
-    related: ['flaxseed-powder-vs-meal', 'read-flaxseed-coa'],
+    related: [
+      'flaxseed-cake-meal-oil-guide',
+      'expeller-pressed-vs-defatted-flaxseed-meal',
+      'flaxseed-oil-av-pv-ala',
+    ],
+    relatedProducts: ['flaxseed-cake', 'flaxseed-powder-40-mesh'],
+    pillar: 'flaxseed-processing',
+    order: 1,
     sources: [SOURCE_MEAL, SOURCE_NHC, SOURCE_MOA],
   },
 
@@ -762,6 +771,8 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
     order: 5,
     sources: [SOURCE_OIL, SOURCE_MEAL, SOURCE_NHC, SOURCE_FEDIAF],
   },
+  ...PROCESSING_ARTICLES_EN,
+  ...PETFOOD_ARTICLES_EN,
   ...QUALITY_ARTICLES_EN,
   ...SOURCING_ARTICLES_EN,
 };
