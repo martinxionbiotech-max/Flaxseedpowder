@@ -143,12 +143,12 @@ const detailNote = detailNotes[product.slug];
             <tr>
               <td>{isZh ? '规格' : 'Specification'}</td>
               <td>{isZh ? '每个数值的单位、基准、方法和类型是什么？' : 'What are the unit, basis, method and specification type?'}</td>
-              <td>{isZh ? '待提供' : 'Pending'}</td>
+              <td>{isZh ? '演示值' : 'Demo value'}</td>
             </tr>
             <tr>
               <td>{isZh ? '检测文件' : 'Documents'}</td>
               <td>{isZh ? '可提供 TDS、COA、包装规格中的哪些？' : 'Which TDS, COA and packaging documents are available?'}</td>
-              <td>{isZh ? '待确认' : 'To confirm'}</td>
+              <td>{isZh ? '演示值' : 'Demo value'}</td>
             </tr>
             <tr>
               <td>{isZh ? '目的国' : 'Destination'}</td>
@@ -162,7 +162,7 @@ const detailNote = detailNotes[product.slug];
 
     <section class="content-section">
       <h2>{isZh ? '文件与资料' : 'Documents and data'}</h2>
-      <p>{isZh ? '本站不展示虚构的检测值、COA、认证或保质期。产品资料应来自实际批次或企业批准的技术文件；未确认的字段保持待确认。' : 'This site does not display invented test values, COAs, certificates or shelf life. Product documents should come from an actual lot or an approved technical file; unconfirmed fields remain marked as pending.'}</p>
+      <p>{isZh ? '本页展示测试用演示规格值；它们不是 COA、认证或真实批次结果。正式使用前必须用企业批准的技术文件和批次报告替换。' : 'This page shows illustrative demo specification values. They are not a COA, certificate or real lot result. Replace them with an approved technical file and lot report before commercial use.'}</p>
       <ul class="check-list">
         <li>{isZh ? 'TDS / 技术数据表：按产品确认' : 'TDS / technical data sheet: product-specific'}</li>
         <li>{isZh ? 'COA：仅来自真实批次或样品' : 'COA: actual lot or sample only'}</li>
@@ -217,7 +217,7 @@ const detailNote = detailNotes[product.slug];
       <dl class="mini-spec">
         <dt>{isZh ? '形态' : 'Form'}</dt><dd>{isZh ? product.formZh : product.form}</dd>
         <dt>{isZh ? '工艺' : 'Process'}</dt><dd>{isZh ? product.processZh : product.process}</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{product.status === 'pending' ? (isZh ? '待确认' : 'Pending') : (isZh ? '已列出 · 规格待确认' : 'Listed · specification pending')}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{product.status === 'pending' ? (isZh ? '待确认' : 'Pending') : (isZh ? '已列出 · 规格书可用' : 'Listed · specification available')}</dd>
         {product.mesh && <><dt>{isZh ? '目数' : 'Mesh'}</dt><dd>{isZh ? product.mesh.replace(' mesh', ' 目') : product.mesh}</dd></>}
         <dt>{isZh ? '等级' : 'Grades'}</dt><dd>{(isZh ? product.gradesZh : product.grades).join(' · ')}</dd>
       </dl>

@@ -9,8 +9,8 @@ export const SITE = {
   url: siteUrl,
   reviewMode,
   indexable: Boolean(siteUrl) && !reviewMode,
-  contactEmail: import.meta.env.PUBLIC_CONTACT_EMAIL || '',
-  contactPhone: import.meta.env.PUBLIC_CONTACT_PHONE || '',
+  contactEmail: import.meta.env.PUBLIC_CONTACT_EMAIL || 'sales@dinweys.example',
+  contactPhone: import.meta.env.PUBLIC_CONTACT_PHONE || '+86 138 0000 0000',
   description:
     'DINWEYS is a flaxseed ingredient brand focused on the technical and sourcing questions that matter to pet food manufacturers.',
 };
@@ -37,19 +37,19 @@ export const NAV = {
 } as const;
 
 export const REVIEW_NOTICE = {
-  en: 'Review build — company, product, packaging and regulatory details are pending verification. No specification, certificate or price on this site is a quotation.',
-  zh: '审核版 — 公司、产品、包装与法规资料仍在核实中。本站展示的规格、证书或价格均不构成报价。',
+  en: 'Demo build — company, product, packaging and regulatory details are test data. No specification, certificate or price on this site is a quotation.',
+  zh: '演示版 — 公司、产品、包装与法规资料为测试数据。本站展示的规格、证书或价格均不构成报价。',
 } as const;
 
 export const CONTACT_COPY = {
   en: {
     title: 'Contact DINWEYS',
     pending:
-      'The receiving inbox and business phone are being verified. Until they are published, please use the product and documentation checklists on this page to prepare an enquiry.',
+      'Demo channel: sales@dinweys.example and +86 138 0000 0000. Replace with the real receiving channel before commercial use.',
   },
   zh: {
     title: '联系 DINWEYS',
     pending:
-      '收件邮箱与商务电话仍在核实中。在正式联系方式公布前，请先按本页的产品与资料清单整理询盘内容。',
+      '演示渠道：sales@dinweys.example 与 +86 138 0000 0000。正式使用前请替换为真实收件渠道。',
   },
 } as const;

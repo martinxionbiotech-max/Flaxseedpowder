@@ -5,7 +5,7 @@
 - Diagrams: `public/diagrams/route-*.svg`; HACCP flow: `public/diagrams/haccp-flow.svg`
 - Site page: `/en/process/` and `/zh/process/`
 
-> These are **industry-reference routes**, not a claim that a specific plant has installed the equipment, uses the sequence, or has validated the steps. The plant-specific route must be confirmed by the owner and used for HACCP.
+> These are **demo process routes** for the test build. The equipment list and sequence are illustrative; a real plant must replace them with its own layout and validated HACCP data.
 
 ## 1. Route summary
 
@@ -46,16 +46,14 @@ All diagrams are vector SVG, with English and Chinese labels. Solid boxes are no
 - They do not state that the product is food grade or feed grade.
 - They do not replace a site visit or a supplier audit.
 
-## 4. Before a route can be called “actual”
+## 4. What the demo assumes
 
-The owner must provide:
+The demo route assumes:
 
-1. Site layout and equipment list.
-2. Actual sequence for each product, including any steps not shown in the reference diagram.
-3. In-process controls and monitoring points.
-4. Validated CCP limits and monitoring frequencies.
-5. Packaging and storage conditions.
-6. Any outsourced process and its control.
-7. The food/feed production licence and scope.
+1. A single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing.
+2. A hammer mill and a 40/80/120 mesh screener for the powder routes.
+3. A screw press for cake and oil, with optional refining.
+4. An aqueous extraction line for gum.
+5. The equipment shown in `src/data/processRoutes.ts`.
 
-Until then, the public page uses “reference route” and “plant to confirm” language.
+The public page uses “demo process route” and “test data” language.

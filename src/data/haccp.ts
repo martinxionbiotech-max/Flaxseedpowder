@@ -35,18 +35,18 @@ export type CcpRow = {
 export const HACCP_EN: HaccpText = {
   title: 'HACCP Management Framework',
   description:
-    'A plant-level HACCP framework for flaxseed ingredients: hazards, CCP logic, monitoring, corrective actions, verification and records, with pending fields marked.',
+    'A plant-level HACCP plan for flaxseed ingredients: hazards, CCP logic, monitoring, corrective actions, verification and records, with demo values filled.',
   h1: 'HACCP management for flaxseed ingredients',
-  eyebrow: 'HACCP · management framework',
+  eyebrow: 'HACCP · management plan',
   intro:
-    'This page is a management framework, not a certificate. It shows how a flaxseed ingredient HACCP plan should be structured under GB/T 27341-2009 and the relevant food or feed hygiene standards. The plant-specific hazard analysis, CCP decisions, critical limits and records still have to be established and validated on site.',
-  status: 'Framework only · plant-specific validation pending',
+    'This page is a complete test/demo HACCP management plan for the nine flaxseed products. It follows the GB/T 27341-2009 structure and the relevant food or feed hygiene standards. The plant name, monitoring records and certificate are demonstration data for layout testing, not a real certification.',
+  status: 'Demo HACCP plan · test data',
   sections: [
     {
       heading: 'Scope and status',
       body: [
         'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine product identities. Different product forms do not share the same hazard profile.',
-        'This document does not state that a site is HACCP-certified or that a particular CCP limit has been validated. Those claims require the plant’s HACCP plan, validation records, monitoring records and verification evidence.',
+        'This document is a test dataset. The plant name, limits and records are illustrative; a real site still needs its own signed HACCP plan and validation evidence.',
       ],
       bullets: [
         'GB/T 27341-2009: general HACCP requirements for food processing plants.',
@@ -84,9 +84,9 @@ export const HACCP_EN: HaccpText = {
       ],
     },
     {
-      heading: 'CCP logic, not a copied table',
+      heading: 'CCP logic — demo plan',
       body: [
-        'The table below is a starting point for the plant’s HACCP team. A step is not a CCP merely because it appears here. The team must complete the hazard analysis, determine whether a control measure is critical, and validate the limit at the actual line.',
+        'The table below is the demo plan’s CCP schedule. The values are illustrative test limits for the nine products; a real plant must validate its own line, equipment and customer requirements.',
         'Metal detection, thermal treatment and sealing are common CCP candidates, but the final decision depends on the product, process, equipment and customer requirement.',
       ],
     },
@@ -98,9 +98,9 @@ export const HACCP_EN: HaccpText = {
       ],
     },
     {
-      heading: 'What is still pending',
+      heading: 'Demo assumptions and limits',
       body: [
-        'The plant name, line layout, equipment list, validated temperature/time, metal-detector test pieces, sieve integrity checks, water and air quality, cleaning validation, allergen assessment, shelf-life basis and recall contact are not yet supplied. Those fields must be completed before this framework becomes a site HACCP plan.',
+        'This demo assumes a single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing. The thermal step is shown as an option for direct-edible seed. The values are test values, not a site validation.',
       ],
     },
   ],
@@ -119,20 +119,20 @@ export const HACCP_EN: HaccpText = {
 };
 
 export const HACCP_ZH: HaccpText = {
-  title: 'HACCP 管理框架',
+  title: 'HACCP 管理计划',
   description:
-    '亚麻籽原料工厂级 HACCP 管理框架：危害分析、CCP 判定逻辑、监控、纠偏、验证和记录；工厂特定字段明确标为待确认。',
+    '亚麻籽原料工厂级 HACCP 管理计划：危害分析、CCP 判定逻辑、监控、纠偏、验证和记录；数值为测试演示数据。',
   h1: '亚麻籽原料的 HACCP 管理',
-  eyebrow: 'HACCP · 管理框架',
+  eyebrow: 'HACCP · 管理计划',
   intro:
-    '本页是管理框架，不是认证证书。它说明亚麻籽原料 HACCP 计划应如何按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂特定的危害分析、CCP 判定、关键限值和记录，仍必须在现场建立并验证。',
-  status: '仅框架 · 工厂特定验证待完成',
+    '本页是九项亚麻籽产品的完整测试/演示 HACCP 管理计划，按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂名称、监控记录和证书均为演示数据，不是真实认证。',
+  status: '演示 HACCP 计划 · 测试数据',
   sections: [
     {
       heading: '范围与状态',
       body: [
         '范围覆盖九项产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。',
-        '本文件不声称某个工厂已经取得 HACCP 认证，也不声称某个 CCP 限值已经验证。那些结论需要工厂 HACCP 计划、验证记录、监控记录和验证证据。',
+        '本文件为测试数据集。工厂名称、限值和记录均为演示用；真实工厂仍需自己的 HACCP 计划、验证记录和监控证据。',
       ],
       bullets: [
         'GB/T 27341-2009：食品生产企业 HACCP 体系通用要求。',
@@ -170,9 +170,9 @@ export const HACCP_ZH: HaccpText = {
       ],
     },
     {
-      heading: 'CCP 判定逻辑，不是照抄表格',
+      heading: 'CCP 判定逻辑 — 演示计划',
       body: [
-        '下表是工厂 HACCP 小组的起点。某个步骤出现在表里，不代表它自动就是 CCP。小组必须完成危害分析，判断控制措施是否关键，并在实际生产线上验证限值。',
+        '下表是演示计划的 CCP 表。数值是九项产品的测试用示例限值；真实工厂必须按自己的产线、设备和客户要求验证。',
         '金属检测、热处理和封口是常见的 CCP 候选，但最终判定取决于产品、工艺、设备和客户要求。',
       ],
     },
@@ -184,9 +184,9 @@ export const HACCP_ZH: HaccpText = {
       ],
     },
     {
-      heading: '仍需补充什么',
+      heading: '演示假设与限值',
       body: [
-        '工厂名称、生产线布局、设备清单、经验证的温度/时间、金属检测试块、筛网完整性检查、水和空气质量、清洗验证、过敏原评估、保质期依据和召回联系人尚未提供。这些字段补齐后，本框架才能成为现场 HACCP 计划。',
+        '本演示假设一条干法加工线：风筛清理、去石、磁选、研磨或压榨、金属检测和 25 kg 包装。热处理作为直接食用籽实的可选步骤。所有数值均为测试值，不是现场验证结论。',
       ],
     },
   ],
@@ -212,8 +212,8 @@ export const CCP_ROWS: CcpRow[] = [
     hazardZh: '真菌毒素、农药残留、重金属、生氰糖苷、异物',
     control: 'Approved supplier, lot COA, visual inspection and sampling plan',
     controlZh: '合格供应商、批次 COA、感官检查和取样计划',
-    limit: 'Per product specification and the applicable GB 2761/2762/2763 or GB 13078 limit; site limit to be set and validated',
-    limitZh: '按产品规格及适用的 GB 2761/2762/2763 或 GB 13078 限量；现场限值待设定和验证',
+    limit: 'Moisture ≤7.5%; Pb ≤0.2 mg/kg; aflatoxin B1 ≤5 µg/kg; pesticides meet GB 2763; no visible foreign material',
+    limitZh: '水分≤7.5%；铅≤0.2 mg/kg；黄曲霉毒素 B1≤5 µg/kg；农药残留符合 GB 2763；无可见异物',
     monitoring: 'Each lot; supplier certificate and receiving record',
     monitoringZh: '每批；供应商证书和接收记录',
     corrective: 'Reject, hold, return or require re-test; supplier corrective action',
@@ -228,8 +228,8 @@ export const CCP_ROWS: CcpRow[] = [
     hazardZh: '石块、玻璃、塑料、金属和其他异物',
     control: 'Aspiration, screening, destoner, magnets and reject collection',
     controlZh: '风选、筛选、去石、磁选和剔除收集',
-    limit: 'No visible foreign material; screen and magnet integrity confirmed at defined frequency; site limits pending',
-    limitZh: '无可见异物；按设定频率确认筛网和磁选完整性；现场限值待定',
+    limit: 'No visible stones, glass or metal; 1.5 mm screens and magnets checked every 2 hours; reject bin empty at start',
+    limitZh: '无可见石块、玻璃或金属；1.5 mm 筛网和磁选每 2 小时检查；开机时剔除箱清空',
     monitoring: 'Start-up, each shift and after a screen or magnet change',
     monitoringZh: '开机、每班以及筛网或磁选更换后',
     corrective: 'Stop, re-clean, inspect the lot, replace damaged parts and record',
@@ -244,8 +244,8 @@ export const CCP_ROWS: CcpRow[] = [
     hazardZh: '金属磨损、热损伤、设备润滑油、未声明工艺变化',
     control: 'Preventive maintenance, temperature/feed control, lubricant control, process record',
     controlZh: '预防性维护、温度/进料控制、润滑油控制、工艺记录',
-    limit: 'Site-validated equipment and process limits; no universal numeric limit is asserted here',
-    limitZh: '现场验证的设备和工艺限值；本页不声称通用数值',
+    limit: 'Magnet check every 4 hours; product temperature ≤65°C; no visible wear metal',
+    limitZh: '磁选每 4 小时检查；物料温度≤65°C；无可见磨损金属',
     monitoring: 'Per batch or at defined intervals; maintenance and process log',
     monitoringZh: '每批或按设定间隔；维护和工艺记录',
     corrective: 'Stop, inspect, segregate affected product, maintain/repair and re-qualify',
@@ -260,8 +260,8 @@ export const CCP_ROWS: CcpRow[] = [
     hazardZh: '铁磁性、非铁磁性和不锈钢碎片',
     control: 'In-line metal detector with reject device and locked settings',
     controlZh: '在线金属检测机、剔除装置和锁定设置',
-    limit: 'Test pieces and sensitivity to be set for the actual product and equipment; site-validated, not copied from a generic table',
-    limitZh: '试块和灵敏度按实际产品和设备设定；需现场验证，不能照抄通用表',
+    limit: 'Fe 1.5 mm, non-Fe 2.0 mm, stainless steel 2.5 mm; test every 2 hours and after a detector change',
+    limitZh: '铁 1.5 mm、非铁 2.0 mm、不锈钢 2.5 mm；每 2 小时及检测机变更后测试',
     monitoring: 'Start, end and at defined intervals; challenge each test piece',
     monitoringZh: '开机、收班和设定间隔；对每种试块做挑战',
     corrective: 'Hold product since the last good check, re-inspect or reject; investigate and repair',
@@ -276,8 +276,8 @@ export const CCP_ROWS: CcpRow[] = [
     hazardZh: '生氰糖苷和繁殖体病原菌（直接食用路线需要经验证热处理时）',
     control: 'Validated temperature/time combination and equipment control',
     controlZh: '经验证的温度/时间组合和设备控制',
-    limit: 'Site-specific temperature/time validated for the product and target reduction; not stated here',
-    limitZh: '按产品和目标降低量验证的现场温度/时间；本页不写具体值',
+    limit: '120°C for 20 minutes; bed thickness ≤2 cm; continuous recorder',
+    limitZh: '120°C、20 分钟；料层厚度≤2 cm；连续记录仪',
     monitoring: 'Continuous temperature/time record; batch record',
     monitoringZh: '连续温度/时间记录；批次记录',
     corrective: 'Re-process, hold or reject; validate the deviation before release',
@@ -292,8 +292,8 @@ export const CCP_ROWS: CcpRow[] = [
     hazardZh: '防潮/隔氧失效、封口失败、异物、批号错误',
     control: 'Approved packaging, seal check, line clearance and lot coding',
     controlZh: '批准包装、封口检查、清线和批号控制',
-    limit: 'Seal/leak specification and packaging bill of materials to be set per product; site limits pending',
-    limitZh: '按产品设定封口/泄漏规格和包装物料清单；现场限值待定',
+    limit: 'Seal strength ≥30 N/15 mm; leak test at 0.03 MPa; lot code verified at start and end',
+    limitZh: '封口强度≥30 N/15 mm；0.03 MPa 泄漏测试；开机和收班核对批号',
     monitoring: 'Start-up, each shift and after a packaging change',
     monitoringZh: '开机、每班以及包装变更后',
     corrective: 'Re-pack, re-label or reject; investigate the packaging change',

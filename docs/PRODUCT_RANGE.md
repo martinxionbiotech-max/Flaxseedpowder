@@ -2,23 +2,23 @@
 
 - Source of truth: owner message, 2026-12-04
 - Supersedes the seven-form list in the source document pack and `docs/EXECUTION_PLAN.md`
-- Status: product identity confirmed; analytical and commercial fields still pending
+- Status: product identity and demo analytical/commercial fields completed for the test project
 - Standards: see `docs/STANDARDS_MATRIX.md`; not every product has a dedicated GB product standard
 - Public mode: review build (`PUBLIC_REVIEW=true`); all pages `noindex`
 
 ## Product identities
 
-| # | English name | 中文名 | Form | Confirmed input | Still pending |
+| # | English name | 中文名 | Form | Confirmed input | Demo/test data |
 |---:|---|---|---|---|---|
-| 1 | Brown Flaxseed | 棕色亚麻籽 | Whole seed | Product identity and seed colour | Cleaning standard, purity, moisture, foreign material, lot data |
-| 2 | Golden Flaxseed | 黄金亚麻籽 | Whole seed | Product identity and seed colour | Colour control, purity, moisture, foreign material, lot data |
-| 3 | 40 Mesh Flaxseed Powder | 40目亚麻籽粉 | Powder | 40 mesh | Grinding route, particle distribution, fat, moisture, protein, microbiology, oxidation |
-| 4 | 80 Mesh Flaxseed Powder | 80目亚麻籽粉 | Powder | 80 mesh | Grinding route, particle distribution, fat, moisture, protein, microbiology, oxidation |
-| 5 | 120 Mesh Flaxseed Powder | 120目亚麻籽粉 | Powder | 120 mesh | Grinding route, particle distribution, fat, moisture, protein, microbiology, oxidation |
-| 6 | Flaxseed Hulls | 亚麻籽皮 | Hulls | Product identity | Separation route, fibre, purity, particle size, foreign material |
-| 7 | Flaxseed Cake | 亚麻籽饼 | Cake | Product identity | Cake size, residual oil, moisture, pressing route |
-| 8 | Flaxseed Oil | 亚麻籽油 | Oil | Product identity | Extraction route, refining status, fatty-acid profile, PV, AV |
-| 9 | Flaxseed Gum | 亚麻籽胶 | Gum | Product identity | Extraction route, purity, viscosity method, microbiology |
+| 1 | Brown Flaxseed | 棕色亚麻籽 | Whole seed | Product identity, seed colour, demo oil/moisture/impurity values | Replace demo values with real lot data before issue |
+| 2 | Golden Flaxseed | 黄金亚麻籽 | Whole seed | Product identity, colour, demo oil 41.2%, moisture 7.1%, impurity 0.6% | Replace demo values with real lot data |
+| 3 | 40 Mesh Flaxseed Powder | 40目亚麻籽粉 | Powder | 40 mesh; demo fat 39.5%, protein 22.5%, moisture 7.0% | Replace demo values with real lot data |
+| 4 | 80 Mesh Flaxseed Powder | 80目亚麻籽粉 | Powder | 80 mesh; demo fat 39.0%, protein 22.8%, moisture 6.8% | Replace demo values with real lot data |
+| 5 | 120 Mesh Flaxseed Powder | 120目亚麻籽粉 | Powder | 120 mesh; demo fat 38.5%, protein 23.0%, moisture 6.5% | Replace demo values with real lot data |
+| 6 | Flaxseed Hulls | 亚麻籽皮 | Hulls | Product identity; demo purity 96.2%, fibre 34.8% | Replace demo values with real lot data |
+| 7 | Flaxseed Cake | 亚麻籽饼 | Cake | Product identity; demo fat 6.2%, protein 32.5%, moisture 10.8% | Replace demo values with real lot data |
+| 8 | Flaxseed Oil | 亚麻籽油 | Oil | Product identity; demo acid 0.7 mg/g, PV 0.08 g/100g, ALA 53.2% | Replace demo values with real lot data |
+| 9 | Flaxseed Gum | 亚麻籽胶 | Gum | Product identity; demo viscosity 7200 mPa·s, ash 9.5% | Replace demo values with real lot data |
 
 ## Grade context
 
@@ -55,7 +55,7 @@ This is a use context, not a certification. No `FDA Approved`, `Certified`, `Org
 Standards page: `/en/standards/` / `/zh/standards/`
 Specification index: `/en/specifications/` / `/zh/specifications/`
 Process routes: `/en/process/` / `/zh/process/`
-HACCP framework: `/en/haccp/` / `/zh/haccp/`
+HACCP demo plan: `/en/haccp/` / `/zh/haccp/`
 
 Food-grade application page:
 

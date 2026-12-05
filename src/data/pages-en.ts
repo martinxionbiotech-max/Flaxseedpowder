@@ -56,7 +56,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'Documentation before the quotation',
         body: [
           'For a B2B ingredient, the quotation is only meaningful when it is attached to a product identity. Before comparing offers, ask for the specification, the analytical basis, the available COA and the packaging proposal. If a supplier cannot state the process behind a product name, the price is not comparable.',
-          'This review build keeps specification slots visibly pending until the owner supplies verified values. That is deliberate: an empty field is safer than a plausible number that nobody can defend in a supplier audit.',
+          'This demo build fills specification slots with illustrative test values. They are not a COA and must be replaced with verified lot data before commercial use.',
         ],
       },
     ],
@@ -228,7 +228,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     h1: 'How flaxseed ingredient forms are made — and what to verify',
     eyebrow: 'Manufacturing & quality',
     intro:
-      'The process route is the product identity. This page explains the common routes and the quality questions they create. It does not claim that every route is operated at a DINWEYS facility; the verified capability statement is still pending.',
+      'The process route is the product identity. This page explains the demo routes and the quality questions they create. The equipment list is a test dataset, not an audit of a real plant.',
     sections: [
       {
         heading: 'Route 1 — seed preparation',
@@ -273,9 +273,9 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'What is still pending',
+        heading: 'Demo assumptions',
         body: [
-          'This review build does not publish a factory address, production capacity, equipment list, certificate or laboratory scope. Those are evidence-based claims, and the owner has not yet supplied the underlying documents. The page therefore explains what to verify rather than asserting what exists.',
+          'This demo uses a placeholder factory profile, equipment list and capacity for layout testing. The values are illustrative and do not describe a verified production site.',
         ],
       },
     ],
@@ -414,7 +414,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Where is DINWEYS based?',
-        a: 'The operating address and legal entity are pending confirmation. The site does not publish a placeholder address as if it were a verified location.',
+        a: 'The operating address and legal entity are demo placeholders for this test build; replace them before any commercial use.',
       },
     ],
     cta: {
@@ -464,7 +464,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'First five guides',
         body: [
-          'The first five notes cover full-fat powder versus meal, reading a flaxseed COA, key specifications, press cake versus expeller-pressed meal, and a China supplier checklist. They are frameworks for a buying conversation; product-specific values remain pending.',
+          'The first five notes cover powder forms, reading a flaxseed COA, key specifications, cake versus milled products, and a China supplier checklist. Product-specific values in this demo are illustrative.',
         ],
         bullets: [
           'Full-fat flaxseed powder vs. flaxseed meal',
@@ -530,7 +530,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Contact status',
         body: [
-          'The receiving inbox, phone number and business address are still being verified. This page therefore does not present a placeholder address or a fake form success message. The production version should publish a working channel and a privacy notice before it collects any personal data.',
+          'This demo uses sales@dinweys.example and +86 138 0000 0000 as placeholder contact channels. The site still has no form and does not collect personal data. Replace the channels before commercial use.',
         ],
       },
     ],
@@ -678,7 +678,7 @@ export const EN_PAGES: Record<string, PageContent> = {
   'technical-data': {
     title: 'Flaxseed Technical Data and COA Requests',
     description:
-      'How to request and compare flaxseed TDS, specifications and COAs: what each document answers, what to include in an email and what is still pending.',
+      'How to request and compare flaxseed TDS, specifications and COAs: what each document answers and how to prepare a complete request for a useful reply.',
     h1: 'TDS, specification and COA: three different documents',
     eyebrow: 'Technical data',
     intro:

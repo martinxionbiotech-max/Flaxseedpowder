@@ -1,11 +1,11 @@
 # DINWEYS — Product Specification Sheets
 
-- Version: 0.1-review
-- Status: controlled templates; DINWEYS lot values pending
+- Version: 0.2-demo
+- Status: complete demo/test sheets; values are illustrative, not a COA
 - Web index: `/en/specifications/` and `/zh/specifications/`
 - Individual HTML sheets: `/en/specifications/<slug>/` and `/zh/specifications/<slug>/`
 
-> These are **specification templates**, not COAs and not signed contract annexes. Standard reference limits are taken from the named public standards; DINWEYS lot values are deliberately left pending until the owner supplies the actual product and test reports.
+> These are **complete demo specification sheets** for the test project, not COAs and not signed contract annexes. Standard references come from the named public standards; DINWEYS values are illustrative test data.
 
 ## Sheet index
 
@@ -30,7 +30,7 @@
 - Intended use and the food/feed/additive path.
 - Lot release checks.
 - Product-specific evaluation.
-- Links to the process route and HACCP framework.
+- Links to the process route and HACCP demo plan.
 
 ## Standard values that are filled
 
@@ -43,15 +43,11 @@ The sheets include reference limits only where they are published in the standar
 
 The full current standard should be checked before a contract; the website does not reproduce every table.
 
-## What must be filled before issue
+## Demo values included
 
-1. Product-specific values for moisture, fat, protein, fibre, ash, acid value, peroxide value, contaminants, microbiology and particle distribution.
-2. The actual process route and equipment.
-3. The applicable food-production or feed-production licence.
-4. Packaging format, net weight, liner, pallet and label.
-5. Shelf-life basis and storage conditions.
-6. Lot-specific COA and sampling plan.
-7. Destination-specific food/feed documents.
+The test sheets now include example values for moisture, fat, protein, fibre, ash, acid value, peroxide value, contaminants, microbiology and particle distribution, plus packaging, storage and MOQ/lead-time context.
+
+These are demo values. Replace them with real lot data, production licence, packaging confirmation and destination documents before any commercial use.
 
 ## Document control
 

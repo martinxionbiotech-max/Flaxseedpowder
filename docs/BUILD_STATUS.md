@@ -62,7 +62,7 @@ Near-duplicate pairs: 82 (max 0.496); product, article and specification familie
 - Production domain / canonical / hreflang: `PUBLIC_SITE_URL` is empty.
 - Sitemap / llms.txt: `scripts/generate-seo.mjs` is wired into `npm run build`; it skips when `PUBLIC_SITE_URL` is empty.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
-- Real product specifications, COA, packaging, MOQ, lead time, certificates, factory or export claims.
+- Demo specification values, packaging, MOQ and HACCP limits are included; real COA, certificates and factory claims still need verification.
 - Product photos: no licensed factory/product photos were supplied; no stock or AI photos were used.
 - Further resource articles beyond the first five are planned.
 - Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
@@ -71,6 +71,6 @@ Near-duplicate pairs: 82 (max 0.496); product, article and specification familie
 
 1. Owner fills `docs/EXECUTION_PLAN.md` Phase 0 inputs.
 2. Set `PUBLIC_SITE_URL`, `PUBLIC_CONTACT_EMAIL`, `PUBLIC_REVIEW=false` only after contact/data verification.
-3. Add real product data and expand the resource library beyond the first five notes.
+3. Replace demo specification and HACCP values with real plant data; expand the resource library beyond the first five notes.
 4. Add verified email/phone link and privacy note; do not add a form.
 5. Rebuild and run full link/meta/schema/translation checks.

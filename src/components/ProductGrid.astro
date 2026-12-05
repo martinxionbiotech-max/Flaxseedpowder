@@ -11,7 +11,7 @@ const isZh = lang === 'zh';
     <div class="catalog-head">
       <p class="eyebrow">{isZh ? '产品详情' : 'Product pages'}</p>
       <h2>{isZh ? '按形态进入产品页' : 'Open the product form you need'}</h2>
-      <p>{isZh ? '每一页都把产品身份、加工路线和待确认资料分开写。' : 'Each page separates product identity, process route and the data that is still pending.'}</p>
+      <p>{isZh ? '每一页展示产品身份、加工路线和测试用演示规格。' : 'Each page shows product identity, process route and demo specification values.'}</p>
     </div>
     <div class="catalog-grid">
       {PRODUCTS.map((product) => (
@@ -20,7 +20,7 @@ const isZh = lang === 'zh';
           <strong>{isZh ? product.nameZh : product.name}</strong>
           <span class="catalog-process">{isZh ? product.processZh : product.process}</span>
           <span class:list={['status-pill', product.status === 'pending' ? 'pending' : 'core']}>
-            {product.status === 'pending' ? (isZh ? '资料待确认' : 'Data pending') : (isZh ? '已列出 · 规格待确认' : 'Listed · spec pending')}
+            {product.status === 'pending' ? (isZh ? '资料待确认' : 'Data pending') : (isZh ? '已列出 · 规格书可用' : 'Listed · spec available')}
           </span>
         </a>
       ))}

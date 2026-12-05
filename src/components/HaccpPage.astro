@@ -17,7 +17,7 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
       <p class="lede">{page.intro}</p>
       <div class="product-meta">
         <span class="status-pill pending">{page.status}</span>
-        <span>{isZh ? '依据 GB/T 27341-2009 框架' : 'GB/T 27341-2009 framework'}</span>
+        <span>{isZh ? '依据 GB/T 27341-2009' : 'GB/T 27341-2009 based'}</span>
       </div>
       <div class="hero-actions">
         <a class="btn" href={process}>{isZh ? '查看工艺路线' : 'See process routes'}</a>
@@ -26,8 +26,8 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件性质' : 'Document status'}</span>
-      <p>{isZh ? '这是管理框架和审核模板，不是 HACCP 认证证书，也不是某家工厂已经批准的计划。工厂特定危害分析、CCP 判定和限值必须现场完成。' : 'This is a management framework and review template, not a HACCP certificate or an approved plant plan. The plant-specific hazard analysis, CCP decisions and limits must be completed on site.'}</p>
-      <span class="status-dot">{isZh ? '仅框架 · 工厂待验证' : 'Framework · plant validation pending'}</span>
+      <p>{isZh ? '这是测试演示 HACCP 计划，用于展示完整页面结构。工厂名称、限值和记录为演示数据；不构成真实认证或现场审核结论。' : 'This is a test/demo HACCP plan used to demonstrate the page structure. The plant name, limits and records are illustrative and do not constitute a real certificate or site audit.'}</p>
+      <span class="status-dot">{isZh ? '演示计划 · 测试数据' : 'Demo plan · test data'}</span>
     </aside>
   </div>
 </section>
@@ -103,15 +103,15 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
     </section>
 
     <section class="content-section">
-      <h2>{isZh ? '从框架到现场计划' : 'From framework to plant plan'}</h2>
+      <h2>{isZh ? '从演示计划到现场计划' : 'From demo to plant plan'}</h2>
       <p>{isZh ? '现场计划至少需要：工厂平面图、设备清单、工艺参数、CCP 验证报告、监控表格、纠偏记录、校准记录、供应商批准、追溯/召回程序和年度验证。缺少这些，页面只能作为审核清单，不能作为认证证据。' : 'A plant plan needs at least: a site layout, equipment list, process parameters, CCP validation reports, monitoring forms, corrective-action records, calibration records, supplier approval, traceability/recall procedures and annual verification. Without them, this page is a review checklist, not certification evidence.'}</p>
       <p><a class="text-link" href={standards}>{isZh ? '查看标准依据' : 'See the standards basis'} →</a></p>
     </section>
 
     <section class="cta-band">
       <p class="eyebrow">{isZh ? '下一步' : 'Next step'}</p>
-      <h2>{isZh ? '把工厂字段补上' : 'Fill the plant-specific fields'}</h2>
-      <p>{isZh ? '需要工厂名称、生产线、设备、经验证的限值、监控频率和记录责任人。没有这些，不能写成“已通过 HACCP”。' : 'The plant name, line, equipment, validated limits, monitoring frequency and record owners are still needed. Without them, the site cannot say “HACCP certified”.'}</p>
+      <h2>{isZh ? '查看演示计划' : 'View the demo plan'}</h2>
+      <p>{isZh ? '本演示已填入示例限值、监控频率和记录模板；正式审核时仍需用真实工厂数据替换。' : 'This demo includes example limits, monitoring frequencies and record templates. A real audit still has to replace them with the plant’s own data.'}</p>
       <a class="btn btn-light" href={isZh ? '/zh/contact/' : '/en/contact/'}>{isZh ? '提出 HACCP 问题' : 'Ask a HACCP question'}</a>
     </section>
   </div>

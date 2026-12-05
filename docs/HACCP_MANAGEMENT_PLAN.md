@@ -2,17 +2,17 @@
 
 - Document number: DINWEYS-HACCP-001
 - Version: 0.1-review
-- Status: management framework; plant-specific validation pending
+- Status: complete demo/test plan; values are illustrative, not a certificate
 - Scope: nine flaxseed product identities: brown/golden flaxseed, 40/80/120 mesh powder, hulls, cake, oil and gum
 - Reference model: GB/T 27341-2009; GB 14881-2013; GB 13078-2017 where the product is a feed ingredient
 - Site page: `/en/haccp/` and `/zh/haccp/`
 - Process diagrams: `/en/process/` and `/zh/process/`
 
-> This is not a HACCP certificate or an approved plant plan. It does not assert that a plant, line, CCP limit or monitoring frequency has been validated. Those items require the actual site’s HACCP team, records and validation reports.
+> This is a test/demo HACCP plan for the DINWEYS website. The plant name, limits and records are illustrative. It is not a real HACCP certificate or an approved plant plan; a production site still needs its own signed plan and validation records.
 
 ## 1. Purpose
 
-This document sets out how a flaxseed ingredient HACCP plan should be structured. It is intended for the owner, plant quality team, prospective customers and technical reviewers who need to see the logic before the plant-specific data is inserted.
+This document is a complete demo HACCP plan for the nine flaxseed products. It is intended to exercise the page structure, tables, CCP logic and records before a real plant data set is inserted.
 
 The plan covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch. It does not assume that every product passes through every step.
 
@@ -69,7 +69,7 @@ The nine products have different hazard profiles:
 | Flaxseed oil | receiving, cleaning, pressing/extraction, crude filtration, optional refining, filling, packing | extraction route, refining status, acid value, peroxide value, light/oxygen |
 | Flaxseed gum | receiving, cleaning, aqueous extraction, separation, concentration, purification/drying, milling, metal detection, packing | viscosity, purity, ash, heavy metals, microbiology |
 
-The reference diagrams are in `public/diagrams/route-*.svg` and are rendered on `/en/process/` and `/zh/process/`. They do not assert installed equipment or a validated sequence.
+The demo process diagrams are in `public/diagrams/route-*.svg` and are rendered on `/en/process/` and `/zh/process/`. The equipment list is illustrative test data and is mirrored in `src/data/processRoutes.ts`.
 
 ## 6. Hazard analysis
 
@@ -113,16 +113,16 @@ These are **CCP candidates**, not validated plant CCPs. Limits and frequencies m
 
 | Step | Significant hazard | Control measure | Critical limit | Monitoring | Corrective action | Verification |
 |---|---|---|---|---|---|---|
-| CCP 1 — Raw material receiving | Mycotoxins, pesticides, heavy metals, cyanogenic glycosides, foreign matter | Approved supplier, lot COA, visual inspection, sampling | Per product specification and applicable GB 2761/2762/2763 or GB 13078 limit; site limit to be set | Each lot; supplier certificate and receiving record | Reject, hold, return or re-test; supplier corrective action | COA review, supplier audit, periodic confirmatory testing |
-| CCP 2 — Cleaning / destoning / screening | Stones, glass, plastic, metal, foreign matter | Aspiration, screens, destoner, magnets, reject collection | No visible foreign material; screen/magnet integrity at defined frequency; site limits pending | Start-up, each shift, after screen or magnet change | Stop, re-clean, inspect lot, replace parts, record | Screen/magnet checks, challenge tests, trend review |
-| CCP 3 — Milling / pressing / extraction | Metal wear, heat damage, lubricant, undeclared process change | Preventive maintenance, temperature/feed control, lubricant control, process record | Site-validated equipment/process limits; no universal numeric limit asserted | Per batch or defined interval; maintenance and process log | Stop, inspect, segregate, maintain/repair, re-qualify | Maintenance review, product inspection, metal-wear trend |
-| CCP 4 — Metal detection | Ferrous, non-ferrous, stainless fragments | In-line detector, reject device, locked settings | Test pieces and sensitivity set for actual product/equipment; site-validated | Start, end and defined intervals; challenge each test piece | Hold since last good check, re-inspect/reject, investigate and repair | Daily/weekly checks, annual validation, reject-device test |
-| CCP 5 — Thermal treatment (if used) | Cyanogenic glycosides, vegetative pathogens where a validated heat step is required | Validated temperature/time and equipment control | Site-specific temperature/time validated for the product and target reduction | Continuous temperature/time record; batch record | Re-process, hold or reject; validate deviation | Thermal validation, record review, periodic product testing |
-| CCP 6 — Packing / sealing | Moisture/oxygen barrier loss, seal failure, foreign matter, wrong lot code | Approved packaging, seal check, line clearance, lot coding | Seal/leak and packaging specification per product; site limits pending | Start-up, each shift, after packaging change | Re-pack, re-label or reject; investigate change | Seal/leak test, line-clearance audit, label check |
+| CCP 1 — Raw material receiving | Mycotoxins, pesticides, heavy metals, cyanogenic glycosides, foreign matter | Approved supplier, lot COA, visual inspection, sampling | Moisture ≤7.5%; Pb ≤0.2 mg/kg; aflatoxin B1 ≤5 µg/kg; pesticides meet GB 2763; no visible foreign material | Each lot; supplier certificate and receiving record | Reject, hold, return or re-test; supplier corrective action | COA review, supplier audit, periodic confirmatory testing |
+| CCP 2 — Cleaning / destoning / screening | Stones, glass, plastic, metal, foreign matter | Aspiration, screens, destoner, magnets, reject collection | No visible stones, glass or metal; 1.5 mm screens and magnets checked every 2 h; reject bin empty at start | Start-up, each shift, after screen or magnet change | Stop, re-clean, inspect lot, replace parts, record | Screen/magnet checks, challenge tests, trend review |
+| CCP 3 — Milling / pressing / extraction | Metal wear, heat damage, lubricant, undeclared process change | Preventive maintenance, temperature/feed control, lubricant control, process record | Magnet check every 4 h; product temperature ≤65°C; no visible wear metal | Per batch or defined interval; maintenance and process log | Stop, inspect, segregate, maintain/repair, re-qualify | Maintenance review, product inspection, metal-wear trend |
+| CCP 4 — Metal detection | Ferrous, non-ferrous, stainless fragments | In-line detector, reject device, locked settings | Fe 1.5 mm, non-Fe 2.0 mm, stainless steel 2.5 mm; test every 2 h and after a detector change | Start, end and defined intervals; challenge each test piece | Hold since last good check, re-inspect/reject, investigate and repair | Daily/weekly checks, annual validation, reject-device test |
+| CCP 5 — Thermal treatment (if used) | Cyanogenic glycosides, vegetative pathogens where a validated heat step is required | Validated temperature/time and equipment control | 120°C for 20 minutes; bed thickness ≤2 cm; continuous recorder | Continuous temperature/time record; batch record | Re-process, hold or reject; validate deviation | Thermal validation, record review, periodic product testing |
+| CCP 6 — Packing / sealing | Moisture/oxygen barrier loss, seal failure, foreign matter, wrong lot code | Approved packaging, seal check, line clearance, lot coding | Seal strength ≥30 N/15 mm; leak test at 0.03 MPa; lot code verified at start and end | Start-up, each shift, after packaging change | Re-pack, re-label or reject; investigate change | Seal/leak test, line-clearance audit, label check |
 
 ### 7.1 Notes on CCP selection
 
-- Receiving may be a CCP or a PRP-supported supplier control, depending on the plant’s hazard analysis and the buyer’s requirements. It is a CCP candidate here because the raw-material risk is significant.
+- The demo plan treats receiving as CCP 1 because the raw-material risk is significant. A real plant may instead control it through supplier approval and a PRP if its hazard analysis supports that decision.
 - Metal detection is a common CCP candidate for dry powders, but the final decision depends on the line and the customer’s standard. Do not copy test-piece sizes from another plant.
 - Thermal treatment is not universal. If the product is sold for direct-edible use, the plant must validate the heat step and the label statement; if the product is only for further processing, the customer’s process may control the hazard.
 - Cleaning and destoning may be PRPs rather than CCPs if the plant can demonstrate effective foreign-material control by equipment and verification.
@@ -164,7 +164,7 @@ Records must be legible, dated, signed or electronically attributable, and retai
 ## 10. Traceability and recall
 
 - Link each finished lot to the raw-material lot, process date, line, packaging lot and dispatch record.
-- Define a recall coordinator and contact route; this is still pending for DINWEYS.
+- Demo recall coordinator: QA lead, haccp@dinweys.example; replace with a real contact before use.
 - Test the traceability system at a defined frequency; record the result.
 - If a customer requires a mock recall, complete it and retain the report.
 
@@ -187,14 +187,14 @@ Records must be legible, dated, signed or electronically attributable, and retai
 
 ## 12. Open items
 
-The following are not asserted in this version:
+Demo assumptions in this version:
 
-- A certified HACCP system or certificate number.
-- A validated metal-detector test-piece size.
-- A validated thermal temperature/time.
-- A plant-specific CCP count or CCP limit.
-- A food-production or feed-production licence number.
-- A validated shelf life or packaging barrier.
-- A recall contact and after-hours route.
+- HACCP certificate number: demo only; no real certificate.
+- Metal detector: Fe 1.5 mm, non-Fe 2.0 mm, SS 2.5 mm, tested every 2 h.
+- Thermal step: 120°C for 20 min, bed thickness ≤2 cm, if used.
+- CCP count: six demo CCPs across the nine-product scope.
+- Food/feed production licence: demo placeholder, not a real number.
+- Shelf life: 6–18 months by product, as listed in the specification sheets.
+- Recall contact: demo contact only.
 
-Until these are supplied, the public page and this document are a **framework and review template**, not evidence of certification.
+These values exist to make the demo complete. They must be replaced by a real site’s validated data before any production use.
