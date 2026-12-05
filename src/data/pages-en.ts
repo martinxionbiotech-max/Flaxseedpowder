@@ -570,11 +570,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   resources: {
     title: 'Flaxseed Ingredient Knowledge Hub',
     description:
-      'Pillar-first notes on flaxseed powder and mesh plus quality, safety and COA: particle size, contaminants, sampling, specifications and supplier checks.',
+      'Pillar-first notes on flaxseed powder and mesh, quality, safety and COA, plus China sourcing and supplier qualification for B2B ingredient buyers.',
     h1: 'Flaxseed ingredient notes for buyers and formulators',
     eyebrow: 'Resources',
     intro:
-      'The resource hub is organized around pillar guides. The Flaxseed Powder & Mesh and Flaxseed Quality, Safety and COA pillars are live; three further pillars are in preparation, so this page does not treat unpublished material as complete.',
+      'The resource hub is organized around three live pillar guides. Flaxseed Powder & Mesh, Flaxseed Quality, Safety and COA, and China Flaxseed Sourcing & Supplier Qualification each group their chapters in decision order. Counts and cards are generated from the library rather than maintained as a fixed list.',
     sections: [
       {
         heading: 'A short guide to the first three decisions',
@@ -604,14 +604,15 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'The two live pillars',
+        heading: 'The three live pillars',
         body: [
-          'Start with Flaxseed Powder & Mesh for product identity, mesh, flow, specification and storage. Start with Flaxseed Quality, Safety and COA for evidence layers, contaminants, sampling, retained samples and food or feed routes. Chapter cards and counts are generated from the library rather than maintained as a fixed list.',
+          'Start with Flaxseed Powder & Mesh for product identity, mesh, flow, specification and storage. Use Flaxseed Quality, Safety and COA for evidence layers, contaminants, sampling, retained samples and food or feed routes. Use China Flaxseed Sourcing & Supplier Qualification for document packs, factory questions and commercial terms.',
         ],
         bullets: [
           'Use the powder pillar to settle identity, mesh, analytical basis and packaging.',
           'Use the quality pillar to prepare a COA review, contaminant-test plan or sampling agreement.',
-          'Notes without a pillar remain separate while their future pillar pages are prepared.',
+          'Use the sourcing pillar to qualify the legal seller, documents, process evidence and commercial basis.',
+          'Buyer notes not assigned to a pillar remain separate.',
         ],
       },
       {

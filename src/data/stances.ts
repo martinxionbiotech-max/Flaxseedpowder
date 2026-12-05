@@ -82,6 +82,30 @@ export const EN_STANCES: Record<string, Stance> = {
       'We would rank a Chinese flaxseed supplier on document consistency before price. The quotation, specification, COA and packing list should carry the same product identity, and two or three lots should be compared. A low quote with changing product names is not a saving. The exception is a validated long-term supplier with a documented change-control system; even then, audit the new lot.',
     ],
   },
+  'china-flaxseed-sourcing-guide': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would not approve a Chinese flaxseed supplier from a certificate folder or a factory video alone. We would trace one identical product identity from quotation to specification, sample COA and packing list, then test that lot in the buyer’s process. A trader can qualify if document accountability is explicit; a manufacturer can fail if its records do not match. The exception is a validated repeat item, where documented change control may replace a full re-audit, not the lot check.',
+    ],
+  },
+  'flaxseed-supplier-document-pack': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would make the document pack a versioned file, not a zip of unconnected PDFs. Every document should name the same legal seller, product identity, specification version and, where relevant, lot. A certificate is useful only after its issuer and scope are checked. The exception is an early enquiry, where a TDS and draft specification may start a conversation but cannot approve a supplier.',
+    ],
+  },
+  'flaxseed-factory-audit-questions': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would audit the path of one lot, not the tidiness of a tour. Ask to see receiving, cleaning, milling, sieving, metal detection, packing and sample records for the same period, then reconcile dates and IDs. A video can show equipment exists; only records and observed practice show how the line is controlled. The exception is a documentary pre-screen before an onsite visit, not a substitute for it.',
+    ],
+  },
+  'flaxseed-moq-packaging-lead-time': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would compare the delivered pack and total handling burden, not the smallest headline MOQ. A pallet or container term can force unwanted stock, while a larger pack can shift work to the buyer. Lead time should be defined by trigger, milestone and exclusions, and any change should refreeze the specification. The exception is a short trial where higher handling is acceptable if it reduces inventory risk.',
+    ],
+  },
   methodology: {
     heading: 'In our view',
     paragraphs: [
@@ -167,6 +191,30 @@ export const ZH_STANCES: Record<string, Stance> = {
     heading: '我们的看法',
     paragraphs: [
       '选中国亚麻籽供应商，我们先看文件一致性，再看价格。报价、规格、COA 和装箱单必须是同一产品身份，并比较两到三个批次。低价但产品名不断变化，不是节省。例外是已验证的长期供应商且有变更控制；新批次仍要审。',
+    ],
+  },
+  'china-flaxseed-sourcing-guide': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们不会凭一叠证书或一段工厂视频批准中国亚麻籽供应商。应先让同一个产品身份贯穿报价、规格、样品 COA 和装箱单，再在买方工艺中试这一批。贸易商只要文件责任清楚，也可以合格；工厂若记录对不上，同样不能通过。例外是已验证的重复采购项，书面变更控制可替代全面复审，但不能替代批次核对。',
+    ],
+  },
+  'flaxseed-supplier-document-pack': {
+    heading: '我们的看法',
+    paragraphs: [
+      '文件包应是带版本的文件，而不是互不关联的压缩 PDF。每份文件都要指向同一卖方主体、产品身份、规格版本，适用时还要对应同一批次。证明文件只有核对签发方和范围后才有用。例外是早期询盘，此时 TDS 和规格草案可以开启讨论，但不能据此批准供应商。',
+    ],
+  },
+  'flaxseed-factory-audit-questions': {
+    heading: '我们的看法',
+    paragraphs: [
+      '工厂审核应追一个批次的路径，而不是看参观路线是否整齐。索取同一时段的接收、清理、研磨、筛分、金探、包装和留样记录，再核对日期和编号。视频只能证明设备存在；只有记录和现场实践能说明产线如何受控。例外是现场访问前的文件预筛，不能替代现场审核。',
+    ],
+  },
+  'flaxseed-moq-packaging-lead-time': {
+    heading: '我们的看法',
+    paragraphs: [
+      '比较时应看交付包装和全部搬运负担，而不是最低的 MOQ 标题。托盘或整柜条件可能带来不需要的库存，更大的包装则可能把工作转给买方。交期要由触发点、节点和除外情形定义，任何变更都应重新锁定规格。例外是短周期试单；即使搬运负担较高，只要降低库存风险仍可接受。',
     ],
   },
   methodology: {

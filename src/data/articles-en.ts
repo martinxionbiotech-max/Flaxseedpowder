@@ -1,5 +1,6 @@
 import type { ArticleContent } from './types';
 import { QUALITY_ARTICLES_EN } from './articles-quality-en';
+import { SOURCING_ARTICLES_EN } from './articles-sourcing-en';
 
 const SOURCE_FLAXSEED = {
   label: 'SAMR/openstd — GB/T 15681-2022 Flaxseed',
@@ -363,7 +364,13 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         a: 'A visit can be useful, but it does not replace documents. Ask for the process description, batch records, sampling plan and the scope of any certificate before or alongside a visit.',
       },
     ],
-    related: ['read-flaxseed-coa', 'press-cake-vs-meal'],
+    related: [
+      'china-flaxseed-sourcing-guide',
+      'flaxseed-supplier-document-pack',
+      'flaxseed-factory-audit-questions',
+    ],
+    pillar: 'flaxseed-sourcing',
+    order: 1,
     sources: [SOURCE_MOA, SOURCE_FDA, SOURCE_AAFCO],
   },
 
@@ -756,4 +763,5 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
     sources: [SOURCE_OIL, SOURCE_MEAL, SOURCE_NHC, SOURCE_FEDIAF],
   },
   ...QUALITY_ARTICLES_EN,
+  ...SOURCING_ARTICLES_EN,
 };

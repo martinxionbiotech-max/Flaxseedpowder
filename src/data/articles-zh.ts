@@ -1,5 +1,6 @@
 import type { ArticleContent } from './types';
 import { QUALITY_ARTICLES_ZH } from './articles-quality-zh';
+import { SOURCING_ARTICLES_ZH } from './articles-sourcing-zh';
 
 const SOURCE_FLAXSEED = {
   label: '国家标准全文公开系统 — GB/T 15681-2022《亚麻籽》',
@@ -363,7 +364,13 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
         a: '实地访问有帮助，但不能替代文件。应先索取工艺说明、批次记录、取样计划和证书范围，再决定是否需要现场审核。',
       },
     ],
-    related: ['read-flaxseed-coa', 'press-cake-vs-meal'],
+    related: [
+      'china-flaxseed-sourcing-guide',
+      'flaxseed-supplier-document-pack',
+      'flaxseed-factory-audit-questions',
+    ],
+    pillar: 'flaxseed-sourcing',
+    order: 1,
     sources: [SOURCE_MOA, SOURCE_FDA, SOURCE_AAFCO],
   },
 
@@ -721,4 +728,5 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
     sources: [SOURCE_OIL, SOURCE_MEAL, SOURCE_NHC, SOURCE_FEDIAF],
   },
   ...QUALITY_ARTICLES_ZH,
+  ...SOURCING_ARTICLES_ZH,
 };
