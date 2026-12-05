@@ -69,6 +69,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Milling', 'Ingredient blending', 'Further processing'],
     applicationsZh: ['研磨', '原料复配', '进一步加工'],
     relatedSlugs: ['golden-flaxseed', 'flaxseed-kernel', 'full-fat-flaxseed-powder'],
+    image: {
+      src: '/images/products/brown-flaxseed.webp',
+      alt: 'Brown flaxseed macro reference sample',
+      altZh: '棕色亚麻籽微距参考样品',
+      width: 1000,
+      height: 1000,
+      caption: 'Reference photograph of brown flaxseed supplied by DINWEYS. Colour varies by lot; this image is not a specification or COA.',
+      captionZh: 'DINWEYS 提供的棕色亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
+    },
     status: 'core',
   },
   {
@@ -102,6 +111,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Milling', 'Light-coloured formulations', 'Further processing'],
     applicationsZh: ['研磨', '浅色配方', '进一步加工'],
     relatedSlugs: ['brown-flaxseed', 'flaxseed-kernel', 'full-fat-flaxseed-powder'],
+    image: {
+      src: '/images/products/golden-flaxseed.webp',
+      alt: 'Golden flaxseed macro reference sample',
+      altZh: '黄金亚麻籽微距参考样品',
+      width: 800,
+      height: 800,
+      caption: 'Reference photograph of golden flaxseed supplied by DINWEYS. Colour varies by lot; this image is not a specification or COA.',
+      captionZh: 'DINWEYS 提供的黄金亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
+    },
     status: 'core',
   },
   {
@@ -339,6 +357,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Pet food oil blends', 'Food-grade oil applications', 'Further processing subject to specification'],
     applicationsZh: ['宠物食品油脂复配', '食品级油脂应用', '按规格进一步加工'],
     relatedSlugs: ['flaxseed-kernel-oil', 'flaxseed-cake', 'flaxseed-kernel'],
+    image: {
+      src: '/images/products/flaxseed-oil.webp',
+      alt: 'Flaxseed oil being poured, serving reference photograph',
+      altZh: '亚麻籽油倾倒参考照片',
+      width: 800,
+      height: 748,
+      caption: 'Reference photograph supplied by DINWEYS. Not a lot photograph, specification or COA.',
+      captionZh: 'DINWEYS 提供的参考照片。不是批次照片、规格书或 COA。',
+    },
     status: 'core',
   },
   {
