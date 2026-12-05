@@ -1,4 +1,5 @@
 import type { ArticleContent } from './types';
+import { QUALITY_ARTICLES_EN } from './articles-quality-en';
 
 const SOURCE_FLAXSEED = {
   label: 'SAMR/openstd — GB/T 15681-2022 Flaxseed',
@@ -161,6 +162,8 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       },
     ],
     related: ['flaxseed-powder-vs-meal', 'full-fat-flaxseed-specifications'],
+    pillar: 'flaxseed-quality',
+    order: 2,
     sources: [SOURCE_FLAXSEED, SOURCE_MEAL, SOURCE_FDA],
   },
 
@@ -752,4 +755,5 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
     order: 5,
     sources: [SOURCE_OIL, SOURCE_MEAL, SOURCE_NHC, SOURCE_FEDIAF],
   },
+  ...QUALITY_ARTICLES_EN,
 };

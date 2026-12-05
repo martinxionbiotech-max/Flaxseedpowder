@@ -570,11 +570,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   resources: {
     title: 'Flaxseed Ingredient Knowledge Hub',
     description:
-      'Pillar-first notes on flaxseed powder and mesh, particle size, oxidation, specifications, COA reading and supplier checks for food and pet-food buyers.',
+      'Pillar-first notes on flaxseed powder and mesh plus quality, safety and COA: particle size, contaminants, sampling, specifications and supplier checks.',
     h1: 'Flaxseed ingredient notes for buyers and formulators',
     eyebrow: 'Resources',
     intro:
-      'The resource hub is organized around pillar guides. The Flaxseed Powder & Mesh pillar is live with chapters on product identity, mesh, flow, storage and specification; more pillars are in preparation.',
+      'The resource hub is organized around pillar guides. The Flaxseed Powder & Mesh and Flaxseed Quality, Safety and COA pillars are live; three further pillars are in preparation, so this page does not treat unpublished material as complete.',
     sections: [
       {
         heading: 'A short guide to the first three decisions',
@@ -604,14 +604,14 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'The live powder pillar',
+        heading: 'The two live pillars',
         body: [
-          'Start with the Flaxseed Powder & Mesh pillar, then follow its chapters in decision order: mesh selection, powder versus meal, full-fat specifications, flow and dust, and oxidation and storage. The chapter cards and counts are generated from the library rather than maintained as a fixed list.',
+          'Start with Flaxseed Powder & Mesh for product identity, mesh, flow, specification and storage. Start with Flaxseed Quality, Safety and COA for evidence layers, contaminants, sampling, retained samples and food or feed routes. Chapter cards and counts are generated from the library rather than maintained as a fixed list.',
         ],
         bullets: [
-          'Use the pillar quick answer to settle identity, mesh, analytical basis and packaging.',
-          'Use the specification and process chapters to prepare a sample request or supplier questionnaire.',
-          'Notes without a pillar remain available in a separate group while their pillar pages are prepared.',
+          'Use the powder pillar to settle identity, mesh, analytical basis and packaging.',
+          'Use the quality pillar to prepare a COA review, contaminant-test plan or sampling agreement.',
+          'Notes without a pillar remain separate while their future pillar pages are prepared.',
         ],
       },
       {

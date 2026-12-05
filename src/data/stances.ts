@@ -46,6 +46,30 @@ export const EN_STANCES: Record<string, Stance> = {
       'We would make packaging, sampling point and holding conditions part of the powder specification, not an afterthought. For every oil-bearing powder, ask when the oxidation sample was taken and how the pack limits oxygen, light and moisture. Accept limits only from the agreed specification or purchase contract. The exception is a short, fully contained trial; still retain a sealed reference sample.',
     ],
   },
+  'flaxseed-quality-safety-guide': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would not treat a food-grade claim as a finished document check. Ask for the named product identity, the controlled specification, the lot COA and the destination route before comparing price. A standard tells the buyer which rulebook applies; it does not prove a lot. The exception is a buyer with a written, validated specification and sampling plan already in place. Even then, retained samples and a referee procedure should be agreed.',
+    ],
+  },
+  'flaxseed-contaminants-testing': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would start a contaminant review with the intended route and destination, not a generic multi-panel certificate. The panel should follow the risk, the official rulebook and the method scope. A result outside the tested sample is an assumption, not evidence. Ask for the sampling point, method and basis with every line. The exception is an exploratory screen for supplier comparison; it still needs a named method and cannot replace a release decision.',
+    ],
+  },
+  'flaxseed-sampling-retained-samples': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would write the sampling and retained-sample plan into the commercial agreement, not improvise it after a failed result. Lot definition, sample size, reduction, seals, storage and referee procedure should be accepted by both sides before shipment. A photograph of a bag is not a chain of custody. The exception is a sealed, single-use package where both parties agree that the package sample and retained portion are the same controlled unit.',
+    ],
+  },
+  'flaxseed-food-feed-grade-paths': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would ask which use the seller is actually offering, then request the documents that support that route. A feed declaration does not become a food specification because the same seed can be eaten. A gum additive identity does not make flaxseed powder an additive. Price comparisons should stop until the route, standard, licence and customer documents align. The exception is a dual-use supplier with separate, verified lines and lot records for each route.',
+    ],
+  },
   'press-cake-vs-meal': {
     heading: 'In our view',
     paragraphs: [
@@ -107,6 +131,30 @@ export const ZH_STANCES: Record<string, Stance> = {
     heading: '我们的看法',
     paragraphs: [
       '我们会把包装、取样点和暂存条件写进粉体规格，而不是留到事后补问。含油粉要说明氧化样品何时取得，以及包装如何限制氧气、光照和水分。限值只接受双方规格或合同中的约定。例外是短周期、完全受控的试验；即便如此也要留参考样。',
+    ],
+  },
+  'flaxseed-quality-safety-guide': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们不会把“食品级”说法当成一次完成的单证检查。比价前先要具名产品身份、受控规格、批次 COA 和目的国路径。标准说明该用哪本规则，不能证明某个批次。例外是买方已有书面且验证过的规格和取样计划；即便如此，也要约定留样和仲裁程序。',
+    ],
+  },
+  'flaxseed-contaminants-testing': {
+    heading: '我们的看法',
+    paragraphs: [
+      '污染物审查应从预期路线和目的国开始，而不是一张通用多项目证明。项目要跟着风险、官方规则和方法范围走。超出受检样品的结论只是假设，不是证据。每一项都应带取样点、方法和基准。例外是用于供应商比较的探索性筛查；它仍需具名方法，也不能替代放行决定。',
+    ],
+  },
+  'flaxseed-sampling-retained-samples': {
+    heading: '我们的看法',
+    paragraphs: [
+      '取样和留样计划应写进商业协议，而不是等结果不合格再临时补。批次定义、样品量、缩分、封条、储存和仲裁程序，都应在发运前由双方接受。一张包装袋照片不是监管链。例外是密封的一次性包装，且双方同意包装样与留样就是同一个受控单元。',
+    ],
+  },
+  'flaxseed-food-feed-grade-paths': {
+    heading: '我们的看法',
+    paragraphs: [
+      '先问卖方实际报的是哪种用途，再索取支持该路径的单证。饲料声明不会因为种子可食就变成食品规格；胶添加剂身份也不会让亚麻籽粉变成添加剂。路径、标准、许可和客户单证对齐前，不应比较价格。例外是双用途供应商，能够为两条路径分别提供已验证产线和批次记录。',
     ],
   },
   'press-cake-vs-meal': {

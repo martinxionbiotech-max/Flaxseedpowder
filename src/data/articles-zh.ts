@@ -1,4 +1,5 @@
 import type { ArticleContent } from './types';
+import { QUALITY_ARTICLES_ZH } from './articles-quality-zh';
 
 const SOURCE_FLAXSEED = {
   label: '国家标准全文公开系统 — GB/T 15681-2022《亚麻籽》',
@@ -161,6 +162,8 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
       },
     ],
     related: ['flaxseed-powder-vs-meal', 'full-fat-flaxseed-specifications'],
+    pillar: 'flaxseed-quality',
+    order: 2,
     sources: [SOURCE_FLAXSEED, SOURCE_MEAL, SOURCE_FDA],
   },
 
@@ -717,4 +720,5 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
     order: 5,
     sources: [SOURCE_OIL, SOURCE_MEAL, SOURCE_NHC, SOURCE_FEDIAF],
   },
+  ...QUALITY_ARTICLES_ZH,
 };
