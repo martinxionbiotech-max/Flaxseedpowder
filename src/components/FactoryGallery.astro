@@ -1,0 +1,77 @@
+---
+import type { Lang } from '../data/types';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const referenceNote = isZh
+  ? '业主提供的参考照片；设备与布局可能变化。'
+  : 'Reference photograph supplied by DINWEYS. Equipment and layout may change.';
+const photos = [
+  {
+    src: '/images/factory/factory-exterior.webp',
+    width: 1116,
+    height: 519,
+    alt: 'Factory exterior, Zhangjiakou, Hebei',
+    altZh: '河北张家口工厂外景',
+    caption: 'Factory exterior, Zhangjiakou, Hebei',
+    captionZh: '河北张家口工厂外景',
+  },
+  {
+    src: '/images/factory/factory-interior.webp',
+    width: 1276,
+    height: 859,
+    alt: 'Flaxseed processing line',
+    altZh: '亚麻籽加工车间',
+    caption: 'Flaxseed processing line',
+    captionZh: '亚麻籽加工车间',
+  },
+  {
+    src: '/images/factory/warehouse.webp',
+    width: 1600,
+    height: 1042,
+    alt: 'Packaging and warehouse area',
+    altZh: '包装与仓储区域',
+    caption: 'Packaging and warehouse area',
+    captionZh: '包装与仓储区域',
+  },
+  {
+    src: '/images/factory/oil-production.webp',
+    width: 800,
+    height: 514,
+    alt: 'Oil pressing and filtration equipment',
+    altZh: '榨油与过滤设备',
+    caption: 'Oil pressing and filtration equipment',
+    captionZh: '榨油与过滤设备',
+  },
+];
+---
+
+<section class="factory-gallery" aria-labelledby="factory-gallery-title">
+  <div class="container">
+    <div class="factory-gallery-head">
+      <p class="eyebrow">{isZh ? '厂区影像' : 'Facility photographs'}</p>
+      <h2 id="factory-gallery-title">{isZh ? '工厂参考照片' : 'Factory reference photographs'}</h2>
+    </div>
+    <div class="factory-gallery-grid">
+      {photos.map((photo, index) => (
+        <figure class="factory-gallery-item">
+          <div class="factory-gallery-media">
+            <img
+              src={photo.src}
+              alt={isZh ? photo.altZh : photo.alt}
+              width={photo.width}
+              height={photo.height}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+          </div>
+          <figcaption>
+            <strong>{isZh ? photo.captionZh : photo.caption}</strong>
+            <span>{referenceNote}</span>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>

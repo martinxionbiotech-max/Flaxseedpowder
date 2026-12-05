@@ -38,9 +38,20 @@ export type ProductContent = {
   summaryZh: string;
   applications: string[];
   applicationsZh: string[];
+  image?: ProductImage;
   status: 'core' | 'pending';
   sections: Section[];
   faqs?: FAQ[];
+};
+
+export type ProductImage = {
+  src: string;
+  alt: string;
+  altZh: string;
+  width: number;
+  height: number;
+  caption: string;
+  captionZh: string;
 };
 
 export type ArticleContent = {

@@ -4,6 +4,7 @@ import ReferenceLinks from './ReferenceLinks.astro';
 import ContactPanel from './ContactPanel.astro';
 import ProductChain from './ProductChain.astro';
 import StanceBlock from './StanceBlock.astro';
+import FactoryGallery from './FactoryGallery.astro';
 import { EN_STANCES, ZH_STANCES } from '../data/stances';
 import { SITE } from '../data/site';
 
@@ -87,6 +88,8 @@ const legalNav = isZh
     )}
   </div>
 </section>
+
+{pageKey === 'factory' && !isLegal && <FactoryGallery lang={lang} />}
 
 {pageKey === 'home' && (
   <section class="trust-strip" aria-label={isZh ? '公司与工厂事实' : 'Company and factory facts'}>

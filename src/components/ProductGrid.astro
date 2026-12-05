@@ -50,12 +50,26 @@ const groups = [
         </div>
         <div class="catalog-grid">
           {group.products.map((product) => (
-            <a class="catalog-card" href={productHref(product.slug)}>
-              <span class="catalog-form">{isZh ? product.formZh : product.form}</span>
-              <strong>{isZh ? product.nameZh : product.name}</strong>
-              <span class="catalog-process">{isZh ? product.processZh : product.process}</span>
-              <span class:list={['status-pill', statusClass(product.status)]}>
-                {statusLabel(product.status)}
+            <a class:list={['catalog-card', product.image && 'catalog-card-with-image']} href={productHref(product.slug)}>
+              {product.image && (
+                <span class="catalog-card-media">
+                  <img
+                    src={product.image.src}
+                    alt={isZh ? product.image.altZh : product.image.alt}
+                    width={product.image.width}
+                    height={product.image.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              )}
+              <span class="catalog-card-body">
+                <span class="catalog-form">{isZh ? product.formZh : product.form}</span>
+                <strong>{isZh ? product.nameZh : product.name}</strong>
+                <span class="catalog-process">{isZh ? product.processZh : product.process}</span>
+                <span class:list={['status-pill', statusClass(product.status)]}>
+                  {statusLabel(product.status)}
+                </span>
               </span>
             </a>
           ))}

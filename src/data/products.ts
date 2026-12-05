@@ -1,3 +1,5 @@
+import type { ProductImage } from './types';
+
 export type ProductStatus = 'core' | 'extension' | 'family' | 'pending';
 
 export type Product = {
@@ -26,8 +28,14 @@ export type Product = {
   identityCautionZh?: string;
   relatedSlugs?: string[];
   specificationStatus?: 'review' | 'to-be-agreed' | 'mesh-controlled';
+  image?: ProductImage;
   status: ProductStatus;
 };
+
+const PRODUCT_IMAGE_CAPTION =
+  'Reference photograph supplied by DINWEYS. Appearance varies by lot; this image is not a specification or COA.';
+const PRODUCT_IMAGE_CAPTION_ZH =
+  'DINWEYS 提供的参考照片。外观随批次变化；本图不是规格书或 COA。';
 
 export const PRODUCTS: Product[] = [
   {
@@ -128,6 +136,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Dry pet food', 'Food-grade dry blends', 'Applications needing a coarser powder'],
     applicationsZh: ['干性宠物食品', '食品级干混', '需要较粗粉体的应用'],
     relatedSlugs: ['full-fat-flaxseed-powder', 'flaxseed-powder-80-mesh', 'flaxseed-powder-120-mesh'],
+    image: {
+      src: '/images/products/flaxseed-powder-40-mesh.webp',
+      alt: 'Flaxseed powder, 40 mesh reference sample',
+      altZh: '40 目亚麻籽粉参考样品',
+      width: 1200,
+      height: 1200,
+      caption: PRODUCT_IMAGE_CAPTION,
+      captionZh: PRODUCT_IMAGE_CAPTION_ZH,
+    },
     status: 'core',
   },
   {
@@ -162,6 +179,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Dry pet food', 'Food-grade dry blends', 'General powder applications'],
     applicationsZh: ['干性宠物食品', '食品级干混', '通用粉体应用'],
     relatedSlugs: ['full-fat-flaxseed-powder', 'flaxseed-powder-40-mesh', 'flaxseed-powder-120-mesh'],
+    image: {
+      src: '/images/products/flaxseed-powder-80-mesh.webp',
+      alt: 'Flaxseed powder, 80 mesh reference sample in a black bowl',
+      altZh: '黑色碗中的 80 目亚麻籽粉参考样品',
+      width: 622,
+      height: 705,
+      caption: PRODUCT_IMAGE_CAPTION,
+      captionZh: PRODUCT_IMAGE_CAPTION_ZH,
+    },
     status: 'core',
   },
   {
@@ -196,6 +222,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Fine dry blends', 'Food-grade powder applications', 'Coatings or suspensions where dispersion matters'],
     applicationsZh: ['精细干混', '食品级粉体应用', '重视分散性的包覆或悬浮体系'],
     relatedSlugs: ['full-fat-flaxseed-powder', 'flaxseed-powder-40-mesh', 'flaxseed-powder-80-mesh'],
+    image: {
+      src: '/images/products/flaxseed-powder-120-mesh.webp',
+      alt: 'Hand holding a 120 mesh flaxseed powder sample',
+      altZh: '手持 120 目亚麻籽粉参考样品',
+      width: 1200,
+      height: 1200,
+      caption: PRODUCT_IMAGE_CAPTION,
+      captionZh: PRODUCT_IMAGE_CAPTION_ZH,
+    },
     status: 'core',
   },
   {
@@ -262,6 +297,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Further processing', 'Pet food ingredient blends', 'Food-grade processing subject to specification'],
     applicationsZh: ['进一步加工', '宠物食品原料复配', '按规格评估的食品级加工'],
     relatedSlugs: ['flaxseed-oil', 'flaxseed-powder-40-mesh', 'full-fat-flaxseed-powder'],
+    image: {
+      src: '/images/products/flaxseed-cake.webp',
+      alt: 'Flaxseed press cake after oil extraction',
+      altZh: '压榨后的亚麻籽饼',
+      width: 1100,
+      height: 1100,
+      caption: PRODUCT_IMAGE_CAPTION,
+      captionZh: PRODUCT_IMAGE_CAPTION_ZH,
+    },
     status: 'core',
   },
   {
@@ -328,6 +372,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Texture and viscosity studies', 'Food-grade functional blends', 'Pet food ingredient development'],
     applicationsZh: ['质构与黏度研究', '食品级功能复配', '宠物食品原料开发'],
     relatedSlugs: ['flaxseed-hulls', 'flaxseed-hull-powder', 'flaxseed-kernel'],
+    image: {
+      src: '/images/products/flaxseed-gum.webp',
+      alt: 'Flaxseed gum reference sample, Grade A',
+      altZh: 'A 级亚麻籽胶参考样品',
+      width: 1200,
+      height: 1200,
+      caption: `${PRODUCT_IMAGE_CAPTION} Grade A refers to the sample shown, not to an unverified certificate.`,
+      captionZh: `${PRODUCT_IMAGE_CAPTION_ZH} A 级指图中样品，不代表未经核验的证书。`,
+    },
     status: 'core',
   },
   {

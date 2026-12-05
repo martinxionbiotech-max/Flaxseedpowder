@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProductView from '../../../components/ProductView.astro';
 import { PRODUCTS } from '../../../data/products';
+import { SITE } from '../../../data/site';
 
 export function getStaticPaths() {
   return PRODUCTS.map((product) => ({ params: { product: product.slug }, props: { product } }));
@@ -16,6 +17,7 @@ const productSchema = {
   '@type': 'Product',
   name: product.name,
   description: product.description,
+  ...(product.image ? { image: `${SITE.url}${product.image.src}` } : {}),
   brand: { '@type': 'Brand', name: 'DINWEYS' },
   manufacturer: {
     '@type': 'Organization',
