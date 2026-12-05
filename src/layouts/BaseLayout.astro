@@ -27,6 +27,8 @@ const fullTitle = title.includes(SITE.brand)
     : title;
 const base = SITE.url;
 const canonical = base && !SITE.reviewMode ? `${base}${path}` : undefined;
+const markdownPath = path === '/' ? '/index.md' : `${path.replace(/\/$/, '')}/index.md`;
+const alternateMarkdown = base && !SITE.reviewMode && path !== '/404/' ? `${base}${markdownPath}` : undefined;
 const robots = SITE.reviewMode || noindex ? 'noindex,nofollow' : 'index,follow';
 const home = isZh ? '/zh/' : '/en/';
 const breadcrumbItems = [
@@ -113,6 +115,7 @@ const schema = [
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     {canonical && <link rel="canonical" href={canonical} />}
+    {alternateMarkdown && <link rel="alternate" type="text/markdown" href={alternateMarkdown} />}
     {base && !SITE.reviewMode && alts.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={`${base}${alt.href}`} />)}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE.brand} />

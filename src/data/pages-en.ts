@@ -4,7 +4,7 @@ export const EN_PAGES: Record<string, PageContent> = {
   home: {
     title: 'DINWEYS | China Flaxseed Ingredients Manufacturer & Supplier',
     description:
-      'DINWEYS specializes in flaxseed ingredients for pet food manufacturing, supplying full-fat flaxseed powder, flaxseed meal, press cake and other flaxseed processing products from China.',
+      'DINWEYS supplies flaxseed ingredients for pet food manufacturing, including full-fat powder, meal, press cake and other flaxseed products from China.',
     h1: 'Specialized Flaxseed Ingredients for Pet Food Manufacturing',
     eyebrow: 'DINWEYS · CHINA FLAXSEED INGREDIENTS',
     intro:

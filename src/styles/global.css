@@ -153,6 +153,19 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .content-section p { max-width: 70ch; margin: 0 0 19px; line-height: 1.78; text-wrap: pretty; }
 .content-section p:last-child { margin-bottom: 0; }
 .content-section > .check-list, .content-section > details, .content-section > .section-links { max-width: 70ch; }
+
+.stance-block {
+  border-left: 3px solid var(--accent);
+  border-bottom: 0;
+  padding: 22px 24px 24px;
+  background: color-mix(in srgb, var(--paper) 72%, white);
+}
+.stance-block .eyebrow { margin-bottom: 8px; color: var(--accent); }
+.stance-block h2 { margin-bottom: 14px; }
+.stance-block p { max-width: 66ch; }
+@media (max-width: 680px) {
+  .stance-block { padding: 18px 17px 20px; }
+}
 .check-list { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 11px; }
 .check-list li { position: relative; padding-left: 22px; color: var(--ink-soft); line-height: 1.65; }
 .check-list li::before { content: '—'; position: absolute; left: 0; color: var(--clay); }

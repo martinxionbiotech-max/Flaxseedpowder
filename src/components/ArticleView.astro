@@ -3,6 +3,8 @@ import type { ArticleContent, Lang } from '../data/types';
 import { EN_ARTICLES } from '../data/articles-en';
 import { ZH_ARTICLES } from '../data/articles-zh';
 import ReferenceLinks from './ReferenceLinks.astro';
+import StanceBlock from './StanceBlock.astro';
+import { EN_STANCES, ZH_STANCES } from '../data/stances';
 
 interface Props { article: ArticleContent; lang: Lang }
 const { article, lang } = Astro.props;
@@ -12,6 +14,7 @@ const resources = isZh ? '/zh/resources/' : '/en/resources/';
 const all = isZh ? ZH_ARTICLES : EN_ARTICLES;
 const related = article.related.map((slug) => all[slug]).filter(Boolean);
 const editorial = isZh ? '/zh/editorial/' : '/en/editorial/';
+const stance = (isZh ? ZH_STANCES : EN_STANCES)[article.slug];
 ---
 
 <section class="page-hero article-hero">
@@ -55,6 +58,8 @@ const editorial = isZh ? '/zh/editorial/' : '/en/editorial/';
         )}
       </section>
     ))}
+
+    {stance && <StanceBlock stance={stance} lang={lang} />}
 
     {article.faqs && article.faqs.length > 0 && (
       <section class="content-section faq-block">

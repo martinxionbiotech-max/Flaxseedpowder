@@ -3,6 +3,8 @@ import type { PageContent, Lang } from '../data/types';
 import ReferenceLinks from './ReferenceLinks.astro';
 import ContactPanel from './ContactPanel.astro';
 import ProductChain from './ProductChain.astro';
+import StanceBlock from './StanceBlock.astro';
+import { EN_STANCES, ZH_STANCES } from '../data/stances';
 import { SITE } from '../data/site';
 
 interface Props {
@@ -27,6 +29,7 @@ const companyPages = ['about','factory','certifications','rnd-lab','editorial','
 const legalPages = ['privacy','terms','cookies','accessibility','disclaimer','compliance'];
 const isLegal = page.pageType === 'legal' || legalPages.includes(pageKey);
 const reviewedDate = page.lastUpdated ?? '2026-12-05';
+const stance = (isZh ? ZH_STANCES : EN_STANCES)[pageKey];
 const legalNav = isZh
   ? [
       { key: 'privacy', label: '隐私政策' },
@@ -148,6 +151,8 @@ const legalNav = isZh
         <a class="btn" href={productChain}>{isZh ? '查看亚麻籽全产业链' : 'Explore the flaxseed product chain'}</a>
       </section>
     )}
+
+    {stance && <StanceBlock stance={stance} lang={lang} />}
 
     {page.faqs && page.faqs.length > 0 && (
       <section class="content-section faq-block">

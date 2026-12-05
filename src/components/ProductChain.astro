@@ -1,5 +1,6 @@
 ---
 import type { Lang } from '../data/types';
+import ReferenceLinks from './ReferenceLinks.astro';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -339,3 +340,5 @@ const families: ChainFamily[] = [
       : 'Standards and product pages in this map are not product approval, lot results or certificates. Technical values not established for a branch are marked “specification to be agreed” and are not borrowed from another branch.'}
   </p>
 </section>
+
+<ReferenceLinks lang={lang} pageKey="standards" />

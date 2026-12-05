@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../data/types';
 import { SPECIFICATIONS } from '../data/specifications';
+import ReferenceLinks from './ReferenceLinks.astro';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const isZh = lang === 'zh';
@@ -43,6 +44,7 @@ const isZh = lang === 'zh';
       <h2>{isZh ? '这些文件能做什么，不能做什么' : 'What these documents can and cannot do'}</h2>
       <p>{isZh ? '能做：展示产品身份、标准路径、检测方法和审核值；不能做：替代真实批次 COA、食品生产许可、合同规格或目的国准入判断。' : 'They can show product identity, standard path, test methods and review values. They cannot replace a real lot COA, food-production licence, contract specification or destination approval.'}</p>
     </section>
+    <ReferenceLinks lang={lang} pageKey="standards" />
   </div>
   <aside class="side-rail">
     <div class="rail-card">

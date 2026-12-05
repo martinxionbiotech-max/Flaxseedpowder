@@ -31,7 +31,6 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: 'AAFCO — Ingredient definitions', href: 'https://www.aafco.org/' },
       { label: 'FEDIAF — Nutritional guidelines', href: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/' },
     ],
-  },
     'quality-assurance': [
       { label: 'FDA — Animal food and pet food', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },
       { label: 'AAFCO — Ingredient definitions', href: 'https://www.aafco.org/' },
@@ -94,6 +93,7 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: 'NHC — food safety standards', href: 'https://www.nhc.gov.cn/' },
       { label: 'DINWEYS — existing company site', href: 'https://dinweys.com/about-us/' },
     ],
+  },
   zh: {
     home: [
       { label: 'FDA — 动物食品与宠物食品', href: 'https://www.fda.gov/animal-veterinary/animal-foods-feeds' },

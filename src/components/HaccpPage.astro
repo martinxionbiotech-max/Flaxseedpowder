@@ -2,6 +2,7 @@
 import type { Lang } from '../data/types';
 import { HACCP_EN, HACCP_ZH } from '../data/haccp';
 import HaccpFlow from './HaccpFlow.astro';
+import ReferenceLinks from './ReferenceLinks.astro';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const isZh = lang === 'zh';
@@ -75,6 +76,8 @@ const sectionId = (heading: string, index: number) => isCcpSection(heading) ? 'c
       <p>{isZh ? '现场计划至少需要：工厂平面图、设备清单、工艺参数、CCP 验证报告、监控表格、纠偏记录、校准记录、供应商批准、追溯/召回程序和年度验证。缺少这些，页面只能作为审核清单，不能作为认证证据。' : 'A plant plan needs at least: a site layout, equipment list, process parameters, CCP validation reports, monitoring forms, corrective-action records, calibration records, supplier approval, traceability/recall procedures and annual verification. Without them, this page is a planning checklist, not certification evidence.'}</p>
       <p><a class="text-link" href={standards}>{isZh ? '查看标准依据' : 'See the standards basis'} →</a></p>
     </section>
+
+    <ReferenceLinks lang={lang} pageKey="standards" />
 
     <section class="cta-band">
       <p class="eyebrow">{isZh ? '下一步' : 'Next step'}</p>

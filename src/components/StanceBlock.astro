@@ -1,0 +1,18 @@
+---
+import type { Stance } from '../data/stances';
+import type { Lang } from '../data/types';
+
+interface Props {
+  stance: Stance;
+  lang: Lang;
+}
+
+const { stance, lang } = Astro.props;
+const isZh = lang === 'zh';
+---
+
+<section class="content-section stance-block">
+  <p class="eyebrow">{isZh ? '编辑判断' : 'Editorial position'}</p>
+  <h2>{stance.heading}</h2>
+  {stance.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+</section>

@@ -11,9 +11,7 @@ const { product } = Astro.props;
 const path = `/en/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = product.description;
-const seoTitle = product.slug.includes('powder')
-  ? `${product.name} for Pet Food | DINWEYS`
-  : `${product.name} | DINWEYS`;
+const seoTitle = `${product.name} for Pet Food | DINWEYS`;
 const productSchema = {
   '@type': 'Product',
   name: product.name,

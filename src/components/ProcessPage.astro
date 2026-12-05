@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../data/types';
 import { PROCESS_ROUTES, PROCESS_EQUIPMENT } from '../data/processRoutes';
+import ReferenceLinks from './ReferenceLinks.astro';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const isZh = lang === 'zh';
@@ -83,6 +84,8 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
         <p class="micro">{isZh ? route.noteZh : route.note}</p>
       </section>
     ))}
+
+    <ReferenceLinks lang={lang} pageKey="standards" />
 
     <section class="content-section">
       <h2>{isZh ? '从工艺图到 HACCP' : 'From the diagram to HACCP'}</h2>

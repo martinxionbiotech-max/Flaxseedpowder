@@ -11,9 +11,7 @@ const { product } = Astro.props;
 const path = `/zh/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = `${product.summaryZh.replace(/\s+/g, '').slice(0, 78)}。`;
-const seoTitle = product.slug.includes('powder')
-  ? `宠物食品用${product.nameZh} | DINWEYS`
-  : `${product.nameZh} | DINWEYS`;
+const seoTitle = `宠物食品用${product.nameZh} | DINWEYS`;
 const productSchema = {
   '@type': 'Product',
   name: product.nameZh,
