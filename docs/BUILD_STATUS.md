@@ -1,7 +1,7 @@
 # Build status — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: `npm run build` → 164 files (163 HTML pages + 404), Astro 5.18.2
+- Build: `npm run build` → 176 files (175 HTML pages + 404), Astro 5.18.2
 - Mode: production build — domain `https://chinaflaxseed.com`, canonical/hreflang/sitemap enabled
 - Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
 - Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
@@ -61,9 +61,9 @@
 ```text
 HTTP routes: /, /en/, /zh/, all core pages, all product, specification, process and HACCP pages = 200
 Unknown route = 404
-HTML pages (site audit): 163
-Article pages: 52
-FAQPage pages: 52
+HTML pages (site audit): 175
+Article pages: 64
+FAQPage pages: 64
 Broken internal links: 0
 Unreachable pages: 0
 Orphan pages: 0
@@ -73,18 +73,18 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 English descriptions: 140–155 characters on interior pages; homepage meta is 149 characters
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
-True external citations: 74/81 English pages, 74/81 Chinese pages; legal/contact pages intentionally have none
-Markdown sidecars: 163; HTML pages with rel=alternate markdown: 163
+True external citations: 80/87 English pages, 80/87 Chinese pages; legal/contact pages intentionally have none
+Markdown sidecars: 175; HTML pages with rel=alternate markdown: 175
 Product photographs: 9 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish); factory photographs: 4; all WebP, no AI substitutes
 Product schema image URLs: 8 English + 8 Chinese; offers not added because no public price was approved
-Explicit English stance pages: 27 (26 resource articles + methodology); localized Chinese stance pages: 27
-Near-duplicate pairs: 164 (max 0.498); product, article and specification families share templates, but each has product- or topic-specific notes
+Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
+Near-duplicate pairs: 157 (max 0.478); product, article and specification families share templates, but each has product- or topic-specific notes
 ```
 
 ## Deliberately not done
 
 - Production domain / canonical / hreflang: `https://chinaflaxseed.com`.
-- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 163 URLs, `llms.txt` and 163 Markdown sidecars on the production build.
+- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 175 URLs, `llms.txt` and 175 Markdown sidecars on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
 - Product photos: 8 real photographs integrated; the remaining five product identities have no supplied photo and were not filled with stock or AI images.

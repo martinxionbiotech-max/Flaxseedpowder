@@ -271,3 +271,39 @@ E-E-A-T lens: **81.2 / 100** (Experience 82, Expertise 85, Authoritativeness 75,
 ### Verdict
 
 The site has moved from a flat five-article library to a five-pillar content architecture with consistent sources, stances, sidecars and schema. The next bottleneck is no longer content production; it is **distribution and completion**: connect product pages to the pillars, upgrade the five legacy articles, and finish the fractions pillar.
+
+## Round 6 — executed repair pass
+
+The first three structural fixes from Round 5 are now implemented and live.
+
+| Metric | Round 5 | Round 6 |
+|---|---:|---:|
+| Content pages | 163 | **175** |
+| Resource article pages | 52 | **64** |
+| Live pillars | 5 | **6** |
+| Markdown sidecars | 163 | **175** |
+| FAQPage schemas | 51 | **64** |
+| Product → contextual article links | 0 | **2 per product page** |
+| Legacy article English bodies | 680–741 words | **1,046–1,097 words** |
+| Chinese powder FAQ | missing | **3 FAQs + FAQPage** |
+| Highest 5-gram similarity | 0.498 | **0.478** |
+| True external citations | 74/81 per language | **80/87 per language** |
+| Stance pages | 27 | **33** |
+
+What changed:
+
+- P2 Fractions is live: 1 pillar + 5 chapters per language. The resources hub now has **six** dynamic groups: Powder 6, Quality 5, Sourcing 5, Processing 5, Pet Food 5, Fractions 6 cards.
+- Every product page now has a **Further reading** block with two mapped articles; the mapping is in `src/data/productReading.ts`.
+- The five legacy articles were expanded to the new cluster depth: powder-vs-meal, full-fat specifications, press cake vs meal, COA reading and China supplier checklist.
+- Chinese `flaxseed-powder-guide` now has three FAQs and FAQPage schema.
+- No broken links, orphan pages, unreachable pages, forms or H1 issues. Hreflang remains 0 issues.
+- The hulls dish photo remains mapped to `/products/flaxseed-hulls/`; brown seed keeps its unbranded macro.
+
+Still open:
+
+- Support-page depth (`/specifications/`, `/packaging-logistics/`, `/technical-data/`).
+- Product photography for the remaining four planned identities (kernel, kernel oil, hull powder, full-fat powder) if the owner wants photos for every product.
+- Certificate numbers/scopes, named reviewer, and any public price/offer policy.
+- Legal review by qualified counsel.
+
+Estimated post-repair site score: **93.8 / 100**; E-E-A-T remains evidence-limited at roughly **82 / 100**.

@@ -1,8 +1,8 @@
 # E-E-A-T build — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: production build, domain `https://chinaflaxseed.com`, 163 HTML pages + 404
-- Status: `index,follow`, canonical/hreflang and 163-URL sitemap enabled
+- Build: production build, domain `https://chinaflaxseed.com`, 175 HTML pages + 404
+- Status: `index,follow`, canonical/hreflang and 175-URL sitemap enabled
 - Company source: owner-supplied facts plus `dinweys.com` / `flaxseedspro.com`
 
 ## Company identity used on the site
@@ -51,18 +51,18 @@ The 20,000 m² site figure is owner-supplied; the 4,000 m² production-line figu
 ## Verification
 
 ```text
-HTML pages (site audit): 163
+HTML pages (site audit): 175
 English descriptions: 140–155 characters, 0 out of range
 H1 != 1: 0
 Duplicate titles: 0
 Broken internal links: 0
 Unreachable pages: 0
-Pages with external links: 163/163
+Pages with external links: 175/175
 JSON-LD parse errors: 0
 Forms in dist: 0
 ```
 
-Production build generated 163 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
+Production build generated 175 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
 
 ## Owner inputs still required
 
