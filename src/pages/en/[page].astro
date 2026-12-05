@@ -13,6 +13,69 @@ export function getStaticPaths() {
 
 const { page, pageKey } = Astro.props;
 const path = `/en/${pageKey}/`;
+const pageSchema = pageKey === 'about' ? {
+  '@type': 'AboutPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS Technical Editorial Team', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS Quality & R&D Team' },
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'DINWEYS',
+    legalName: 'Zhangjiakou Dingwei Biotechnology Co., Ltd.',
+    url: 'https://dinweys.com/',
+    sameAs: ['https://dinweys.com/', 'https://flaxseedspro.com/', 'https://data.flaxseedspro.com/'],
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '3# Building, North Silicon Valley, Qiaodong District',
+      addressLocality: 'Zhangjiakou',
+      addressRegion: 'Hebei',
+      addressCountry: 'CN',
+    },
+  },
+} : pageKey === 'contact' ? {
+  '@type': 'ContactPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS Technical Editorial Team', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS Quality & R&D Team' },
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'DINWEYS',
+    legalName: 'Zhangjiakou Dingwei Biotechnology Co., Ltd.',
+    email: 'martin@dinweys.com',
+    telephone: '+86 13323237275',
+  },
+} : ['factory', 'certifications', 'rnd-lab', 'editorial'].includes(pageKey) ? {
+  '@type': 'WebPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS Technical Editorial Team', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS Quality & R&D Team' },
+  inLanguage: 'en',
+} : pageKey === 'methodology' ? {
+  '@type': 'TechArticle',
+  headline: page.title,
+  description: page.description,
+  datePublished: '2026-12-05',
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS Technical Editorial Team', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS Quality & R&D Team' },
+  inLanguage: 'en',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': path },
+} : pageKey === 'corrections' ? {
+  '@type': 'WebPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS Technical Editorial Team', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS Quality & R&D Team' },
+  inLanguage: 'en',
+} : null;
+
 ---
 
 <BaseLayout
@@ -25,6 +88,7 @@ const path = `/en/${pageKey}/`;
     { hreflang: 'zh-CN', href: `/zh/${pageKey}/` },
     { hreflang: 'x-default', href: `/` },
   ]}
+  jsonLd={pageSchema ? [pageSchema] : []}
   breadcrumbs={[
     { name: 'Home', href: '/en/' },
     { name: page.eyebrow, href: path },

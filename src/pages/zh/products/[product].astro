@@ -11,6 +11,25 @@ const { product } = Astro.props;
 const path = `/zh/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = `${product.summaryZh.replace(/\s+/g, '').slice(0, 78)}。`;
+const productSchema = {
+  '@type': 'Product',
+  name: product.nameZh,
+  alternateName: product.name,
+  description: product.description,
+  brand: { '@type': 'Brand', name: 'DINWEYS' },
+  manufacturer: {
+    '@type': 'Organization',
+    name: '张家口鼎维生物科技有限公司',
+    url: 'https://dinweys.com/',
+  },
+  category: '亚麻籽原料',
+  additionalProperty: [
+    { '@type': 'PropertyValue', name: '形态', value: product.formZh },
+    ...(product.mesh ? [{ '@type': 'PropertyValue', name: '目数', value: product.mesh }] : []),
+    { '@type': 'PropertyValue', name: '等级场景', value: product.gradesZh.join('；') },
+  ],
+  audience: { '@type': 'BusinessAudience', audienceType: '食品与宠物食品制造商' },
+};
 ---
 
 <BaseLayout
@@ -24,6 +43,7 @@ const description = `${product.summaryZh.replace(/\s+/g, '').slice(0, 78)}。`;
     { hreflang: 'zh-CN', href: path },
     { hreflang: 'x-default', href: '/' },
   ]}
+  jsonLd={[productSchema]}
   breadcrumbs={[
     { name: '首页', href: '/zh/' },
     { name: '产品中心', href: '/zh/products/' },

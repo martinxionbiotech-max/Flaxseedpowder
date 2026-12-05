@@ -11,6 +11,24 @@ const { product } = Astro.props;
 const path = `/en/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = product.description;
+const productSchema = {
+  '@type': 'Product',
+  name: product.name,
+  description: product.description,
+  brand: { '@type': 'Brand', name: 'DINWEYS' },
+  manufacturer: {
+    '@type': 'Organization',
+    name: 'Zhangjiakou Dingwei Biotechnology Co., Ltd.',
+    url: 'https://dinweys.com/',
+  },
+  category: 'Flaxseed ingredient',
+  additionalProperty: [
+    { '@type': 'PropertyValue', name: 'Form', value: product.form },
+    ...(product.mesh ? [{ '@type': 'PropertyValue', name: 'Mesh', value: product.mesh }] : []),
+    { '@type': 'PropertyValue', name: 'Grade context', value: product.grades.join('; ') },
+  ],
+  audience: { '@type': 'BusinessAudience', audienceType: 'Food and pet food manufacturers' },
+};
 ---
 
 <BaseLayout
@@ -24,6 +42,7 @@ const description = product.description;
     { hreflang: 'zh-CN', href: `/zh/products/${product.slug}/` },
     { hreflang: 'x-default', href: '/' },
   ]}
+  jsonLd={[productSchema]}
   breadcrumbs={[
     { name: 'Home', href: '/en/' },
     { name: 'Products', href: '/en/products/' },

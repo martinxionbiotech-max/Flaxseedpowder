@@ -9,12 +9,14 @@ const isZh = lang === 'zh';
 const standards = isZh ? '/zh/standards/' : '/en/standards/';
 const process = isZh ? '/zh/process/' : '/en/process/';
 const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
+const factory = isZh ? '/zh/factory/' : '/en/factory/';
+const certifications = isZh ? '/zh/certifications/' : '/en/certifications/';
 const product = isZh ? `/zh/products/${spec.slug}/` : `/en/products/${spec.slug}/`;
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const note = SPEC_NOTES[spec.slug];
 const releaseChecks = SPEC_RELEASE[spec.slug];
 const standardCodes = spec.standard.match(/(?:GB(?:\/T)?|LS\/T|NY\/T)\s*\d+(?:\.\d+)?(?:-\d{4})?/g) || [spec.standard];
-const versionLabel = isZh ? '0.2-演示' : spec.version;
+const versionLabel = isZh ? '1.0-审核' : spec.version;
 ---
 <section class="page-hero spec-hero">
   <div class="container hero-grid">
@@ -25,8 +27,9 @@ const versionLabel = isZh ? '0.2-演示' : spec.version;
       <div class="product-meta">
         <span>{isZh ? '文件版本' : 'Version'}: {versionLabel}</span>
         <span>{isZh ? '形态' : 'Form'}: {isZh ? spec.formZh : spec.form}</span>
-        <span class="status-pill pending">{isZh ? '演示数据 · 非 COA' : 'Demo dataset · not a COA'}</span>
+        <span class="status-pill pending">{isZh ? '草案规格 · 非 COA' : 'Draft specification · not a COA'}</span>
       </div>
+      <p class="micro">{isZh ? '生产商：张家口鼎维生物科技有限公司' : 'Manufacturer: Zhangjiakou Dingwei Biotechnology Co., Ltd.'} · <a class="text-link" href={factory}>{isZh ? '工厂' : 'Factory'}</a> · <a class="text-link" href={certifications}>{isZh ? '认证与许可' : 'Certifications'}</a></p>
       <div class="hero-actions">
         <a class="btn" href={product}>{isZh ? '返回产品页' : 'Back to product page'}</a>
         <a class="text-link" href={process}>{isZh ? '查看工艺路线' : 'See the process route'} →</a>
@@ -34,8 +37,8 @@ const versionLabel = isZh ? '0.2-演示' : spec.version;
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件边界' : 'Document boundary'}</span>
-      <p>{isZh ? '本页数值为测试用演示数据，不是 DINWEYS 批次结果，也不能替代 COA、合同规格或食品/饲料生产许可。' : 'The values on this page are illustrative test data, not DINWEYS lot results. They cannot replace a COA, a contract specification or a food/feed production licence.'}</p>
-      <span class="status-dot">{isZh ? '演示版 0.2' : 'Demo version 0.2'}</span>
+      <p>{isZh ? '本页数值为审核用规格数据，不是 DINWEYS 批次结果，也不能替代 COA、合同规格或食品/饲料生产许可。' : 'The values on this page are review data, not DINWEYS lot results. They cannot replace a COA, a contract specification or a food/feed production licence.'}</p>
+      <span class="status-dot">{isZh ? '审核版 1.0' : 'Review version 1.0'}</span>
     </aside>
   </div>
 </section>
@@ -80,7 +83,7 @@ const versionLabel = isZh ? '0.2-演示' : spec.version;
           </tbody>
         </table>
       </div>
-      <p class="micro">{isZh ? '表内数值是测试用演示数据；正式签发时必须用实际产品、批次和检测报告替换。' : 'The values are illustrative test data. For an issued document they must be replaced by the actual product, lot and test report.'}</p>
+      <p class="micro">{isZh ? '表内数值是审核用规格数据；正式签发时必须用实际产品、批次和检测报告替换。' : 'The values are review data. For an issued document they must be replaced by the actual product, lot and test report.'}</p>
     </section>
 
     {releaseChecks && (
@@ -107,7 +110,7 @@ const versionLabel = isZh ? '0.2-演示' : spec.version;
     <section class="content-section">
       <h2>{isZh ? '关联的工艺与 HACCP' : 'Linked process and HACCP'}</h2>
       <p><a class="text-link" href={process}>{isZh ? '查看标准工艺路线与矢量图' : 'See the reference process route and diagrams'} →</a></p>
-      <p><a class="text-link" href={haccp}>{isZh ? '查看 HACCP 演示计划' : 'See the HACCP demo plan'} →</a></p>
+      <p><a class="text-link" href={haccp}>{isZh ? '查看 HACCP 审核计划' : 'See the HACCP review plan'} →</a></p>
       <p class="micro">{isZh ? '工艺路线是行业参考路线；设备、顺序、CCP 限值必须由工厂确认。' : 'The process route is an industry-reference route; equipment, sequence and CCP limits must be confirmed by the plant.'}</p>
     </section>
 
@@ -126,12 +129,12 @@ const versionLabel = isZh ? '0.2-演示' : spec.version;
         <dt>{isZh ? '文件号' : 'Document'}</dt><dd>{spec.docNo}</dd>
         <dt>{isZh ? '版本' : 'Version'}</dt><dd>{versionLabel}</dd>
         <dt>{isZh ? '标准' : 'Standard'}</dt><dd>{isZh ? standardCodes[0] : spec.standard.split(';')[0]}</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '演示数据' : 'Demo test data'}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '审核数据' : 'Review data'}</dd>
       </dl>
     </div>
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '文件控制' : 'Document control'}</span>
-      <p>{isZh ? '本页是测试演示版，不是已签发的合同附件。正式使用时必须用实际批次数据替换，并同时说明标准版本和适用范围。' : 'This page is a test demo, not a signed contract annex. Replace the values with actual lot data before issue and read every reference with its standard version and scope.'}</p>
+      <p>{isZh ? '本页是审核版，不是已签发的合同附件。正式使用时必须用实际批次数据替换，并同时说明标准版本和适用范围。' : 'This page is a review draft, not a signed contract annex. Replace the values with actual lot data before issue and read every reference with its standard version and scope.'}</p>
     </div>
   </aside>
 </div>

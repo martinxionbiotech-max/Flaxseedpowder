@@ -11,6 +11,7 @@ const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const resources = isZh ? '/zh/resources/' : '/en/resources/';
 const all = isZh ? ZH_ARTICLES : EN_ARTICLES;
 const related = article.related.map((slug) => all[slug]).filter(Boolean);
+const editorial = isZh ? '/zh/editorial/' : '/en/editorial/';
 ---
 
 <section class="page-hero article-hero">
@@ -19,6 +20,10 @@ const related = article.related.map((slug) => all[slug]).filter(Boolean);
       <p class="eyebrow">{article.eyebrow}</p>
       <h1>{article.h1}</h1>
       <p class="lede">{article.intro}</p>
+      <p class="byline">
+        {isZh ? '作者：DINWEYS 技术编辑团队 · 审核：质量与研发团队 · 更新：2026-12-05 · ' : 'By DINWEYS Technical Editorial Team · Reviewed by Quality & R&D · Updated 5 Dec 2026 · '}
+        <a class="text-link" href={editorial}>{isZh ? '编辑标准' : 'Editorial standards'} →</a>
+      </p>
       <div class="hero-actions">
         <a class="text-link" href={resources}>{isZh ? '返回知识库' : 'Back to the hub'} →</a>
         <a class="btn" href={contact}>{isZh ? '提出技术问题' : 'Ask a technical question'}</a>

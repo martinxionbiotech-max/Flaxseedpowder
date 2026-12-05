@@ -15,11 +15,11 @@ const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${o
       <a class="footer-brand" href={home}>{SITE.brand}</a>
       <p>
         {lang === 'en'
-          ? 'Flaxseed ingredients for pet food manufacturing. Product forms, process routes and documentation, explained without inventing a factory or a specification.'
-          : '宠物食品加工用亚麻籽原料。讲清产品形态、加工路线与资料边界，不虚构工厂或规格。'}
+          ? 'Flaxseed ingredients from Zhangjiakou Dingwei Biotechnology: a 20,000 m² factory, 308 employees, R&D and laboratory, and integrated flaxseed processing.'
+          : '张家口鼎维生物旗下亚麻籽原料：2 万平方米工厂、308 名员工、研发部门与实验室、亚麻籽综合加工线。'}
       </p>
       <p class="micro">
-        {lang === 'en' ? 'Demo build. Test data; not for trade.' : '演示版。测试数据，不用于真实贸易。'}
+        {lang === 'en' ? 'Zhangjiakou Dingwei Biotechnology Co., Ltd. · Hebei, China' : '张家口鼎维生物科技有限公司 · 中国河北'}
       </p>
     </div>
     <div>
@@ -32,6 +32,9 @@ const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${o
       <h2>{lang === 'en' ? 'Company' : '项目'}</h2>
       <ul>
         <li><a href={lang === 'en' ? '/en/about/' : '/zh/about/'}>{lang === 'en' ? 'About DINWEYS' : '关于 DINWEYS'}</a></li>
+        <li><a href={lang === 'en' ? '/en/factory/' : '/zh/factory/'}>{lang === 'en' ? 'Factory' : '工厂'}</a></li>
+        <li><a href={lang === 'en' ? '/en/certifications/' : '/zh/certifications/'}>{lang === 'en' ? 'Certifications' : '认证与许可'}</a></li>
+        <li><a href={lang === 'en' ? '/en/rnd-lab/' : '/zh/rnd-lab/'}>{lang === 'en' ? 'R&D and laboratory' : '研发与实验室'}</a></li>
         <li><a href={lang === 'en' ? '/en/resources/' : '/zh/resources/'}>{lang === 'en' ? 'Resources' : '行业知识'}</a></li>
         <li><a href={lang === 'en' ? '/en/quality-assurance/' : '/zh/quality-assurance/'}>{lang === 'en' ? 'Quality assurance' : '质量保证'}</a></li>
         <li><a href={lang === 'en' ? '/en/packaging-logistics/' : '/zh/packaging-logistics/'}>{lang === 'en' ? 'Packaging & logistics' : '包装与物流'}</a></li>
@@ -41,13 +44,26 @@ const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${o
         <li><a href={lang === 'en' ? '/en/specifications/' : '/zh/specifications/'}>{lang === 'en' ? 'Specifications' : '产品规格书'}</a></li>
         <li><a href={lang === 'en' ? '/en/process/' : '/zh/process/'}>{lang === 'en' ? 'Process routes' : '工艺路线'}</a></li>
         <li><a href={lang === 'en' ? '/en/haccp/' : '/zh/haccp/'}>{lang === 'en' ? 'HACCP' : 'HACCP 管理'}</a></li>
+        <li><a href={lang === 'en' ? '/en/editorial/' : '/zh/editorial/'}>{lang === 'en' ? 'Editorial standards' : '编辑标准'}</a></li>
+        <li><a href={lang === 'en' ? '/en/methodology/' : '/zh/methodology/'}>{lang === 'en' ? 'Data methodology' : '数据方法'}</a></li>
+        <li><a href={lang === 'en' ? '/en/corrections/' : '/zh/corrections/'}>{lang === 'en' ? 'Corrections' : '更正政策'}</a></li>
         <li><a href={lang === 'en' ? '/en/contact/' : '/zh/contact/'}>{lang === 'en' ? 'Contact' : '联系询盘'}</a></li>
-        <li><a href={otherPath} hreflang={other}>{other === 'zh' ? '中文' : 'English'}</a></li>
+        <li><a href={otherPath} hreflang={other}>{other === 'zh' ? 'ZH' : 'English'}</a></li>
       </ul>
     </div>
   </div>
+  <div class="container footer-verify">
+    <span>{lang === 'en' ? 'Company sites:' : '公司站点：'}</span>
+    <a href="https://dinweys.com/" target="_blank" rel="noopener">dinweys.com</a>
+    <a href="https://flaxseedspro.com/" target="_blank" rel="noopener">flaxseedspro.com</a>
+    <a href="https://data.flaxseedspro.com/" target="_blank" rel="noopener">data.flaxseedspro.com</a>
+    <span class="footer-sep">·</span>
+    <span>{lang === 'en' ? 'Verify:' : '核验：'}</span>
+    <a href="https://www.gsxt.gov.cn/" target="_blank" rel="noopener">GSXT</a>
+    <a href="https://www.qcc.com/" target="_blank" rel="noopener">Qichacha</a>
+  </div>
   <div class="container footer-bottom">
-    <span>© {new Date().getFullYear()} DINWEYS</span>
-    <span>{lang === 'en' ? 'No price, stock, certificate or factory claim is published without verification.' : '未经核实，不发布价格、库存、证书或工厂声明。'}</span>
+    <span>© {new Date().getFullYear()} DINWEYS · {SITE.legalName}</span>
+    <span>{lang === 'en' ? '3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou, Hebei, China · USCC 91130702MADY9DX57U' : '河北省张家口市桥东区北方硅谷 3 号楼 · 统一社会信用代码 91130702MADY9DX57U'}</span>
   </div>
 </footer>

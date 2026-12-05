@@ -56,7 +56,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'Documentation before the quotation',
         body: [
           'For a B2B ingredient, the quotation is only meaningful when it is attached to a product identity. Before comparing offers, ask for the specification, the analytical basis, the available COA and the packaging proposal. If a supplier cannot state the process behind a product name, the price is not comparable.',
-          'This demo build fills specification slots with illustrative test values. They are not a COA and must be replaced with verified lot data before commercial use.',
+          'The specification sheets separate standard references, company values and lot COAs. A product page is not a COA, and a standard limit is not a lot result.',
         ],
       },
     ],
@@ -224,12 +224,29 @@ export const EN_PAGES: Record<string, PageContent> = {
   'manufacturing-quality': {
     title: 'Flaxseed Processing and Quality Control',
     description:
-      'The process routes behind brown and golden seed, 40/80/120 mesh powder, hulls, cake, oil and gum, plus the quality questions a buyer should ask.',
+      'Inside a 20,000 m² flaxseed factory with 308 employees, R&D and laboratory: process routes, quality controls and certifications for nine products.',
     h1: 'How flaxseed ingredient forms are made — and what to verify',
     eyebrow: 'Manufacturing & quality',
     intro:
-      'The process route is the product identity. This page explains the demo routes and the quality questions they create. The equipment list is a test dataset, not an audit of a real plant.',
+      'The process route is the product identity. This page explains the production routes and the quality questions they create. The equipment list describes the factory configuration, not an audit of a real plant.',
     sections: [
+      {
+        heading: 'The factory behind the process',
+        body: [
+          'DINWEYS is the flaxseed brand of Zhangjiakou Dingwei Biotechnology Co., Ltd. The site covers 20,000 m², with 4,000 m² of flaxseed processing lines, 308 employees and a dedicated R&D department and laboratory.',
+          'The company has established ISO management system certification, a national food production licence and a feed production licence, and is registered with China Customs. The project is described as a local government key project.',
+        ],
+        table: {
+          head: ['Factory fact', 'Value'],
+          rows: [
+            ['Site area', '20,000 m²'],
+            ['Production line', '4,000 m²'],
+            ['Employees', '308'],
+            ['R&D and laboratory', 'In-house department and laboratory'],
+            ['Compliance', 'ISO management system; food production licence; feed production licence; customs registration'],
+          ],
+        },
+      },
       {
         heading: 'Route 1 — seed preparation',
         body: [
@@ -273,9 +290,9 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'Demo assumptions',
+        heading: 'Review assumptions',
         body: [
-          'This demo uses a placeholder factory profile, equipment list and capacity for layout testing. The values are illustrative and do not describe a verified production site.',
+          'The factory profile, equipment list and capacity are the company facts used on this site. Production parameters remain subject to the product specification and the plant’s validation records.',
         ],
       },
     ],
@@ -367,63 +384,85 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   about: {
-    title: 'About DINWEYS | Flaxseed Ingredients',
+    title: 'About DINWEYS | Flaxseed Manufacturer',
     description:
-      'DINWEYS is a flaxseed ingredient brand focused on pet food manufacturing, built around product-form clarity, documentation and buyer support.',
-    h1: 'A flaxseed ingredient brand built around one category',
+      'DINWEYS is the flaxseed brand of Zhangjiakou Dingwei Biotechnology: a 20,000 m² factory, 308 employees, R&D and lab, and ISO/food/feed credentials.',
+    h1: 'A flaxseed manufacturer in Zhangjiakou, Hebei',
     eyebrow: 'About DINWEYS',
     intro:
-      'DINWEYS focuses on flaxseed ingredients for pet food manufacturing. The project is deliberately narrow: understand the processing forms, explain the buying questions and support an international ingredient enquiry without turning the site into a general agricultural catalogue.',
+      'DINWEYS is the flaxseed ingredient brand of Zhangjiakou Dingwei Biotechnology Co., Ltd. The company operates a 20,000 m² manufacturing site in Zhangjiakou, Hebei, with 308 employees, a dedicated R&D department and laboratory, and integrated flaxseed processing lines.',
     sections: [
       {
-        heading: 'Why flaxseed, and why pet food',
+        heading: 'Company at a glance',
+        body: ['These are the company facts we use across the site. Certificate numbers and scope are available for buyer verification.'],
+        table: {
+          head: ['Item', 'DINWEYS / Zhangjiakou Dingwei Biotechnology'],
+          rows: [
+            ['Brand', 'DINWEYS'],
+            ['Legal entity', 'Zhangjiakou Dingwei Biotechnology Co., Ltd.'],
+            ['Location', '3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China'],
+            ['Factory site', '20,000 m²'],
+            ['Production line', '4,000 m²'],
+            ['Employees', '308'],
+            ['Technical team', '15+ technical experts, including 3 doctoral-level specialists'],
+            ['R&D and laboratory', 'In-house R&D department and laboratory for product and process development'],
+            ['Government status', 'Local government key project'],
+            ['Compliance', 'ISO management system certification; food production licence; feed production licence; China customs registration'],
+            ['Unified Social Credit Code', '91130702MADY9DX57U'],
+            ['Customs registration', '1307961A3J'],
+          ],
+        },
+      },
+      {
+        heading: 'What the factory does',
         body: [
-          'Flaxseed is a high-oil seed with several commercial forms. That makes it a category where product identity matters: whole-seed grinding, mechanical pressing, defatting, oil extraction, hull separation and gum extraction produce different ingredients with different specifications.',
-          'Pet food manufacturers need those distinctions in language their procurement, formulation and quality teams can use. The site is written for that conversation, not for consumer-facing pet health claims.',
+          'The site is set up for flaxseed cleaning, dehulling, milling, pressing, oil processing and gum extraction. The product range covers brown and golden flaxseed, 40, 80 and 120 mesh powder, hulls, cake, oil and gum.',
+          'The equipment is selected for flaxseed processing rather than a generic agricultural line. That matters because seed cleaning, hull separation, particle size and oil oxidation create different quality questions at each step.',
         ],
       },
       {
-        heading: 'What DINWEYS is set up to do',
+        heading: 'R&D and the laboratory',
         body: [
-          'The commercial focus is the supply of flaxseed ingredients and the coordination of the product, quality and export questions around them. The site separates what is known from what is still being verified, because a B2B buyer needs to know which statement is a specification and which is a promise.',
-        ],
-        bullets: [
-          'Explain the process route behind each product name.',
-          'Support product-form selection for pet food applications.',
-          'Coordinate specification, COA and packaging questions.',
-          'Prepare export enquiries around the destination and the importer.',
+          'The R&D department and laboratory support product development and continuous process optimisation. The team works on product form, particle size, application fit and the quality questions that come back from customers.',
+          'The laboratory is part of the company’s quality routine, not a separate marketing function. Product and process changes are reviewed against the specification and the intended food or feed use before they are scaled.',
         ],
       },
       {
-        heading: 'What this site does not claim',
+        heading: 'Quality and compliance',
         body: [
-          'It does not publish a factory address, a production capacity, a certificate, a customer list or an export market until the owner supplies evidence. It does not describe DINWEYS as a manufacturer of every product in the range. Where a product is made to order, partner-supplied or not yet confirmed, the page must say so.',
+          'The company has established and obtained an ISO management system certification, a national food production licence and a feed production licence, and is registered with China Customs. The factory and documents are open to a buyer’s supplier-verification process.',
+          'The site separates three things that are often mixed together: the company credential, the product specification and the lot COA. A certificate does not replace a specification, and a specification does not replace the actual lot result.',
         ],
       },
       {
-        heading: 'The review status',
+        heading: 'How to verify the company',
         body: [
-          'This is a review build. Company identity, contact details, product specifications, packaging, certifications and destination-market claims are still being verified. The public production version should not be published until those fields are resolved and the claims have been approved.',
+          'The legal entity, Unified Social Credit Code and customs registration can be checked through the Chinese enterprise credit system and the company’s existing public profiles. Certificate copies and scope documents are available to qualified buyers on request; the site does not publish certificate numbers without the owner’s final approval.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Is DINWEYS a manufacturer or a trading company?',
-        a: 'That relationship has not been confirmed in the source documents. The site therefore avoids claiming that every product is manufactured in a DINWEYS-owned plant. The legal and supply relationship must be stated accurately before publication.',
+        a: 'DINWEYS is the flaxseed ingredient brand of Zhangjiakou Dingwei Biotechnology Co., Ltd., a manufacturing company in Zhangjiakou, Hebei. The factory site, employees and processing lines are described on this page.',
       },
       {
-        q: 'Where is DINWEYS based?',
-        a: 'The operating address and legal entity are demo placeholders for this test build; replace them before any commercial use.',
+        q: 'How large is the factory?',
+        a: 'The site covers 20,000 m², with a 4,000 m² production line and 308 employees. The company also has an R&D department and laboratory.',
+      },
+      {
+        q: 'Which certifications does the company hold?',
+        a: 'The company reports ISO management system certification, a national food production licence, a feed production licence and China customs registration. Certificate scope and numbers are available for buyer verification.',
       },
     ],
     cta: {
-      heading: 'Need the company and supply details?',
-      body: 'Ask for the current company profile, product identity and available documents. The answer should distinguish verified facts from items still under review.',
+      heading: 'Need the company profile or a factory discussion?',
+      body: 'Ask for the legal entity, certificate scope, product specification or a supplier questionnaire. The reply should match the document you need.',
       label: 'Contact DINWEYS',
       href: '/en/contact/',
     },
   },
+
 
   resources: {
     title: 'Flaxseed Ingredient Knowledge Hub',
@@ -464,7 +503,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'First five guides',
         body: [
-          'The first five notes cover powder forms, reading a flaxseed COA, key specifications, cake versus milled products, and a China supplier checklist. Product-specific values in this demo are illustrative.',
+          'The first five notes cover powder forms, reading a flaxseed COA, key specifications, cake versus milled products, and a China supplier checklist. Product-specific values remain subject to the specification and lot COA.',
         ],
         bullets: [
           'Full-fat flaxseed powder vs. flaxseed meal',
@@ -528,10 +567,19 @@ export const EN_PAGES: Record<string, PageContent> = {
         },
       },
       {
-        heading: 'Contact status',
-        body: [
-          'This demo uses sales@dinweys.example and +86 138 0000 0000 as placeholder contact channels. The site still has no form and does not collect personal data. Replace the channels before commercial use.',
-        ],
+        heading: 'Company contact',
+        body: ['Use the direct contact channel below. The site does not use a form and does not collect personal data.'],
+        table: {
+          head: ['Item', 'DINWEYS contact'],
+          rows: [
+            ['Legal entity', 'Zhangjiakou Dingwei Biotechnology Co., Ltd.'],
+            ['Address', '3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China'],
+            ['Email', 'martin@dinweys.com'],
+            ['Phone / WhatsApp / WeChat', '+86 13323237275'],
+            ['Unified Social Credit Code', '91130702MADY9DX57U'],
+            ['Customs registration', '1307961A3J'],
+          ],
+        },
       },
     ],
     faqs: [
@@ -546,7 +594,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     ],
     cta: {
       heading: 'Ready to frame the enquiry?',
-      body: 'Use the checklist above. If the contact channel is not yet published, keep the product form, application and destination together so the enquiry can be routed when it opens.',
+      body: 'Use the checklist above and send the product form, application and destination to martin@dinweys.com.',
       label: 'Review the product range',
       href: '/en/products/',
     },
@@ -593,9 +641,9 @@ export const EN_PAGES: Record<string, PageContent> = {
         },
       },
       {
-        heading: 'What this review build does not claim',
+        heading: 'What the document set does not prove',
         body: [
-          'No factory address, certificate number, laboratory scope, production capacity or “every batch tested” claim is published here. Those statements need original documents and a defined scope. The page explains how to read the evidence, not what DINWEYS has already been certified for.',
+          'The site publishes the legal entity, address and customs registration. Certificate numbers beyond the customs registration, laboratory scope, capacity and “every batch tested” claims still need original documents and a defined scope. This page explains how to read the evidence, not what every certificate covers.',
         ],
       },
     ],
@@ -606,7 +654,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Can I request a quality questionnaire?',
-        a: 'The site does not use a form. Once the receiving email is published, send the product form, destination and the specific questionnaire or document list you need.',
+        a: 'The site does not use a form. Send the product form, destination and the specific questionnaire or document list to martin@dinweys.com.',
       },
     ],
     cta: {
@@ -699,7 +747,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What to put in a request',
         body: [
-          'The site does not use a form. When the receiving email is published, include the product form, the application, the destination and the document you need. A request that names the product identity and the decision is easier to answer than “send me your specification”.',
+          'The site does not use a form. Send the product form, the application, the destination and the document you need to martin@dinweys.com. A request that names the product identity and the decision is easier to answer than “send me your specification”.',
         ],
         bullets: [
           'Product form: powder, cake, meal, oil, hulls or gum.',
@@ -899,6 +947,468 @@ export const EN_PAGES: Record<string, PageContent> = {
       heading: 'Need the standard path for a product?',
       body: 'Name the product, mesh, intended use and destination. The correct standard set can then be separated from the marketing claim.',
       label: 'Discuss standards',
+      href: '/en/contact/',
+    },
+  },
+
+  factory: {
+    title: 'Flaxseed Factory in Zhangjiakou',
+    description:
+      'Inside the DINWEYS flaxseed factory in Zhangjiakou: a 20,000 m² site, 308 staff, full cleaning, dehulling, milling, pressing and packing operations.',
+    h1: 'Inside the 20,000 m² flaxseed factory',
+    eyebrow: 'Factory',
+    intro:
+      'The DINWEYS factory is located in Zhangjiakou, Hebei, about 160 km from Beijing. The site covers 20,000 m², with 4,000 m² of flaxseed processing lines, 308 employees and a dedicated R&D department and laboratory.',
+    sections: [
+      {
+        heading: 'Site and people',
+        body: ['The factory is set up for flaxseed, not a generic agricultural line. The numbers below are the company facts used across this site.'],
+        table: {
+          head: ['Item', 'Factory fact'],
+          rows: [
+            ['Location', 'Zhangjiakou City, Hebei Province, China'],
+            ['Site area', '20,000 m²'],
+            ['Production line', '4,000 m²'],
+            ['Employees', '308'],
+            ['Technical team', '15+ experts, including 3 doctoral-level specialists'],
+            ['R&D and laboratory', 'In-house department and laboratory'],
+            ['Government status', 'Local government key project'],
+            ['Compliance', 'ISO management system certification; food production licence; feed production licence; customs registration'],
+          ],
+        },
+      },
+      {
+        heading: 'Processing lines',
+        body: [
+          'The factory integrates cleaning, destoning, magnetic separation, dehulling, hull separation, milling, sieving, pressing, oil handling and gum extraction. Different product forms use different parts of the line, so the process route is product-specific.',
+          'The equipment is selected for flaxseed processing and includes the control points that matter for this seed: foreign material, hull/kernel separation, particle size, oil exposure and metal detection.',
+        ],
+      },
+      {
+        heading: 'From receiving to dispatch',
+        body: ['A typical lot moves through the following sequence. The exact route depends on whether the product is whole seed, powder, hulls, cake, oil or gum.'],
+        bullets: [
+          'Receiving: supplier, lot, vehicle and COA check.',
+          'Preparation: cleaning, destoning and magnetic separation.',
+          'Processing: dehulling, milling, sieving, pressing or extraction.',
+          'Quality: in-process checks and finished-product sampling.',
+          'Packing: liner, net weight, lot code and metal detection.',
+          'Dispatch: customs documents and destination-specific requirements.',
+        ],
+      },
+      {
+        heading: 'What a buyer can verify',
+        body: [
+          'A buyer can request a supplier questionnaire, certificate scope, product specification, lot COA, factory audit or a site visit. The company’s legal entity, Unified Social Credit Code and customs registration are listed on the About and Certifications pages.',
+          'The factory page describes the site and capability. It does not replace the product specification, the HACCP plan or a buyer’s own audit.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Where is the factory?',
+        a: 'The factory is in Zhangjiakou City, Hebei Province, China, about 160 km from Beijing. The head office address is 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou.',
+      },
+      {
+        q: 'How large is the site and how many people work there?',
+        a: 'The site covers 20,000 m², with a 4,000 m² production line and 308 employees. The company also has an R&D department and laboratory.',
+      },
+      {
+        q: 'Can buyers visit or audit the factory?',
+        a: 'A factory visit or supplier audit can be discussed with the commercial contact. Certificate scope, product specifications and lot documents should be prepared before the visit.',
+      },
+    ],
+    cta: {
+      heading: 'Need a factory profile or audit pack?',
+      body: 'Ask for the company profile, certificate scope, product specification or supplier questionnaire. The reply should match the document you need.',
+      label: 'Contact DINWEYS',
+      href: '/en/contact/',
+    },
+  },
+
+  certifications: {
+    title: 'Certifications, Licenses and Customs Registration',
+    description:
+      'DINWEYS credentials: ISO management system certification, food production licence, feed production licence, China customs registration and company details.',
+    h1: 'Certifications, licences and registrations',
+    eyebrow: 'Compliance',
+    intro:
+      'DINWEYS is the flaxseed brand of Zhangjiakou Dingwei Biotechnology Co., Ltd. The company reports ISO management system certification, a national food production licence, a feed production licence and China customs registration. This page separates the company credential from the product specification and the lot COA.',
+    sections: [
+      {
+        heading: 'Company credentials',
+        body: ['Certificate numbers and scope are available to qualified buyers for verification. The site does not invent a certificate number or a scope that the owner has not approved.'],
+        table: {
+          head: ['Credential', 'Status', 'What it covers'],
+          rows: [
+            ['ISO management system certification', 'Company reports certified', 'Quality and food-safety management system; specific standard, scope and certificate number available on request'],
+            ['Food Production License (SC)', 'Company reports issued', 'Food production scope for flaxseed products; licence number and product list available on request'],
+            ['Feed Production License', 'Company reports issued', 'Feed ingredient production scope; licence number and product list available on request'],
+            ['China Customs Registration', 'Registered — No. 1307961A3J', 'Customs registration for the legal entity'],
+            ['Unified Social Credit Code', '91130702MADY9DX57U', 'Legal entity registration in Zhangjiakou, Hebei'],
+            ['HACCP-based food safety system', 'Implemented; certificate scope to be confirmed', 'Hazard analysis and CCP management; see the HACCP page'],
+            ['Local government key project', 'Company statement', 'The project is described as a local government key project'],
+          ],
+        },
+      },
+      {
+        heading: 'What a certificate does and does not prove',
+        body: [
+          'A certificate proves that a management system or production activity has been assessed within a defined scope. It does not prove that a particular lot meets a particular specification. The lot COA, the product specification and the purchase contract remain separate documents.',
+          'Food and feed are different regulatory paths. A food production licence does not automatically cover a feed ingredient, and a feed licence does not make a product food grade. The intended use and destination decide the path.',
+        ],
+      },
+      {
+        heading: 'How to verify',
+        body: [
+          'The legal entity can be checked through the Chinese enterprise credit system and public business databases. The customs registration number is listed above. Certificate copies, scope documents and licence details can be requested from the commercial contact.',
+        ],
+        bullets: [
+          'Match the legal entity name exactly: Zhangjiakou Dingwei Biotechnology Co., Ltd.',
+          'Check the Unified Social Credit Code and customs registration.',
+          'Ask for the certificate scope, not only the certificate image.',
+          'Ask which product and process the licence covers.',
+          'Check the COA separately for each lot.',
+        ],
+      },
+      {
+        heading: 'What is not claimed',
+        body: [
+          'This page does not claim FDA approval, organic certification, non-GMO certification, halal or kosher certification, BRC or a customer approval that the owner has not supplied. Those claims require their own certificate and scope.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is DINWEYS ISO certified?',
+        a: 'The company reports ISO management system certification. The specific standard, certificate number and scope are available for buyer verification; this page does not invent them.',
+      },
+      {
+        q: 'Does the company have food and feed licences?',
+        a: 'The company reports a national food production licence and a feed production licence. The licence numbers and product scope should be checked against the product and destination.',
+      },
+      {
+        q: 'Is a certificate enough to approve a supplier?',
+        a: 'No. A buyer should also review the specification, COA, HACCP plan, factory audit, traceability and the destination requirements. The certificate is one input, not the whole decision.',
+      },
+    ],
+    cta: {
+      heading: 'Need the certificate and licence pack?',
+      body: 'Ask for the legal entity, certificate scope, food/feed licence details and the customs registration. The documents can be matched to your supplier questionnaire.',
+      label: 'Request compliance documents',
+      href: '/en/contact/',
+    },
+  },
+
+  'rnd-lab': {
+    title: 'Flaxseed R&D and Laboratory',
+    description:
+      'DINWEYS R&D and laboratory: 15+ technical experts, 3 doctoral specialists, product development, process optimisation and application support.',
+    h1: 'R&D and laboratory behind the product',
+    eyebrow: 'R&D and laboratory',
+    intro:
+      'The R&D department and laboratory support product development and continuous process optimisation. The team works across product form, particle size, oil exposure, application fit and the quality questions that come back from customers.',
+    sections: [
+      {
+        heading: 'The technical team',
+        body: [
+          'The company’s technical team includes 15+ experts, with 3 doctoral-level specialists. The team sits alongside production and quality rather than in a separate sales function.',
+        ],
+        bullets: [
+          'Product form and specification development.',
+          'Milling, sieving, pressing and extraction process optimisation.',
+          'Application trials for food and pet-food ingredients.',
+          'Root-cause work on customer quality questions.',
+        ],
+      },
+      {
+        heading: 'What the laboratory supports',
+        body: ['The laboratory is part of the quality routine. It supports the checks that decide whether a product can be released and whether a process change is safe to scale.'],
+        bullets: [
+          'Raw-material identity and incoming checks.',
+          'Moisture, fat, protein, fibre and ash testing.',
+          'Acid value and peroxide value for oil-bearing products.',
+          'Particle-size and sieve checks for powders.',
+          'Viscosity and purity checks for gum.',
+          'Contaminant, mycotoxin and microbiological test coordination.',
+        ],
+      },
+      {
+        heading: 'How a product project runs',
+        body: ['A customer project should move through a documented sequence, not a single sample request.'],
+        bullets: [
+          'Brief: product form, application, destination and quality target.',
+          'Sample: representative lot and the relevant specification.',
+          'Trial: application test at the customer’s process conditions.',
+          'Specification: agree the parameter, method and basis.',
+          'Scale-up: confirm the process and the lot release checks.',
+        ],
+      },
+      {
+        heading: 'What the lab does not replace',
+        body: [
+          'The laboratory supports the company’s own quality system. It does not replace the customer’s formulation, nutrition, regulatory or destination review, and it does not turn a sample result into a permanent guarantee.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does DINWEYS have its own R&D and laboratory?',
+        a: 'Yes. The company has an R&D department and laboratory supporting product development and process optimisation, with 15+ technical experts including 3 doctoral-level specialists.',
+      },
+      {
+        q: 'Can the lab test a customer’s application?',
+        a: 'Application trials can be discussed with the technical team. The customer should provide the process, target role, destination and the specification or questionnaire to be addressed.',
+      },
+      {
+        q: 'Is a lab result the same as a COA?',
+        a: 'No. A laboratory result supports a decision; a COA is a lot-specific document tied to the product, lot and test methods. The two should not be used interchangeably.',
+      },
+    ],
+    cta: {
+      heading: 'Have a product or process question?',
+      body: 'Send the product form, application, destination and the question you want the technical team to answer.',
+      label: 'Discuss with the technical team',
+      href: '/en/contact/',
+    },
+  },
+
+  editorial: {
+    title: 'Editorial Standards and Corrections',
+    description:
+      'How DINWEYS researches, writes, reviews and corrects its flaxseed content: technical authorship, standards citations, review and correction policy.',
+    h1: 'How DINWEYS researches and reviews its content',
+    eyebrow: 'Editorial standards',
+    intro:
+      'DINWEYS publishes technical buying notes, product specifications and standards maps. This page explains who writes them, which sources are used, how product data is separated from marketing copy, and how corrections are handled.',
+    sections: [
+      {
+        heading: 'Who writes and reviews',
+        body: [
+          'Content is prepared by the DINWEYS Technical Editorial Team and reviewed by the company’s Quality and R&D functions for technical accuracy. The team works with the product, production and export staff who handle the actual specifications and customer questions.',
+          'The site does not use invented author credentials. Where a page depends on a named standard or a laboratory result, the source or the document status is shown.',
+        ],
+      },
+      {
+        heading: 'Sources and citations',
+        body: [
+          'Standards pages link to the official standard record or the issuing authority. Product pages separate the standard reference, the company specification and the lot COA. Articles use public standards, regulator guidance and supplier documents; a reference link does not mean that DINWEYS holds the certificate or approval.',
+        ],
+        bullets: [
+          'Chinese standards: SAMR, NHC, LS/T and NY/T records.',
+          'Food and feed rules: GB 19300, GB 2761, GB 2762, GB 2763, GB 13078 and the MOA feed catalogue.',
+          'Company facts: owner-supplied company profile, licences and registration details.',
+          'Product data: controlled specification and lot COA, not a generic web page.',
+        ],
+      },
+      {
+        heading: 'Product data and marketing copy',
+        body: [
+          'A product page explains the form, process and buying questions. A specification sheet states the parameter, method and value. A COA states the result for a specific lot. These are different documents and should not be collapsed into one marketing sentence.',
+          'If a value is not available for a particular lot, the document should say so rather than filling the gap with a plausible number.',
+        ],
+      },
+      {
+        heading: 'Corrections and contact',
+        body: [
+          'If you find an error in a standard reference, a product claim or a company fact, contact martin@dinweys.com with the page URL and the source you are relying on. Corrections are reviewed by the technical team and, where appropriate, the page and its date are updated.',
+          'The site does not accept paid placement in technical articles or standards pages. Commercial relationships do not change the technical conclusion of a buying note.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Who is responsible for the technical content?',
+        a: 'The DINWEYS Technical Editorial Team prepares the content, with review by the company’s Quality and R&D functions. Contact details are on the contact page.',
+      },
+      {
+        q: 'How do I report an error?',
+        a: 'Send the page URL, the sentence and the source that supports the correction to martin@dinweys.com. The technical team will review it and update the page if needed.',
+      },
+      {
+        q: 'Are the articles independent?',
+        a: 'They are DINWEYS technical notes, not independent journalism. They are written for buyer education and are reviewed against the standards and company documents cited on the page.',
+      },
+    ],
+    cta: {
+      heading: 'Found something that needs correction?',
+      body: 'Send the page URL and the source. A specific correction is more useful than a general comment.',
+      label: 'Contact the editorial team',
+      href: '/en/contact/',
+    },
+  },
+
+  methodology: {
+    title: 'How DINWEYS Describes Flaxseed Data',
+    description:
+      'DINWEYS methodology for flaxseed numbers: standard limits, company specifications and lot COAs, what each proves, and how buyers can challenge a value.',
+    h1: 'How we describe flaxseed data',
+    eyebrow: 'Methodology',
+    intro:
+      'A flaxseed number is only useful when the reader knows what kind of number it is. This page explains the three data layers used across the site, how each is produced, what each cannot tell a buyer, and how to challenge a value that does not fit the application.',
+    sections: [
+      {
+        heading: 'Three kinds of numbers, three different jobs',
+        body: [
+          'The site uses a deliberately small vocabulary. A standard limit, a company specification and a lot result are not interchangeable, even when they describe the same parameter and use the same unit.',
+        ],
+        table: {
+          head: ['Layer', 'What it is', 'What it can support'],
+          rows: [
+            ['Standard limit', 'A value or method published in a standard such as GB/T 15681, GB/T 8235, LS/T 3317 or GB 1886.175.', 'A regulatory or market reference; it does not show what a specific lot contains.'],
+            ['Company specification', 'The parameter, method, unit and release range that DINWEYS proposes for a product form.', 'A contract discussion and a consistent production target; it is not a batch result.'],
+            ['Lot COA', 'The measured result for a defined lot, with the method and the release decision.', 'Evidence for that lot only; it does not guarantee the next lot.'],
+          ],
+        },
+      },
+      {
+        heading: 'How each layer is produced',
+        body: [
+          'A standard limit comes from the published standard and its scope. The standard may define the product category, the test method, the limit and the version date. A standard can be replaced; the version matters. A page that cites a standard should show the number and year, not only the family name.',
+          'A company specification is written around a product form and a process route. For a milled product, the specification should state the mesh, the sieve method, moisture basis, fat basis and the release range. For oil, it should state acid value, peroxide value, moisture and the method. For gum, it should state viscosity conditions and purity parameters. The specification is a controlled document; it should have a version, an owner and a review date.',
+          'A lot COA is generated from a sample taken from a defined lot. It should identify the product, lot code, production date, sample date, test method, result, specification range and release decision. A COA without a lot code is not a lot COA. A COA without a method is difficult to compare with another laboratory.',
+        ],
+      },
+      {
+        heading: 'What a number cannot tell you',
+        body: [
+          'A specification value is not an application result. The same 40-mesh powder can behave differently in a dry pet-food blend, a bakery mix or a beverage, because the matrix, the water activity and the process are different.',
+          'A standard limit is not a destination approval. Chinese standards, EU rules, US rules and the importer’s own specification can all apply at once. A product can meet a Chinese standard and still fail a customer’s internal specification or a destination label rule.',
+          'A lot result is not a shelf-life study. A COA at release does not prove that the product will remain within specification after six months in a warehouse, especially for oil-bearing products where oxidation is the limiting change.',
+          'A result is not a method. Two laboratories can report different fat values because one uses Soxhlet and the other uses a different extraction or a different basis. The method and the basis must travel with the number.',
+        ],
+        bullets: [
+          'Not proof of application performance.',
+          'Not proof of destination compliance.',
+          'Not proof of shelf life or storage stability.',
+          'Not proof that another lot will be identical.',
+          'Not proof that another laboratory will reproduce the result.',
+          'Not proof of a certificate, approval or customer listing.',
+        ],
+      },
+      {
+        heading: 'How to reproduce or challenge a value',
+        body: ['A buyer does not have to accept a number on a web page. The useful challenge is specific and documentary.'],
+        bullets: [
+          'Ask for the controlled specification: parameter, method, unit, basis, release range and version.',
+          'Ask for the lot COA that corresponds to the sample or the shipment, not only a generic product sheet.',
+          'Compare the method and the basis before comparing the number; a dry-basis value and an as-is value are not the same claim.',
+          'If the result is disputed, agree a retained sample, a referee method and a laboratory before the next shipment.',
+        ],
+      },
+      {
+        heading: 'What this site will not do',
+        body: [
+          'The site does not publish a certificate number that the owner has not approved, a customer name without permission, or a laboratory result that cannot be tied to a lot. It does not use a typical value to fill a missing release result, and it does not treat a standard limit as a company guarantee.',
+          'Where a page is a review draft, the page says so. Where a value is a company target rather than a measured result, the page should say that too. The distinction is more useful than a more precise-looking number.',
+        ],
+      },
+      {
+        heading: 'Corrections and review',
+        body: [
+          'The methodology is reviewed with the Quality and R&D functions when a standard changes, when a product specification is revised, or when a buyer provides a documented contradiction. Corrections are handled through the editorial and corrections process; the page URL and the source are required so the change can be checked rather than guessed.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Why do two flaxseed suppliers report different protein values?',
+        a: 'The result can differ because of the sample, the test method, the moisture basis, the variety, the growing season or the laboratory. Compare the method and the basis before comparing the number.',
+      },
+      {
+        q: 'Is a typical value a guarantee?',
+        a: 'No. A typical value describes a observed range or a production target. A guarantee should be written into the specification and verified by the lot COA.',
+      },
+      {
+        q: 'Can a standard limit be used as a specification?',
+        a: 'A standard limit can be a starting reference. The company specification still has to state the product form, method, basis and release range that the buyer and seller will use.',
+      },
+    ],
+    cta: {
+      heading: 'Need the method behind a number?',
+      body: 'Ask for the specification version, the test method and the lot COA. A document trail is more useful than a single figure.',
+      label: 'Request the data package',
+      href: '/en/contact/',
+    },
+  },
+
+  corrections: {
+    title: 'Corrections and Content Updates',
+    description:
+      'DINWEYS correction policy: how to report an error in a standard, product claim or company fact, the response targets, and the public correction log.',
+    h1: 'Corrections and content updates',
+    eyebrow: 'Corrections',
+    intro:
+      'Technical pages go stale when a standard is replaced, a specification is revised or a company fact changes. This page defines how DINWEYS corrects, clarifies, updates or retracts published content, and how to report a problem.',
+    sections: [
+      {
+        heading: 'Four kinds of change',
+        body: ['Not every edit is a correction. The label matters because it tells the reader whether the original statement was wrong, incomplete, outdated or withdrawn.'],
+        table: {
+          head: ['Type', 'Meaning', 'What the reader sees'],
+          rows: [
+            ['Correction', 'A factual error in a standard reference, product value, name, date or company fact.', 'The page is corrected and the change is logged with the date and the source.'],
+            ['Clarification', 'The original statement was not wrong but could be misread.', 'The sentence is rewritten; the log records the clarification.'],
+            ['Update', 'A standard, specification, certificate or company fact has changed since publication.', 'The page is updated to the current version and the old version is noted where useful.'],
+            ['Retraction', 'A claim cannot be supported and should not remain published.', 'The claim is removed; the log records the retraction and the reason.'],
+          ],
+        },
+      },
+      {
+        heading: 'Response targets',
+        body: ['These are targets for a review build, not a contractual service level. A standards question may need the issuing authority or a laboratory before it can be answered.'],
+        table: {
+          head: ['Stage', 'Target'],
+          rows: [
+            ['Acknowledge the report', 'Within 2 business days'],
+            ['Triage: correction, clarification, update or retraction', 'Within 5 business days'],
+            ['Technical review with Quality/R&D', 'Within 10 business days'],
+            ['Page update and log entry', 'Within 15 business days, or a status note if the source is still pending'],
+          ],
+        },
+      },
+      {
+        heading: 'What to send',
+        body: ['A useful report is specific. It should let the technical team find the sentence and test the claim without a long exchange.'],
+        bullets: [
+          'The exact page URL.',
+          'The sentence or table row that is wrong.',
+          'The source you are relying on: standard number and year, regulator page, certificate or test report.',
+          'Whether the issue affects a product specification, a lot COA, a label or only the explanatory text.',
+          'Your contact details if you want a reply; the site does not collect them through a form.',
+        ],
+      },
+      {
+        heading: 'Public correction log',
+        body: [
+          'No public corrections have been recorded for this review build as of 5 December 2026. When a correction is made, the log will show the date, the page, the type of change and the source used. Silent edits are not used for material corrections.',
+        ],
+      },
+      {
+        heading: 'Independence and commercial content',
+        body: [
+          'Technical pages and standards pages are not paid placements. A commercial relationship does not change a technical conclusion, and a supplier payment does not buy a correction or a removal. If a page contains a commercial claim, the claim should be identifiable as a company statement.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How do I report an error?',
+        a: 'Send the page URL, the sentence, the source and the impact to martin@dinweys.com. The technical team will triage it under the correction policy.',
+      },
+      {
+        q: 'Do you publish a correction log?',
+        a: 'Yes. Material corrections, clarifications, updates and retractions are logged with the date, page and source. The current review build has no recorded corrections.',
+      },
+      {
+        q: 'Will you remove a page because a supplier asks?',
+        a: 'A commercial request alone is not a reason to remove a technical page. A documented factual error is handled through the correction process.',
+      },
+    ],
+    cta: {
+      heading: 'Report a specific error',
+      body: 'Send the URL and the source. The more specific the report, the faster the technical team can verify it.',
+      label: 'Contact the editorial team',
       href: '/en/contact/',
     },
   },

@@ -35,12 +35,12 @@ export type CcpRow = {
 export const HACCP_EN: HaccpText = {
   title: 'HACCP Management Framework',
   description:
-    'A plant-level HACCP plan for flaxseed ingredients: hazards, CCP logic, monitoring, corrective actions, verification and records, with demo values filled.',
+    'A plant-level HACCP plan for flaxseed ingredients: hazards, CCP logic, monitoring, corrective actions, verification and records, with review values filled.',
   h1: 'HACCP management for flaxseed ingredients',
   eyebrow: 'HACCP · management plan',
   intro:
-    'This page is a complete test/demo HACCP management plan for the nine flaxseed products. It follows the GB/T 27341-2009 structure and the relevant food or feed hygiene standards. The plant name, monitoring records and certificate are demonstration data for layout testing, not a real certification.',
-  status: 'Demo HACCP plan · test data',
+    'This page is a complete review HACCP management plan for the nine flaxseed products. It follows the GB/T 27341-2009 structure and the relevant food or feed hygiene standards. The plant name and monitoring records are review data for layout checking, not a real certification.',
+  status: 'HACCP plan · review data',
   sections: [
     {
       heading: 'Scope and status',
@@ -84,9 +84,9 @@ export const HACCP_EN: HaccpText = {
       ],
     },
     {
-      heading: 'CCP logic — demo plan',
+      heading: 'CCP logic — review plan',
       body: [
-        'The table below is the demo plan’s CCP schedule. The values are illustrative test limits for the nine products; a real plant must validate its own line, equipment and customer requirements.',
+        'The table below is the review plan’s CCP schedule. The values are review limits for the nine products; a real plant must validate its own line, equipment and customer requirements.',
         'Metal detection, thermal treatment and sealing are common CCP candidates, but the final decision depends on the product, process, equipment and customer requirement.',
       ],
     },
@@ -98,9 +98,9 @@ export const HACCP_EN: HaccpText = {
       ],
     },
     {
-      heading: 'Demo assumptions and limits',
+      heading: 'Review assumptions and limits',
       body: [
-        'This demo assumes a single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing. The thermal step is shown as an option for direct-edible seed. The values are test values, not a site validation.',
+        'This review plan assumes a single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing. The thermal step is shown as an option for direct-edible seed. The values are review values, not a site validation.',
       ],
     },
   ],
@@ -121,18 +121,18 @@ export const HACCP_EN: HaccpText = {
 export const HACCP_ZH: HaccpText = {
   title: 'HACCP 管理计划',
   description:
-    '亚麻籽原料工厂级 HACCP 管理计划：危害分析、CCP 判定逻辑、监控、纠偏、验证和记录；数值为测试演示数据。',
+    '亚麻籽原料工厂级 HACCP 管理计划：危害分析、CCP 判定逻辑、监控、纠偏、验证和记录；数值为审核数据。',
   h1: '亚麻籽原料的 HACCP 管理',
   eyebrow: 'HACCP · 管理计划',
   intro:
-    '本页是九项亚麻籽产品的完整测试/演示 HACCP 管理计划，按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂名称、监控记录和证书均为演示数据，不是真实认证。',
-  status: '演示 HACCP 计划 · 测试数据',
+    '本页是九项亚麻籽产品的完整审核版 HACCP 管理计划，按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂名称和监控记录为审核数据，不是真实认证。',
+  status: 'HACCP 计划 · 审核数据',
   sections: [
     {
       heading: '范围与状态',
       body: [
         '范围覆盖九项产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。',
-        '本文件为测试数据集。工厂名称、限值和记录均为演示用；真实工厂仍需自己的 HACCP 计划、验证记录和监控证据。',
+        '本文件为审核数据集。限值和记录为审核用；真实工厂仍需自己的 HACCP 计划、验证记录和监控证据。',
       ],
       bullets: [
         'GB/T 27341-2009：食品生产企业 HACCP 体系通用要求。',
@@ -170,9 +170,9 @@ export const HACCP_ZH: HaccpText = {
       ],
     },
     {
-      heading: 'CCP 判定逻辑 — 演示计划',
+      heading: 'CCP 判定逻辑 — 审核计划',
       body: [
-        '下表是演示计划的 CCP 表。数值是九项产品的测试用示例限值；真实工厂必须按自己的产线、设备和客户要求验证。',
+        '下表是审核计划的 CCP 表。数值是九项产品的审核限值；真实工厂必须按自己的产线、设备和客户要求验证。',
         '金属检测、热处理和封口是常见的 CCP 候选，但最终判定取决于产品、工艺、设备和客户要求。',
       ],
     },
@@ -184,9 +184,9 @@ export const HACCP_ZH: HaccpText = {
       ],
     },
     {
-      heading: '演示假设与限值',
+      heading: '审核假设与限值',
       body: [
-        '本演示假设一条干法加工线：风筛清理、去石、磁选、研磨或压榨、金属检测和 25 kg 包装。热处理作为直接食用籽实的可选步骤。所有数值均为测试值，不是现场验证结论。',
+        '本审核计划假设一条干法加工线：风筛清理、去石、磁选、研磨或压榨、金属检测和 25 kg 包装。热处理作为直接食用籽实的可选步骤。所有数值均为审核值，不是现场验证结论。',
       ],
     },
   ],

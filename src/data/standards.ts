@@ -3,6 +3,7 @@ export type StandardKind = 'GB' | 'GB/T' | 'LS/T' | 'NY/T' | 'NHC letter' | 'MOA
 export type StandardRef = {
   key: string;
   code: string;
+  codeEn?: string;
   name: string;
   nameZh: string;
   kind: StandardKind;
@@ -165,6 +166,7 @@ export const STANDARDS: Record<string, StandardRef> = {
   'NHC 2017 letter': {
     key: 'NHC 2017 letter',
     code: '国卫办食品函〔2017〕1259号',
+    codeEn: 'NHC letter 2017 No. 1259',
     name: 'NHC letter on the applicable standard for edible flaxseed',
     nameZh: '国家卫生计生委办公厅关于通报亚麻籽适用标准的函',
     kind: 'NHC letter',
@@ -175,6 +177,7 @@ export const STANDARDS: Record<string, StandardRef> = {
   'MOA feed catalogue': {
     key: 'MOA feed catalogue',
     code: '农业农村部《饲料原料目录》',
+    codeEn: 'MOA feed ingredient catalogue',
     name: 'Ministry of Agriculture and Rural Affairs — Feed ingredient catalogue',
     nameZh: '农业农村部《饲料原料目录》',
     kind: 'MOA catalogue',

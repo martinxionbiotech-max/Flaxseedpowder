@@ -12,7 +12,7 @@ const otherLang: Lang = lang === 'en' ? 'zh' : 'en';
 const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${otherLang}/`) : `/${otherLang}/`;
 const nav = NAV[lang];
 const home = lang === 'en' ? '/en/' : '/zh/';
-const switchLabel = lang === 'en' ? '中文' : 'EN';
+const switchLabel = lang === 'en' ? 'ZH' : 'EN';
 ---
 
 <header class="site-header">

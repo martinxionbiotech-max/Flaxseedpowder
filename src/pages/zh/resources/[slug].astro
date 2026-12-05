@@ -23,9 +23,11 @@ const articleSchema = {
   description: article.description,
   datePublished: '2026-12-04',
   dateModified: '2026-12-04',
-  author: { '@type': 'Organization', name: 'DINWEYS' },
-  publisher: { '@type': 'Organization', name: 'DINWEYS' },
+  author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS 质量与研发团队' },
+  publisher: { '@type': 'Organization', name: 'DINWEYS', legalName: '张家口鼎维生物科技有限公司' },
   inLanguage: 'zh-CN',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': path },
 };
 ---
 

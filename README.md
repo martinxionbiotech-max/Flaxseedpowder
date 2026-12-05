@@ -2,7 +2,7 @@
 
 DINWEYS 中英文 B2B 网站，面向宠物食品加工用亚麻籽原料。
 
-当前版本是 **review build**：公司、产品规格、包装、认证、出口和联系方式仍需核实。站点默认 `noindex`，不会把未核实信息当作已发布事实。
+当前版本是 **review build**：公司主体、工厂、认证与联系信息来自业主提供的资料；证书编号和产品规格仍在最终核对。站点默认 `noindex`，不会把未核实信息当作已发布事实。
 
 ## Source documents
 
@@ -62,6 +62,12 @@ PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL
 /en/manufacturing-quality/  /zh/manufacturing-quality/
 /en/export-supply/  /zh/export-supply/
 /en/about/  /zh/about/
+/en/factory/  /zh/factory/
+/en/certifications/  /zh/certifications/
+/en/rnd-lab/  /zh/rnd-lab/
+/en/editorial/  /zh/editorial/
+/en/methodology/  /zh/methodology/
+/en/corrections/  /zh/corrections/
 /en/resources/  /zh/resources/
 /en/contact/  /zh/contact/
 /en/quality-assurance/  /zh/quality-assurance/

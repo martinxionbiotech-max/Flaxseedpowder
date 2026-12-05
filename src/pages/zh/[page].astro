@@ -13,6 +13,69 @@ export function getStaticPaths() {
 
 const { page, pageKey } = Astro.props;
 const path = `/zh/${pageKey}/`;
+const pageSchema = pageKey === 'about' ? {
+  '@type': 'AboutPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS 质量与研发团队' },
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'DINWEYS',
+    legalName: '张家口鼎维生物科技有限公司',
+    url: 'https://dinweys.com/',
+    sameAs: ['https://dinweys.com/', 'https://flaxseedspro.com/', 'https://data.flaxseedspro.com/'],
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '河北省张家口市桥东区北方硅谷 3 号楼',
+      addressLocality: '张家口市',
+      addressRegion: '河北省',
+      addressCountry: 'CN',
+    },
+  },
+} : pageKey === 'contact' ? {
+  '@type': 'ContactPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS 质量与研发团队' },
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'DINWEYS',
+    legalName: '张家口鼎维生物科技有限公司',
+    email: 'martin@dinweys.com',
+    telephone: '+86 13323237275',
+  },
+} : ['factory', 'certifications', 'rnd-lab', 'editorial'].includes(pageKey) ? {
+  '@type': 'WebPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS 质量与研发团队' },
+  inLanguage: 'zh-CN',
+} : pageKey === 'methodology' ? {
+  '@type': 'TechArticle',
+  headline: page.title,
+  description: page.description,
+  datePublished: '2026-12-05',
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS 质量与研发团队' },
+  inLanguage: 'zh-CN',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': path },
+} : pageKey === 'corrections' ? {
+  '@type': 'WebPage',
+  name: page.title,
+  description: page.description,
+  dateModified: '2026-12-05',
+  author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS 质量与研发团队' },
+  inLanguage: 'zh-CN',
+} : null;
+
 ---
 
 <BaseLayout
@@ -25,6 +88,7 @@ const path = `/zh/${pageKey}/`;
     { hreflang: 'zh-CN', href: path },
     { hreflang: 'x-default', href: `/` },
   ]}
+  jsonLd={pageSchema ? [pageSchema] : []}
   breadcrumbs={[
     { name: '首页', href: '/zh/' },
     { name: page.eyebrow, href: path },

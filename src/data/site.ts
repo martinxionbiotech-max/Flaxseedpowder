@@ -9,10 +9,20 @@ export const SITE = {
   url: siteUrl,
   reviewMode,
   indexable: Boolean(siteUrl) && !reviewMode,
-  contactEmail: import.meta.env.PUBLIC_CONTACT_EMAIL || 'sales@dinweys.example',
-  contactPhone: import.meta.env.PUBLIC_CONTACT_PHONE || '+86 138 0000 0000',
+  legalName: 'Zhangjiakou Dingwei Biotechnology Co., Ltd.',
+  legalNameZh: '张家口鼎维生物科技有限公司',
+  contactEmail: import.meta.env.PUBLIC_CONTACT_EMAIL || 'martin@dinweys.com',
+  contactPhone: import.meta.env.PUBLIC_CONTACT_PHONE || '+86 13323237275',
+  address: '3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China',
+  addressZh: '河北省张家口市桥东区北方硅谷 3 号楼',
+  siteArea: '20,000 m²',
+  productionArea: '4,000 m²',
+  employees: 308,
+  uscc: '91130702MADY9DX57U',
+  customs: '1307961A3J',
+  sameAs: ['https://dinweys.com/', 'https://flaxseedspro.com/', 'https://data.flaxseedspro.com/'],
   description:
-    'DINWEYS is a flaxseed ingredient brand focused on the technical and sourcing questions that matter to pet food manufacturers.',
+    'DINWEYS is the flaxseed ingredient brand of Zhangjiakou Dingwei Biotechnology Co., Ltd., a 20,000 m² manufacturer in Zhangjiakou, Hebei, with 308 employees, R&D and a laboratory.',
 };
 
 export const NAV = {
@@ -37,19 +47,19 @@ export const NAV = {
 } as const;
 
 export const REVIEW_NOTICE = {
-  en: 'Demo build — company, product, packaging and regulatory details are test data. No specification, certificate or price on this site is a quotation.',
-  zh: '演示版 — 公司、产品、包装与法规资料为测试数据。本站展示的规格、证书或价格均不构成报价。',
+  en: 'Review build — factory and certification details are supplied by the owner; certificate scopes and product specifications remain under final review. No specification, certificate or price on this site is a quotation.',
+  zh: '审核版 — 工厂与认证资料由业主提供；证书范围和产品规格仍在最终核对中。本站展示的规格、证书或价格均不构成报价。',
 } as const;
 
 export const CONTACT_COPY = {
   en: {
     title: 'Contact DINWEYS',
     pending:
-      'Demo channel: sales@dinweys.example and +86 138 0000 0000. Replace with the real receiving channel before commercial use.',
+      'Use martin@dinweys.com or +86 13323237275 for commercial and document enquiries. The site does not use a form.',
   },
   zh: {
     title: '联系 DINWEYS',
     pending:
-      '演示渠道：sales@dinweys.example 与 +86 138 0000 0000。正式使用前请替换为真实收件渠道。',
+      '商务与文件咨询请使用 martin@dinweys.com 或 +86 13323237275。本站不使用表单。',
   },
 } as const;

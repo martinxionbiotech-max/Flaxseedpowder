@@ -15,6 +15,11 @@ const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const products = isZh ? '/zh/products/' : '/en/products/';
 const foodApplications = isZh ? '/zh/applications/food/' : '/en/applications/food/';
 const standards = isZh ? '/zh/standards/' : '/en/standards/';
+const factory = isZh ? '/zh/factory/' : '/en/factory/';
+const certifications = isZh ? '/zh/certifications/' : '/en/certifications/';
+const rnd = isZh ? '/zh/rnd-lab/' : '/en/rnd-lab/';
+const editorial = isZh ? '/zh/editorial/' : '/en/editorial/';
+const companyPages = ['about','factory','certifications','rnd-lab','editorial','methodology','corrections'];
 ---
 
 <section class="page-hero">
@@ -23,6 +28,12 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
       <p class="eyebrow">{page.eyebrow}</p>
       <h1>{page.h1}</h1>
       <p class="lede">{page.intro}</p>
+      {companyPages.includes(pageKey) && (
+        <p class="byline">
+          {isZh ? '作者：DINWEYS 技术编辑团队 · 审核：质量与研发团队 · 更新：2026-12-05 · ' : 'By DINWEYS Technical Editorial Team · Reviewed by Quality & R&D · Updated 5 Dec 2026 · '}
+          <a class="text-link" href={editorial}>{isZh ? '编辑标准' : 'Editorial standards'} →</a>
+        </p>
+      )}
       <div class="hero-actions">
         <a class="btn" href={contact}>{isZh ? '准备询盘' : 'Prepare an enquiry'}</a>
         <a class="text-link" href={products}>{isZh ? '查看产品矩阵' : 'See the product range'} →</a>
@@ -31,10 +42,28 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '阅读方式' : 'How to read this page'}</span>
       <p>{isZh ? '本页解释产品形态、采购判断和资料边界。具体规格、包装、认证与价格以核实后的产品文件为准。' : 'This page explains product forms, buying questions and evidence boundaries. Specifications, packaging, certificates and prices remain subject to verified product documents.'}</p>
-      <span class="status-dot">{isZh ? '演示测试数据' : 'Demo test data'}</span>
+      <span class="status-dot">{isZh ? '审核数据' : 'Review data'}</span>
     </aside>
   </div>
 </section>
+
+{pageKey === 'home' && (
+  <section class="trust-strip" aria-label={isZh ? '公司与工厂事实' : 'Company and factory facts'}>
+    <div class="container trust-grid">
+      <div><strong>20,000 m²</strong><span>{isZh ? '工厂占地' : 'Factory site'}</span></div>
+      <div><strong>4,000 m²</strong><span>{isZh ? '加工线' : 'Production line'}</span></div>
+      <div><strong>308</strong><span>{isZh ? '员工' : 'Employees'}</span></div>
+      <div><strong>ISO</strong><span>{isZh ? '管理体系认证' : 'Management system'}</span></div>
+      <div><strong>SC + Feed</strong><span>{isZh ? '食品与饲料许可' : 'Food & feed licences'}</span></div>
+      <div><strong>1307961A3J</strong><span>{isZh ? '海关备案' : 'Customs registration'}</span></div>
+    </div>
+    <div class="container trust-links">
+      <a class="text-link" href={factory}>{isZh ? '查看工厂' : 'Inside the factory'} →</a>
+      <a class="text-link" href={certifications}>{isZh ? '认证与许可' : 'Certifications'} →</a>
+      <a class="text-link" href={rnd}>{isZh ? '研发与实验室' : 'R&D and laboratory'} →</a>
+    </div>
+  </section>
+)}
 
 <div class="container page-body">
   <div class="content-column">

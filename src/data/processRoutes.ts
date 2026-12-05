@@ -98,8 +98,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     coProductZh: '本路线无联产品',
     control: `Mesh distribution, moisture, oil exposure and metal control`,
     controlZh: `目数分布、水分、油脂暴露和金属控制`,
-    note: 'The demo route uses a hammer mill and the named screener; the test specification presents the powder as full-fat.',
-    noteZh: '演示路线使用锤式磨和对应目数筛分机；测试规格按全脂粉展示。'
+    note: 'The review route uses a hammer mill and the named screener; the review specification presents the powder as full-fat.',
+    noteZh: '审核路线使用锤式磨和对应目数筛分机；审核规格按全脂粉展示。'
   })),
   {
     slug: 'flaxseed-hulls',
@@ -180,7 +180,7 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     steps: [
       { en: 'Receiving', zh: '接收', noteEn: 'Seed or hull identity and lot check', noteZh: '籽实或皮壳身份和批次检查' },
       { en: 'Cleaning', zh: '清理', noteEn: 'Foreign matter removal', noteZh: '去除异物' },
-      { en: 'Aqueous extraction', zh: '水提', noteEn: 'Demo extraction: 85°C for 90 min', noteZh: '演示提取：85°C、90 分钟' },
+      { en: 'Aqueous extraction', zh: '水提', noteEn: 'Review extraction: 85°C for 90 min', noteZh: '审核提取：85°C、90 分钟' },
       { en: 'Separation', zh: '分离', noteEn: 'Solid/liquid separation', noteZh: '固液分离' },
       { en: 'Concentration', zh: '浓缩', noteEn: 'Water removal', noteZh: '去除水分' },
       { en: 'Purification / drying', zh: '纯化/干燥', noteEn: 'Grade and viscosity control', noteZh: '等级和黏度控制' },
@@ -192,7 +192,7 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     coProductZh: '取决于提取路线',
     control: 'Viscosity, purity, ash, heavy metals and microbiology',
     controlZh: '黏度、纯度、灰分、重金属和微生物',
-    note: 'The demo route uses aqueous extraction from seed, followed by separation, concentration, purification, drying and milling.',
-    noteZh: '演示路线以籽实为原料，经水提、分离、浓缩、纯化、干燥和粉碎。'
+    note: 'The review route uses aqueous extraction from seed, followed by separation, concentration, purification, drying and milling.',
+    noteZh: '审核路线以籽实为原料，经水提、分离、浓缩、纯化、干燥和粉碎。'
   },
 ];
