@@ -216,6 +216,19 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
 /* Product */
 .product-hero { background: linear-gradient(120deg, #ebe5d6 0%, var(--paper) 72%); }
 .product-meta { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin: 18px 0 24px; color: var(--ink-soft); font-size: .82rem; }
+.price-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin: 4px 0 20px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+.price-band span { font-family: var(--mono); font-size: .66rem; letter-spacing: .06em; text-transform: uppercase; color: var(--clay); }
+.price-band strong { font-family: var(--serif); font-weight: 400; font-size: 1.25rem; color: var(--forest); }
+.price-band small { flex-basis: 100%; color: var(--ink-soft); font-size: .68rem; line-height: 1.45; }
 .grade-list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 22px; }
 .grade-list li { border: 1px solid var(--line); background: #fff; padding: 5px 9px; font-family: var(--mono); font-size: .68rem; color: var(--ink-soft); letter-spacing: .02em; }
 .hero-note-with-photo { border-top: 0; padding-top: 0; }
