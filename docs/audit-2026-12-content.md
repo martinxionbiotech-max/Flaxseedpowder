@@ -207,3 +207,67 @@ Verified after deployment: 8 product photos, 4 factory photos, 16 Product schema
 - A serving-reference flaxseed-oil photograph was added to the oil page with an explicit “not a lot photograph, specification or COA” caption.
 - The two branded bowl photographs were not used because their cards visibly read `NORTHERN CHINA ORIGINING` and `DNWAYS`; publishing those would put a wrong brand and a typo on the site. The unbranded macros were used instead.
 - Product-schema image coverage is now 8 of 13 product identities per language; the remaining five identities have no corresponding supplied photograph.
+
+## Round 5 — full audit after P0 + P1
+
+- Audit object: current production build, **163 HTML pages + 404**, 81 English + 81 Chinese + root selector.
+- This round includes the Powder & Mesh, Quality/COA, China Sourcing, Cake/Meal/Oil and Pet Food pillars.
+- Baseline before the pillar work: 121 pages; current page count after 42 new bilingual pages: **163**.
+
+### Score
+
+| Dimension | Weight | Score | Weighted |
+|---|---:|---:|---:|
+| Completeness | 15% | 95 | 14.25 |
+| SEO | 20% | 92 | 18.40 |
+| AIO | 15% | 92 | 13.80 |
+| Data consistency | 15% | 94 | 14.10 |
+| Originality | 15% | 88 | 13.20 |
+| Subjective viewpoint | 10% | 85 | 8.50 |
+| Content depth | 10% | 88 | 8.80 |
+| **Total** | **100%** |  | **91.1 / 100** |
+
+E-E-A-T lens: **81.2 / 100** (Experience 82, Expertise 85, Authoritativeness 75, Trust 82). The remaining loss is evidence, not writing volume: certificate scope/numbers, a named reviewer and the last product photos.
+
+### Current evidence
+
+- **163 HTML pages**, **163 sitemap URLs**, **163 Markdown sidecars**.
+- **52 Article pages** (26 per language), **51 FAQPage schemas**.
+- **5 live pillars**: Powder & Mesh; Quality, Safety & COA; China Sourcing; Cake, Meal & Oil; Pet Food.
+- Resources hub: **6 / 5 / 5 / 5 / 5 cards** across the five pillars; no unassigned “Other buyer notes”.
+- Resource pages: 26 per language; English median **1,212 words**; Chinese median **1,610 Han characters**.
+- 0 broken internal links, 0 orphan pages, 0 unreachable pages, 0 forms, 0 H1 mismatches.
+- Click depth: 33 at depth 1, 80 at depth 2, 49 at depth 3.
+- Canonical 163/163; hreflang 163 pages / 326 reciprocal pairs / 0 issues; no noindex.
+- English CJK: 0. All English descriptions in the 140–155 range; the 81 description-range flags are the script’s Latin rule applied to Chinese pages.
+- True external citations: 74/81 English pages and 74/81 Chinese pages; legal/contact pages intentionally have none.
+- Explicit stance pages: 27/163 raw; editorial denominator is 27/27 (26 resource articles + methodology). The raw percentage is diluted by product, legal and support pages.
+- Near-duplicate maximum **0.498**; no pair above 0.50; highest new-page pair **0.129**.
+- Product photography: 9 primary product images + 4 factory photos; images are WebP and live-verified. The cropped dish image is correctly mapped to flaxseed hulls, not brown seed.
+
+### Remaining shortfalls
+
+1. **Product pages do not link to the pillar articles.** Every one of the 13 product pages has only the shared “Resources” footer link; there are no contextual “Further reading” cards. This is now the largest internal-link gap. The articles link to products, but the reverse path is missing.
+2. **Five existing articles remain shorter than the new cluster standard.** `press-cake-vs-meal` (680 words), `full-fat-flaxseed-specifications` (691), `china-flaxseed-supplier-checklist` (705), `flaxseed-powder-vs-meal` (721) and `read-flaxseed-coa` (741) are below the 900–1,100-word cluster target.
+3. **P2 is not built.** Fractions (hulls, gum, kernel, kernel oil, hull powder) have product/spec pages but no pillar. This is 6 planned pages per language: 1 pillar + 5 clusters.
+4. **One Chinese FAQ/schema parity gap.** The English `flaxseed-powder-guide` has an FAQPage; the Chinese counterpart does not, so the audit count is 51 rather than 52.
+5. **Product schema still has no `offers`.** Images now cover 9 product identities, but no approved public price exists. The schema should remain entity-only unless a price/offer policy is approved.
+6. **Application depth remains limited.** The pet-food pillar covers dog, cat, oil-vs-ground and fibre, but there are only two commercial application pages. The next application layer should be product-specific rather than another generic hub.
+7. **Thin support pages remain:** `/en/specifications/` (505 words), `/en/packaging-logistics/` (461), `/en/technical-data/` (around 500) are not pillar-level assets; they need decision tables or should remain supporting pages.
+8. **Owner evidence is still missing** for certificate numbers/scopes, named reviewer, and five product identities without photography.
+
+### Priority fix list
+
+| # | Fix | Est. score gain | Effort |
+|---|---|---:|---:|
+| 1 | Add two contextual article links to every product page; map powder, seed, cake, oil and fraction products to the relevant pillar chapters | +1.0 | 3 h |
+| 2 | Upgrade the five existing articles to 900–1,100 words; add the missing Chinese powder FAQ and source/FAQ parity | +0.8 | 8 h |
+| 3 | Build P2 Fractions: 1 pillar + 5 clusters per language, then attach hulls/gum/kernel product pages | +1.2 | 20 h |
+| 4 | Add the remaining product photos or explicitly mark “photo pending” without a stock substitute | E-E-A-T +2 | owner |
+| 5 | Decide Product schema offer policy; add only an approved public price/offer, not a placeholder | +0.4 | owner |
+| 6 | Add certificate scope/numbers and a named technical reviewer | E-E-A-T +3–4 | owner |
+| 7 | Add a decision table to the three thin support pages, or fold them into the relevant pillar | +0.4 | 4 h |
+
+### Verdict
+
+The site has moved from a flat five-article library to a five-pillar content architecture with consistent sources, stances, sidecars and schema. The next bottleneck is no longer content production; it is **distribution and completion**: connect product pages to the pillars, upgrade the five legacy articles, and finish the fractions pillar.
