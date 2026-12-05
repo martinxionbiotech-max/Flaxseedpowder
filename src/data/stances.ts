@@ -22,6 +22,30 @@ export const EN_STANCES: Record<string, Stance> = {
       'We would make fat, moisture, particle size and oxidation indicators the first page of a full-fat specification. A protein headline can hide a coarse or overheated powder. Ask for the sieve method and a storage trial, not only a typical analysis. The exception is a customer using the powder as a minor carrier; there, flow and absorption may matter more than ALA.',
     ],
   },
+  'flaxseed-powder-guide': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would write the product identity before the mesh number. Whole-seed full-fat, partially defatted and cake-derived powders are different purchases, even when a supplier quotes the same screen size. Then require the sieve method, analytical basis, packing condition and a production-style sample. The exception is a closed customer specification that already locks those fields; even then, verify the lot and retained sample.',
+    ],
+  },
+  'flaxseed-powder-mesh-selection': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would not default to 80 mesh because it sounds like a safe middle. Test 40, 80 and 120 with the same sieve method and the same dry-blend procedure, then record dust, feed stability, dispersion and clean-down. The winning sample is the one the line can run consistently, not the one with the finest number. The exception is a process already validated around one mesh.',
+    ],
+  },
+  'flaxseed-powder-flow-dust-dispersion': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would ask for a lot sample and one method sheet before arguing about mesh. The useful evidence is a sieve distribution plus bulk density and a trial at the real transfer and mixing points. A single passing result cannot predict dust or segregation. If suppliers use different methods, normalise the test before comparing. The exception is a line with no meaningful dust or flow constraint.',
+    ],
+  },
+  'flaxseed-powder-oxidation-storage': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would make packaging, sampling point and holding conditions part of the powder specification, not an afterthought. For every oil-bearing powder, ask when the oxidation sample was taken and how the pack limits oxygen, light and moisture. Accept limits only from the agreed specification or purchase contract. The exception is a short, fully contained trial; still retain a sealed reference sample.',
+    ],
+  },
   'press-cake-vs-meal': {
     heading: 'In our view',
     paragraphs: [
@@ -59,6 +83,30 @@ export const ZH_STANCES: Record<string, Stance> = {
     heading: '我们的看法',
     paragraphs: [
       '全脂粉规格的第一页应放脂肪、水分、粒度和氧化指标。只给一个蛋白数字，可能掩盖粗颗粒或过热粉。要筛分方法和储存试验，不只看典型值。例外是客户只把粉当少量载体；这种情况下，流动性和吸附性可能比 ALA 更重要。',
+    ],
+  },
+  'flaxseed-powder-guide': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们会先写产品身份，再写目数。整粒全脂、部分脱脂和饼来源粉是三种采购对象，即使供应商报出同一筛号也不能混比。随后要求筛分方法、分析基准、包装条件和生产状态样品。例外是客户受控规格已经锁定这些字段；即便如此，翻单前仍要核对批次与留样。',
+    ],
+  },
+  'flaxseed-powder-mesh-selection': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们不会因为 80 目听起来居中就默认选它。应使用同一筛分方法和同一干混程序比较 40、80、120 目，记录扬尘、给料稳定性、分散和清洗。能稳定跑通产线的样品才是合适选择，而不是数字最细的样品。例外是工艺已经围绕某一眼数完成验证。',
+    ],
+  },
+  'flaxseed-powder-flow-dust-dispersion': {
+    heading: '我们的看法',
+    paragraphs: [
+      '先索取目标批次样品和同一套方法，再讨论目数。有用的证据是筛组分布、堆积密度，以及在实际转料和混合点的试验记录。单张筛通过率不能预测扬尘或分级。供应商方法不同，就先统一测试口径再比较。例外是现场确实没有明显的扬尘或流动限制。',
+    ],
+  },
+  'flaxseed-powder-oxidation-storage': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们会把包装、取样点和暂存条件写进粉体规格，而不是留到事后补问。含油粉要说明氧化样品何时取得，以及包装如何限制氧气、光照和水分。限值只接受双方规格或合同中的约定。例外是短周期、完全受控的试验；即便如此也要留参考样。',
     ],
   },
   'press-cake-vs-meal': {

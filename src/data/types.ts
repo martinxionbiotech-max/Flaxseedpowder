@@ -15,6 +15,8 @@ export type Section = {
 
 export type FAQ = { q: string; a: string };
 
+export type ArticleSource = { label: string; href: string };
+
 export type PageContent = {
   title: string;
   description: string;
@@ -64,4 +66,8 @@ export type ArticleContent = {
   sections: Section[];
   faqs?: FAQ[];
   related: string[];
+  pillar?: string;
+  order?: number;
+  sources?: ArticleSource[];
+  relatedProducts?: string[];
 };

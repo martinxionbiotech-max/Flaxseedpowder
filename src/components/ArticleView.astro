@@ -2,6 +2,7 @@
 import type { ArticleContent, Lang } from '../data/types';
 import { EN_ARTICLES } from '../data/articles-en';
 import { ZH_ARTICLES } from '../data/articles-zh';
+import { PRODUCTS } from '../data/products';
 import ReferenceLinks from './ReferenceLinks.astro';
 import StanceBlock from './StanceBlock.astro';
 import { EN_STANCES, ZH_STANCES } from '../data/stances';
@@ -13,6 +14,9 @@ const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const resources = isZh ? '/zh/resources/' : '/en/resources/';
 const all = isZh ? ZH_ARTICLES : EN_ARTICLES;
 const related = article.related.map((slug) => all[slug]).filter(Boolean);
+const productMap = new Map(PRODUCTS.map((product) => [product.slug, product]));
+const relatedProducts = (article.relatedProducts ?? []).map((slug) => productMap.get(slug)).filter(Boolean);
+const productHref = (slug: string) => `${isZh ? '/zh' : '/en'}/products/${slug}/`;
 const editorial = isZh ? '/zh/editorial/' : '/en/editorial/';
 const stance = (isZh ? ZH_STANCES : EN_STANCES)[article.slug];
 ---
@@ -68,6 +72,22 @@ const stance = (isZh ? ZH_STANCES : EN_STANCES)[article.slug];
       </section>
     )}
 
+    {article.sources && article.sources.length > 0 && (
+      <section class="content-section source-block">
+        <h2>{isZh ? '资料来源' : 'Sources'}</h2>
+        <ul>
+          {article.sources.map((source) => (
+            <li><a href={source.href} rel="noopener noreferrer">{source.label}</a></li>
+          ))}
+        </ul>
+        <p class="micro">
+          {isZh
+            ? '所列来源用于核对标准范围与方法口径，不证明 DINWEYS 任一批次、规格、证书或市场准入。'
+            : 'Sources are provided for checking scope and method references. They do not prove a DINWEYS lot, specification, certificate or market approval.'}
+        </p>
+      </section>
+    )}
+
     <ReferenceLinks lang={lang} pageKey="resources" />
 
     {related.length > 0 && (
@@ -78,6 +98,35 @@ const stance = (isZh ? ZH_STANCES : EN_STANCES)[article.slug];
             <a class="related-card" href={`${isZh ? '/zh' : '/en'}/resources/${item.slug}/`}>
               <span>{item.eyebrow}</span>
               <strong>{item.title}</strong>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {relatedProducts.length > 0 && (
+      <section class="content-section">
+        <h2>{isZh ? '相关产品' : 'Related products'}</h2>
+        <div class="catalog-grid">
+          {relatedProducts.map((product) => (
+            <a class:list={['catalog-card', product.image && 'catalog-card-with-image']} href={productHref(product.slug)}>
+              {product.image && (
+                <span class="catalog-card-media">
+                  <img
+                    src={product.image.src}
+                    alt={isZh ? product.image.altZh : product.image.alt}
+                    width={product.image.width}
+                    height={product.image.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+              )}
+              <span class="catalog-card-body">
+                <span class="catalog-form">{isZh ? product.formZh : product.form}</span>
+                <strong>{isZh ? product.nameZh : product.name}</strong>
+                <span class="catalog-process">{isZh ? product.processZh : product.process}</span>
+              </span>
             </a>
           ))}
         </div>

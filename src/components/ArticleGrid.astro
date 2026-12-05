@@ -6,24 +6,68 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const isZh = lang === 'zh';
 const articles = Object.values(isZh ? ZH_ARTICLES : EN_ARTICLES);
+const byOrder = (a: typeof articles[number], b: typeof articles[number]) => (a.order ?? 999) - (b.order ?? 999);
+const pillarKeys = [...new Set(articles.map((article) => article.pillar).filter((pillar): pillar is string => Boolean(pillar)))];
+const pillarGroups = pillarKeys.map((key) => {
+  const entries = articles.filter((article) => article.pillar === key).sort(byOrder);
+  const pillar = entries.find((article) => article.order === 0) ?? entries[0];
+  const chapters = entries.filter((article) => article !== pillar);
+  return { key, pillar, chapters, entries };
+}).filter((group) => group.pillar);
+const otherArticles = articles.filter((article) => !article.pillar).sort(byOrder);
+const chapterLabel = (count: number) => isZh
+  ? `支柱指南 · ${count} 章`
+  : `Pillar guide · ${count} ${count === 1 ? 'chapter' : 'chapters'}`;
+const noteLabel = (count: number) => isZh ? `${count} 篇采购笔记` : `${count} buyer ${count === 1 ? 'note' : 'notes'}`;
+const articleLabel = (article: typeof articles[number]) => {
+  if (article.order === 0) return isZh ? '支柱指南' : 'Pillar guide';
+  if (article.order) return isZh ? `第 ${article.order} 章` : `Chapter ${article.order}`;
+  return article.eyebrow;
+};
 ---
 
 <section class="article-catalog">
   <div class="container">
     <div class="catalog-head">
-      <p class="eyebrow">{isZh ? '首批文章' : 'First notes'}</p>
-      <h2>{isZh ? '从采购问题开始读' : 'Start with a buying question'}</h2>
-      <p>{isZh ? '五篇短文对应产品区别、COA、规格、压榨形态和供应商提问。' : 'Five short notes on product form, COA, specification, pressed solids and supplier questions.'}</p>
+      <p class="eyebrow">{isZh ? '知识库' : 'Resource library'}</p>
+      <h2>{isZh ? '先读支柱，再按章节深入' : 'Start with the pillar, then follow the chapters'}</h2>
+      <p>{isZh ? '已上线的支柱按决策顺序组织章节；尚未归入支柱的采购笔记单独列出。' : 'Live pillars organize their chapters in decision order. Buyer notes not yet assigned to a pillar remain separate.'}</p>
     </div>
-    <div class="article-grid">
-      {articles.map((article) => (
-        <a class="article-card" href={`${isZh ? '/zh' : '/en'}/resources/${article.slug}/`}>
-          <span class="catalog-form">{article.eyebrow}</span>
-          <strong>{article.title}</strong>
-          <span>{article.description}</span>
-          <span class="read-more">{isZh ? '阅读全文' : 'Read the note'} →</span>
-        </a>
-      ))}
-    </div>
+    {pillarGroups.map((group) => (
+      <section class="catalog-group" aria-labelledby={`resource-group-${group.key}`}>
+        <div class="catalog-group-head">
+          <h3 id={`resource-group-${group.key}`}>{group.pillar.title}</h3>
+          <p>{chapterLabel(group.chapters.length)}</p>
+        </div>
+        <div class="article-grid">
+          {group.entries.map((article) => (
+            <a class:list={['article-card', group.pillar === article && 'article-card-pillar']} href={`${isZh ? '/zh' : '/en'}/resources/${article.slug}/`}>
+              <span class="catalog-form">{articleLabel(article)}</span>
+              <strong>{article.title}</strong>
+              <span>{article.description}</span>
+              <span class="read-more">{isZh ? '阅读全文' : 'Read the note'} →</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+    {otherArticles.length > 0 && (
+      <section class="catalog-group" aria-labelledby="resource-group-other">
+        <div class="catalog-group-head">
+          <h3 id="resource-group-other">{isZh ? '其他采购笔记' : 'Other buyer notes'}</h3>
+          <p>{noteLabel(otherArticles.length)}</p>
+        </div>
+        <div class="article-grid">
+          {otherArticles.map((article) => (
+            <a class="article-card" href={`${isZh ? '/zh' : '/en'}/resources/${article.slug}/`}>
+              <span class="catalog-form">{article.eyebrow}</span>
+              <strong>{article.title}</strong>
+              <span>{article.description}</span>
+              <span class="read-more">{isZh ? '阅读全文' : 'Read the note'} →</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
   </div>
 </section>

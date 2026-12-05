@@ -570,11 +570,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   resources: {
     title: 'Flaxseed Ingredient Knowledge Hub',
     description:
-      'Practical notes on flaxseed powder, cake, oil, specification reading, COA interpretation and supplier questions for pet food and food-grade buyers.',
+      'Pillar-first notes on flaxseed powder and mesh, particle size, oxidation, specifications, COA reading and supplier checks for food and pet-food buyers.',
     h1: 'Flaxseed ingredient notes for buyers and formulators',
     eyebrow: 'Resources',
     intro:
-      'The resource hub is being built around the questions that decide a flaxseed ingredient purchase: which form, which specification, which document, and which supplier answer is actually verifiable.',
+      'The resource hub is organized around pillar guides. The Flaxseed Powder & Mesh pillar is live with chapters on product identity, mesh, flow, storage and specification; more pillars are in preparation.',
     sections: [
       {
         heading: 'A short guide to the first three decisions',
@@ -604,16 +604,14 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'First five guides',
+        heading: 'The live powder pillar',
         body: [
-          'The first five notes cover powder forms, reading a flaxseed COA, key specifications, cake versus milled products, and a China supplier checklist. Product-specific values remain subject to the specification and lot COA.',
+          'Start with the Flaxseed Powder & Mesh pillar, then follow its chapters in decision order: mesh selection, powder versus meal, full-fat specifications, flow and dust, and oxidation and storage. The chapter cards and counts are generated from the library rather than maintained as a fixed list.',
         ],
         bullets: [
-          'Full-fat flaxseed powder vs. flaxseed meal',
-          'How to read a flaxseed ingredient COA',
-          'Specifications to confirm for full-fat powder',
-          'Press cake vs. expeller-pressed meal',
-          'Questions to ask a flaxseed supplier in China',
+          'Use the pillar quick answer to settle identity, mesh, analytical basis and packaging.',
+          'Use the specification and process chapters to prepare a sample request or supplier questionnaire.',
+          'Notes without a pillar remain available in a separate group while their pillar pages are prepared.',
         ],
       },
       {
