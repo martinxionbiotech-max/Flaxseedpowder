@@ -5,6 +5,7 @@
 - Live check: `https://chinaflaxseed.com` returns 200; live CSS hash matches local build `dist/_astro/_page_.BKvdyc3E.css`
 - Build command: `npm run build` → 122 pages (121 content + 404), 121 sitemap URLs
 - Method: `site-audit.py`, `verify-hreflang.py`, live curl checks, custom product/specification and citation checks
+- **Round 2 is appended at the bottom.** The sections above preserve the pre-fix baseline; the current state and post-fix measurements are in “Round 2 — before → after”.
 
 ## Overall score
 
@@ -127,3 +128,59 @@ python3 ~/.hermes/skills/devops/static-site-content-audit/scripts/verify-hreflan
 Current hreflang result: 121 pages with alternates, 242 reciprocal pairs, 0 issues.
 Current robots: `Sitemap: https://chinaflaxseed.com/sitemap-index.xml`.
 Current www check: `200` with no redirect — the only live configuration failure found.
+
+## Round 2 — before → after
+
+Implemented on 2026-12-05 in commit `c4bff68`; deployed to `https://chinaflaxseed.com`.
+
+| Metric | Before | After |
+|---|---:|---:|
+| Content pages / sitemap URLs | 121 / 121 | 121 / 121 |
+| Markdown sidecars | 0 | **121** |
+| HTML pages with `rel=alternate` markdown link | 0 | **121** |
+| `llms.txt` HTML + markdown coverage | 121 HTML only | **121 HTML + 121 markdown** |
+| English commercial titles without buying context | 18 titles ≤35 chars | **13 remain, all legal/support except 2 product titles at 35 chars with “for Pet Food” context** |
+| Homepage description length | 184 | **149** |
+| True external citations, English pages | 24/60 | **53/60** |
+| True external citations, Chinese pages | 36/60 | **53/60** |
+| Pages with an explicit English stance block | 0 | **6 English pages** |
+| Localized Chinese stance blocks | 0 | **6 Chinese pages** |
+| Highest 5-gram similarity | 0.501 | **0.495** |
+| English main-content median | 658 words | **710 words** |
+| Forms | 0 | 0 |
+| Broken internal links | 0 | 0 |
+| Orphan / unreachable pages | 0 / 0 | 0 / 0 |
+| `www` host | 200, no redirect | **301 → apex** (live-verified) |
+
+### What changed
+
+- Product titles now carry `for Pet Food` on every product page; powder titles also keep mesh context.
+- Homepage description was reduced from the owner’s 184-character version to a 149-character version with the same product and market scope.
+- A post-build sidecar generator now writes `index.md` beside every indexable HTML page. Each HTML page links it with `rel="alternate" type="text/markdown"`, and `llms.txt` carries both the HTML and markdown URL.
+- `_headers` sets `Content-Type: text/markdown; charset=utf-8` for `/index.md` and `/*/index.md`; live response confirms the header.
+- Specification, HACCP, process, product-chain and specification-index pages now render the standards reference block. English reference data was also moved back inside the `en` object; the previous nesting made most English reference keys unreachable.
+- Six English editorial pages and six Chinese editorial pages now carry “In our view” / “我们的看法” blocks: recommendation, reason and an exception. They are not copied template text.
+- Brown/golden seed specification notes were differentiated to remove the 0.501 similarity edge; the new maximum is 0.495.
+- `www` now returns 301 to the apex on the live site.
+
+### Residual, not code-fixable here
+
+- `Product` schema still has no `offers` or `image`. The site is quote-based and has no approved product photography; adding a price or a stock image would be false structured data. Decide whether Product remains entity-only or provide an approved offer/image.
+- Certificate numbers, issuing bodies, scopes and expiry dates; named technical reviewer; factory and laboratory photos are still owner inputs.
+- Legal pages still need review by qualified PRC counsel; the site correctly says they are not legal advice.
+- The 60 “description out of range” results are the 60 Chinese pages measured with the Latin 140–155 rule; English interior pages now all fit. This is a script-rule artifact, not a content defect.
+
+### Estimated post-fix score
+
+| Dimension | Weight | Estimated score |
+|---|---:|---:|
+| Completeness | 15% | 92 |
+| SEO | 20% | 91 |
+| AIO | 15% | 86 |
+| Data consistency | 15% | 93 |
+| Originality | 15% | 83 |
+| Subjective viewpoint | 10% | 85 |
+| Content depth | 10% | 84 |
+| **Estimated total** | **100%** | **88.2 / 100** |
+
+E-E-A-T lens estimate: **78.5 / 100** (Experience 76, Expertise 80, Authoritativeness 72, Trust 85). The remaining gap is evidence: named reviewer, certificate scope and real plant images.

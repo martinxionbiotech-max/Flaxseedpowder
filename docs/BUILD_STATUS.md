@@ -71,10 +71,12 @@ H1 != 1: 0
 Title out of range: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-English descriptions: 140–155 characters on interior pages; homepage meta is the owner-supplied 184-character version
+English descriptions: 140–155 characters on interior pages; homepage meta is 149 characters
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
-Pages with external links: 121/121
-Near-duplicate pairs: 83 (max 0.496); product, article and specification families share templates, but each has product- or topic-specific notes
+True external citations: 53/60 English pages, 53/60 Chinese pages; legal/contact pages intentionally have none
+Markdown sidecars: 121; HTML pages with rel=alternate markdown: 121
+Explicit English stance pages: 6 (5 resource articles + methodology); localized Chinese stance pages: 6
+Near-duplicate pairs: 158 (max 0.495); product, article and specification families share templates, but each has product- or topic-specific notes
 ```
 
 ## Deliberately not done
