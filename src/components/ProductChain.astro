@@ -1,0 +1,301 @@
+---
+import type { Lang } from '../data/types';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const prefix = isZh ? '/zh' : '/en';
+const product = (slug: string) => `${prefix}/products/${slug}/`;
+
+type NodeState = 'current' | 'extension' | 'family' | 'route';
+
+type ChainNode = {
+  title: string;
+  note: string;
+  state: NodeState;
+  href?: string;
+  children?: ChainNode[];
+};
+
+type ChainFamily = {
+  id: string;
+  number: string;
+  kicker: string;
+  title: string;
+  summary: string;
+  root: string;
+  rootNote: string;
+  seedLinks: { label: string; href: string }[];
+  branches: ChainNode[];
+};
+
+const statusLabels: Record<NodeState, string> = {
+  current: isZh ? '现有产品页' : 'Current product page',
+  extension: isZh ? '产业链延伸 · 规格待约定' : 'Chain extension · spec to be agreed',
+  family: isZh ? '产品家族页' : 'Family page',
+  route: isZh ? '待明确路线 · 暂无现有产品页' : 'Route to specify · no current SKU',
+};
+
+const legend: { state: NodeState; detail: string }[] = [
+  {
+    state: 'current',
+    detail: isZh ? '已在现有九项产品目录中的独立身份。' : 'A distinct identity already in the nine-product catalogue.',
+  },
+  {
+    state: 'extension',
+    detail: isZh ? '新增的产业链延伸产品页；实测值和放行条件仍待约定。' : 'A new chain-extension product page; release values remain to be agreed.',
+  },
+  {
+    state: 'family',
+    detail: isZh ? '只作为入口，实际放行由选定的 40、80 或 120 目规格书控制。' : 'An entry page only; the selected 40, 80 or 120 mesh sheet controls release.',
+  },
+  {
+    state: 'route',
+    detail: isZh ? '身份和路线需要另行定义，目前不作为现有产品或库存。' : 'The identity and route still need definition; it is not a current product or stock item.',
+  },
+];
+
+const families: ChainFamily[] = [
+  {
+    id: 'press',
+    number: '01',
+    kicker: isZh ? '压榨与研磨' : 'Press and milling',
+    title: isZh ? '压榨路线：油、饼与饼研磨粉' : 'Press route: oil, cake and cake-derived powder',
+    summary: isZh
+      ? '整粒进入压榨后，油和饼同时形成。饼可以继续研磨，但产物必须按饼来源粉单独定义。'
+      : 'Whole seed enters the press, producing oil and cake together. The cake can be milled, but the output must be defined separately as a cake-derived powder.',
+    root: isZh ? '整粒亚麻籽' : 'Whole flaxseed',
+    rootNote: isZh
+      ? '压榨路线的起点。棕色与黄金色是颜色身份，不是籽仁或皮壳组分。'
+      : 'The starting point for the press route. Brown and golden are colour identities, not kernel or hull fractions.',
+    seedLinks: [
+      { label: isZh ? '棕色亚麻籽' : 'Brown flaxseed', href: product('brown-flaxseed') },
+      { label: isZh ? '黄金亚麻籽' : 'Golden flaxseed', href: product('golden-flaxseed') },
+    ],
+    branches: [
+      {
+        title: isZh ? '亚麻籽油' : 'Flaxseed oil',
+        state: 'current',
+        href: product('flaxseed-oil'),
+        note: isZh
+          ? '现有产品页。整粒来源油脂；提取方式和精炼状态必须写明。'
+          : 'Current product page. Whole-seed oil; extraction and refining status must be stated.',
+      },
+      {
+        title: isZh ? '亚麻籽饼' : 'Flaxseed cake',
+        state: 'current',
+        href: product('flaxseed-cake'),
+        note: isZh
+          ? '现有产品页。压榨后的固体副产物，不是研磨粉。'
+          : 'Current product page. The pressed solid co-product, not a milled powder.',
+      },
+      {
+        title: isZh ? '饼研磨粉' : 'Cake-derived flaxseed powder',
+        state: 'route',
+        note: isZh
+          ? '需明确饼原料、研磨路线和独立规格；目前没有现有产品页，也不是全脂粉。'
+          : 'Requires a declared cake input, milling route and separate specification. No current product page; not full-fat powder.',
+      },
+    ],
+  },
+  {
+    id: 'fraction',
+    number: '02',
+    kicker: isZh ? '分离与提取' : 'Separation and extraction',
+    title: isZh ? '分离路线：籽仁、皮壳、仁油、胶与壳粉' : 'Fraction route: kernel, hull, kernel oil, gum and hull powder',
+    summary: isZh
+      ? '籽仁和皮壳先分开，再进入不同产品路线。仁油不是整粒油，壳粉也不是整粒粉。'
+      : 'Kernel and hull separate first, then follow different product routes. Kernel oil is not whole-seed oil, and hull powder is not whole-seed powder.',
+    root: isZh ? '整粒亚麻籽' : 'Whole flaxseed',
+    rootNote: isZh
+      ? '分离路线的起点。籽仁和皮壳比例及分离纯度决定后续产品身份。'
+      : 'The starting point for fraction separation. Kernel and hull yield, plus separation purity, define the downstream identity.',
+    seedLinks: [
+      { label: isZh ? '棕色亚麻籽' : 'Brown flaxseed', href: product('brown-flaxseed') },
+      { label: isZh ? '黄金亚麻籽' : 'Golden flaxseed', href: product('golden-flaxseed') },
+    ],
+    branches: [
+      {
+        title: isZh ? '亚麻籽仁' : 'Flaxseed kernel',
+        state: 'extension',
+        href: product('flaxseed-kernel'),
+        note: isZh
+          ? '产业链延伸页。脱壳籽仁组分；油含量、残留皮壳和放行值待约定。'
+          : 'Chain-extension page. Dehulled kernel fraction; oil content, residual hull and release values to be agreed.',
+        children: [
+          {
+            title: isZh ? '亚麻籽仁油' : 'Flaxseed kernel oil',
+            state: 'extension',
+            href: product('flaxseed-kernel-oil'),
+            note: isZh
+              ? '以籽仁为起点；提取、精炼和放行数值待约定。'
+              : 'Starts from kernel; extraction, refining and release values remain to be agreed.',
+          },
+        ],
+      },
+      {
+        title: isZh ? '亚麻籽皮' : 'Flaxseed hulls',
+        state: 'current',
+        href: product('flaxseed-hulls'),
+        note: isZh
+          ? '现有产品页。从种子分离出的皮壳组分，不是整粒粉。'
+          : 'Current product page. The separated seed-coat fraction, not whole-seed powder.',
+        children: [
+          {
+            title: isZh ? '亚麻籽胶' : 'Flaxseed gum',
+            state: 'current',
+            href: product('flaxseed-gum'),
+            note: isZh
+              ? '现有产品页。从籽实或皮壳提取的功能性胶质组分。'
+              : 'Current product page. A functional mucilage fraction extracted from seed or hull input.',
+          },
+          {
+            title: isZh ? '亚麻籽壳粉' : 'Flaxseed hull powder',
+            state: 'extension',
+            href: product('flaxseed-hull-powder'),
+            note: isZh
+              ? '产业链延伸页。研磨后的皮壳组分；目数和纤维基准待约定。'
+              : 'Chain-extension page. Milled hull fraction; mesh and fibre basis remain to be agreed.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'milling',
+    number: '03',
+    kicker: isZh ? '整粒研磨' : 'Whole-seed milling',
+    title: isZh ? '整粒研磨路线：全脂粉家族' : 'Whole-seed milling route: the full-fat powder family',
+    summary: isZh
+      ? '整粒不预先提油，直接进入研磨。家族包含三个目数变体，但家族页本身不是第四个变体。'
+      : 'Whole seed is milled without prior oil extraction. The family contains three mesh variants, but the family page is not a fourth variant.',
+    root: isZh ? '整粒亚麻籽' : 'Whole flaxseed',
+    rootNote: isZh
+      ? '天然油脂随整粒一起进入研磨，这是全脂身份的来源。'
+      : 'Natural oil enters the mill with the whole seed; this is the source of the full-fat identity.',
+    seedLinks: [
+      { label: isZh ? '棕色亚麻籽' : 'Brown flaxseed', href: product('brown-flaxseed') },
+      { label: isZh ? '黄金亚麻籽' : 'Golden flaxseed', href: product('golden-flaxseed') },
+    ],
+    branches: [
+      {
+        title: isZh ? '亚麻籽全脂粉家族' : 'Full-fat flaxseed powder family',
+        state: 'family',
+        href: product('full-fat-flaxseed-powder'),
+        note: isZh
+          ? '家族入口页。不是第四种粉体；选定的目数产品身份及其规格书控制实际放行。'
+          : 'Family entry page. Not a fourth powder; the selected mesh identity and its specification control release.',
+        children: [
+          {
+            title: isZh ? '40 目亚麻籽粉' : '40 mesh flaxseed powder',
+            state: 'current',
+            href: product('flaxseed-powder-40-mesh'),
+            note: isZh ? '现有产品页及规格书；较粗粒度。' : 'Current product page and sheet; coarse granulation.',
+          },
+          {
+            title: isZh ? '80 目亚麻籽粉' : '80 mesh flaxseed powder',
+            state: 'current',
+            href: product('flaxseed-powder-80-mesh'),
+            note: isZh ? '现有产品页及规格书；中间粒度。' : 'Current product page and sheet; mid-range granulation.',
+          },
+          {
+            title: isZh ? '120 目亚麻籽粉' : '120 mesh flaxseed powder',
+            state: 'current',
+            href: product('flaxseed-powder-120-mesh'),
+            note: isZh ? '现有产品页及规格书；细粒度。' : 'Current product page and sheet; fine granulation.',
+          },
+        ],
+      },
+    ],
+  },
+];
+---
+
+<section class="chain-map" aria-labelledby="chain-map-title">
+  <div class="chain-map-head">
+    <p class="eyebrow">{isZh ? '制造链地图' : 'Manufacturing chain map'}</p>
+    <h2 id="chain-map-title">{isZh ? '三条路线，四种发布状态' : 'Three routes, four release states'}</h2>
+    <p>
+      {isZh
+        ? '每张节点卡先写产品身份，再写发布状态。颜色只是辅助，状态文字本身说明它是不是现有产品、家族入口、延伸身份或待明确路线。'
+        : 'Each node names the product identity first, then its release state. Colour supports the label; the visible status text says whether it is a current product, family entry, extension identity or an undefined route.'}
+    </p>
+  </div>
+
+  <ul class="chain-legend" aria-label={isZh ? '发布状态图例' : 'Release state legend'}>
+    {legend.map((item) => (
+      <li>
+        <span class:list={['chain-state-label', `state-${item.state}`]}>{statusLabels[item.state]}</span>
+        <span>{item.detail}</span>
+      </li>
+    ))}
+  </ul>
+
+  <div class="chain-families">
+    {families.map((family) => (
+      <article class="chain-family" aria-labelledby={`chain-family-${family.id}`}>
+        <header class="chain-family-head">
+          <span class="chain-family-number" aria-hidden="true">{family.number}</span>
+          <div>
+            <p class="chain-family-kicker">{family.kicker}</p>
+            <h3 id={`chain-family-${family.id}`}>{family.title}</h3>
+            <p>{family.summary}</p>
+          </div>
+        </header>
+
+        <div class="chain-root">
+          <span class="chain-node-kicker">{isZh ? '起始点' : 'Starting point'}</span>
+          <p class="chain-node-title">{family.root}</p>
+          <p class="chain-node-note">{family.rootNote}</p>
+          <ul class="chain-seed-links" aria-label={isZh ? '整粒亚麻籽产品页' : 'Whole-seed product pages'}>
+            {family.seedLinks.map((link) => (
+              <li><a href={link.href}>{link.label} →</a></li>
+            ))}
+          </ul>
+        </div>
+
+        <ul class="chain-branches" aria-label={isZh ? `${family.title}的分支` : `Branches in ${family.title}`}>
+          {family.branches.map((branch) => (
+            <li class="chain-branch">
+              <div class:list={['chain-node', `chain-node-${branch.state}`]}>
+                <div class="chain-node-top">
+                  {branch.href ? (
+                    <a class="chain-node-title chain-node-link" href={branch.href}>{branch.title} →</a>
+                  ) : (
+                    <span class="chain-node-title">{branch.title}</span>
+                  )}
+                  <span class:list={['chain-state-label', `state-${branch.state}`]}>{statusLabels[branch.state]}</span>
+                </div>
+                <p class="chain-node-note">{branch.note}</p>
+              </div>
+
+              {branch.children && (
+                <ul class="chain-subnodes" aria-label={isZh ? `${branch.title}的后续产品` : `Products following ${branch.title}`}>
+                  {branch.children.map((child) => (
+                    <li class:list={['chain-subnode', `chain-node-${child.state}`]}>
+                      <div class="chain-node-top">
+                        {child.href ? (
+                          <a class="chain-node-link" href={child.href}>{child.title} →</a>
+                        ) : (
+                          <span>{child.title}</span>
+                        )}
+                        <span class:list={['chain-state-label', `state-${child.state}`]}>{statusLabels[child.state]}</span>
+                      </div>
+                      <p class="chain-node-note">{child.note}</p>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))}
+        </ul>
+      </article>
+    ))}
+  </div>
+
+  <p class="chain-footnote">
+    {isZh
+      ? '图中的标准参考和产品页不构成产品批准、批次结果或证书。未列出的技术值应标为“规格待约定”，不能从另一分支借用。'
+      : 'Standards and product pages in this map are not product approval, lot results or certificates. Technical values not established for a branch are marked “specification to be agreed” and are not borrowed from another branch.'}
+  </p>
+</section>

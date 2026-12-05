@@ -4,26 +4,63 @@ import type { Lang } from '../data/types';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const isZh = lang === 'zh';
+const chain = isZh ? '/zh/product-chain/' : '/en/product-chain/';
+const productHref = (slug: string) => `${isZh ? '/zh' : '/en'}/products/${slug}/`;
+const statusClass = (status: string) => status === 'pending' ? 'pending' : status === 'extension' ? 'extension' : status === 'family' ? 'family' : 'core';
+const statusLabel = (status: string) => status === 'pending'
+  ? (isZh ? '资料待确认' : 'Data pending')
+  : status === 'extension'
+    ? (isZh ? '产业链延伸 · 规格待约定' : 'Chain extension · spec to be agreed')
+    : status === 'family'
+      ? (isZh ? '家族页 · 目数规格控制放行' : 'Family page · mesh sheet controls release')
+      : (isZh ? '核心产品形态 · 规格审核中' : 'Core product form · spec review');
+const groups = [
+  {
+    key: 'core',
+    title: isZh ? '九项核心产品形态' : 'Nine core product forms',
+    note: isZh
+      ? '现有九项产品页仍按独立身份保留；规格值处于审核状态，不是批次 COA。'
+      : 'The existing nine product pages remain distinct identities. Specification values are in review and are not a lot COA.',
+    products: PRODUCTS.filter((product) => product.status === 'core' || product.status === 'pending'),
+  },
+  {
+    key: 'extension',
+    title: isZh ? '四项产业链延伸身份' : 'Four chain-extension identities',
+    note: isZh
+      ? '籽仁、籽仁油和壳粉是新增加的延伸身份，规格待约定；全脂粉页只是 40/80/120 目家族的入口。'
+      : 'Kernel, kernel oil and hull powder are added extension identities with specifications to be agreed; the full-fat page is only the 40/80/120 mesh family entry.',
+    products: PRODUCTS.filter((product) => product.status === 'extension' || product.status === 'family'),
+  },
+];
 ---
 
 <section class="product-catalog">
   <div class="container">
     <div class="catalog-head">
       <p class="eyebrow">{isZh ? '产品详情' : 'Product pages'}</p>
-      <h2>{isZh ? '按形态进入产品页' : 'Open the product form you need'}</h2>
-      <p>{isZh ? '每一页展示产品身份、加工路线和审核规格。' : 'Each page shows product identity, process route and review specification values.'}</p>
+      <h2>{isZh ? '九项核心产品形态，四项产业链延伸身份' : 'Nine core product forms, four chain-extension identities'}</h2>
+      <p>{isZh ? '先按起始组分、全脂或饼来源、目数和油脂路线定位产品，再进入对应页面。' : 'Start with the starting fraction, full-fat or cake-derived route, mesh and oil route, then open the matching page.'}</p>
+      <p><a class="text-link" href={chain}>{isZh ? '查看完整亚麻籽产品链' : 'Open the full flaxseed product chain'} →</a></p>
     </div>
-    <div class="catalog-grid">
-      {PRODUCTS.map((product) => (
-        <a class="catalog-card" href={`${isZh ? '/zh' : '/en'}/products/${product.slug}/`}>
-          <span class="catalog-form">{isZh ? product.formZh : product.form}</span>
-          <strong>{isZh ? product.nameZh : product.name}</strong>
-          <span class="catalog-process">{isZh ? product.processZh : product.process}</span>
-          <span class:list={['status-pill', product.status === 'pending' ? 'pending' : 'core']}>
-            {product.status === 'pending' ? (isZh ? '资料待确认' : 'Data pending') : (isZh ? '已列出 · 规格书可用' : 'Listed · spec available')}
-          </span>
-        </a>
-      ))}
-    </div>
+    {groups.map((group) => (
+      <section class="catalog-group" aria-labelledby={`catalog-group-${group.key}`}>
+        <div class="catalog-group-head">
+          <h3 id={`catalog-group-${group.key}`}>{group.title}</h3>
+          <p>{group.note}</p>
+        </div>
+        <div class="catalog-grid">
+          {group.products.map((product) => (
+            <a class="catalog-card" href={productHref(product.slug)}>
+              <span class="catalog-form">{isZh ? product.formZh : product.form}</span>
+              <strong>{isZh ? product.nameZh : product.name}</strong>
+              <span class="catalog-process">{isZh ? product.processZh : product.process}</span>
+              <span class:list={['status-pill', statusClass(product.status)]}>
+                {statusLabel(product.status)}
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
   </div>
 </section>

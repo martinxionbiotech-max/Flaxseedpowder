@@ -2,6 +2,7 @@
 import type { PageContent, Lang } from '../data/types';
 import ReferenceLinks from './ReferenceLinks.astro';
 import ContactPanel from './ContactPanel.astro';
+import ProductChain from './ProductChain.astro';
 import { SITE } from '../data/site';
 
 interface Props {
@@ -14,6 +15,7 @@ const isZh = lang === 'zh';
 const home = isZh ? '/zh/' : '/en/';
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const products = isZh ? '/zh/products/' : '/en/products/';
+const productChain = isZh ? '/zh/product-chain/' : '/en/product-chain/';
 const foodApplications = isZh ? '/zh/applications/food/' : '/en/applications/food/';
 const standards = isZh ? '/zh/standards/' : '/en/standards/';
 const factory = isZh ? '/zh/factory/' : '/en/factory/';
@@ -103,6 +105,7 @@ const legalNav = isZh
 
 <div class={isLegal ? 'container page-body legal-body' : 'container page-body'}>
   <div class="content-column">
+    {pageKey === 'product-chain' && !isLegal && <ProductChain lang={lang} />}
     {page.sections.map((section, index) => (
       <section class={isLegal ? 'content-section legal-section' : 'content-section standard-section'} id={`section-${index + 1}`}>
         {!isLegal && <span class="section-marker" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>}
@@ -132,6 +135,19 @@ const legalNav = isZh
         )}
       </section>
     ))}
+
+    {(pageKey === 'home' || pageKey === 'products') && !isLegal && (
+      <section class="chain-entry-band" aria-labelledby="product-chain-entry-title">
+        <p class="eyebrow">{isZh ? '全产业链' : 'Full product chain'}</p>
+        <h2 id="product-chain-entry-title">{isZh ? '从整粒、组分到粉体，先确认产品在链上的位置' : 'Place the product on the chain before naming it'}</h2>
+        <p>
+          {isZh
+            ? '三条路线分别处理压榨、籽仁/皮壳分离和整粒研磨。查看哪些是现有产品、哪些是规格待约定的延伸身份，以及饼研磨粉为什么不是一个现成产品。'
+            : 'Three routes cover pressing, kernel/hull separation and whole-seed milling. See which identities are current, which are extensions still awaiting specification, and why cake-derived powder is not an existing product.'}
+        </p>
+        <a class="btn" href={productChain}>{isZh ? '查看亚麻籽全产业链' : 'Explore the flaxseed product chain'}</a>
+      </section>
+    )}
 
     {page.faqs && page.faqs.length > 0 && (
       <section class="content-section faq-block">

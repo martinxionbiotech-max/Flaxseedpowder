@@ -57,6 +57,7 @@ PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
 /                          language selector
 /en/  /zh/                 home
 /en/products/  /zh/products/
+/en/product-chain/  /zh/product-chain/
 /en/products/<slug>/  /zh/products/<slug>/
 /en/applications/  /zh/applications/
 /en/manufacturing-quality/  /zh/manufacturing-quality/
@@ -98,7 +99,7 @@ press-cake-vs-meal
 china-flaxseed-supplier-checklist
 ```
 
-9 项产品身份：
+13 项产品身份（9 项核心 + 4 项产业链延伸）：
 
 ```text
 brown-flaxseed
@@ -110,9 +111,13 @@ flaxseed-hulls
 flaxseed-cake
 flaxseed-oil
 flaxseed-gum
+flaxseed-kernel
+flaxseed-kernel-oil
+flaxseed-hull-powder
+full-fat-flaxseed-powder
 ```
 
-九项产品均已列入业主提供的产品范围；测试版已填入演示规格值、包装、储存和 MOQ。数值仅用于网站测试，不是真实 COA。产品页与 `/standards/` 标准页已接入中国标准路径；新增 9 份规格书、9 张工艺矢量图、HACCP 管理框架。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
+九项核心产品均已列入业主提供的产品范围；四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页，规格待约定。测试版已填入演示规格值、包装、储存和 MOQ。数值仅用于网站测试，不是真实 COA。产品页与 `/standards/` 标准页已接入中国标准路径；新增 13 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
 
 ## Content rules
 

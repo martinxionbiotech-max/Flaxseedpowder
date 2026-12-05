@@ -23,6 +23,10 @@ export const EN_PAGES: Record<string, PageContent> = {
           'Flaxseed cake: pressed solid; residual oil, moisture and downstream handling.',
           'Flaxseed oil: extraction, refining, fatty-acid profile and oxidation indicators.',
           'Flaxseed gum: extraction, purity, viscosity method and microbiology.',
+          'Flaxseed kernel and kernel oil: separated kernel input, residual hull, extraction and refining status.',
+          'Flaxseed hull powder: milled hull fraction, fibre basis, mesh and foreign material.',
+          'Full-fat powder family: 40, 80 and 120 mesh variants, each controlled by its own release sheet.',
+          'Cake-derived powder: a route and identity to specify, not a current SKU or a full-fat equivalent.',
         ],
       },
       {
@@ -35,7 +39,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'The product range at a glance',
         body: [
-          'The range is organised by processing route and physical form. Each product page is a separate identity; the list below is a map, not a claim that every item is in stock or produced in the same way.',
+          'The range contains nine core product forms plus four chain-extension identities. Each product page is a separate identity, and the full-fat family is an entry point to three existing mesh pages. The list below is a map, not a claim that every item is in stock or produced in the same way.',
         ],
         table: {
           head: ['Product', 'Form', 'Primary buying question'],
@@ -49,6 +53,11 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Flaxseed Cake', 'Cake', 'Press form, residual oil and handling'],
             ['Flaxseed Oil', 'Oil', 'Extraction, refining, PV and AV'],
             ['Flaxseed Gum', 'Gum', 'Extraction, purity and viscosity method'],
+            ['Flaxseed Kernel', 'Kernel fraction', 'Dehulling, residual hull, oil and purity'],
+            ['Flaxseed Kernel Oil', 'Kernel-derived oil', 'Starting kernel, extraction, refining and ALA'],
+            ['Flaxseed Hull Powder', 'Milled hull fraction', 'Hull purity, fibre basis, mesh and ash'],
+            ['Full-Fat Flaxseed Powder', 'Powder family', 'Select 40, 80 or 120 mesh; the mesh sheet controls release'],
+            ['Cake-derived flaxseed powder', 'Route to specify', 'Cake input and milling; no current SKU or full-fat equivalence'],
           ],
         },
       },
@@ -83,18 +92,18 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   products: {
-    title: 'Flaxseed Powder for Pet Food | DINWEYS',
+    title: 'Flaxseed Products & Product Chain | DINWEYS',
     description:
-      'Compare DINWEYS brown and golden flaxseed, 40/80/120 mesh powders, hulls, cake, oil and gum by product identity, process and buying questions.',
-    h1: 'Flaxseed powder for pet food manufacturing',
+      'Compare nine core DINWEYS flaxseed forms plus four chain extensions: seed, mesh powders, kernel, kernel oil, hull powder, cake, oil and gum.',
+    h1: 'Flaxseed products across the full processing chain',
     eyebrow: 'Products · China Flaxseed Ingredients',
     intro:
-      'The range is a set of distinct ingredient forms, not a list of interchangeable names. Use the table to identify the seed, powder mesh or fraction you need; use the individual page to see what must be confirmed before a quotation.',
+      'The range is a set of distinct ingredient forms, not a list of interchangeable names. Use the chain map and table to place whole seed, kernel, hull, cake, oil and powders on the correct route; then open the product page for the release boundaries.',
     sections: [
       {
-        heading: 'Nine product identities, not one generic powder',
+        heading: 'Nine core product forms plus four chain-extension identities',
         body: [
-          'The owner-supplied range contains nine product identities: two seed colours, three powder meshes, hulls, cake, oil and gum. Each has a different physical form and a different set of analytical questions. A buyer should not accept a single “flaxseed” specification across all nine.',
+          'The nine core forms remain brown and golden seed, the 40/80/120 mesh powders, hulls, cake, oil and gum. The chain extensions are kernel, kernel oil, hull powder and the full-fat powder family page. Kernel, kernel oil and hull powder have product pages but their release values are still marked “specification to be agreed”; the full-fat page is not a fourth mesh identity.',
         ],
         table: {
           head: ['Product', 'Process route', 'Typical buying focus'],
@@ -108,6 +117,11 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Flaxseed Cake', 'Mechanical pressing', 'Cake form, residual oil, moisture'],
             ['Flaxseed Oil', 'Pressing / extraction', 'Fatty acid profile, PV, AV, refining'],
             ['Flaxseed Gum', 'Mucilage extraction', 'Purity, viscosity, microbiology'],
+            ['Flaxseed Kernel', 'Dehulling / separation TBC', 'Residual hull, oil, purity, damaged kernels'],
+            ['Flaxseed Kernel Oil', 'Kernel pressing / extraction TBC', 'Starting fraction, refining, ALA, PV and AV'],
+            ['Flaxseed Hull Powder', 'Hull separation / milling TBC', 'Mesh, fibre basis, purity, ash'],
+            ['Full-Fat Flaxseed Powder', 'Whole-seed milling family', 'Select the 40, 80 or 120 mesh release sheet'],
+            ['Cake-derived flaxseed powder', 'Route to specify', 'No current SKU; not interchangeable with full-fat powder'],
           ],
         },
       },
@@ -137,8 +151,8 @@ export const EN_PAGES: Record<string, PageContent> = {
         a: 'Start with the form and the mesh the process can handle, then confirm the seed colour and the analytical basis. A 40 mesh powder, a 120 mesh powder, a cake and an oil are different ingredients; the choice should be made with the formulation and quality teams, not from a product name alone.',
       },
       {
-        q: 'Are all nine products always available?',
-        a: 'Supply status, stock and lead time must be confirmed product by product. The owner has listed nine products; the site does not treat that list as a stock guarantee.',
+        q: 'Are all core and chain-extension products always available?',
+        a: 'No assumption is made. Supply status, stock and lead time must be confirmed product by product; chain-extension identities also need their release specifications agreed before commercial use.',
       },
       {
         q: 'Can you send a sample?',
@@ -149,6 +163,95 @@ export const EN_PAGES: Record<string, PageContent> = {
       heading: 'Need help narrowing the range?',
       body: 'Send the application, the process and the destination. The product form can then be matched to the questions that actually decide the purchase.',
       label: 'Discuss the application',
+      href: '/en/contact/',
+    },
+  },
+
+  'product-chain': {
+    title: 'Flaxseed Product Chain | DINWEYS',
+    description:
+      'Follow DINWEYS flaxseed chains from whole seed to oil, cake, kernel, hull, gum and milled powders, with clear release and identity boundaries.',
+    h1: 'The full flaxseed product chain, identity by identity',
+    eyebrow: 'Product chain · China Flaxseed Ingredients',
+    intro:
+      'The chain is a map of starting fractions and process routes, not a claim that every branch is a released SKU. This page separates current product pages, the full-fat powder family and identities whose specifications still have to be agreed.',
+    sections: [
+      {
+        heading: 'Three chain families from the owner’s map',
+        body: [
+          'The map has three families. The press route starts with whole flaxseed and separates oil from cake; the solid cake can later become a milled powder, but that powder is not a full-fat product. The fraction route separates kernel and hull, then sends kernel to oil and hull to gum or hull powder. The whole-seed milling route produces the full-fat powder family directly.',
+        ],
+        bullets: [
+          'Press route: whole flaxseed → flaxseed oil + flaxseed cake → cake-derived powder when separately specified.',
+          'Fraction route: whole flaxseed → kernel + hull; kernel → kernel oil; hull → gum + hull powder.',
+          'Whole-seed milling route: whole flaxseed → full-fat flaxseed powder family in 40, 80 and 120 mesh.',
+        ],
+      },
+      {
+        heading: 'A fraction, a pressed co-product and a milled product are different states',
+        body: [
+          'A fraction is a separated part of the seed. Kernel and hull are fractions, and each needs its own purity and starting-fraction declaration. A pressed co-product is created by oil extraction: cake is the solid stream and oil is the liquid stream. Neither becomes a valid powder identity until the starting material and the milling step are named.',
+          'A milled product is defined by what enters the mill and how the output is classified. Milling cake, whole seed or hull produces three different powders. A shared particle-size number does not make their starting fractions interchangeable, and a standard reference does not approve any of them for release.',
+        ],
+      },
+      {
+        heading: 'Why “flaxseed powder” is not a single identity',
+        body: [
+          'The name can describe whole-seed full-fat powder, a powder milled from press cake, or a milled hull fraction. These differ in fat, fibre, ash and process history. Within the full-fat family, 40, 80 and 120 mesh are separate variants with separate specifications; the family page is an entry point, not a fourth mesh.',
+          'A buyer should never accept “flaxseed powder” as the whole identity when the offer could be full-fat, cake-derived or hull-based. The written identity must name the starting fraction, the full-fat or cake-derived route, the mesh and the intended use.',
+        ],
+      },
+      {
+        heading: 'Current pages, family pages and specifications to be agreed',
+        body: [
+          'The site has nine core product forms and four chain-extension identities. The nine core forms remain the existing product pages. Kernel, kernel oil and hull powder have addition pages, but their release values are marked “specification to be agreed”. The full-fat family links to the three existing mesh pages and states that the selected mesh sheet controls release.',
+          'Cake-derived flaxseed powder is shown on the map as a route and identity that must be specified. It is not presented as a current SKU or as equivalent to full-fat powder.',
+        ],
+        table: {
+          head: ['Status', 'Identity', 'What the page represents'],
+          rows: [
+            ['Current product page', 'Nine core forms', 'Seed, 40/80/120 mesh, hulls, cake, oil and gum'],
+            ['Family entry page', 'Full-fat flaxseed powder', 'Routes buyers to the 40, 80 or 120 mesh release sheet'],
+            ['Chain-extension page', 'Kernel, kernel oil, hull powder', 'Product identity established; specification still to be agreed'],
+            ['Route to specify', 'Cake-derived flaxseed powder', 'No current SKU or product page; starting fraction and milling would need definition'],
+          ],
+        },
+      },
+      {
+        heading: 'What a buyer must declare',
+        body: [
+          'A comparable offer needs more than a product name. These declarations should appear in the enquiry, specification and quotation so that the seller is answering the same product question.',
+        ],
+        table: {
+          head: ['Declaration', 'Why it changes the offer'],
+          rows: [
+            ['Starting fraction', 'Whole seed, kernel, hull, cake or oil route changes composition, tests and handling.'],
+            ['Full-fat or cake-derived', 'These powders have different starting fractions and must not be quoted as one product.'],
+            ['Mesh', 'For a powder, 40, 80 and 120 mesh are separate variants; the family page does not set a release mesh.'],
+            ['Oil route', 'Whole-seed oil and kernel oil require the starting fraction, extraction and refining status.'],
+            ['Intended use', 'Pet food, food and food-additive paths need the applicable release and destination documents.'],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is the full-fat flaxseed powder family a fourth mesh product?',
+        a: 'No. It is an entry page for the existing 40, 80 and 120 mesh products. A delivered variant is released against its own mesh-specific specification.',
+      },
+      {
+        q: 'Is cake-derived flaxseed powder the same as full-fat powder?',
+        a: 'No. Cake-derived powder starts from the solid left after oil extraction, while full-fat powder starts from whole seed with its natural oil retained. They require separate identities and specifications.',
+      },
+      {
+        q: 'Is kernel oil interchangeable with whole-seed flaxseed oil?',
+        a: 'No. Kernel oil starts from a separated kernel fraction; whole-seed oil starts from the complete seed. The starting fraction, extraction route and refining status must be declared separately.',
+      },
+    ],
+    cta: {
+      heading: 'Specify the chain position before the product name',
+      body: 'Send the starting fraction, powder route, mesh, oil route, intended use and destination. That is the minimum needed to identify the correct product and documents.',
+      label: 'Discuss the chain identity',
       href: '/en/contact/',
     },
   },
@@ -224,7 +327,7 @@ export const EN_PAGES: Record<string, PageContent> = {
   'manufacturing-quality': {
     title: 'Flaxseed Processing Manufacturer | DINWEYS',
     description:
-      'Inside a 20,000 m² flaxseed factory with 308 employees, R&D and laboratory: process routes, quality controls and certifications for nine products.',
+      'Inside a 20,000 m² flaxseed factory with 308 employees and R&D: process routes, quality controls and certifications for nine core forms plus extensions.',
     h1: 'Flaxseed processing manufacturer in China',
     eyebrow: 'Manufacturing & quality · China Flaxseed Ingredients',
     intro:
@@ -280,7 +383,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Quality control that can be audited',
         body: [
-          'A credible quality conversation covers raw-material receipt, in-process checks, finished-product testing, sampling, batch records and non-conforming material. The exact tests should follow the product, the process, the customer specification and the destination market — not one generic checklist copied across all nine products.',
+          'A credible quality conversation covers raw-material receipt, in-process checks, finished-product testing, sampling, batch records and non-conforming material. The exact tests should follow the product, the process, the customer specification and the destination market — not one generic checklist copied across every product.',
         ],
         bullets: [
           'Raw material: identity, moisture, foreign material and supplier approval.',
@@ -849,8 +952,8 @@ export const EN_PAGES: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        q: 'Are all nine products food grade?',
-        a: 'The owner lists food-grade use alongside pet food ingredients. The specific grade, specification and destination documents still need to be confirmed for each product and each lot; a generic range statement is not a lot-specific certificate.',
+        q: 'Are all products food grade?',
+        a: 'The owner lists food-grade use alongside pet food ingredients for the core range. The specific grade, specification and destination documents still need to be confirmed for each product and lot. Chain-extension identities do not carry a food-grade release claim on this site before their specifications are agreed.',
       },
       {
         q: 'Can the same product be used in pet food and food?',
@@ -929,14 +1032,14 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What DINWEYS still has to document',
         body: [
-          'The site can now show the correct standard map, but it cannot claim that a plant, process or lot has passed. Still needed: product specifications for all nine identities, lot COAs, the applicable food-production or feed licence, the actual process route, packaging and shelf-life basis, and the destination-specific documents.',
+          'The site can now show the correct standard map, but it cannot claim that a plant, process or lot has passed. Still needed: release specifications for the nine core forms and four chain-extension identities, lot COAs, the applicable food-production or feed licence, the actual process route, packaging and shelf-life basis, and the destination-specific documents.',
         ],
       },
     ],
     faqs: [
       {
-        q: 'Are all nine products covered by a GB standard?',
-        a: 'No. Flaxseed, flaxseed oil and flaxseed gum have distinct national standards; flaxseed cake uses LS/T 3317 (grain industry) and NY/T 216 for feed; the 40/80/120 mesh powders have no dedicated published GB product standard. A product specification and the applicable food-safety or feed requirements are still needed.',
+        q: 'Are all products covered by a GB standard?',
+        a: 'No. Flaxseed, flaxseed oil and flaxseed gum have distinct national standards; flaxseed cake uses LS/T 3317 and NY/T 216 for feed; the 40/80/120 mesh powders, kernel, kernel oil and hull powder have no dedicated published product standard in the current library. A standard reference is not product approval.',
       },
       {
         q: 'Does citing GB/T 15681-2022 mean the product is food grade?',

@@ -1,3 +1,5 @@
+export type ProductStatus = 'core' | 'extension' | 'family' | 'pending';
+
 export type Product = {
   slug: string;
   name: string;
@@ -9,7 +11,8 @@ export type Product = {
   grades: string[];
   gradesZh: string[];
   mesh?: string;
-  grades: string[];
+  startingFraction?: string;
+  startingFractionZh?: string;
   summary: string;
   summaryZh: string;
   description: string;
@@ -19,7 +22,11 @@ export type Product = {
   buyerNotesZh: string[];
   applications: string[];
   applicationsZh: string[];
-  status: 'core' | 'pending';
+  identityCaution?: string;
+  identityCautionZh?: string;
+  relatedSlugs?: string[];
+  specificationStatus?: 'review' | 'to-be-agreed' | 'mesh-controlled';
+  status: ProductStatus;
 };
 
 export const PRODUCTS: Product[] = [
@@ -53,6 +60,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Milling', 'Ingredient blending', 'Further processing'],
     applicationsZh: ['研磨', '原料复配', '进一步加工'],
+    relatedSlugs: ['golden-flaxseed', 'flaxseed-kernel', 'full-fat-flaxseed-powder'],
     status: 'core',
   },
   {
@@ -85,6 +93,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Milling', 'Light-coloured formulations', 'Further processing'],
     applicationsZh: ['研磨', '浅色配方', '进一步加工'],
+    relatedSlugs: ['brown-flaxseed', 'flaxseed-kernel', 'full-fat-flaxseed-powder'],
     status: 'core',
   },
   {
@@ -118,6 +127,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Dry pet food', 'Food-grade dry blends', 'Applications needing a coarser powder'],
     applicationsZh: ['干性宠物食品', '食品级干混', '需要较粗粉体的应用'],
+    relatedSlugs: ['full-fat-flaxseed-powder', 'flaxseed-powder-80-mesh', 'flaxseed-powder-120-mesh'],
     status: 'core',
   },
   {
@@ -151,6 +161,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Dry pet food', 'Food-grade dry blends', 'General powder applications'],
     applicationsZh: ['干性宠物食品', '食品级干混', '通用粉体应用'],
+    relatedSlugs: ['full-fat-flaxseed-powder', 'flaxseed-powder-40-mesh', 'flaxseed-powder-120-mesh'],
     status: 'core',
   },
   {
@@ -184,6 +195,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Fine dry blends', 'Food-grade powder applications', 'Coatings or suspensions where dispersion matters'],
     applicationsZh: ['精细干混', '食品级粉体应用', '重视分散性的包覆或悬浮体系'],
+    relatedSlugs: ['full-fat-flaxseed-powder', 'flaxseed-powder-40-mesh', 'flaxseed-powder-80-mesh'],
     status: 'core',
   },
   {
@@ -216,6 +228,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Fibre-focused pet food', 'Food-grade fibre blends', 'Further processing'],
     applicationsZh: ['纤维型宠物食品', '食品级纤维复配', '进一步加工'],
+    relatedSlugs: ['flaxseed-hull-powder', 'flaxseed-gum', 'flaxseed-kernel'],
     status: 'core',
   },
   {
@@ -248,6 +261,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Further processing', 'Pet food ingredient blends', 'Food-grade processing subject to specification'],
     applicationsZh: ['进一步加工', '宠物食品原料复配', '按规格评估的食品级加工'],
+    relatedSlugs: ['flaxseed-oil', 'flaxseed-powder-40-mesh', 'full-fat-flaxseed-powder'],
     status: 'core',
   },
   {
@@ -280,6 +294,7 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Pet food oil blends', 'Food-grade oil applications', 'Further processing subject to specification'],
     applicationsZh: ['宠物食品油脂复配', '食品级油脂应用', '按规格进一步加工'],
+    relatedSlugs: ['flaxseed-kernel-oil', 'flaxseed-cake', 'flaxseed-kernel'],
     status: 'core',
   },
   {
@@ -312,6 +327,188 @@ export const PRODUCTS: Product[] = [
     ],
     applications: ['Texture and viscosity studies', 'Food-grade functional blends', 'Pet food ingredient development'],
     applicationsZh: ['质构与黏度研究', '食品级功能复配', '宠物食品原料开发'],
+    relatedSlugs: ['flaxseed-hulls', 'flaxseed-hull-powder', 'flaxseed-kernel'],
     status: 'core',
+  },
+  {
+    slug: 'flaxseed-kernel',
+    name: 'Flaxseed Kernel',
+    nameZh: '亚麻籽仁',
+    form: 'Dehulled kernel fraction',
+    formZh: '脱壳籽仁组分',
+    process: 'Dehulling and kernel separation; route to be agreed',
+    processZh: '脱壳与籽仁分离；具体路线待约定',
+    startingFraction: 'Flaxseed kernel separated from the seed coat',
+    startingFractionZh: '从种皮中分离出的亚麻籽仁',
+    grades: ['Pet food ingredient evaluation', 'Food-grade path subject to specification'],
+    gradesZh: ['宠物食品配料评估', '食品级路径按规格确认'],
+    summary:
+      'The kernel fraction obtained by dehulling and separating flaxseed. It is not whole seed or hull, and its oil content, residual hull material and separation yield must be specified for the actual route.',
+    summaryZh:
+      '亚麻籽脱壳分离后得到的籽仁组分，不是整粒，也不是皮壳。油含量、残留皮壳和分离得率必须按实际路线写入规格。',
+    description:
+      'Flaxseed kernel fraction for food and pet-food development. Confirm dehulling, oil content, moisture, purity and the actual separation route.',
+    processNote:
+      'Kernel identity comes from dehulling and separation. The supplier should state whether the delivered material is a clean kernel fraction, a partly dehulled stream or a screened fraction, how hull carry-over is controlled, and whether the kernel is sold as a fraction or pressed for oil.',
+    processNoteZh:
+      '籽仁身份由脱壳和分离定义。供应商应说明交付物是洁净籽仁、部分脱壳物料还是筛分组分，残留皮壳如何控制，以及籽仁是直接作为组分销售还是进入压榨取油。',
+    buyerNotes: [
+      'Ask for the dehulling and separation route before comparing price. A kernel fraction with residual seed coat is not the same material as a clean kernel stream, even when both are called flaxseed kernel.',
+      'Oil content, damaged or imperfect kernels and moisture determine both storage behaviour and the value of the fraction. Define these on the actual lot and keep the fraction linked to its seed input.',
+    ],
+    buyerNotesZh: [
+      '比价前先确认脱壳和分离路线。夹带种皮的籽仁与洁净籽仁不是同一种物料，即使都叫亚麻籽仁。',
+      '油含量、损伤/不完善粒和水分同时影响储存表现与组分价值。应在这批物料上定义这些项目，并保留其与原料籽批次的关联。',
+    ],
+    applications: [
+      'Kernel pressing trials',
+      'Fraction-based ingredient development',
+      'Pet food formulation evaluation',
+    ],
+    applicationsZh: ['籽仁压榨试验', '按组分开发原料', '宠物食品配方评估'],
+    identityCaution:
+      'This is not whole-seed flaxseed, whole-seed powder or the hull fraction. A kernel stream that still carries seed coat is a different identity, and a whole-seed specification does not automatically release kernel material.',
+    identityCautionZh:
+      '这是籽仁组分，不是整粒亚麻籽、整粒粉或皮壳组分。仍夹带种皮的籽仁物料是另一种身份；整粒规格也不能自动用于放行籽仁。',
+    relatedSlugs: ['flaxseed-kernel-oil', 'flaxseed-hull-powder', 'full-fat-flaxseed-powder'],
+    specificationStatus: 'to-be-agreed',
+    status: 'extension',
+  },
+  {
+    slug: 'flaxseed-kernel-oil',
+    name: 'Flaxseed Kernel Oil',
+    nameZh: '亚麻籽仁油',
+    form: 'Kernel-derived oil',
+    formZh: '籽仁来源油脂',
+    process: 'Kernel pressing or extraction; refining status to be declared',
+    processZh: '籽仁压榨或提取；精炼状态须注明',
+    startingFraction: 'Oil from the separated flaxseed kernel fraction',
+    startingFractionZh: '由分离亚麻籽仁组分制取的油脂',
+    grades: ['Pet food ingredient evaluation', 'Food-grade path subject to specification'],
+    gradesZh: ['宠物食品配料评估', '食品级路径按规格确认'],
+    summary:
+      'An oil made from a separated flaxseed kernel fraction rather than the whole seed. The starting fraction, pressing or extraction route, refining status, alpha-linolenic acid and oxidation indicators define the identity.',
+    summaryZh:
+      '以分离亚麻籽仁组分为原料制取的油脂，不是整粒亚麻籽油。起始组分、压榨或提取路线、精炼状态、α-亚麻酸和氧化指标共同定义产品身份。',
+    description:
+      'Oil produced from a separated flaxseed kernel fraction. Confirm the starting kernel, extraction and refining route, ALA and oxidation state.',
+    processNote:
+      'Kernel oil is defined by both its starting fraction and its oil route. Whether the kernel is pressed, solvent-extracted, filtered or refined must be stated; the result should not be inferred from the general term “flaxseed oil”.',
+    processNoteZh:
+      '籽仁油同时由起始组分和油脂路线定义。籽仁是压榨、溶剂提取、过滤还是精炼，必须明确写出，不能从“亚麻籽油”这个统称反推。',
+    buyerNotes: [
+      'Kernel oil is a different product identity from whole-seed flaxseed oil. Ask for the kernel input, the extraction route and the refining status before comparing fatty-acid or oxidation data.',
+      'Read acid value, peroxide value and alpha-linolenic acid together. A fatty-acid table does not describe the oxidation state of a particular oil lot.',
+    ],
+    buyerNotesZh: [
+      '籽仁油与整粒亚麻籽油是不同产品身份。比较脂肪酸或氧化数据前，先确认籽仁原料、提取路线和精炼状态。',
+      '酸价、过氧化值和 α-亚麻酸应一起看。脂肪酸表不能说明某一批油脂的氧化状态。',
+    ],
+    applications: [
+      'Kernel-oil development',
+      'Pet food oil blends subject to specification',
+      'Food-grade oil evaluation',
+    ],
+    applicationsZh: ['籽仁油产品开发', '按规格评估的宠物食品油脂复配', '食品级油脂评估'],
+    identityCaution:
+      'This is not whole-seed flaxseed oil, and a kernel starting fraction must not be hidden behind a generic oil name. It is not interchangeable with seed, cake or powder, and its refining status is not implied by the route.',
+    identityCautionZh:
+      '这不是整粒亚麻籽油，不能用笼统的油品名称掩盖籽仁起始组分。它不能与整粒、饼或粉互换，精炼状态也不能由路线名称自动推定。',
+    relatedSlugs: ['flaxseed-kernel', 'flaxseed-oil', 'flaxseed-cake'],
+    specificationStatus: 'to-be-agreed',
+    status: 'extension',
+  },
+  {
+    slug: 'flaxseed-hull-powder',
+    name: 'Flaxseed Hull Powder',
+    nameZh: '亚麻籽壳粉',
+    form: 'Milled hull fraction',
+    formZh: '皮壳研磨粉体',
+    process: 'Hull separation, drying and milling; mesh to be agreed',
+    processZh: '皮壳分离、干燥与研磨；目数待约定',
+    startingFraction: 'Separated flaxseed hull fraction, then milled',
+    startingFractionZh: '分离出的亚麻籽皮壳组分，再经研磨',
+    grades: ['Pet food ingredient evaluation', 'Food-grade path subject to specification'],
+    gradesZh: ['宠物食品配料评估', '食品级路径按规格确认'],
+    summary:
+      'A powder milled from the separated flaxseed hull fraction. It is neither whole-seed powder nor bulk hulls, and its fibre basis, hull purity, mesh, ash and foreign matter must be specified.',
+    summaryZh:
+      '以分离亚麻籽皮壳组分为原料研磨而成的粉体，既不是整粒粉，也不是散装皮壳。纤维基准、皮壳纯度、目数、灰分和杂质都必须写入规格。',
+    description:
+      'Milled powder from the separated flaxseed hull fraction. Confirm hull purity, fibre basis, mesh, ash and foreign matter before the actual release.',
+    processNote:
+      'Hull powder is defined by a separated hull input followed by drying and milling. The supplier should state the separation route, residual kernel material, target mesh and sieve method, because a milled hull stream is not the same product as the hull fraction it came from.',
+    processNoteZh:
+      '壳粉身份由“分离皮壳 + 干燥研磨”共同定义。供应商应说明分离方式、残留籽仁、目标目数和筛分方法；研磨后的皮壳粉与其原料皮壳不是同一交付产品。',
+    buyerNotes: [
+      'Ask whether the input is a clean hull stream or a partly separated fraction. Residual kernel changes fibre, oil and ash values, so the purity basis belongs in the specification.',
+      'Mesh is a screen reference, not a complete particle-size distribution. Ask for the sieve method, oversize fraction and foreign-matter control on the actual powder.',
+    ],
+    buyerNotesZh: [
+      '要确认原料是洁净皮壳还是部分分离组分。残留籽仁会改变纤维、油脂和灰分，因此纯度基准必须写入规格。',
+      '目数是筛网口径，不等同于完整粒度分布。应索取实际粉体的筛分方法、筛上物比例和外来物控制。',
+    ],
+    applications: [
+      'Fibre-focused pet food trials',
+      'Milled-fraction ingredient development',
+      'Food-grade fibre evaluation subject to specification',
+    ],
+    applicationsZh: ['纤维型宠物食品试验', '研磨组分原料开发', '按规格评估的食品级纤维用途'],
+    identityCaution:
+      'This is not whole-seed flaxseed powder, a cake-derived powder or an unmilled hull stream. A hull fraction that carries kernel material has a different composition and must not be released against a clean hull-powder specification.',
+    identityCautionZh:
+      '这不是整粒亚麻籽粉、饼研磨粉，也不是未研磨的皮壳物料。夹带籽仁的皮壳组分组成不同，不能用洁净壳粉规格放行。',
+    relatedSlugs: ['flaxseed-hulls', 'flaxseed-gum', 'flaxseed-kernel'],
+    specificationStatus: 'to-be-agreed',
+    status: 'extension',
+  },
+  {
+    slug: 'full-fat-flaxseed-powder',
+    name: 'Full-Fat Flaxseed Powder',
+    nameZh: '亚麻籽全脂粉',
+    form: 'Whole-seed powder family',
+    formZh: '整粒研磨粉体家族',
+    process: 'Whole-seed milling and mesh classification; 40 / 80 / 120 mesh variants',
+    processZh: '整粒研磨与目数分级；40 / 80 / 120 目变体',
+    mesh: '40 / 80 / 120 mesh variants',
+    startingFraction: 'Whole flaxseed with natural oil retained',
+    startingFractionZh: '保留天然油脂的整粒亚麻籽',
+    grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
+    summary:
+      'A family page for full-fat flaxseed powders made by milling whole seed without prior oil extraction. The family is available in 40, 80 and 120 mesh variants; each variant’s own specification controls the actual release.',
+    summaryZh:
+      '由整粒亚麻籽直接研磨、未预先提油的全脂粉家族页。家族包含 40、80 和 120 目三个变体；实际放行由对应变体自己的规格书控制。',
+    description:
+      'Family page for full-fat flaxseed powder: whole-seed milling in 40, 80 and 120 mesh variants, each released against its own mesh specification.',
+    processNote:
+      'Full-fat means the natural oil of the whole seed remains in the powder; it does not mean cake-derived or partially defatted. This page defines the family only. The selected 40, 80 or 120 mesh product identity and its release specification define the delivered powder.',
+    processNoteZh:
+      '全脂指整粒种子中的天然油脂仍保留在粉中，不代表饼来源或部分脱脂。本页只定义家族；交付粉体由选定的 40、80 或 120 目产品身份及其放行规格书定义。',
+    buyerNotes: [
+      'Select the mesh first, then use the corresponding product and specification sheet. This family page is not a fourth powder identity and must not be quoted as a separate mesh.',
+      'Confirm the whole-seed milling route and retained oil. A cake-derived or partially defatted powder belongs to a different product identity even if its particle size looks similar.',
+    ],
+    buyerNotesZh: [
+      '先选目数，再进入对应产品页和规格书。本家族页不是第四种粉体身份，也不能当作另一个目数报价。',
+      '确认整粒研磨路线和油脂保留。饼来源或部分脱脂粉即使粒度相近，也属于不同产品身份。',
+    ],
+    applications: [
+      'Full-fat powder selection across 40 / 80 / 120 mesh',
+      'Pet food formulation evaluation',
+      'Food-grade application review',
+    ],
+    applicationsZh: ['40 / 80 / 120 目全脂粉选择', '宠物食品配方评估', '食品级应用评估'],
+    identityCaution:
+      'This family page is not a fourth powder SKU. It is also not a cake-derived, partially defatted or hull powder; those have different starting fractions and process histories. Only the selected mesh sheet can release a delivered variant.',
+    identityCautionZh:
+      '本家族页不是第四款粉体 SKU，也不是饼来源粉、部分脱脂粉或壳粉；这些身份的起始组分和工艺历史不同。只有选定的目数规格书可以放行对应变体。',
+    relatedSlugs: [
+      'flaxseed-powder-40-mesh',
+      'flaxseed-powder-80-mesh',
+      'flaxseed-powder-120-mesh',
+    ],
+    specificationStatus: 'mesh-controlled',
+    status: 'family',
   },
 ];

@@ -1,7 +1,7 @@
 # Build status — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: `npm run build` → 104 files (103 HTML pages + 404), Astro 5.18.2
+- Build: `npm run build` → 122 files (121 HTML pages + 404), Astro 5.18.2
 - Mode: production build — domain `https://chinaflaxseed.com`, canonical/hreflang/sitemap enabled
 - Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
 - Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
@@ -32,13 +32,16 @@
   - rnd-lab
   - editorial
   - methodology
-  - corrections- 9 product detail routes × 2 languages
-  - brown / golden flaxseed; 40 / 80 / 120 mesh powder; hulls; cake; oil; gum
+  - corrections
+- 13 product detail routes × 2 languages:
+  - nine core forms: brown / golden flaxseed; 40 / 80 / 120 mesh powder; hulls; cake; oil; gum
+  - chain extensions: kernel, kernel oil, hull powder and full-fat powder family
 - 5 resource articles × 2 languages (10 pages), each with Article + FAQPage JSON-LD
 - 3 support pages × 2 languages: Quality Assurance, Packaging & Logistics, Technical Data
 - 1 food-grade applications page × 2 languages (`/en/applications/food/`, `/zh/applications/food/`)
 - 1 standards matrix page × 2 languages (`/en/standards/`, `/zh/standards/`) with product-level standard links
-- 9 specification sheets × 2 languages (`/en/specifications/`, `/zh/specifications/`)
+- 13 specification sheets × 2 languages (`/en/specifications/`, `/zh/specifications/`)
+- 1 product-chain page × 2 languages (`/en/product-chain/`, `/zh/product-chain/`)
 - 1 process-route page × 2 languages with nine vector diagrams (`/en/process/`, `/zh/process/`)
 - 1 HACCP management framework page × 2 languages (`/en/haccp/`, `/zh/haccp/`)
 - Header, footer, language switch, mobile navigation
@@ -58,7 +61,7 @@
 ```text
 HTTP routes: /, /en/, /zh/, all core pages, all product, specification, process and HACCP pages = 200
 Unknown route = 404
-HTML pages (site audit): 103
+HTML pages (site audit): 121
 Article pages: 10
 FAQPage pages: 10
 Broken internal links: 0
@@ -70,14 +73,14 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 English descriptions: 140–155 characters on interior pages; homepage meta is the owner-supplied 184-character version
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
-Pages with external links: 103/103
+Pages with external links: 121/121
 Near-duplicate pairs: 83 (max 0.496); product, article and specification families share templates, but each has product- or topic-specific notes
 ```
 
 ## Deliberately not done
 
 - Production domain / canonical / hreflang: `https://chinaflaxseed.com`.
-- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 103 URLs and `llms.txt` on the production build.
+- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 121 URLs and `llms.txt` on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
 - Product photos: no licensed factory/product photos were supplied; no stock or AI photos were used.

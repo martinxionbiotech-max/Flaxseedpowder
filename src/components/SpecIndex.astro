@@ -9,7 +9,7 @@ const isZh = lang === 'zh';
   <div class="container hero-grid">
     <div>
       <p class="eyebrow">{isZh ? '产品规格书' : 'Product specifications'}</p>
-      <h1>{isZh ? '9 项产品的标准依据规格书' : 'Nine standard-based specification sheets'}</h1>
+      <h1>{isZh ? '13 项产品的标准依据规格书' : 'Thirteen standard-based specification sheets'}</h1>
       <p class="lede">{isZh ? '每份文件把产品身份、标准依据、检测方法、DINWEYS 规格值和包装要求分开列示。它们是产品规格，不是 COA，也不是已签发的合同规格。' : 'Each sheet separates product identity, standard basis, test methods, DINWEYS specification values and packaging requirements. These are specification sheets, not COAs or signed contract specifications.'}</p>
       <div class="hero-actions">
         <a class="btn" href={isZh ? '/zh/standards/' : '/en/standards/'}>{isZh ? '查看标准矩阵' : 'See the standards matrix'}</a>
@@ -28,7 +28,7 @@ const isZh = lang === 'zh';
   <div class="content-column">
     <section class="content-section">
       <h2>{isZh ? '按产品进入规格书' : 'Open a specification'}</h2>
-      <p>{isZh ? '九份文件使用同一套字段，便于横向比较；每一份仍按自己的产品形态和标准路径填写。' : 'All nine use the same fields so they can be compared, while each follows its own product form and standard path.'}</p>
+      <p>{isZh ? '十三份文件使用同一套字段，便于横向比较；每一份仍按自己的产品形态和标准路径填写。' : 'All thirteen use the same fields so they can be compared, while each follows its own product form and standard path.'}</p>
       <div class="related-grid spec-grid">
         {SPECIFICATIONS.map((spec) => (
           <a class="related-card" href={`${isZh ? '/zh' : '/en'}/specifications/${spec.slug}/`}>
@@ -49,7 +49,7 @@ const isZh = lang === 'zh';
       <span class="note-kicker">{isZh ? '文件控制' : 'Document control'}</span>
       <dl class="mini-spec">
         <dt>{isZh ? '版本' : 'Version'}</dt><dd>{isZh ? '1.0' : '1.0'}</dd>
-        <dt>{isZh ? '数量' : 'Sheets'}</dt><dd>9</dd>
+        <dt>{isZh ? '数量' : 'Sheets'}</dt><dd>13</dd>
         <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格数据' : 'Specification data'}</dd>
       </dl>
     </div>
