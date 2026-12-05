@@ -17,13 +17,13 @@ const switchLabel = lang === 'en' ? 'ZH' : 'EN';
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href={home} aria-label="DINWEYS home">
+    <a class="brand" href={home} aria-label={lang === 'en' ? 'DINWEYS — China Flaxseed Ingredients' : 'DINWEYS — 中国亚麻籽原料'}>
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 44 44" role="img"><circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 25c7-1 9-5 12-12 4 6 7 13 10 20-8-1-15-3-22-8Z" fill="currentColor" opacity=".9"/><path d="M17 29c3-5 6-8 10-11" fill="none" stroke="var(--paper)" stroke-width="1.4"/></svg>
       </span>
       <span class="brand-text">
         <strong>{SITE.brand}</strong>
-        <small>{lang === 'en' ? 'Flaxseed ingredients' : '亚麻籽原料'}</small>
+        <small>{lang === 'en' ? SITE.category : SITE.categoryZh}</small>
       </span>
     </a>
 

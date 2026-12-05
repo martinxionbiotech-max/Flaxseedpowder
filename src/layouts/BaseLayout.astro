@@ -26,7 +26,7 @@ const fullTitle = title.includes(SITE.brand)
     ? `${title} | ${SITE.brand}`
     : title;
 const base = SITE.url;
-const canonical = base ? `${base}${path}` : undefined;
+const canonical = base && !SITE.reviewMode ? `${base}${path}` : undefined;
 const robots = SITE.reviewMode || noindex ? 'noindex,nofollow' : 'index,follow';
 const home = isZh ? '/zh/' : '/en/';
 const breadcrumbItems = [
@@ -43,6 +43,7 @@ const schema = [
     legalName: SITE.legalName,
     ...(base ? { url: base, logo: `${base}/logo.svg` } : {}),
     description: SITE.description,
+    slogan: SITE.tagline,
     email: SITE.contactEmail,
     telephone: SITE.contactPhone,
     address: {
@@ -74,7 +75,7 @@ const schema = [
   {
     '@type': 'WebSite',
     ...(websiteId ? { '@id': websiteId } : {}),
-    name: `${SITE.brand} — Flaxseed ingredients`,
+    name: `${SITE.brand} — China Flaxseed Ingredients`,
     ...(base ? { url: base } : {}),
     ...(orgId ? { publisher: { '@id': orgId } } : {}),
     inLanguage: isZh ? 'zh-CN' : 'en',
@@ -112,7 +113,7 @@ const schema = [
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     {canonical && <link rel="canonical" href={canonical} />}
-    {base && alts.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={`${base}${alt.href}`} />)}
+    {base && !SITE.reviewMode && alts.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={`${base}${alt.href}`} />)}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE.brand} />
     <meta property="og:title" content={fullTitle} />
@@ -129,7 +130,7 @@ const schema = [
     {SITE.reviewMode && (
       <div class="review-bar">
         <div class="container">
-          <strong>{isZh ? '审核版' : 'Review build'}</strong>
+          <strong>{isZh ? '暂存版' : 'Staging build'}</strong>
           <span>{REVIEW_NOTICE[lang]}</span>
         </div>
       </div>

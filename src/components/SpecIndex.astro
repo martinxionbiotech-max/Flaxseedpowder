@@ -10,7 +10,7 @@ const isZh = lang === 'zh';
     <div>
       <p class="eyebrow">{isZh ? '产品规格书' : 'Product specifications'}</p>
       <h1>{isZh ? '9 项产品的标准依据规格书' : 'Nine standard-based specification sheets'}</h1>
-      <p class="lede">{isZh ? '每份文件把产品身份、标准依据、检测方法、审核用 DINWEYS 值和包装要求分开列示。它们是规格草案，不是 COA，也不是已签发的合同规格。' : 'Each sheet separates product identity, standard basis, test methods, review DINWEYS values and packaging requirements. These are draft specifications, not COAs or signed contract specifications.'}</p>
+      <p class="lede">{isZh ? '每份文件把产品身份、标准依据、检测方法、DINWEYS 规格值和包装要求分开列示。它们是产品规格，不是 COA，也不是已签发的合同规格。' : 'Each sheet separates product identity, standard basis, test methods, DINWEYS specification values and packaging requirements. These are specification sheets, not COAs or signed contract specifications.'}</p>
       <div class="hero-actions">
         <a class="btn" href={isZh ? '/zh/standards/' : '/en/standards/'}>{isZh ? '查看标准矩阵' : 'See the standards matrix'}</a>
         <a class="text-link" href={isZh ? '/zh/process/' : '/en/process/'}>{isZh ? '查看工艺路线' : 'See process routes'} →</a>
@@ -18,8 +18,8 @@ const isZh = lang === 'zh';
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件状态' : 'Document status'}</span>
-      <p>{isZh ? '标准限值来自公开标准；DINWEYS 数值为审核用规格数据，不用于真实贸易。' : 'Reference limits come from public standards; DINWEYS values are review data and are not for real trade.'}</p>
-      <span class="status-dot">{isZh ? '规格草案 · 非 COA' : 'Draft specification · not a COA'}</span>
+      <p>{isZh ? '标准限值来自公开标准；DINWEYS 数值为规格数据，不用于真实贸易。' : 'Reference limits come from public standards; DINWEYS values are specification data and are not for real trade.'}</p>
+      <span class="status-dot">{isZh ? '产品规格 · 非 COA' : 'Specification · not a COA'}</span>
     </aside>
   </div>
 </section>
@@ -48,14 +48,14 @@ const isZh = lang === 'zh';
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '文件控制' : 'Document control'}</span>
       <dl class="mini-spec">
-        <dt>{isZh ? '版本' : 'Version'}</dt><dd>{isZh ? '1.0-审核' : '1.0-review'}</dd>
+        <dt>{isZh ? '版本' : 'Version'}</dt><dd>{isZh ? '1.0' : '1.0'}</dd>
         <dt>{isZh ? '数量' : 'Sheets'}</dt><dd>9</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '审核数据' : 'Review data'}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格数据' : 'Specification data'}</dd>
       </dl>
     </div>
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '相关页面' : 'Related'}</span>
-      <p><a class="text-link" href={isZh ? '/zh/haccp/' : '/en/haccp/'}>{isZh ? 'HACCP 审核计划' : 'HACCP review plan'} →</a></p>
+      <p><a class="text-link" href={isZh ? '/zh/haccp/' : '/en/haccp/'}>{isZh ? 'HACCP 管理计划' : 'HACCP plan'} →</a></p>
       <p><a class="text-link" href={isZh ? '/zh/standards/' : '/en/standards/'}>{isZh ? '标准与合规矩阵' : 'Standards matrix'} →</a></p>
     </div>
   </aside>

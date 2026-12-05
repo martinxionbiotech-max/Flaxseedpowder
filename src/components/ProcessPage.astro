@@ -12,7 +12,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
     <div>
       <p class="eyebrow">{isZh ? '工艺路线' : 'Process routes'}</p>
       <h1>{isZh ? '9 项产品的工艺路线' : 'Process routes for nine products'}</h1>
-      <p class="lede">{isZh ? '以下矢量图把清理、研磨、皮壳分离、压榨、油脂和胶质提取分开表达。本页使用审核版工艺数据：设备、顺序和参数用于展示工厂结构，不构成对真实工厂的审核声明。' : 'These vector diagrams separate cleaning, milling, hull separation, pressing, oil and gum extraction. This page uses a review process dataset: the equipment, sequence and parameters show the plant structure and are not an audit statement about a real facility.'}</p>
+      <p class="lede">{isZh ? '以下矢量图把清理、研磨、皮壳分离、压榨、油脂和胶质提取分开表达。本页使用工艺数据：设备、顺序和参数用于展示工厂结构，不构成对真实工厂的审核声明。' : 'These vector diagrams separate cleaning, milling, hull separation, pressing, oil and gum extraction. This page uses a process dataset: the equipment, sequence and parameters show the plant structure and are not an audit statement about a real facility.'}</p>
       <div class="hero-actions">
         <a class="btn" href={specs}>{isZh ? '查看产品规格书' : 'See product specifications'}</a>
         <a class="text-link" href={haccp}>{isZh ? '查看 HACCP 管理' : 'See HACCP management'} →</a>
@@ -20,8 +20,8 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '怎么读这些图' : 'How to read these diagrams'}</span>
-      <p>{isZh ? '实线是常规步骤，虚线是可选或条件步骤。本页是审核版，设备清单用于展示完整工艺结构；CCP 判定见 HACCP 页面。' : 'Solid boxes are normal steps; dashed boxes are optional or conditional. This is a review draft; the equipment list shows the full process structure. CCP decisions belong on the HACCP page.'}</p>
-      <span class="status-dot">{isZh ? '审核工艺数据' : 'Review process data'}</span>
+      <p>{isZh ? '实线是常规步骤，虚线是可选或条件步骤。本页是工艺文件，设备清单用于展示完整工艺结构；CCP 判定见 HACCP 页面。' : 'Solid boxes are normal steps; dashed boxes are optional or conditional. This is a process document; the equipment list shows the full process structure. CCP decisions belong on the HACCP page.'}</p>
+      <span class="status-dot">{isZh ? '工艺数据' : 'Process data'}</span>
     </aside>
   </div>
 </section>
@@ -45,7 +45,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
         </div>
         <figure class="process-figure">
           <img src={route.diagram} alt={isZh ? `${route.titleZh}工艺路线图` : `${route.title} process route diagram`} loading="lazy" />
-          <figcaption>{isZh ? '矢量工艺图。虚线代表可选或条件步骤；本页为审核数据。' : 'Vector process diagram. Dashed steps are optional or conditional; this is review data.'}</figcaption>
+          <figcaption>{isZh ? '矢量工艺图。虚线代表可选或条件步骤；本页为工艺数据。' : 'Vector process diagram. Dashed steps are optional or conditional; this is process data.'}</figcaption>
         </figure>
         <ol class="process-steps">
           {route.steps.map((step) => (
@@ -66,7 +66,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
 
     <section class="content-section">
       <h2>{isZh ? '从工艺图到 HACCP' : 'From the diagram to HACCP'}</h2>
-      <p>{isZh ? '工艺图只说明步骤，不说明哪个步骤是 CCP。是否设为 CCP，要看危害分析、暴露、严重性和可验证的控制措施。HACCP 页面给出审核判定和字段。' : 'A process diagram shows steps, not which step is a CCP. That decision depends on hazard analysis, exposure, severity and a verifiable control measure. The HACCP page sets out the review decisions and fields.'}</p>
+      <p>{isZh ? '工艺图只说明步骤，不说明哪个步骤是 CCP。是否设为 CCP，要看危害分析、暴露、严重性和可验证的控制措施。HACCP 页面给出判定和字段。' : 'A process diagram shows steps, not which step is a CCP. That decision depends on hazard analysis, exposure, severity and a verifiable control measure. The HACCP page sets out the decisions and fields.'}</p>
       <a class="btn" href={haccp}>{isZh ? '进入 HACCP 管理框架' : 'Open the HACCP framework'}</a>
     </section>
   </div>
@@ -82,7 +82,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
     </div>
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '证据边界' : 'Evidence boundary'}</span>
-      <p>{isZh ? '本页是审核版，不用于真实工厂审核或认证声明。' : 'This page is a review draft and is not an audit or certification statement for a real plant.'}</p>
+      <p>{isZh ? '本页是工艺文件，不用于真实工厂审核或认证声明。' : 'This page is a process document and is not an audit or certification statement for a real plant.'}</p>
     </div>
   </aside>
 </div>

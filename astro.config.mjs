@@ -1,8 +1,7 @@
 import { defineConfig } from 'astro/config';
 
-// The production host is deliberately unset until the owner confirms the
-// domain. Canonical URLs and hreflang are emitted only when PUBLIC_SITE_URL is
-// provided at build time.
+// Production host: chinaflaxseed.com. Canonical URLs and hreflang are emitted
+// from SITE.url; PUBLIC_SITE_URL can override the host for staging.
 export default defineConfig({
   output: 'static',
   build: { format: 'directory' },

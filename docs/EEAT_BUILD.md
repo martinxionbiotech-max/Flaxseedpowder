@@ -1,8 +1,8 @@
 # E-E-A-T build — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: review build (`PUBLIC_REVIEW=true`), 91 HTML pages + 404
-- Status: all pages `noindex,nofollow`; no canonical/hreflang in review mode
+- Build: production build, domain `https://chinaflaxseed.com`, 91 HTML pages + 404
+- Status: `index,follow`, canonical/hreflang and 91-URL sitemap enabled
 - Company source: owner-supplied facts plus `dinweys.com` / `flaxseedspro.com`
 
 ## Company identity used on the site
@@ -62,7 +62,7 @@ JSON-LD parse errors: 0
 Forms in dist: 0
 ```
 
-Production SEO test with `PUBLIC_SITE_URL=https://example.com PUBLIC_REVIEW=false` generated 91 sitemap URLs and canonical/hreflang. Review build was restored afterwards.
+Production build generated 91 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
 
 ## Owner inputs still required
 

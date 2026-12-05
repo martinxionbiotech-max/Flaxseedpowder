@@ -1,8 +1,8 @@
 # Flaxseedpowder — DINWEYS website
 
-DINWEYS 中英文 B2B 网站，面向宠物食品加工用亚麻籽原料。
+DINWEYS 中英文 B2B 网站，面向宠物食品加工用亚麻籽原料；正式域名为 **chinaflaxseed.com**。
 
-当前版本是 **review build**：公司主体、工厂、认证与联系信息来自业主提供的资料；证书编号和产品规格仍在最终核对。站点默认 `noindex`，不会把未核实信息当作已发布事实。
+品牌是 **DINWEYS**，`CHINA FLAXSEED INGREDIENTS` 是品类入口，不作为独立品牌使用。站点当前为生产构建：输出 canonical、hreflang、sitemap 和 robots.txt；证书编号和产品规格仍以对应文件为准。
 
 ## Source documents
 
@@ -35,21 +35,21 @@ npm run preview
 
 ## Review / production flags
 
-默认是 review build：
+默认是生产构建，域名 `https://chinaflaxseed.com`：
 
 ```bash
-PUBLIC_REVIEW=true
+npm run build
 ```
 
-所有页面带 `noindex,nofollow`，不输出 canonical/hreflang，且不会生成生产 sitemap。
+构建会输出 canonical、hreflang、sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt。
 
-正式域名、联系方式和资料核实后：
+需要 noindex 审核版时：
 
 ```bash
-PUBLIC_SITE_URL=https://your-domain.com PUBLIC_REVIEW=false PUBLIC_CONTACT_EMAIL=... npm run build
+PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
 ```
 
-设置 `PUBLIC_SITE_URL` 后，布局才会输出 canonical、hreflang 和绝对 OG URL；`npm run build` 会生成 sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt。生产环境还需要真实联系方式；本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
+联系方式：`martin@dinweys.com` / `+86 13323237275`。本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
 
 ## Routes
 

@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
-const site = (process.env.PUBLIC_SITE_URL || '').replace(/\/$/, '');
+const site = (process.env.PUBLIC_SITE_URL || 'https://chinaflaxseed.com').replace(/\/$/, '');
 const dist = 'dist';
 
 if (!site) {

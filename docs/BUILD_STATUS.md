@@ -2,7 +2,7 @@
 
 - Date: 2026-12-05
 - Build: `npm run build` → 92 files (91 HTML pages + 404), Astro 5.18.2
-- Mode: review build (`PUBLIC_REVIEW=true`) — all pages `noindex,nofollow`
+- Mode: production build — domain `https://chinaflaxseed.com`, canonical/hreflang/sitemap enabled
 - Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
 - Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
 
@@ -42,7 +42,7 @@
 - AboutPage / ContactPage / Product / TechArticle / Article schema
 - Visible author and reviewer byline on resource articles
 - Footer company-site and registry verification links
-- Review banner and production flag (`PUBLIC_REVIEW`)
+- Production index/follow by default; `PUBLIC_REVIEW=true` for noindex staging
 - `public/robots.txt`, `public/_headers`, `favicon.svg`, `logo.svg`, `og-dinweys.svg`
 - 404 page
 
@@ -61,7 +61,7 @@ H1 != 1: 0
 Title out of range: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-English descriptions: 140–155 characters
+English descriptions: 140–155 characters on interior pages; homepage meta is the owner-supplied 184-character version
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
 Pages with external links: 91/91
 Near-duplicate pairs: 83 (max 0.496); product, article and specification families share templates, but each has product- or topic-specific notes
@@ -69,10 +69,10 @@ Near-duplicate pairs: 83 (max 0.496); product, article and specification familie
 
 ## Deliberately not done
 
-- Production domain / canonical / hreflang: `PUBLIC_SITE_URL` is empty.
-- Sitemap / llms.txt: `scripts/generate-seo.mjs` is wired into `npm run build`; it skips when `PUBLIC_SITE_URL` is empty.
+- Production domain / canonical / hreflang: `https://chinaflaxseed.com`.
+- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 91 URLs and `llms.txt` on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
-- Review specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
+- Specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
 - Product photos: no licensed factory/product photos were supplied; no stock or AI photos were used.
 - Further resource articles beyond the first five are planned.
 - Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
@@ -80,7 +80,7 @@ Near-duplicate pairs: 83 (max 0.496); product, article and specification familie
 ## Next build step
 
 1. Owner fills `docs/EXECUTION_PLAN.md` Phase 0 inputs.
-2. Set `PUBLIC_SITE_URL`, `PUBLIC_CONTACT_EMAIL`, `PUBLIC_REVIEW=false` only after contact/data verification.
-3. Replace review specification and HACCP values with real plant data; expand the resource library beyond the first five notes.
-4. Add verified email/phone link and privacy note; do not add a form.
+2. Deploy the production build to `chinaflaxseed.com` and connect Cloudflare Pages or the chosen host.
+3. Replace review specification and HACCP values with real plant data; add certificate numbers and scopes after owner approval.
+4. Add named reviewer(s), factory/laboratory photos and privacy/terms pages if the owner wants them.
 5. Rebuild and run full link/meta/schema/translation checks.

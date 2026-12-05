@@ -2,13 +2,13 @@ import type { PageContent } from './types';
 
 export const EN_PAGES: Record<string, PageContent> = {
   home: {
-    title: 'Flaxseed Ingredients for Pet Food and Food Use',
+    title: 'DINWEYS | China Flaxseed Ingredients Manufacturer & Supplier',
     description:
-      'DINWEYS supplies brown and golden flaxseed, 40/80/120 mesh powders, hulls, cake, oil and gum for pet food and food-grade buyers with documentation.',
-    h1: 'Flaxseed ingredients for pet food and food-grade use',
-    eyebrow: 'DINWEYS · Flaxseed ingredient supply',
+      'DINWEYS specializes in flaxseed ingredients for pet food manufacturing, supplying full-fat flaxseed powder, flaxseed meal, press cake and other flaxseed processing products from China.',
+    h1: 'Specialized Flaxseed Ingredients for Pet Food Manufacturing',
+    eyebrow: 'DINWEYS · CHINA FLAXSEED INGREDIENTS',
     intro:
-      'A flaxseed ingredient is not one product with one specification. Brown or golden seed, a 40, 80 or 120 mesh powder, hulls, cake, oil and gum are different ingredient forms, and each one needs its own specification and documentation.',
+      'DINWEYS is a specialized supplier of flaxseed processing ingredients from China, focusing on bulk supply, product quality, and international sourcing support for pet food manufacturers. Specialized in Flaxseed. Focused on Pet Food Ingredients.',
     sections: [
       {
         heading: 'Start with the form and the mesh',
@@ -67,7 +67,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Can I request a specification or COA?',
-        a: 'The site is being prepared to support those requests. Until the contact inbox and product documents are verified, use the checklists on the product and contact pages to prepare the exact product form, application and destination you need.',
+        a: 'Send the product form, application, destination and the document you need to martin@dinweys.com. A specification or lot COA is issued for a defined product and lot; this page is not a COA.',
       },
       {
         q: 'Does DINWEYS guarantee that a product fits every pet food formula?',
@@ -83,11 +83,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   products: {
-    title: 'Flaxseed Ingredients by Form and Mesh',
+    title: 'Flaxseed Powder for Pet Food | DINWEYS',
     description:
       'Compare DINWEYS brown and golden flaxseed, 40/80/120 mesh powders, hulls, cake, oil and gum by product identity, process and buying questions.',
-    h1: 'Flaxseed ingredients, organised by form and mesh',
-    eyebrow: 'Product range',
+    h1: 'Flaxseed powder for pet food manufacturing',
+    eyebrow: 'Products · China Flaxseed Ingredients',
     intro:
       'The range is a set of distinct ingredient forms, not a list of interchangeable names. Use the table to identify the seed, powder mesh or fraction you need; use the individual page to see what must be confirmed before a quotation.',
     sections: [
@@ -142,7 +142,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Can you send a sample?',
-        a: 'Sample policy is not published in this review build. Ask for the sample terms together with the product identity, the destination and the documents you need.',
+        a: 'Sample terms are confirmed with the product identity, destination and document requirements. Ask for the sample policy with those details.',
       },
     ],
     cta: {
@@ -154,11 +154,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   applications: {
-    title: 'Flaxseed Applications in Pet Food and Food',
+    title: 'Flaxseed Ingredients for Pet Food | DINWEYS',
     description:
       'How flaxseed forms may be evaluated in dry pet food, wet food, treats and baked snacks, plus the product-form and mesh questions to settle before a trial.',
-    h1: 'Flaxseed ingredients in pet food: where they fit, and where they do not',
-    eyebrow: 'Applications',
+    h1: 'Flaxseed ingredients for pet food',
+    eyebrow: 'Applications · China Flaxseed Ingredients',
     intro:
       'Flaxseed can contribute oil, protein and fibre to a pet food formula, but the right ingredient form depends on the process and the role in the recipe. This page sets out the selection questions; it does not provide a universal inclusion rate.',
     sections: [
@@ -222,11 +222,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   'manufacturing-quality': {
-    title: 'Flaxseed Processing and Quality Control',
+    title: 'Flaxseed Processing Manufacturer | DINWEYS',
     description:
       'Inside a 20,000 m² flaxseed factory with 308 employees, R&D and laboratory: process routes, quality controls and certifications for nine products.',
-    h1: 'How flaxseed ingredient forms are made — and what to verify',
-    eyebrow: 'Manufacturing & quality',
+    h1: 'Flaxseed processing manufacturer in China',
+    eyebrow: 'Manufacturing & quality · China Flaxseed Ingredients',
     intro:
       'The process route is the product identity. This page explains the production routes and the quality questions they create. The equipment list describes the factory configuration, not an audit of a real plant.',
     sections: [
@@ -315,11 +315,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   },
 
   'export-supply': {
-    title: 'Flaxseed Ingredient Export Supply',
+    title: 'China Flaxseed Ingredients Exporter | DINWEYS',
     description:
       'How a flaxseed ingredient export enquiry is prepared: product identity, destination checks, documents, packaging, shipment planning and market checks.',
-    h1: 'Export supply without overpromising',
-    eyebrow: 'Export supply',
+    h1: 'China flaxseed ingredients exporter',
+    eyebrow: 'Export supply · China Flaxseed Ingredients',
     intro:
       'An export quotation is a chain of confirmations, not a single document. Product identity comes first; destination requirements, packaging, Incoterm and documents follow. This page explains the sequence and the limits.',
     sections: [
@@ -355,7 +355,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Packaging and shipment planning',
         body: [
-          'Packaging must be confirmed against the product’s oil content, moisture sensitivity and the buyer’s handling system. Bag size, inner liner, palletisation and container loading are commercial and technical choices, not defaults. This review build does not publish a fixed 20 kg or 25 kg bag because that specification has not been confirmed.',
+          'Packaging must be confirmed against the product’s oil content, moisture sensitivity and the buyer’s handling system. Bag size, inner liner, palletisation and container loading are commercial and technical choices, not defaults. This page does not publish a fixed 20 kg or 25 kg bag because that specification has not been confirmed for every product.',
         ],
       },
       {
@@ -589,7 +589,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Can I request a sample?',
-        a: 'Sample availability and terms are not published in this review build. Ask for the sample policy together with the product form and destination.',
+        a: 'Sample availability and terms are confirmed with the product form, application and destination. Ask for the sample policy with those details.',
       },
     ],
     cta: {
@@ -758,7 +758,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'What is available in this review build',
+        heading: 'What is available',
         body: [
           'No product-specific TDS, COA, certificate or laboratory result is published here. Those documents must come from the actual product and lot. This page explains the request and comparison logic; it does not substitute a real document.',
         ],
@@ -773,7 +773,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: 'Can I download a COA from the site?',
-        a: 'Not in this review build. A COA must correspond to a real lot or sample; publishing a generic COA would be misleading. Request the document for the product and lot you are evaluating.',
+        a: 'A COA is not published as a generic page. It must correspond to a real lot or sample; request the document for the product and lot you are evaluating.',
       },
       {
         q: 'Is a TDS enough to place an order?',
@@ -1300,7 +1300,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'What this site will not do',
         body: [
           'The site does not publish a certificate number that the owner has not approved, a customer name without permission, or a laboratory result that cannot be tied to a lot. It does not use a typical value to fill a missing release result, and it does not treat a standard limit as a company guarantee.',
-          'Where a page is a review draft, the page says so. Where a value is a company target rather than a measured result, the page should say that too. The distinction is more useful than a more precise-looking number.',
+          'Where a page is a draft, the page says so. Where a value is a company target rather than a measured result, the page should say that too. The distinction is more useful than a more precise-looking number.',
         ],
       },
       {
@@ -1356,7 +1356,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         heading: 'Response targets',
-        body: ['These are targets for a review build, not a contractual service level. A standards question may need the issuing authority or a laboratory before it can be answered.'],
+        body: ['These are internal targets, not a contractual service level. A standards question may need the issuing authority or a laboratory before it can be answered.'],
         table: {
           head: ['Stage', 'Target'],
           rows: [
@@ -1381,7 +1381,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Public correction log',
         body: [
-          'No public corrections have been recorded for this review build as of 5 December 2026. When a correction is made, the log will show the date, the page, the type of change and the source used. Silent edits are not used for material corrections.',
+          'No public corrections have been recorded for this site as of 5 December 2026. When a correction is made, the log will show the date, the page, the type of change and the source used. Silent edits are not used for material corrections.',
         ],
       },
       {
@@ -1398,7 +1398,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Do you publish a correction log?',
-        a: 'Yes. Material corrections, clarifications, updates and retractions are logged with the date, page and source. The current review build has no recorded corrections.',
+        a: 'Yes. Material corrections, clarifications, updates and retractions are logged with the date, page and source. The current site has no recorded corrections.',
       },
       {
         q: 'Will you remove a page because a supplier asks?',

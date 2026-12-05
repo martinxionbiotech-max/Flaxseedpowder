@@ -284,3 +284,5 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
 .footer-verify { display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center; padding:12px 0; border-top:1px solid rgba(255,255,255,.14); font-size:.74rem; color:#9eafa0; }
 .footer-verify a { color:#dce4da; text-decoration:underline; text-underline-offset:2px; }
 .footer-sep { opacity:.45; }
+
+.footer-tagline { color: var(--flax-soft) !important; margin-top: 2px; }

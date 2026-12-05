@@ -1,11 +1,16 @@
 // Single source of truth for brand, navigation and publication state.
-// The production domain is intentionally empty until the owner confirms it.
-const siteUrl = (import.meta.env.PUBLIC_SITE_URL || '').replace(/\/$/, '');
-const reviewMode = import.meta.env.PUBLIC_REVIEW !== 'false';
+// Production domain confirmed by the owner. Override with PUBLIC_SITE_URL for staging.
+const siteUrl = (import.meta.env.PUBLIC_SITE_URL || 'https://chinaflaxseed.com').replace(/\/$/, '');
+// Review mode is opt-in; production is indexable by default after domain confirmation.
+const reviewMode = import.meta.env.PUBLIC_REVIEW === 'true';
 
 export const SITE = {
   brand: 'DINWEYS',
   brandZh: 'DINWEYS',
+  category: 'CHINA FLAXSEED INGREDIENTS',
+  categoryZh: '中国亚麻籽原料',
+  tagline: 'Specialized in Flaxseed. Focused on Pet Food Ingredients.',
+  taglineZh: '专注亚麻籽，聚焦宠物食品配料。',
   url: siteUrl,
   reviewMode,
   indexable: Boolean(siteUrl) && !reviewMode,

@@ -26,8 +26,8 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件性质' : 'Document status'}</span>
-      <p>{isZh ? '这是审核版 HACCP 计划，用于展示完整结构和工厂管理逻辑。限值和记录为审核数据；不构成真实认证或现场审核结论。' : 'This is a review HACCP plan showing the full structure and plant management logic. The limits and records are review data; they do not constitute a real certificate or site audit.'}</p>
-      <span class="status-dot">{isZh ? '审核计划 · 审核数据' : 'Review plan · review data'}</span>
+      <p>{isZh ? '这是 HACCP 管理计划，用于展示完整结构和工厂管理逻辑。限值和记录为计划数据；不构成真实认证或现场审核结论。' : 'This is a HACCP management plan showing the full structure and plant management logic. The limits and records are plan data; they do not constitute a real certificate or site audit.'}</p>
+      <span class="status-dot">{isZh ? 'HACCP 计划 · 管理数据' : 'HACCP plan · management data'}</span>
     </aside>
   </div>
 </section>
@@ -103,15 +103,15 @@ const standards = isZh ? '/zh/standards/' : '/en/standards/';
     </section>
 
     <section class="content-section">
-      <h2>{isZh ? '从审核计划到现场计划' : 'From review plan to plant plan'}</h2>
-      <p>{isZh ? '现场计划至少需要：工厂平面图、设备清单、工艺参数、CCP 验证报告、监控表格、纠偏记录、校准记录、供应商批准、追溯/召回程序和年度验证。缺少这些，页面只能作为审核清单，不能作为认证证据。' : 'A plant plan needs at least: a site layout, equipment list, process parameters, CCP validation reports, monitoring forms, corrective-action records, calibration records, supplier approval, traceability/recall procedures and annual verification. Without them, this page is a review checklist, not certification evidence.'}</p>
+      <h2>{isZh ? '从管理计划到现场计划' : 'From management plan to plant plan'}</h2>
+      <p>{isZh ? '现场计划至少需要：工厂平面图、设备清单、工艺参数、CCP 验证报告、监控表格、纠偏记录、校准记录、供应商批准、追溯/召回程序和年度验证。缺少这些，页面只能作为审核清单，不能作为认证证据。' : 'A plant plan needs at least: a site layout, equipment list, process parameters, CCP validation reports, monitoring forms, corrective-action records, calibration records, supplier approval, traceability/recall procedures and annual verification. Without them, this page is a planning checklist, not certification evidence.'}</p>
       <p><a class="text-link" href={standards}>{isZh ? '查看标准依据' : 'See the standards basis'} →</a></p>
     </section>
 
     <section class="cta-band">
       <p class="eyebrow">{isZh ? '下一步' : 'Next step'}</p>
-      <h2>{isZh ? '查看审核计划' : 'View the review plan'}</h2>
-      <p>{isZh ? '本审核版已填入限值、监控频率和记录模板；正式审核时仍需用真实工厂数据替换。' : 'This review plan includes limits, monitoring frequencies and record templates. A real audit still has to replace them with the plant’s own data.'}</p>
+      <h2>{isZh ? '查看管理计划' : 'View the management plan'}</h2>
+      <p>{isZh ? '本计划已填入限值、监控频率和记录模板；正式审核时仍需用真实工厂数据替换。' : 'This plan includes limits, monitoring frequencies and record templates. A real audit still has to replace them with the plant’s own data.'}</p>
       <a class="btn btn-light" href={isZh ? '/zh/contact/' : '/en/contact/'}>{isZh ? '提出 HACCP 问题' : 'Ask a HACCP question'}</a>
     </section>
   </div>
