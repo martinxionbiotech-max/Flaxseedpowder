@@ -12,7 +12,7 @@ The photographs in `public/images/products/` and `public/images/factory/` were s
 | `flaxseed-cake` | `products/flaxseed-cake.webp` | 1100 × 1100 | Flaxseed press cake after oil extraction | 压榨后的亚麻籽饼 |
 | `flaxseed-gum` | `products/flaxseed-gum.webp` | 1200 × 1200 | Flaxseed gum reference sample, Grade A | A 级亚麻籽胶参考样品 |
 | `brown-flaxseed` | `products/brown-flaxseed.webp` | 1000 × 1000 | Brown flaxseed macro reference sample | 棕色亚麻籽微距参考样品 |
-| `brown-flaxseed` gallery | `products/brown-flaxseed-bowl.webp` | 1200 × 933 | Brown flaxseed sample in a clear dish | 透明浅盘中的棕色亚麻籽参考样品 |
+| `flaxseed-hulls` | `products/flaxseed-hulls-dish.webp` | 1200 × 933 | Flaxseed hulls reference sample in a clear dish | 透明浅盘中的亚麻籽壳参考样品 |
 | `golden-flaxseed` | `products/golden-flaxseed.webp` | 800 × 800 | Golden flaxseed macro reference sample | 黄金亚麻籽微距参考样品 |
 | `flaxseed-oil` | `products/flaxseed-oil.webp` | 800 × 748 | Flaxseed oil being poured, serving reference photograph | 亚麻籽油倾倒参考照片 |
 
@@ -31,6 +31,6 @@ Each factory caption states that the image was supplied by DINWEYS and that equi
 
 ## Exclusions
 
-The branded bowl photographs were not published with their cards because the card wording is defective (`NORTHERN CHINA ORIGINING` / `ORIGITING` and `DNWAYS`). One owner-supplied bowl image was cropped below the card to produce `brown-flaxseed-bowl.webp`; the crop contains no card or label and is used as a secondary sample image on the brown-flaxseed page. The primary brown-seed image remains the unbranded macro. The `Flaxseed Meal Powder` photograph was not mapped to a SKU because the site has no exact meal product identity; it is not used as a full-fat or mesh-specific product image. No AI-generated images are used.
+The branded bowl photographs were not published with their cards because the card wording is defective (`NORTHERN CHINA ORIGINING` / `ORIGITING` and `DNWAYS`). One owner-supplied bowl image was cropped below the card to produce `flaxseed-hulls-dish.webp`; the owner identified the material as flaxseed hulls, so it is used on the flaxseed-hulls page, not the brown-seed page. The crop contains no card or label. The brown-seed page keeps its unbranded macro. The `Flaxseed Meal Powder` photograph was not mapped to a SKU because the site has no exact meal product identity; it is not used as a full-fat or mesh-specific product image. No AI-generated images are used.
 
 The oil-pour image is used only with an explicit serving-reference caption; it is not presented as a lot photograph, extraction record or certificate.

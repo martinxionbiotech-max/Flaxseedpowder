@@ -78,17 +78,6 @@ export const PRODUCTS: Product[] = [
       caption: 'Reference photograph of brown flaxseed supplied by DINWEYS. Colour varies by lot; this image is not a specification or COA.',
       captionZh: 'DINWEYS 提供的棕色亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
     },
-    gallery: [
-      {
-        src: '/images/products/brown-flaxseed-bowl.webp',
-        alt: 'Brown flaxseed sample in a clear dish',
-        altZh: '透明浅盘中的棕色亚麻籽参考样品',
-        width: 1200,
-        height: 933,
-        caption: 'Cropped from an owner-supplied reference photograph. The branded card and label were removed; the image is not a grade, specification or COA.',
-        captionZh: '由业主提供的参考照片裁切，已去除品牌卡片和标签；本图不构成等级、规格或 COA。',
-      },
-    ],
     status: 'core',
   },
   {
@@ -293,6 +282,15 @@ export const PRODUCTS: Product[] = [
     applications: ['Fibre-focused pet food', 'Food-grade fibre blends', 'Further processing'],
     applicationsZh: ['纤维型宠物食品', '食品级纤维复配', '进一步加工'],
     relatedSlugs: ['flaxseed-hull-powder', 'flaxseed-gum', 'flaxseed-kernel'],
+    image: {
+      src: '/images/products/flaxseed-hulls-dish.webp',
+      alt: 'Flaxseed hulls reference sample in a clear dish',
+      altZh: '透明浅盘中的亚麻籽壳参考样品',
+      width: 1200,
+      height: 933,
+      caption: 'Reference photograph of flaxseed hulls supplied by DINWEYS. The branded card was cropped out; appearance varies by lot, and this image is not a specification or COA.',
+      captionZh: 'DINWEYS 提供的亚麻籽壳参考照片。品牌卡片已裁除；外观随批次变化，本图不是规格书或 COA。',
+    },
     status: 'core',
   },
   {
