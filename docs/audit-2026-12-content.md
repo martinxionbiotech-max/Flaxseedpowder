@@ -184,3 +184,18 @@ Implemented on 2026-12-05 in commit `c4bff68`; deployed to `https://chinaflaxsee
 | **Estimated total** | **100%** | **88.2 / 100** |
 
 E-E-A-T lens estimate: **78.5 / 100** (Experience 76, Expertise 80, Authoritativeness 72, Trust 85). The remaining gap is evidence: named reviewer, certificate scope and real plant images.
+
+## Round 3 — owner photography
+
+The 4.3 MB ZIP supplied on 2026-12-05 contained real product and factory photos plus older Markdown drafts. Only the photographs were integrated; the drafts were reviewed as source material but were not pasted over the current product identities, specifications or legal copy.
+
+- 5 product photographs added: 40 mesh, 80 mesh, 120 mesh, press cake and gum.
+- 4 factory photographs added: exterior, processing line, warehouse and oil-production equipment.
+- Product photos appear in the product hero and the product catalogue; the factory photos form a captioned 2×2 gallery on `/en/factory/` and `/zh/factory/`.
+- Product JSON-LD now has absolute `image` URLs on those five product pages.
+- The source oil-pouring image (`u=4236254444,...jpg`) was **not** used: it looked like a stock/lifestyle photo and its rights were unclear. No AI or stock substitute was introduced.
+- All nine files are WebP; live responses are `200 image/webp`.
+- Product captions state that appearance varies by lot and that the photo is not a specification or COA. Factory captions state that equipment and layout may change.
+- English pages remain free of CJK; Chinese gallery captions are Chinese.
+
+Verified after deployment: 5 product photos, 4 factory photos, 10 Product schema image URLs (5 per language), 0 offers, 0 missing image requests, 0 horizontal overflow at 360/390/768/1440 px. The only remaining Product-schema gap is `offers`; there is no approved public price.
