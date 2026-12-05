@@ -142,12 +142,12 @@ H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
 Review noindex: 79
-Article / FAQPage schema: 10 / 10
+Article / FAQPage schema: 18 / 18
 Pages with external links: 45/79
 Near-duplicate pairs: 82 (max 0.496)
 ```
 
-生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 121 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
+生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 129 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
 
 中文页面的搜索引擎描述按中文字符写作，不使用英文 140–155 字符的阈值；英文页面的 description 已按 140–155 字符校验。
 

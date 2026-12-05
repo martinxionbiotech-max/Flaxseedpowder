@@ -6,6 +6,12 @@
 - Audit object: production build, **121 HTML pages + 404**, 60 English + 60 Chinese + root language selector
 - This is a content-architecture audit, not a page-by-page rewrite. SERP checks below record result types only; **no search volume, ranking, or difficulty is claimed**.
 
+## 0. Execution status
+
+- **Wave 1, Pillar 1 is live:** `/en/resources/flaxseed-powder-guide/` and its Chinese counterpart, with four new cluster pages (mesh selection, flow/dust, oxidation/storage) and the two existing powder articles attached as chapters.
+- Current build after Wave 1: **129 HTML pages + 404**; 129 sitemap URLs; 129 Markdown sidecars.
+- Remaining P0 pillars: Quality & COA, China Sourcing; then P1 and P2 as planned below.
+
 ## 1. Executive verdict
 
 The site has a strong technical and trust base but not yet a content engine.
