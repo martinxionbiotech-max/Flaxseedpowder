@@ -6,6 +6,9 @@ const { lang } = Astro.props;
 const isZh = lang === 'zh';
 const prefix = isZh ? '/zh' : '/en';
 const product = (slug: string) => `${prefix}/products/${slug}/`;
+const overviewSrc = isZh
+  ? '/diagrams/zh/product-chain-overview.svg'
+  : '/diagrams/en/product-chain-overview.svg';
 
 type NodeState = 'current' | 'extension' | 'family' | 'route';
 
@@ -210,6 +213,43 @@ const families: ChainFamily[] = [
   },
 ];
 ---
+
+<figure class="chain-figure" aria-labelledby="chain-overview-title">
+  <div class="chain-figure-head">
+    <p class="eyebrow">{isZh ? '全产业链总览' : 'Full chain overview'}</p>
+    <h2 id="chain-overview-title">{isZh ? '产品链总览' : 'Product chain at a glance'}</h2>
+  </div>
+
+  <div class="chain-figure-frame">
+    <div
+      class="chain-figure-scroll"
+      role="region"
+      tabindex="0"
+      aria-label={isZh ? '可横向滚动的产品链总览图' : 'Scrollable product chain overview diagram'}
+    >
+      <img
+        src={overviewSrc}
+        width="1000"
+        height="960"
+        alt={isZh
+          ? '亚麻籽全产品全产业链图：整粒亚麻籽分为压榨、分离和整粒研磨三条路线，标出现有产品、规格待约定的延伸身份，以及全脂粉家族。'
+          : 'Diagram of the full flaxseed product chain: whole seed branches into press, fraction and whole-seed milling routes, with current products, extensions awaiting specification, and the full-fat powder family.'}
+        decoding="async"
+      />
+    </div>
+  </div>
+
+  <figcaption>
+    <p>
+      {isZh
+        ? '实线边框和箭头表示现有产品身份；虚线边框和箭头表示产业链延伸或规格仍待约定的身份。全脂粉家族是入口，不是第四种粉体；饼研磨粉仍需独立规格，不是现有产品。'
+        : 'Solid outlines and arrows mark current product identities; dashed outlines and arrows mark chain extensions or identities whose specification is to be agreed. The full-fat powder family is an entry point, not a fourth powder; cake-derived powder remains a route requiring its own specification, not an existing product.'}
+    </p>
+    <a class="text-link chain-figure-link" href={overviewSrc} target="_blank" rel="noopener">
+      {isZh ? '打开完整尺寸 SVG' : 'Open full-size SVG'} <span aria-hidden="true">↗</span>
+    </a>
+  </figcaption>
+</figure>
 
 <section class="chain-map" aria-labelledby="chain-map-title">
   <div class="chain-map-head">
