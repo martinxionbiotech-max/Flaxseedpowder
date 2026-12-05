@@ -160,6 +160,42 @@ export const EN_STANCES: Record<string, Stance> = {
       'We would make the fibre source explicit before comparing a single number. Hulls, whole powder and blends differ in oil, protein, particle size and water behaviour, and crude fibre is not total dietary fibre. Test water holding and texture in the real process, with a defined addition rate. The exception is a supplier screen using one agreed fibre method; it can narrow options, but it cannot promise a digestive outcome or set a universal inclusion level.',
     ],
   },
+  'flaxseed-fractions-guide': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would make the first page of a fraction specification a process identity, not a product adjective. Name the starting stream, the separation or extraction route, the physical form and the analytical basis before showing any result. A fraction name cannot rescue a missing material balance, and a certificate cannot make two different purchased identities interchangeable. The exception is a closed customer specification that already locks every one of those fields; even then, verify the lot and retain a reference sample.',
+    ],
+  },
+  'flaxseed-hulls-fiber-specification': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would not approve hulls from a fibre headline. Require the hull stream, residual-kernel basis, fibre method, particle-size method and foreign-material controls in the same specification. If the supplier sends only a typical fibre number, the sample is still unidentified. The exception is a non-critical screening sample; it can guide exploration, but it cannot release a production lot.',
+    ],
+  },
+  'flaxseed-gum-viscosity-grade': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would treat a viscosity number as incomplete until concentration, temperature, hydration, shear and instrument conditions arrive with it. Then separate the additive or ingredient route from the functional trial. A high number and a food-additive standard do not prove fit for a particular formula. The exception is a frozen internal test method that both parties can reproduce; even then, a new source or process needs a new sample.',
+    ],
+  },
+  'flaxseed-kernel-vs-whole-seed': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would write residual hull, broken kernel, fines and oil basis into the kernel specification before comparing it with whole seed. A clean sample says little about the separation balance or the next lot. Ask for the method and a production-style sample. The exception is a customer-defined identity that already controls those fields; it still needs a lot record and a change-notification rule.',
+    ],
+  },
+  'flaxseed-kernel-oil-vs-seed-oil': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would not accept a kernel-oil quotation until the starting kernel stream, extraction and finishing route are attached to it. Then compare AV, PV, ALA, moisture and impurities by method and basis. “Kernel” is not a quality grade, and a single oxidation result is not a storage guarantee. The exception is an exploratory supplier screen; it can limit candidates, not approve a shipment.',
+    ],
+  },
+  'flaxseed-hull-powder-vs-hulls': {
+    heading: 'In our view',
+    paragraphs: [
+      'We would require the particle-size method, fine fraction, bulk or flow observation and sampling plan before calling hull powder a drop-in replacement for hulls. A trial sample should come from the delivered pack, not a hand-sieved preparation. The exception is a closed line already validated for one mill and one screen; any change to either should trigger a new trial.',
+    ],
+  },
   methodology: {
     heading: 'In our view',
     paragraphs: [
@@ -323,6 +359,42 @@ export const ZH_STANCES: Record<string, Stance> = {
     heading: '我们的看法',
     paragraphs: [
       '比较单一数字之前，必须写明纤维来源。皮壳、整粉和复配物在油、蛋白、粒度和持水行为上不同，粗纤维也不是总膳食纤维。应在真实工艺中按明确添加量测试持水和质构。例外是用同一纤维方法筛选供应商；它能缩小选项，但不能承诺消化道结果或设定通用添加量。',
+    ],
+  },
+  'flaxseed-fractions-guide': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们主张把组分规格的第一页写成工艺身份，而不是产品形容词。先写起始流、分离或提取路线、物理形态和分析基准，再展示任何结果。名称补不上缺失的物料平衡，证书也不能让两个不同采购身份变成可互换。例外是客户规格已锁定全部字段；即便如此，仍要核对批次并留样。',
+    ],
+  },
+  'flaxseed-hulls-fiber-specification': {
+    heading: '我们的看法',
+    paragraphs: [
+      '我们不会凭一个纤维标题批准亚麻籽壳。壳流、残仁基准、纤维方法、粒径方法和外来物控制要写进同一份规格。只给典型纤维值的供应商，样品仍没有完成身份定义。例外是用于探索的非关键筛选样品；它可以缩小方向，但不能放行生产批次。',
+    ],
+  },
+  'flaxseed-gum-viscosity-grade': {
+    heading: '我们的看法',
+    paragraphs: [
+      '黏度数字若没有浓度、温度、水合、剪切和仪器条件，我们会视为不完整。随后要把添加剂或普通原料路径与功能试验分开。高数值和食品添加剂标准都不能证明适合某个配方。例外是双方都能复现的冻结内部方法；即便如此，新来源或新工艺也要重新取样。',
+    ],
+  },
+  'flaxseed-kernel-vs-whole-seed': {
+    heading: '我们的看法',
+    paragraphs: [
+      '在拿籽仁与整粒比较前，我们会把残壳、碎仁、细粉和油脂基准写进规格。干净样品不能说明分离平衡，也不能说明下一批。应索取方法和生产型样品。例外是客户已定义并控制这些字段；即便如此，仍要批次记录和变更通知规则。',
+    ],
+  },
+  'flaxseed-kernel-oil-vs-seed-oil': {
+    heading: '我们的看法',
+    paragraphs: [
+      '没有起始籽仁流、提取和精制路线，我们不会接受仁油报价。然后再按方法和基准比较 AV、PV、ALA、水分和杂质。“仁油”不是质量等级，单次氧化结果也不是储存保证。例外是探索性供应商筛选；它能缩小候选，不能批准发货。',
+    ],
+  },
+  'flaxseed-hull-powder-vs-hulls': {
+    heading: '我们的看法',
+    paragraphs: [
+      '在把壳粉当作壳的替代品前，我们会要求粒径方法、细粉比例、堆积或流动观察以及取样方案。试验样品应来自交付包装，而不是人工筛分的制备样。例外是已针对一台磨机和一套筛网验证的封闭产线；任一变化都应触发新一轮试验。',
     ],
   },
   methodology: {

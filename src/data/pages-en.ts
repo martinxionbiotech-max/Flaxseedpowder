@@ -570,11 +570,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   resources: {
     title: 'Flaxseed Ingredient Knowledge Hub',
     description:
-      'Pillar-first notes on flaxseed powder, quality and COA, China sourcing, cake, meal and oil processing, and pet-food formulation for B2B buyers.',
+      'Pillar-first notes on flaxseed powder, quality and COA, China sourcing, cake, meal and oil, pet food, and fraction identity for B2B buyers.',
     h1: 'Flaxseed ingredient notes for buyers and formulators',
     eyebrow: 'Resources',
     intro:
-      'The resource hub is organized around five live pillar guides. Flaxseed Powder & Mesh, Flaxseed Quality, Safety and COA, China Flaxseed Sourcing & Supplier Qualification, Flaxseed Cake, Meal and Oil, and Flaxseed for Pet Food each group their chapters in decision order. Counts and cards are generated from the library rather than maintained as a fixed list.',
+      'The resource hub is organized around six live pillar guides. Flaxseed Powder & Mesh, Flaxseed Quality, Safety and COA, China Flaxseed Sourcing & Supplier Qualification, Flaxseed Cake, Meal and Oil, Flaxseed for Pet Food, and Flaxseed Fractions each group their chapters in decision order. Counts and cards are generated from the library rather than maintained as a fixed list.',
     sections: [
       {
         heading: 'A short guide to the first three decisions',
@@ -604,9 +604,9 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'The five live pillars',
+        heading: 'The six live pillars',
         body: [
-          'Start with Flaxseed Powder & Mesh for product identity, mesh, flow, specification and storage. Use Flaxseed Quality, Safety and COA for evidence layers, contaminants, sampling, retained samples and food or feed routes. Use China Flaxseed Sourcing & Supplier Qualification for document packs, factory questions and commercial terms. Flaxseed Cake, Meal and Oil separates solid and oil identities by process route, analytical basis and storage control. Flaxseed for Pet Food connects form choice to nutrient context, process, label and a measured trial.',
+          'Start with Flaxseed Powder & Mesh for product identity, mesh, flow, specification and storage. Use Flaxseed Quality, Safety and COA for evidence layers, contaminants, sampling, retained samples and food or feed routes. Use China Flaxseed Sourcing & Supplier Qualification for document packs, factory questions and commercial terms. Flaxseed Cake, Meal and Oil separates solid and oil identities by process route, analytical basis and storage control. Flaxseed for Pet Food connects form choice to nutrient context, process, label and a measured trial. Flaxseed Fractions identifies hulls, hull powder, gum, kernel and kernel oil by starting material, separation route, physical form and specification.',
         ],
         bullets: [
           'Use the powder pillar to settle identity, mesh, analytical basis and packaging.',
@@ -614,6 +614,7 @@ export const EN_PAGES: Record<string, PageContent> = {
           'Use the sourcing pillar to qualify the legal seller, documents, process evidence and commercial basis.',
           'Use the processing pillar to separate cake, pressed or defatted meal, and crude, filtered or refined oil.',
           'Use the pet-food pillar to choose a form and record a formulation trial without turning it into a health claim.',
+          'Use the fractions pillar to distinguish hulls, hull powder, gum, kernel and kernel oil before comparing specifications.',
         ],
       },
       {

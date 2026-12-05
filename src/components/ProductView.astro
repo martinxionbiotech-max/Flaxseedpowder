@@ -2,12 +2,17 @@
 import type { Lang } from '../data/types';
 import { PRODUCTS, type Product } from '../data/products';
 import { PRODUCT_STANDARDS, STANDARDS } from '../data/standards';
+import { PRODUCT_READING } from '../data/productReading';
+import { EN_ARTICLES } from '../data/articles-en';
+import { ZH_ARTICLES } from '../data/articles-zh';
 import ReferenceLinks from './ReferenceLinks.astro';
 
 interface Props { product: Product; lang: Lang }
 const { product, lang } = Astro.props;
 const isZh = lang === 'zh';
 const productImage = product.image;
+const articleMap = isZh ? ZH_ARTICLES : EN_ARTICLES;
+const reading = (PRODUCT_READING[product.slug] ?? []).map((slug) => articleMap[slug]).filter(Boolean);
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const range = isZh ? '/zh/products/' : '/en/products/';
 const chain = isZh ? '/zh/product-chain/' : '/en/product-chain/';
@@ -322,6 +327,21 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
         ))}
       </div>
     </section>
+
+    {reading.length > 0 && (
+      <section class="content-section">
+        <h2>{isZh ? '继续阅读' : 'Further reading'}</h2>
+        <div class="related-grid">
+          {reading.map((item) => (
+            <a class="related-card" href={`${isZh ? '/zh' : '/en'}/resources/${item.slug}/`}>
+              <span>{item.eyebrow}</span>
+              <strong>{item.title}</strong>
+              <small>{item.description}</small>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
 
     <ReferenceLinks lang={lang} pageKey="products" />
 

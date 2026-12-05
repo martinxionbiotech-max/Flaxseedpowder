@@ -3,6 +3,7 @@ import { QUALITY_ARTICLES_EN } from './articles-quality-en';
 import { SOURCING_ARTICLES_EN } from './articles-sourcing-en';
 import { PROCESSING_ARTICLES_EN } from './articles-processing-en';
 import { PETFOOD_ARTICLES_EN } from './articles-petfood-en';
+import { FRACTIONS_ARTICLES_EN } from './articles-fractions-en';
 
 const SOURCE_FLAXSEED = {
   label: 'SAMR/openstd — GB/T 15681-2022 Flaxseed',
@@ -967,4 +968,5 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
   ...PETFOOD_ARTICLES_EN,
   ...QUALITY_ARTICLES_EN,
   ...SOURCING_ARTICLES_EN,
+  ...FRACTIONS_ARTICLES_EN,
 };

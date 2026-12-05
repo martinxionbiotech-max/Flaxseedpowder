@@ -3,6 +3,7 @@ import { QUALITY_ARTICLES_ZH } from './articles-quality-zh';
 import { SOURCING_ARTICLES_ZH } from './articles-sourcing-zh';
 import { PROCESSING_ARTICLES_ZH } from './articles-processing-zh';
 import { PETFOOD_ARTICLES_ZH } from './articles-petfood-zh';
+import { FRACTIONS_ARTICLES_ZH } from './articles-fractions-zh';
 
 const SOURCE_FLAXSEED = {
   label: '国家标准全文公开系统 — GB/T 15681-2022《亚麻籽》',
@@ -942,4 +943,5 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
   ...PETFOOD_ARTICLES_ZH,
   ...QUALITY_ARTICLES_ZH,
   ...SOURCING_ARTICLES_ZH,
+  ...FRACTIONS_ARTICLES_ZH,
 };
