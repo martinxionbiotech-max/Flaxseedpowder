@@ -1,7 +1,7 @@
 # Build status — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: `npm run build` → 92 files (91 HTML pages + 404), Astro 5.18.2
+- Build: `npm run build` → 104 files (103 HTML pages + 404), Astro 5.18.2
 - Mode: production build — domain `https://chinaflaxseed.com`, canonical/hreflang/sitemap enabled
 - Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
 - Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
@@ -19,6 +19,13 @@
   - resources
   - contact
   - home
+- 6 legal / compliance pages × 2 languages:
+  - privacy
+  - terms
+  - cookies
+  - accessibility
+  - disclaimer
+  - compliance
 - 6 company / E-E-A-T pages × 2 languages:
   - factory
   - certifications
@@ -51,7 +58,7 @@
 ```text
 HTTP routes: /, /en/, /zh/, all core pages, all product, specification, process and HACCP pages = 200
 Unknown route = 404
-HTML pages (site audit): 91
+HTML pages (site audit): 103
 Article pages: 10
 FAQPage pages: 10
 Broken internal links: 0
@@ -63,14 +70,14 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 English descriptions: 140–155 characters on interior pages; homepage meta is the owner-supplied 184-character version
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
-Pages with external links: 91/91
+Pages with external links: 103/103
 Near-duplicate pairs: 83 (max 0.496); product, article and specification families share templates, but each has product- or topic-specific notes
 ```
 
 ## Deliberately not done
 
 - Production domain / canonical / hreflang: `https://chinaflaxseed.com`.
-- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 91 URLs and `llms.txt` on the production build.
+- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 103 URLs and `llms.txt` on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
 - Product photos: no licensed factory/product photos were supplied; no stock or AI photos were used.

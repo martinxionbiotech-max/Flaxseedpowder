@@ -1,8 +1,8 @@
 # E-E-A-T build — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: production build, domain `https://chinaflaxseed.com`, 91 HTML pages + 404
-- Status: `index,follow`, canonical/hreflang and 91-URL sitemap enabled
+- Build: production build, domain `https://chinaflaxseed.com`, 103 HTML pages + 404
+- Status: `index,follow`, canonical/hreflang and 103-URL sitemap enabled
 - Company source: owner-supplied facts plus `dinweys.com` / `flaxseedspro.com`
 
 ## Company identity used on the site
@@ -38,7 +38,7 @@ The 20,000 m² site figure is owner-supplied; the 4,000 m² production-line figu
 - `/en/editorial/` and `/zh/editorial/` — who writes/reviews, sources, product-data separation, corrections.
 - `/en/methodology/` and `/zh/methodology/` — standard limit vs company spec vs lot COA, what a number cannot prove, challenge route.
 - `/en/corrections/` and `/zh/corrections/` — correction/clarification/update/retraction definitions, response targets, public log.
-- Home trust strip, footer company-site/registry links, manufacturer lines on product and specification pages.
+- Home trust strip, compact footer navigation with six legal links, manufacturer lines on product and specification pages.
 
 ## Schema and visible trust signals
 
@@ -51,18 +51,18 @@ The 20,000 m² site figure is owner-supplied; the 4,000 m² production-line figu
 ## Verification
 
 ```text
-HTML pages (site audit): 91
+HTML pages (site audit): 103
 English descriptions: 140–155 characters, 0 out of range
 H1 != 1: 0
 Duplicate titles: 0
 Broken internal links: 0
 Unreachable pages: 0
-Pages with external links: 91/91
+Pages with external links: 103/103
 JSON-LD parse errors: 0
 Forms in dist: 0
 ```
 
-Production build generated 91 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
+Production build generated 103 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
 
 ## Owner inputs still required
 

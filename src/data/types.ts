@@ -10,6 +10,7 @@ export type Section = {
   body: string[];
   bullets?: string[];
   table?: Table;
+  links?: { label: string; href: string }[];
 };
 
 export type FAQ = { q: string; a: string };
@@ -23,6 +24,8 @@ export type PageContent = {
   sections: Section[];
   faqs?: FAQ[];
   cta?: { heading: string; body: string; label: string; href: string };
+  pageType?: 'standard' | 'legal';
+  lastUpdated?: string;
 };
 
 export type ProductContent = {

@@ -40,7 +40,8 @@ const editorial = isZh ? '/zh/editorial/' : '/en/editorial/';
 <div class="container page-body">
   <div class="content-column">
     {article.sections.map((section, index) => (
-      <section class="content-section" id={`section-${index + 1}`}>
+      <section class="content-section standard-section" id={`section-${index + 1}`}>
+        <span class="section-marker" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
         <h2>{section.heading}</h2>
         {section.body.map((paragraph) => <p>{paragraph}</p>)}
         {section.bullets && <ul class="check-list">{section.bullets.map((item) => <li>{item}</li>)}</ul>}

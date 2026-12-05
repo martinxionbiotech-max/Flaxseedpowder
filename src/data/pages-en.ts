@@ -1412,4 +1412,519 @@ export const EN_PAGES: Record<string, PageContent> = {
       href: '/en/contact/',
     },
   },
+
+  privacy: {
+    title: 'Privacy Policy',
+    description:
+      'Privacy Policy for the DINWEYS static B2B website: hosting logs, email enquiries, legal bases, retention, processors, transfers, security and your rights.',
+    h1: 'Privacy Policy',
+    eyebrow: 'Legal / compliance',
+    intro:
+      'This Privacy Policy explains how Zhangjiakou Dingwei Biotechnology Co., Ltd. handles personal data in connection with the DINWEYS website at chinaflaxseed.com. It describes the limited technical data generated when the site is visited and the correspondence we receive by email.',
+    pageType: 'legal',
+    lastUpdated: '2026-12-05',
+    sections: [
+      {
+        heading: 'Controller and contact',
+        body: [
+          'Zhangjiakou Dingwei Biotechnology Co., Ltd. is the legal entity responsible for the processing described in this policy. DINWEYS is the flaxseed ingredient brand used on this website. The company is registered in Zhangjiakou City, Hebei Province, China. The contact point for privacy questions is martin@dinweys.com. Please include “Privacy request” in the subject line so that the message can be routed correctly.',
+          'This policy applies to this website and to direct email correspondence about it. It does not govern third-party websites that may be reached through links from this site, each of which has its own privacy practices.',
+        ],
+      },
+      {
+        heading: 'What data is actually processed',
+        body: [
+          'The site is static. It does not provide accounts, forms, checkout, newsletters, user profiles or analytics. When a page is requested, the hosting and content-delivery layer may automatically process access-log data such as IP address, user agent, requested URL, referring URL, timestamp, status code, and coarse location or security signals. We use these records only to deliver the site, maintain availability, investigate abuse and understand aggregate reliability.',
+          'Personal data is also processed when someone chooses to send an email to martin@dinweys.com: email address, name, organisation, message content, attachments and technical headers. We do not ask for special-category data and prefer that it is not sent unless necessary. Information volunteered in an enquiry is used to answer that enquiry.',
+        ],
+      },
+      {
+        heading: 'Purposes and legal bases',
+        body: [
+          'We process technical logs to operate and protect the website; correspondence to answer enquiries and take steps requested before a possible contract; records to comply with accounting, customs, product-safety or other legal obligations; and limited data to establish, exercise or defend legal claims. Depending on applicable law, our bases are legitimate interests in running a secure B2B information service, steps taken at the sender’s request before a contract, legal obligations, and consent where specifically required.',
+          'We do not use enquiry content to build advertising profiles or to send unrelated marketing. If a future service introduces a new purpose, it will be described before that processing begins.',
+        ],
+      },
+      {
+        heading: 'Cookies and similar technologies',
+        body: [
+          'This site does not set first-party analytics, advertising or preference cookies. The hosting and content-delivery provider may set strictly necessary security cookies, as described in our Cookie Policy. That policy explains the named cookies, browser controls and the limited role of the host, and forms part of the information provided with this Privacy Policy.',
+        ],
+        links: [{ label: 'Read the Cookie Policy', href: '/en/cookies/' }],
+      },
+      {
+        heading: 'Sharing and processors',
+        body: [
+          'Cloudflare provides hosting, content delivery and security for the site. Email infrastructure providers transmit and store messages sent to the address above. Professional advisers such as lawyers or accountants may receive data where necessary for a legal, tax or corporate matter. Authorities or courts may receive data where disclosure is required by law or necessary to establish, exercise or defend a legal claim.',
+          'We do not sell personal data, rent contact lists or share enquiry content for third-party advertising. Processors receive only what is needed for their task and are expected to protect it under contractual and organisational controls.',
+        ],
+      },
+      {
+        heading: 'International transfers and safeguards',
+        body: [
+          'Cloudflare operates a global network, and email providers may store messages in another country. As a result, data may be processed outside the country where the sender is located, including outside China or the European Economic Area. Where a transfer requires safeguards, we rely on the relevant contractual, organisational or technical measures available under applicable law. No transfer mechanism or adequacy finding is claimed for every destination merely because this page is available worldwide.',
+        ],
+      },
+      {
+        heading: 'Retention',
+        body: [
+          'Access logs are kept for a short operational period and then deleted or aggregated, unless they are needed to investigate a security incident, prevent abuse or meet a legal obligation. Email correspondence is retained for as long as needed to answer the enquiry, maintain the business relationship, evidence a transaction, meet accounting or regulatory requirements, or defend legal claims. Retention periods vary with the matter; when a record is no longer needed, it is deleted or archived under applicable rules.',
+        ],
+      },
+      {
+        heading: 'Security',
+        body: [
+          'The site is served over HTTPS. Access to correspondence and administrative systems is restricted to people who need it, with account and device controls appropriate to a small manufacturing business. No internet transmission or storage system is completely secure, so we cannot promise that unauthorised access is impossible. Legally required incident notifications will follow the applicable process.',
+        ],
+      },
+      {
+        heading: 'Your rights and response target',
+        body: [
+          'Subject to applicable law, a person may request access to personal data, correction of inaccurate data, deletion, restriction, objection to processing, portability where it applies, or withdrawal of consent where consent was the basis. A request should be sent to martin@dinweys.com with enough information to identify the relevant correspondence. We may ask for evidence of identity so that data is not disclosed to the wrong person.',
+          'We aim to respond within 30 days. The 30-day target is an operational target, not a waiver of longer periods that law may allow. Rights are not absolute, and we may need to retain information for legal or evidentiary reasons. A person may also complain to a competent data-protection authority. This policy does not create rights that applicable law does not provide.',
+        ],
+      },
+      {
+        heading: 'Children',
+        body: [
+          'The site is a B2B resource and is not directed to children. We do not knowingly collect personal data from children. If a child has sent personal data, a parent or guardian can contact us and we will take appropriate steps to delete it. Enquiries about ingredient supply are intended for business users and their authorised representatives.',
+        ],
+      },
+      {
+        heading: 'External links',
+        body: [
+          'Pages may link to standards bodies, public authorities, research sources or other websites. Those sites are not controlled by DINWEYS. Their content, availability, security and privacy practices are their own responsibility, and a visit is governed by that site’s notices.',
+        ],
+      },
+      {
+        heading: 'Changes to this policy',
+        body: [
+          'We may update this policy when site operations, service providers or legal requirements change. The review date at the top of the page shows the version currently published. Material changes will be reflected here before the new practice is introduced where practicable. Previous versions can be requested by email for reference.',
+        ],
+      },
+      {
+        heading: 'Contact',
+        body: [
+          'Questions, requests or concerns about this policy can be sent to martin@dinweys.com. The postal address is Zhangjiakou Dingwei Biotechnology Co., Ltd., 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China. The site has no contact form; email is the intended channel for privacy correspondence.',
+        ],
+      },
+    ],
+  },
+
+  terms: {
+    title: 'Terms of Use',
+    description:
+      'Terms of Use for the DINWEYS informational B2B website, covering product information, acceptable use, intellectual property, liability and PRC law.',
+    h1: 'Terms of Use',
+    eyebrow: 'Legal / compliance',
+    intro:
+      'These Terms of Use govern access to the DINWEYS website at chinaflaxseed.com. The site is an informational B2B resource for people evaluating flaxseed ingredients, processing routes, standards and supplier documents. By using the site, you accept these terms; if you do not accept them, please do not use the site.',
+    pageType: 'legal',
+    lastUpdated: '2026-12-05',
+    sections: [
+      {
+        heading: 'An informational B2B service',
+        body: [
+          'The site is operated for business information and communication. It is not a consumer marketplace, a product catalogue with live stock, or a self-service ordering system. Pages may describe product forms, company facts and technical considerations, but their purpose is to support a discussion with qualified buyers, not to replace it.',
+        ],
+      },
+      {
+        heading: 'No offer or contract until written confirmation',
+        body: [
+          'Nothing on this site is an offer capable of acceptance, a quotation, a promise of availability or a commitment to sell. Prices, minimum quantities, lead times, packaging, delivery terms, specifications and documents are not binding unless confirmed in a written quotation or contract signed or expressly approved by an authorised representative of Zhangjiakou Dingwei Biotechnology Co., Ltd.',
+          'An enquiry, email exchange or document request does not create a contract. A contract arises only when the parties agree in writing on the product, quantity, specification, price and other essential terms. We may decline an enquiry, request further verification, or limit a proposed supply for legal, safety, sanctions, quality or capacity reasons.',
+        ],
+      },
+      {
+        heading: 'Product information, specifications and COAs',
+        body: [
+          'Product descriptions, specifications, standard references, process summaries and analytical values are provided for general evaluation. They are not a quotation, a warranty, a guarantee of fitness for a particular purpose or a substitute for a lot-specific certificate of analysis. A specification sheet states the intended product identity and controls; a COA reports results for a particular lot under stated methods.',
+          'Customers must review the current specification, packaging proposal and available COA before placing an order. Product suitability depends on the intended use, animal species, formulation, processing conditions and destination rules. No statement on the site should be read as approval of a customer’s formulation or as confirmation that a product is suitable for every use.',
+        ],
+      },
+      {
+        heading: 'Standards and regulatory references',
+        body: [
+          'References to Chinese or foreign standards are provided as technical orientation. Standards are revised, replaced and interpreted differently by authorities and buyers. The applicable edition, product scope, test method and destination requirement must be confirmed for each transaction. A reference on the site does not establish compliance, certification or registration for a product or lot.',
+        ],
+      },
+      {
+        heading: 'Acceptable use',
+        body: [
+          'You may use the site for lawful business research and communication. You must not interfere with its operation, attempt unauthorised access, introduce malicious code, scrape it in a way that degrades service, impersonate another person, send deceptive or unlawful enquiries, or use information from the site to infringe the rights of others. You must comply with applicable export, sanctions, anti-bribery and data-protection laws when contacting us or using the information.',
+        ],
+      },
+      {
+        heading: 'Intellectual property and permitted quoting',
+        body: [
+          'The site design, original text, diagrams, compilation and branding are protected by applicable intellectual-property laws. You may read, print and share a reasonable short excerpt for internal business evaluation, provided the source is identified and the meaning is not changed. You may not reproduce substantial portions, create a competing database, remove ownership notices, or use the DINWEYS name or marks in a way that suggests endorsement, partnership or certification without written permission.',
+        ],
+      },
+      {
+        heading: 'Third-party links',
+        body: [
+          'Links to third-party websites are provided for convenience or reference. We do not control those sites and are not responsible for their content, accuracy, availability, security or terms. A link does not imply endorsement, and you access a linked site at your own risk under its own notices and policies.',
+        ],
+      },
+      {
+        heading: 'No reliance on forward-looking statements',
+        body: [
+          'Pages may describe intended projects, review processes, planned documents or future capabilities. Those statements are not guarantees of timing, capacity, approval or outcome. Company and market conditions can change. You should rely only on written commitments made for your specific transaction, not on descriptive language intended to explain a process or strategy.',
+        ],
+      },
+      {
+        heading: 'Not legal advice',
+        body: [
+          'The site is not legal, customs, tax, regulatory, veterinary or trade-compliance advice. Explanations of standards, labels, permits or destination requirements are general information only. Laws vary by jurisdiction and change over time. You should obtain advice from a qualified professional and confirm requirements with the relevant authority before importing, formulating, labelling or selling a product.',
+        ],
+      },
+      {
+        heading: 'Limitation of liability',
+        body: [
+          'To the fullest extent permitted by applicable law, Zhangjiakou Dingwei Biotechnology Co., Ltd. is not liable for indirect, incidental, special, consequential or punitive loss, or for loss of profit, business, data, goodwill or opportunity, arising from use of or reliance on the site. Our aggregate liability in connection with the site is limited to the amount, if any, paid by you for access to the site.',
+          'Nothing in these terms excludes liability that cannot lawfully be excluded, including liability for fraud or intentional misconduct where such exclusion is prohibited. Product supply is governed by the applicable contract, specification and documents for that transaction, not by these website terms alone.',
+        ],
+      },
+      {
+        heading: 'Governing law and jurisdiction',
+        body: [
+          'These terms are governed by the laws of the People’s Republic of China, without regard to conflict-of-law rules. Subject to any mandatory provision of law, disputes arising out of these terms or use of the site are subject to the jurisdiction of the competent courts in Zhangjiakou, Hebei Province, China. Before commencing proceedings, the parties are encouraged to attempt to resolve a dispute in good faith.',
+        ],
+      },
+      {
+        heading: 'Changes to these terms',
+        body: [
+          'We may revise these terms to reflect changes in the site, the law or company practice. The version published on this page, with the stated review date, is the current version. Continued use after an update means that the revised terms apply to later use. Terms specific to a signed contract remain governed by that contract.',
+        ],
+      },
+      {
+        heading: 'Contact',
+        body: [
+          'Questions about these terms can be sent to martin@dinweys.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China. The site does not use a form for legal notices; a direct email with a clear subject line is preferred.',
+        ],
+      },
+    ],
+  },
+
+  cookies: {
+    title: 'Cookie Policy',
+    description:
+      'Cookie Policy for chinaflaxseed.com: no first-party analytics or advertising cookies, plus essential Cloudflare security cookies that the host may set.',
+    h1: 'Cookie Policy',
+    eyebrow: 'Legal / compliance',
+    intro:
+      'This Cookie Policy explains how cookies and similar technologies are used on the DINWEYS website at chinaflaxseed.com. It distinguishes what the static site itself does from what the hosting and content-delivery layer may do, and it explains the controls available in your browser.',
+    pageType: 'legal',
+    lastUpdated: '2026-12-05',
+    sections: [
+      {
+        heading: 'What a cookie is',
+        body: [
+          'A cookie is a small file or value stored by a browser at the request of a website. Cookies can support essential functions such as security, remember a preference or measure behaviour. Related technologies, such as local storage or request headers, can serve similar purposes even when no cookie is set.',
+        ],
+      },
+      {
+        heading: 'What this site does',
+        body: [
+          'The DINWEYS site is a static website. It does not set first-party analytics, advertising, personalisation, newsletter or preference cookies. It has no account area, form, checkout or shopping basket. Links using the mailto: protocol open the visitor’s email program and do not set a cookie on this site. External links do not set a cookie here, but the destination site may apply its own practices after you follow the link.',
+          'Pages are delivered as pre-built HTML, stylesheets and static image assets. The site does not load a consent-management script or a first-party cookie banner because it does not deploy non-essential first-party tracking. This description is limited to the site itself; the security services discussed below operate at the hosting layer.',
+        ],
+      },
+      {
+        heading: 'What the hosting layer may do',
+        body: [
+          'The site is delivered through Cloudflare, which provides hosting, content delivery and security services. Cloudflare may set essential security cookies as part of bot management, abuse prevention and challenge handling. Depending on the session and the security rules in force, the named cookies can include __cf_bm and cf_clearance.',
+          '__cf_bm supports automated bot management and is intended to be short-lived. cf_clearance is used only where a challenge applies and allows the browser to remember that it passed the challenge. The exact lifetime and issuance of these cookies depend on Cloudflare configuration and browser state; we treat them as necessary security technologies rather than advertising or preference cookies.',
+        ],
+      },
+      {
+        heading: 'What these cookies are not used for',
+        body: [
+          'These host cookies are not used by DINWEYS to build advertising audiences, track visitors across unrelated websites, personalise product content or measure marketing campaigns. The site does not operate a first-party analytics tool. A security cookie may support aggregate availability and abuse investigations, but it is not a customer database and does not identify a business contact by itself.',
+        ],
+      },
+      {
+        heading: 'Server logs are separate from cookies',
+        body: [
+          'The hosting layer may process access logs containing technical request data even when no cookie is stored. Logs help deliver pages, diagnose errors and protect the service. Their handling is described in our Privacy Policy. Blocking all cookies can reduce security functionality, but it does not by itself prevent ordinary access-log processing by a web server or CDN.',
+        ],
+        links: [{ label: 'Read the Privacy Policy', href: '/en/privacy/' }],
+      },
+      {
+        heading: 'Browser controls',
+        body: [
+          'Most browsers allow you to view, delete, block or restrict cookies, and to clear site data. The controls are usually found in privacy or security settings. You can set a browser to notify you before accepting a cookie or to reject cookies from selected sites. Blocking strictly necessary security cookies may cause a challenge page to appear repeatedly or may prevent access to some hosted features.',
+          'Because this site does not provide an account or preference centre, there is no first-party cookie dashboard to manage. Use your browser controls and your organisation’s device policy. If you use a shared device, clear cookies and site data when you finish, particularly after testing a security challenge.',
+          'If a page will not load after a cookie has been blocked, include the page URL, browser and security message in any report to martin@dinweys.com so that the access route can be checked without guessing.',
+        ],
+      },
+      {
+        heading: 'Consent and legal basis',
+        body: [
+          'Under many laws, strictly necessary security cookies can be used without consent because they are required to provide a safe and functioning service. This policy does not treat Cloudflare security cookies as optional marketing consent. If a non-essential cookie is introduced in future, the site will update this policy and, where required, provide an appropriate choice before the cookie is set.',
+        ],
+      },
+      {
+        heading: 'Changes to this policy',
+        body: [
+          'We review this policy when the hosting setup, security rules or site functionality changes. The review date at the top identifies the current version. A material change will be published here before the new technology is used where practicable. A change in Cloudflare’s default configuration may alter cookie duration or the circumstances in which a challenge appears.',
+        ],
+      },
+      {
+        heading: 'Contact',
+        body: [
+          'Questions about cookies or this policy can be sent to martin@dinweys.com. Please identify the browser, the page and the cookie name if you are reporting a specific issue. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China.',
+        ],
+      },
+    ],
+  },
+
+  accessibility: {
+    title: 'Accessibility Statement',
+    description:
+      'Accessibility Statement for chinaflaxseed.com: our WCAG 2.2 AA target, implemented measures, known limitations, feedback route and review date.',
+    h1: 'Accessibility Statement',
+    eyebrow: 'Legal / compliance',
+    intro:
+      'DINWEYS wants this B2B reference site to be usable by procurement, quality, technical and regulatory readers with a range of abilities and devices. This statement explains our accessibility target, the measures currently implemented, the limitations we know about and how to report a barrier.',
+    pageType: 'legal',
+    lastUpdated: '2026-12-05',
+    sections: [
+      {
+        heading: 'Our target: WCAG 2.2 AA',
+        body: [
+          'We use the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA as the design and testing target. This is a target, not a certification or a claim of full conformance. Accessibility is an ongoing maintenance task, and a page can contain a barrier even when the general design follows the guidelines.',
+        ],
+      },
+      {
+        heading: 'Measures implemented',
+        body: [
+          'The site uses semantic HTML for headings, lists, tables, navigation and main content. It provides a skip link, consistent landmarks and descriptive link text. The layout supports keyboard navigation and visible focus indicators. Reading order and heading hierarchy are kept meaningful without relying on colour alone. Standard HTML text is used instead of text embedded in images for core content.',
+          'Paragraphs use plain language where the subject allows, and technical terms are explained when they first appear. Content is not justified, and warnings or status information do not depend on colour alone. Link text describes its destination or purpose rather than relying on “click here”.',
+        ],
+      },
+      {
+        heading: 'Contrast, type and responsive layout',
+        body: [
+          'The palette is checked for readable text contrast against its background, including the forest footer and cream content areas. Body text is set at a comfortable measure and line height, and can be enlarged through browser zoom. The layout reflows for narrow screens, including a 360 CSS-pixel viewport, and tables receive a horizontal scroll container rather than forcing the whole page to widen.',
+        ],
+      },
+      {
+        heading: 'Keyboard and focus',
+        body: [
+          'Interactive elements are intended to be reachable and operable with a keyboard. Focus styles are visible and are not removed. The primary navigation can be opened with the keyboard, and the skip link moves focus to the main content. If an element cannot be operated with a keyboard, please report it so that the markup or interaction can be corrected.',
+        ],
+      },
+      {
+        heading: 'Motion and animation',
+        body: [
+          'The site uses restrained hover transitions and no autoplay video or continuous animation. The prefers-reduced-motion media query is respected: when a visitor’s system requests reduced motion, smooth scrolling and non-essential transitions are disabled. Content remains available without animation.',
+        ],
+      },
+      {
+        heading: 'Known limitations',
+        body: [
+          'Some standards and compliance tables are dense and may require horizontal scrolling on small screens. Complex technical diagrams may be difficult to interpret with a screen reader, and a text explanation is not available for every visual detail. Very long standards references can be tiring to scan. On mobile devices, a screen reader may announce table headers and cells in a linear order that is harder to follow, and we are reviewing table captions and summaries.',
+          'Third-party websites reached through external links are outside our control. Their accessibility, keyboard behaviour and content may differ from this site. If a third-party document is essential to an enquiry, we can discuss an alternative format where the underlying information is available.',
+        ],
+      },
+      {
+        heading: 'PDFs and documents',
+        body: [
+          'The core site content is published as HTML. If a PDF or another downloadable document is added later, it will be reviewed for basic structure, readable text and a descriptive title. A PDF should not be the only route to information that is necessary to understand a product page. Documents supplied for a specific transaction may have their own format and accessibility characteristics.',
+        ],
+      },
+      {
+        heading: 'Feedback and response target',
+        body: [
+          'If you encounter a barrier, send a description to martin@dinweys.com. Useful details include the page URL, the task you were trying to complete, your browser and assistive technology, and what happened. We aim to acknowledge accessibility feedback within five business days and to provide a substantive response or a remediation plan within 30 days. We will confirm the issue, identify an interim route to the information where possible, and record the fix. Complex fixes may take longer, but we will explain the status.',
+        ],
+      },
+      {
+        heading: 'Review and maintenance',
+        body: [
+          'This statement was last reviewed on 5 December 2026. It will be reviewed when the design, templates, navigation or content components change, and at least when a material accessibility issue is reported. The review date is shown at the top of this page. A new review does not automatically mean every issue has been resolved.',
+        ],
+      },
+      {
+        heading: 'Contact',
+        body: [
+          'Accessibility enquiries can be sent to martin@dinweys.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China. Please use “Accessibility” in the subject line so that the report can be routed to the person responsible for the site.',
+        ],
+      },
+    ],
+  },
+
+  disclaimer: {
+    title: 'Disclaimer',
+    description:
+      'Disclaimer for DINWEYS product and technical information: not professional advice, not a COA or warranty, and no substitute for destination-market checks.',
+    h1: 'Disclaimer',
+    eyebrow: 'Legal / compliance',
+    intro:
+      'This Disclaimer applies to the technical, product, standards and company information published on the DINWEYS website. It explains the limits of that information and the checks a buyer must still make before importing, formulating, labelling or selling a flaxseed ingredient.',
+    pageType: 'legal',
+    lastUpdated: '2026-12-05',
+    sections: [
+      {
+        heading: 'General information only',
+        body: [
+          'The site is a general B2B reference. It is written to help buyers ask better questions, not to provide a complete regulatory dossier, a product-specific approval or a statement of suitability for a particular formulation. Information can become outdated when a standard, supplier document, licence or market rule changes. The site is not exhaustive: the omission of a standard, permit or risk does not mean that it is irrelevant to a transaction.',
+        ],
+      },
+      {
+        heading: 'Not legal, customs, tax, regulatory or veterinary advice',
+        body: [
+          'Nothing on this site is legal, customs, tax, regulatory, trade-compliance or veterinary advice. References to standards, labels, import documents or animal use are starting points for professional review. Requirements differ by country, product form, intended use and importer status. Obtain advice from qualified counsel or a regulatory specialist and confirm current requirements with the competent authority before acting.',
+        ],
+      },
+      {
+        heading: 'Product information is not a COA or warranty',
+        body: [
+          'Product names, descriptions, process summaries, typical properties and specification references do not constitute a certificate of analysis, a quotation, a warranty or a guarantee. A specification sheet describes the intended product and controls; a COA reports results for a specific lot under stated methods. Only the documents accepted in a written contract govern a particular shipment. A document request is not an order, and a published product form does not confirm current availability.',
+        ],
+      },
+      {
+        heading: 'Typical values, company values and lot results',
+        body: [
+          'The site distinguishes standard limits, company or typical values, and lot-specific results where it can. A typical value is not a guaranteed minimum or maximum. A company value is not a lot result unless the COA says so. A standard limit does not prove that a product complies. Sampling, method, measurement uncertainty, moisture basis and natural raw-material variation can change the number a laboratory reports. Comparisons should use the same basis; otherwise a lower or higher number may not indicate a better product.',
+        ],
+      },
+      {
+        heading: 'Standards and destination-market responsibility',
+        body: [
+          'A standard number can identify a reference point, but it does not establish scope, applicability, version or compliance. The buyer is responsible for confirming the correct edition, product category, test method, permitted use and labelling rule in the destination market. The buyer must also obtain any required import permit, registration, health certificate or pre-market approval and ensure that its formulation and claims are lawful.',
+        ],
+      },
+      {
+        heading: 'No carrier, forwarder, broker or certifier relationship',
+        body: [
+          'DINWEYS is not a carrier, freight forwarder, customs broker, law firm, testing laboratory or certification body. A link to, mention of or document from a third party does not create a partnership, agency, approval or guarantee. The responsibilities of logistics providers, brokers, laboratories and certifiers depend on their own terms and the applicable law. The buyer should verify the credentials and responsibilities of every service provider it appoints.',
+        ],
+      },
+      {
+        heading: 'External links and third-party content',
+        body: [
+          'External links are provided for orientation. We do not control third-party sites or their content and do not warrant that the information is current, complete or applicable to a particular transaction. A third-party source may change or disappear without notice. Users should verify primary sources and keep their own records of the version relied on.',
+        ],
+      },
+      {
+        heading: 'Forward-looking statements',
+        body: [
+          'Descriptions of planned documents, future reviews, intended capabilities or expected timing are not commitments. Production, certification, regulatory and market conditions can change. Only a written commitment made for a specific transaction should be relied upon. The site does not accept liability for a decision based on an aspiration or a general statement of intent.',
+        ],
+      },
+      {
+        heading: 'Limitation and corrections',
+        body: [
+          'To the extent permitted by law, the site is provided without warranties and DINWEYS is not liable for indirect or consequential loss arising from reliance on it. This Disclaimer does not exclude liability that cannot lawfully be excluded. Keep a copy of the current specification and the document versions used in a decision. If you find an error, send the page URL, the sentence and a source to martin@dinweys.com so that it can be reviewed under the corrections process.',
+        ],
+        links: [{ label: 'Terms of Use', href: '/en/terms/' }, { label: 'Corrections policy', href: '/en/corrections/' }],
+      },
+      {
+        heading: 'Contact',
+        body: [
+          'Questions about this Disclaimer can be sent to martin@dinweys.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China. Product-specific questions should identify the product form, intended use and destination market so that the reply can be framed correctly.',
+        ],
+      },
+    ],
+  },
+
+  compliance: {
+    title: 'Regulatory Compliance',
+    description:
+      'Regulatory compliance notes for flaxseed buyers: food and feed paths, Chinese standards, certificates, export documents and customer responsibilities.',
+    h1: 'Regulatory Compliance',
+    eyebrow: 'Legal / compliance',
+    intro:
+      'This page explains how DINWEYS approaches regulatory questions for flaxseed ingredients used in food, feed and pet food. It is a B2B orientation document, not legal advice, a certificate of compliance or a substitute for the destination market’s requirements. The applicable path must be confirmed for each product, site, process and intended use.',
+    pageType: 'legal',
+    lastUpdated: '2026-12-05',
+    sections: [
+      {
+        heading: 'Start with the product path',
+        body: [
+          'Flaxseed can move through more than one regulatory path. Whole seed, milled seed, hulls, cake, oil and gum may be treated as food, food ingredients, food additives, feed materials or feed products depending on their form, specification, claims and destination. Pet food ingredient supply is generally a feed-oriented use in many markets, but the buyer must not assume that a food-grade or feed-grade classification is interchangeable. The intended species, inclusion rate, processing step and label claim determine the dossier that is needed.',
+          'A product name alone is not a regulatory classification. The same physical powder can require different documents when sold as a food ingredient, a pet-food material or a food additive. The classification should be agreed in writing before labels, certificates or customs declarations are prepared.',
+        ],
+      },
+      {
+        heading: 'Chinese standards referenced on this site',
+        body: [
+          'The standards matrix uses Chinese standards as reference points because the manufacturing origin is China. A standard number does not establish that a standard is current, that its scope covers the product, or that a lot complies with it. Editions are revised, replacement standards may have transition periods, and a food standard is not automatically a feed standard. The buyer and seller should confirm the current edition, scope, test method and applicability before relying on a limit.',
+        ],
+        table: {
+          head: ['Standard reference', 'How the site treats it'],
+          rows: [
+            ['GB/T 15681', 'Flaxseed reference; confirm current edition and scope.'],
+            ['GB/T 8235', 'Flaxseed oil reference; confirm edition and applicability.'],
+            ['GB 1886.175', 'Food-additive reference; confirm named substance and permitted use.'],
+            ['LS/T 3317', 'Grain-industry reference for flaxseed cake; confirm grade and scope.'],
+            ['NY/T 216', 'Agriculture-industry feed reference; confirm current edition and feed scope.'],
+            ['GB 19300', 'Food-safety reference for nuts and seeds; confirm product coverage.'],
+            ['GB 2761', 'Mycotoxin limits; confirm commodity, toxin and current limit.'],
+            ['GB 2762', 'Contaminant limits; confirm commodity and current limit.'],
+            ['GB 2763', 'Pesticide-residue limits; confirm substance and commodity.'],
+            ['GB 13078', 'Feed hygiene requirements; confirm feed type and edition.'],
+            ['GB 14881', 'General food-production hygiene; confirm the food path applies.'],
+          ],
+        },
+      },
+      {
+        heading: 'Certificates, licences and scope',
+        body: [
+          'The owner-supplied company facts state that the manufacturer holds an ISO management system certification, a food production licence, a feed production licence and a China Customs registration. Each document has a scope, site, product category and validity period. A certificate for a management system does not certify every product; a food production licence does not automatically authorise a feed product; and a customs registration does not replace an import permit in the destination country. Current documents should be requested and checked against the product and transaction.',
+          'The site does not publish invented certificate numbers or treat a general credential as a product-specific approval. Where a buyer’s qualification process requires the certificate number, issuing body, scope, expiry date and product coverage, those details should be verified directly in the supplied document.',
+        ],
+      },
+      {
+        heading: 'Labels and destination responsibilities',
+        body: [
+          'The buyer is responsible for confirming label content, language, ingredient declaration, allergen or composition statements, net quantity, storage instructions and permitted claims in the destination market. A label that is acceptable in China may not be acceptable elsewhere, and a feed label is not a food label. The buyer must also confirm whether a product may be sold as organic, non-GMO, identity-preserved or otherwise specially marketed; no such status should be inferred from a general product description.',
+        ],
+      },
+      {
+        heading: 'Export documents',
+        body: [
+          'A transaction may require a contract, commercial invoice, packing list, bill of lading or airway bill, certificate of origin, phytosanitary certificate, health certificate, fumigation or treatment record, insurance document and customs declaration. The exact set depends on the product, route, destination and carrier. DINWEYS can discuss the documents available for a transaction, but availability must be confirmed in writing and does not guarantee that the destination authority will accept them. The importer remains responsible for permits and clearance.',
+        ],
+      },
+      {
+        heading: 'Contaminants, mycotoxins and analytical control',
+        body: [
+          'Flaxseed is an agricultural material, so contaminants and natural variability must be managed rather than assumed away. Relevant questions can include mycotoxins such as aflatoxins, heavy metals, pesticide residues, microbiological indicators, foreign matter, moisture and oxidation of the oil fraction. The applicable limits and test methods depend on the product path and destination. A certificate should identify the sample, lot, method, result, limit and laboratory; a single screen is not a complete risk assessment.',
+          'Control begins with incoming-material selection and cleaning, continues through process hygiene and storage, and ends with release testing and handling instructions appropriate to the product. The buyer should decide whether additional testing, sampling or supplier audit is needed for its own risk assessment.',
+        ],
+      },
+      {
+        heading: 'Traceability and lot records',
+        body: [
+          'A useful traceability system links the finished lot to the raw-material batch, production date, process route, packaging run, warehouse movement and shipping document. The lot identifier on a COA should match the label and the commercial documents. If a buyer finds an issue after delivery, the first step is to freeze the affected lot and provide the product name, lot code, quantity, photographs and storage history so that the records can be reviewed. Traceability supports investigation; it does not by itself prove the cause of a problem.',
+        ],
+      },
+      {
+        heading: 'Anti-bribery, sanctions and end use',
+        body: [
+          'DINWEYS expects business dealings to comply with applicable anti-bribery, anti-corruption, sanctions and export-control laws. Buyers should identify the end use, consignee and destination accurately and should not ask for documentation or routing that would misrepresent a transaction. We may decline or pause an enquiry if a party, destination or end use raises a legal or reputational concern. No improper payment, concealed intermediary or false end-use statement is acceptable.',
+        ],
+      },
+      {
+        heading: 'Customer responsibility for permits and formulations',
+        body: [
+          'The customer is responsible for obtaining import permits, registrations, facility approvals and any product notification required in its market. The customer is also responsible for its formulation, inclusion rate, animal-species suitability, nutritional assumptions, processing validation and claims. A supplier’s technical information can support that work, but it does not transfer the buyer’s legal responsibility to the supplier. The customer should retain its own risk assessment and regulatory rationale.',
+        ],
+      },
+      {
+        heading: 'Questions and current documents',
+        body: [
+          'Send the product form, intended use, destination, buyer entity and document needed to martin@dinweys.com. A clear scope allows the right specification, licence, COA or statement to be identified rather than sending a generic package. Questions about a standard should include the standard number, edition and the specific limitation, so that the answer can be checked against the source.',
+        ],
+        links: [
+          { label: 'Standards matrix', href: '/en/standards/' },
+          { label: 'Certifications and licences', href: '/en/certifications/' },
+          { label: 'Product specifications', href: '/en/specifications/' },
+        ],
+      },
+    ],
+  },
 };

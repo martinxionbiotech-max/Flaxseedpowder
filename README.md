@@ -68,6 +68,12 @@ PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
 /en/editorial/  /zh/editorial/
 /en/methodology/  /zh/methodology/
 /en/corrections/  /zh/corrections/
+/en/privacy/  /zh/privacy/
+/en/terms/  /zh/terms/
+/en/cookies/  /zh/cookies/
+/en/accessibility/  /zh/accessibility/
+/en/disclaimer/  /zh/disclaimer/
+/en/compliance/  /zh/compliance/
 /en/resources/  /zh/resources/
 /en/contact/  /zh/contact/
 /en/quality-assurance/  /zh/quality-assurance/

@@ -1,70 +1,109 @@
 ---
-import { SITE, NAV } from '../data/site';
+import { SITE } from '../data/site';
 import type { Lang } from '../data/types';
 
 interface Props { lang: Lang; path: string }
-const { lang, path } = Astro.props;
-const home = lang === 'en' ? '/en/' : '/zh/';
-const other = lang === 'en' ? 'zh' : 'en';
-const otherPath = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}/`, `/${other}/`) : `/${other}/`;
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const home = isZh ? '/zh/' : '/en/';
+const prefix = isZh ? '/zh' : '/en';
+
+const columns = [
+  {
+    title: isZh ? '产品' : 'Products',
+    links: [
+      { label: isZh ? '全部产品' : 'All products', href: `${prefix}/products/` },
+      { label: isZh ? '棕色亚麻籽' : 'Brown flaxseed', href: `${prefix}/products/brown-flaxseed/` },
+      { label: isZh ? '黄金亚麻籽' : 'Golden flaxseed', href: `${prefix}/products/golden-flaxseed/` },
+      { label: isZh ? '40 目' : '40 mesh', href: `${prefix}/products/flaxseed-powder-40-mesh/` },
+      { label: isZh ? '80 目' : '80 mesh', href: `${prefix}/products/flaxseed-powder-80-mesh/` },
+      { label: isZh ? '120 目' : '120 mesh', href: `${prefix}/products/flaxseed-powder-120-mesh/` },
+    ],
+  },
+  {
+    title: isZh ? '公司' : 'Company',
+    links: [
+      { label: isZh ? '关于我们' : 'About', href: `${prefix}/about/` },
+      { label: isZh ? '工厂' : 'Factory', href: `${prefix}/factory/` },
+      { label: isZh ? '认证与许可' : 'Certifications', href: `${prefix}/certifications/` },
+      { label: isZh ? '研发与实验室' : 'R&D and laboratory', href: `${prefix}/rnd-lab/` },
+      { label: isZh ? '编辑标准' : 'Editorial standards', href: `${prefix}/editorial/` },
+      { label: isZh ? '联系' : 'Contact', href: `${prefix}/contact/` },
+    ],
+  },
+  {
+    title: isZh ? '资料与合规' : 'Resources & compliance',
+    links: [
+      { label: isZh ? '质量保证' : 'Quality assurance', href: `${prefix}/quality-assurance/` },
+      { label: isZh ? '标准' : 'Standards', href: `${prefix}/standards/` },
+      { label: isZh ? '产品规格书' : 'Specifications', href: `${prefix}/specifications/` },
+      { label: isZh ? 'HACCP' : 'HACCP', href: `${prefix}/haccp/` },
+      { label: isZh ? '行业知识' : 'Resources', href: `${prefix}/resources/` },
+      { label: isZh ? '食品级应用' : 'Food-grade applications', href: `${prefix}/applications/food/` },
+    ],
+  },
+];
+
+const legalLinks = [
+  { label: isZh ? '隐私政策' : 'Privacy Policy', href: `${prefix}/privacy/` },
+  { label: isZh ? '使用条款' : 'Terms of Use', href: `${prefix}/terms/` },
+  { label: isZh ? 'Cookie 政策' : 'Cookie Policy', href: `${prefix}/cookies/` },
+  { label: isZh ? '无障碍' : 'Accessibility', href: `${prefix}/accessibility/` },
+  { label: isZh ? '免责声明' : 'Disclaimer', href: `${prefix}/disclaimer/` },
+  { label: isZh ? '监管合规' : 'Regulatory Compliance', href: `${prefix}/compliance/` },
+];
 ---
 
 <footer class="site-footer">
   <div class="container footer-grid">
-    <div>
+    <div class="footer-brand-col">
       <a class="footer-brand" href={home}>{SITE.brand}</a>
-      <p>
-        {lang === 'en'
-          ? 'Flaxseed ingredients from Zhangjiakou Dingwei Biotechnology: a 20,000 m² factory, 308 employees, R&D and laboratory, and integrated flaxseed processing.'
-          : '张家口鼎维生物旗下亚麻籽原料：2 万平方米工厂、308 名员工、研发部门与实验室、亚麻籽综合加工线。'}
+      <p class="footer-positioning">
+        {isZh
+          ? '来自河北张家口的亚麻籽原料：整粒、粉体、籽皮、饼、油与胶，为食品和宠物食品制造提供可核验的资料支持。'
+          : 'Flaxseed ingredients from Zhangjiakou, Hebei: whole seed, milled powders, hulls, cake, oil and gum for food and pet food manufacturing, with documentation for buyer review.'}
       </p>
-      <p class="micro">
-        {lang === 'en' ? 'CHINA FLAXSEED INGREDIENTS · Zhangjiakou Dingwei Biotechnology Co., Ltd.' : '中国亚麻籽原料 · 张家口鼎维生物科技有限公司'}
-      </p>
-      <p class="micro footer-tagline">{lang === 'en' ? SITE.tagline : SITE.taglineZh}</p>
+      <p class="micro footer-tagline">{isZh ? SITE.taglineZh : SITE.tagline}</p>
     </div>
-    <div>
-      <h2>{lang === 'en' ? 'Explore' : '浏览'}</h2>
-      <ul>
-        {NAV[lang].slice(0, 4).map((item) => <li><a href={item.href}>{item.label}</a></li>)}
-      </ul>
-    </div>
-    <div>
-      <h2>{lang === 'en' ? 'Company' : '项目'}</h2>
-      <ul>
-        <li><a href={lang === 'en' ? '/en/about/' : '/zh/about/'}>{lang === 'en' ? 'About DINWEYS' : '关于 DINWEYS'}</a></li>
-        <li><a href={lang === 'en' ? '/en/factory/' : '/zh/factory/'}>{lang === 'en' ? 'Factory' : '工厂'}</a></li>
-        <li><a href={lang === 'en' ? '/en/certifications/' : '/zh/certifications/'}>{lang === 'en' ? 'Certifications' : '认证与许可'}</a></li>
-        <li><a href={lang === 'en' ? '/en/rnd-lab/' : '/zh/rnd-lab/'}>{lang === 'en' ? 'R&D and laboratory' : '研发与实验室'}</a></li>
-        <li><a href={lang === 'en' ? '/en/resources/' : '/zh/resources/'}>{lang === 'en' ? 'Resources' : '行业知识'}</a></li>
-        <li><a href={lang === 'en' ? '/en/quality-assurance/' : '/zh/quality-assurance/'}>{lang === 'en' ? 'Quality assurance' : '质量保证'}</a></li>
-        <li><a href={lang === 'en' ? '/en/packaging-logistics/' : '/zh/packaging-logistics/'}>{lang === 'en' ? 'Packaging & logistics' : '包装与物流'}</a></li>
-        <li><a href={lang === 'en' ? '/en/technical-data/' : '/zh/technical-data/'}>{lang === 'en' ? 'Technical data' : '技术资料'}</a></li>
-        <li><a href={lang === 'en' ? '/en/applications/food/' : '/zh/applications/food/'}>{lang === 'en' ? 'Food-grade applications' : '食品级应用'}</a></li>
-        <li><a href={lang === 'en' ? '/en/standards/' : '/zh/standards/'}>{lang === 'en' ? 'Standards & compliance' : '标准与合规'}</a></li>
-        <li><a href={lang === 'en' ? '/en/specifications/' : '/zh/specifications/'}>{lang === 'en' ? 'Specifications' : '产品规格书'}</a></li>
-        <li><a href={lang === 'en' ? '/en/process/' : '/zh/process/'}>{lang === 'en' ? 'Process routes' : '工艺路线'}</a></li>
-        <li><a href={lang === 'en' ? '/en/haccp/' : '/zh/haccp/'}>{lang === 'en' ? 'HACCP' : 'HACCP 管理'}</a></li>
-        <li><a href={lang === 'en' ? '/en/editorial/' : '/zh/editorial/'}>{lang === 'en' ? 'Editorial standards' : '编辑标准'}</a></li>
-        <li><a href={lang === 'en' ? '/en/methodology/' : '/zh/methodology/'}>{lang === 'en' ? 'Data methodology' : '数据方法'}</a></li>
-        <li><a href={lang === 'en' ? '/en/corrections/' : '/zh/corrections/'}>{lang === 'en' ? 'Corrections' : '更正政策'}</a></li>
-        <li><a href={lang === 'en' ? '/en/contact/' : '/zh/contact/'}>{lang === 'en' ? 'Contact' : '联系询盘'}</a></li>
-        <li><a href={otherPath} hreflang={other}>{other === 'zh' ? 'ZH' : 'English'}</a></li>
-      </ul>
-    </div>
+
+    {columns.map((column) => (
+      <nav class="footer-col" aria-label={column.title}>
+        <h2>{column.title}</h2>
+        <ul>
+          {column.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}
+        </ul>
+      </nav>
+    ))}
   </div>
-  <div class="container footer-verify">
-    <span>{lang === 'en' ? 'Company sites:' : '公司站点：'}</span>
-    <a href="https://dinweys.com/" target="_blank" rel="noopener">dinweys.com</a>
-    <a href="https://flaxseedspro.com/" target="_blank" rel="noopener">flaxseedspro.com</a>
-    <a href="https://data.flaxseedspro.com/" target="_blank" rel="noopener">data.flaxseedspro.com</a>
-    <span class="footer-sep">·</span>
-    <span>{lang === 'en' ? 'Verify:' : '核验：'}</span>
-    <a href="https://www.gsxt.gov.cn/" target="_blank" rel="noopener">GSXT</a>
-    <a href="https://www.qcc.com/" target="_blank" rel="noopener">Qichacha</a>
+
+  <div class="container footer-library">
+    <span class="footer-library-label">{isZh ? '技术资料' : 'Technical library'}</span>
+    <a href={`${prefix}/packaging-logistics/`}>{isZh ? '包装与物流' : 'Packaging & logistics'}</a>
+    <a href={`${prefix}/technical-data/`}>{isZh ? '技术资料' : 'Technical data'}</a>
+    <a href={`${prefix}/methodology/`}>{isZh ? '数据方法' : 'Data methodology'}</a>
   </div>
+
+  <div class="container">
+    <section class="footer-verification" aria-labelledby="company-verification-title">
+      <h2 id="company-verification-title">{isZh ? '公司核验' : 'Company Verification'}</h2>
+      <address class="verification-lines">
+        <span>Company Name: Zhangjiakou Dingwei Biotechnology Co., Ltd.</span>
+        <span>Unified Social Credit Code (Business License Number): 91130702MADY9DX57U</span>
+        <span>Customs Registration Number: 1307961A3J</span>
+        <span>Registered in: Zhangjiakou City, Hebei Province, China</span>
+      </address>
+    </section>
+  </div>
+
   <div class="container footer-bottom">
-    <span>© {new Date().getFullYear()} DINWEYS · {SITE.legalName}</span>
-    <span>{lang === 'en' ? '3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou, Hebei, China · USCC 91130702MADY9DX57U' : '河北省张家口市桥东区北方硅谷 3 号楼 · 统一社会信用代码 91130702MADY9DX57U'}</span>
+    <nav class="footer-legal-links" aria-label={isZh ? '法律与合规' : 'Legal and compliance'}>
+      {legalLinks.map((link, index) => (
+        <>
+          <a href={link.href}>{link.label}</a>
+          {index < legalLinks.length - 1 && <span class="footer-legal-sep" aria-hidden="true">·</span>}
+        </>
+      ))}
+    </nav>
+    <p class="footer-copyright">© {new Date().getFullYear()} DINWEYS · chinaflaxseed.com</p>
   </div>
 </footer>
