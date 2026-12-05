@@ -11,8 +11,11 @@ The photographs in `public/images/products/` and `public/images/factory/` were s
 | `flaxseed-powder-120-mesh` | `products/flaxseed-powder-120-mesh.webp` | 1200 × 1200 | Hand holding a 120 mesh flaxseed powder sample | 手持 120 目亚麻籽粉参考样品 |
 | `flaxseed-cake` | `products/flaxseed-cake.webp` | 1100 × 1100 | Flaxseed press cake after oil extraction | 压榨后的亚麻籽饼 |
 | `flaxseed-gum` | `products/flaxseed-gum.webp` | 1200 × 1200 | Flaxseed gum reference sample, Grade A | A 级亚麻籽胶参考样品 |
+| `brown-flaxseed` | `products/brown-flaxseed.webp` | 1000 × 1000 | Brown flaxseed macro reference sample | 棕色亚麻籽微距参考样品 |
+| `golden-flaxseed` | `products/golden-flaxseed.webp` | 800 × 800 | Golden flaxseed macro reference sample | 黄金亚麻籽微距参考样品 |
+| `flaxseed-oil` | `products/flaxseed-oil.webp` | 800 × 748 | Flaxseed oil being poured, serving reference photograph | 亚麻籽油倾倒参考照片 |
 
-Product captions state that appearance varies by lot and that the photograph is not a specification or COA. The Grade A caption for flaxseed gum identifies the sample shown only; it does not verify a certificate.
+Product captions state that appearance varies by lot and that the photograph is not a specification or COA. The Grade A caption for flaxseed gum identifies the sample shown only; it does not verify a certificate. The oil-pour image is a serving-reference photograph, not a lot photograph or evidence of extraction/refining.
 
 ## Factory photographs
 
@@ -27,4 +30,6 @@ Each factory caption states that the image was supplied by DINWEYS and that equi
 
 ## Exclusions
 
-The source image `u=4236254444,...jpg` (oil pouring) is not used. It appears to be a stock or lifestyle photograph with unclear rights. No AI-generated or third-party stock images are used in this set.
+The two branded bowl photographs were not used: their cards contain visible wording defects (`NORTHERN CHINA ORIGINING` and `DNWAYS`), which are not acceptable on the public site. The macro photographs were used instead. The `Flaxseed Meal Powder` photograph was not mapped to a SKU because the site has no exact meal product identity; it is not used as a full-fat or mesh-specific product image. No AI-generated images are used.
+
+The oil-pour image is used only with an explicit serving-reference caption; it is not presented as a lot photograph, extraction record or certificate.

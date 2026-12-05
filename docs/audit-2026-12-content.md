@@ -189,13 +189,21 @@ E-E-A-T lens estimate: **78.5 / 100** (Experience 76, Expertise 80, Authoritativ
 
 The 4.3 MB ZIP supplied on 2026-12-05 contained real product and factory photos plus older Markdown drafts. Only the photographs were integrated; the drafts were reviewed as source material but were not pasted over the current product identities, specifications or legal copy.
 
-- 5 product photographs added: 40 mesh, 80 mesh, 120 mesh, press cake and gum.
+- 8 product photographs added: 40 mesh, 80 mesh, 120 mesh, press cake, gum, brown seed, golden seed and oil serving reference.
 - 4 factory photographs added: exterior, processing line, warehouse and oil-production equipment.
 - Product photos appear in the product hero and the product catalogue; the factory photos form a captioned 2×2 gallery on `/en/factory/` and `/zh/factory/`.
-- Product JSON-LD now has absolute `image` URLs on those five product pages.
+- Product JSON-LD now has absolute `image` URLs on those eight product pages.
 - The source oil-pouring image (`u=4236254444,...jpg`) was **not** used: it looked like a stock/lifestyle photo and its rights were unclear. No AI or stock substitute was introduced.
 - All nine files are WebP; live responses are `200 image/webp`.
 - Product captions state that appearance varies by lot and that the photo is not a specification or COA. Factory captions state that equipment and layout may change.
 - English pages remain free of CJK; Chinese gallery captions are Chinese.
 
-Verified after deployment: 5 product photos, 4 factory photos, 10 Product schema image URLs (5 per language), 0 offers, 0 missing image requests, 0 horizontal overflow at 360/390/768/1440 px. The only remaining Product-schema gap is `offers`; there is no approved public price.
+Verified after deployment: 8 product photos, 4 factory photos, 16 Product schema image URLs (8 per language), 0 offers, 0 missing image requests, 0 horizontal overflow at 360/390/768/1440 px. The only remaining Product-schema gap is `offers`; there is no approved public price.
+
+
+### Round 4 — whole seed and oil additions
+
+- Brown and golden flaxseed macro photographs were added to their product pages and cards.
+- A serving-reference flaxseed-oil photograph was added to the oil page with an explicit “not a lot photograph, specification or COA” caption.
+- The two branded bowl photographs were not used because their cards visibly read `NORTHERN CHINA ORIGINING` and `DNWAYS`; publishing those would put a wrong brand and a typo on the site. The unbranded macros were used instead.
+- Product-schema image coverage is now 8 of 13 product identities per language; the remaining five identities have no corresponding supplied photograph.
