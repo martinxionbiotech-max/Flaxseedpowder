@@ -73,3 +73,7 @@ Production build generated 175 sitemap URLs and canonical/hreflang. `PUBLIC_REVI
 5. Confirmation of any product-specific specification values before a signed COA or contract annex is issued.
 
 Do not add a form: the contact path is `mailto:` / `tel:` only.
+
+## Reviewer update
+
+- Owner-designated technical reviewer: **DINWEYS Tech Team**. Used in visible bylines and Article/WebPage `reviewedBy`; no individual name or credential is claimed.

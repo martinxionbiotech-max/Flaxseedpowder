@@ -21,18 +21,9 @@ Rules:
 - Do not publish bank account details, personal ID numbers or unredacted personal data.
 - If the owner wants the numbers private, keep them in the buyer document pack and state only “available to qualified buyers for verification” on the site.
 
-## 2. Named technical reviewer
+## 2. Technical reviewer — resolved
 
-The site currently uses an institutional byline. To publish a named reviewer, supply:
-
-- Full name (or the name the owner wants public)
-- Role and employer
-- Relevant qualification or experience
-- Review scope (which pages / product families)
-- Review date
-- Written consent to publish the name and byline
-
-Do not invent a reviewer or imply that a named person reviewed pages they did not review.
+The owner has designated **DINWEYS Tech Team** as the technical reviewer. The byline and schema use that exact team name. Do not invent an individual name or personal credentials. If a named individual is later added, record their role, review scope, review date and written consent.
 
 ## 3. Product photography
 

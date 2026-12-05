@@ -22,6 +22,7 @@ const sectionId = (heading: string, index: number) => isCcpSection(heading) ? 'c
       <div class="product-meta">
         <span class="status-pill pending">{page.status}</span>
         <span>{isZh ? '依据 GB/T 27341-2009' : 'GB/T 27341-2009 based'}</span>
+        <span>{isZh ? '技术审核：DINWEYS Tech Team' : 'Technical review: DINWEYS Tech Team'}</span>
       </div>
       <div class="hero-actions">
         <a class="btn" href={process}>{isZh ? '查看工艺路线' : 'See process routes'}</a>

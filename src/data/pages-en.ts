@@ -1334,7 +1334,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Who writes and reviews',
         body: [
-          'Content is prepared by the DINWEYS Technical Editorial Team and reviewed by the company’s Quality and R&D functions for technical accuracy. The team works with the product, production and export staff who handle the actual specifications and customer questions.',
+          'Content is prepared by the DINWEYS Technical Editorial Team and reviewed by DINWEYS Tech Team for technical accuracy. The team works with the product, production and export staff who handle the actual specifications and customer questions.',
           'The site does not use invented author credentials. Where a page depends on a named standard or a laboratory result, the source or the document status is shown.',
         ],
       },
@@ -1368,7 +1368,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: 'Who is responsible for the technical content?',
-        a: 'The DINWEYS Technical Editorial Team prepares the content, with review by the company’s Quality and R&D functions. Contact details are on the contact page.',
+        a: 'The DINWEYS Technical Editorial Team prepares the content, with technical review by DINWEYS Tech Team. Contact details are on the contact page.',
       },
       {
         q: 'How do I report an error?',

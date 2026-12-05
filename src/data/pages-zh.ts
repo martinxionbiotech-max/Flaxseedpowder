@@ -1335,7 +1335,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '谁写，谁审核',
         body: [
-          '内容由 DINWEYS 技术编辑团队准备，并由公司质量和研发部门做技术审核。团队与产品、生产和出口人员协同，后者处理实际规格和客户问题。',
+          '内容由 DINWEYS 技术编辑团队准备，并由 DINWEYS Tech Team 做技术审核。团队与产品、生产和出口人员协同，后者处理实际规格和客户问题。',
           '本站不编造作者资历。凡是依赖标准或实验室结果的页面，都会显示来源或文件状态。',
         ],
       },
@@ -1369,7 +1369,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: '技术内容由谁负责？',
-        a: 'DINWEYS 技术编辑团队准备内容，质量和研发部门审核。联系方式见联系页。',
+        a: 'DINWEYS 技术编辑团队准备内容，DINWEYS Tech Team 审核。联系方式见联系页。',
       },
       {
         q: '如何报告错误？',

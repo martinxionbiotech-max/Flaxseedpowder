@@ -98,3 +98,7 @@ Near-duplicate pairs: 157 (max 0.485); product, article and specification famili
 3. Replace review specification and HACCP values with real plant data; add certificate numbers and scopes after owner approval.
 4. Add named reviewer(s), factory/laboratory photos and privacy/terms pages if the owner wants them.
 5. Rebuild and run full link/meta/schema/translation checks.
+
+## Reviewer
+
+- Technical reviewer: **DINWEYS Tech Team** (owner-designated). Visible on articles, company pages, product pages, specification pages, process and HACCP pages; Article/WebPage schema uses `reviewedBy` with this team name. No individual personal name is published.

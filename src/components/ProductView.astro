@@ -136,6 +136,7 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
         <strong>{isZh ? '人民币 4,000–7,500' : 'RMB 4,000–7,500'}</strong>
         <small>{isZh ? '不是正式报价；最终价格取决于规格、数量、包装和目的国。' : 'Not a quotation; final price depends on specification, quantity, packaging and destination.'}</small>
       </div>
+      <p class="micro">{isZh ? '规格审核：DINWEYS Tech Team' : 'Specification review: DINWEYS Tech Team'}</p>
       <ul class="grade-list" aria-label={isZh ? '适用等级' : 'Available grades'}>
         {(isZh ? product.gradesZh : product.grades).map((grade) => <li>{grade}</li>)}
       </ul>

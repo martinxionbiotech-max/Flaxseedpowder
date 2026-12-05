@@ -402,7 +402,7 @@ Nine primary product images cover 40/80/120 mesh, cake, gum, brown seed, golden 
 
 - **Price range:** CNY 4,000–7,500 is still site-wide and unitless. It is not a SKU-level quote; either supply the unit and per-SKU ranges or remove `offers` from the schema.
 - **Certificate evidence:** certificate numbers, issuing bodies, scopes and expiry dates are not public. `docs/OWNER_EVIDENCE_REQUIRED.md` records the exact fields needed.
-- **Named reviewer:** no named reviewer or publication consent has been supplied; the site keeps the institutional byline.
+- **Reviewer:** resolved by owner designation — **DINWEYS Tech Team** is now the visible technical reviewer and schema `reviewedBy` where Article/WebPage schema is present. No individual credentials are claimed.
 - **Remaining photos:** kernel oil, hull powder and full-fat powder; no substitutes were used.
 - **Legal review:** the legal pages still require qualified counsel review.
 
