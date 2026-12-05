@@ -75,7 +75,7 @@ English descriptions: 140–155 characters on interior pages; homepage meta is 1
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
 True external citations: 74/81 English pages, 74/81 Chinese pages; legal/contact pages intentionally have none
 Markdown sidecars: 163; HTML pages with rel=alternate markdown: 163
-Product photographs: 8 (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference); factory photographs: 4; all WebP, no AI substitutes
+Product photographs: 8 primary + 1 cropped secondary (brown-seed dish); factory photographs: 4; all WebP, no AI substitutes
 Product schema image URLs: 8 English + 8 Chinese; offers not added because no public price was approved
 Explicit English stance pages: 27 (26 resource articles + methodology); localized Chinese stance pages: 27
 Near-duplicate pairs: 164 (max 0.498); product, article and specification families share templates, but each has product- or topic-specific notes

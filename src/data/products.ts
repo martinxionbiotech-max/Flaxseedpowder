@@ -78,6 +78,17 @@ export const PRODUCTS: Product[] = [
       caption: 'Reference photograph of brown flaxseed supplied by DINWEYS. Colour varies by lot; this image is not a specification or COA.',
       captionZh: 'DINWEYS 提供的棕色亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
     },
+    gallery: [
+      {
+        src: '/images/products/brown-flaxseed-bowl.webp',
+        alt: 'Brown flaxseed sample in a clear dish',
+        altZh: '透明浅盘中的棕色亚麻籽参考样品',
+        width: 1200,
+        height: 933,
+        caption: 'Cropped from an owner-supplied reference photograph. The branded card and label were removed; the image is not a grade, specification or COA.',
+        captionZh: '由业主提供的参考照片裁切，已去除品牌卡片和标签；本图不构成等级、规格或 COA。',
+      },
+    ],
     status: 'core',
   },
   {

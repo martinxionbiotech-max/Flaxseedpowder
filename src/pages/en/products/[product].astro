@@ -13,11 +13,12 @@ const path = `/en/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = product.description;
 const seoTitle = `${product.name} for Pet Food | DINWEYS`;
+const productImages = [product.image, ...(product.gallery ?? [])].filter(Boolean).map((image) => `${SITE.url}${image!.src}`);
 const productSchema = {
   '@type': 'Product',
   name: product.name,
   description: product.description,
-  ...(product.image ? { image: `${SITE.url}${product.image.src}` } : {}),
+  ...(productImages.length > 0 ? { image: productImages } : {}),
   brand: { '@type': 'Brand', name: 'DINWEYS' },
   manufacturer: {
     '@type': 'Organization',

@@ -169,6 +169,27 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
       <p>{isZh ? product.summaryZh : product.summary}</p>
     </section>
 
+    {product.gallery && product.gallery.length > 0 && (
+      <section class="content-section product-gallery-section">
+        <h2>{isZh ? '参考样品照片' : 'Reference sample photograph'}</h2>
+        <div class="product-gallery-grid">
+          {product.gallery.map((image) => (
+            <figure class="product-gallery-item">
+              <img
+                src={image.src}
+                alt={isZh ? image.altZh : image.alt}
+                width={image.width}
+                height={image.height}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>{isZh ? image.captionZh : image.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
+
     {familyVariants.length > 0 && (
       <section class="content-section family-variants-section">
         <h2>{isZh ? '家族中的三个目数变体' : 'The three mesh variants in this family'}</h2>

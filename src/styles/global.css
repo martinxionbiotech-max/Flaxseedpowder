@@ -241,6 +241,12 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
   color: var(--ink-soft);
 }
 
+.product-gallery-section { max-width: 760px; }
+.product-gallery-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.product-gallery-item { margin: 0; border: 1px solid var(--line); background: var(--white); padding: 10px; }
+.product-gallery-item img { display: block; width: 100%; height: auto; }
+.product-gallery-item figcaption { margin-top: 8px; color: var(--ink-soft); font-size: .68rem; line-height: 1.5; }
+
 .status-pill { display: inline-flex; max-width: 100%; padding: 4px 9px; border: 1px solid var(--line); font-family: var(--mono); font-size: .66rem; letter-spacing: .04em; line-height: 1.45; text-transform: uppercase; overflow-wrap: anywhere; }
 .status-pill.core { border-color: var(--flax); color: #6f5a12; background: #f5ecc9; }
 .status-pill.pending { border-color: var(--clay); color: var(--clay); background: #f4e3dc; }

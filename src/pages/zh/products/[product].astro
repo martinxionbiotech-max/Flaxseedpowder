@@ -13,12 +13,13 @@ const path = `/zh/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = `${product.summaryZh.replace(/\s+/g, '').slice(0, 78)}。`;
 const seoTitle = `宠物食品用${product.nameZh} | DINWEYS`;
+const productImages = [product.image, ...(product.gallery ?? [])].filter(Boolean).map((image) => `${SITE.url}${image!.src}`);
 const productSchema = {
   '@type': 'Product',
   name: product.nameZh,
   alternateName: product.name,
   description: product.description,
-  ...(product.image ? { image: `${SITE.url}${product.image.src}` } : {}),
+  ...(productImages.length > 0 ? { image: productImages } : {}),
   brand: { '@type': 'Brand', name: 'DINWEYS' },
   manufacturer: {
     '@type': 'Organization',

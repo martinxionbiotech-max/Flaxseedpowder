@@ -41,6 +41,7 @@ export type ProductContent = {
   applications: string[];
   applicationsZh: string[];
   image?: ProductImage;
+  gallery?: ProductImage[];
   status: 'core' | 'pending';
   sections: Section[];
   faqs?: FAQ[];
