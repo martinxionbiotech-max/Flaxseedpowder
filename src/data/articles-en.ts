@@ -246,7 +246,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         a: 'Only if the contract or specification explicitly says so. A batch result is evidence for that batch, not a promise that every future batch will be identical.',
       },
     ],
-    related: ['flaxseed-powder-vs-meal', 'full-fat-flaxseed-specifications'],
+    related: ['flaxseed-quality-safety-guide', 'flaxseed-contaminants-testing', 'flaxseed-sampling-retained-samples'],
     pillar: 'flaxseed-quality',
     order: 2,
     sources: [SOURCE_FLAXSEED, SOURCE_MEAL, SOURCE_FDA],

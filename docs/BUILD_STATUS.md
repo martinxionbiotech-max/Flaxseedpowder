@@ -71,14 +71,14 @@ H1 != 1: 0
 Title out of range: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-English descriptions: four known outliers: resources 139, fractions guide 136, gum viscosity 156, hull powder 157; the rest are 140–155; homepage meta is 149.
+English descriptions: 0 outliers; all interior English descriptions are 140–155; homepage meta is 149.
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
 True external citations: 80/87 English pages, 80/87 Chinese pages; legal/contact pages intentionally have none
 Markdown sidecars: 175; HTML pages with rel=alternate markdown: 175
-Product photographs: 9 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish); factory photographs: 4; all WebP, no AI substitutes
-Product schema image URLs: 9 English + 9 Chinese (brown-seed gallery moved to hulls); offers: AggregateOffer CNY 4,000–7,500 on all product pages, labelled indicative
+Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; all WebP, no AI substitutes
+Product schema image URLs: 10 English + 10 Chinese (brown-seed gallery moved to hulls; kernel image added from owner library); offers: AggregateOffer CNY 4,000–7,500 on all product pages, labelled indicative
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
-Near-duplicate pairs: 157 (max 0.478); product, article and specification families share templates, but each has product- or topic-specific notes
+Near-duplicate pairs: 157 (max 0.485); product, article and specification families share templates, but each has product- or topic-specific notes
 ```
 
 ## Deliberately not done
@@ -87,8 +87,8 @@ Near-duplicate pairs: 157 (max 0.478); product, article and specification famili
 - Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 175 URLs, `llms.txt` and 175 Markdown sidecars on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
-- Product photos: 8 real photographs integrated; the remaining five product identities have no supplied photo and were not filled with stock or AI images.
-- Further resource articles beyond the first five are planned.
+- Product photos: 10 real product photographs and 4 factory photographs integrated; kernel oil, hull powder and full-fat powder still need owner-supplied photos. No stock or AI substitutes.
+- All six planned pillars are live; further work is evidence maintenance, not another pillar batch.
 - Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
 
 ## Next build step

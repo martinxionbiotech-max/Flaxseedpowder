@@ -248,7 +248,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
         a: '只有在合同或规格明确这样约定时才可以。批次结果只证明那一批，不等于未来每批完全相同。',
       },
     ],
-    related: ['flaxseed-powder-vs-meal', 'full-fat-flaxseed-specifications'],
+    related: ['flaxseed-quality-safety-guide', 'flaxseed-contaminants-testing', 'flaxseed-sampling-retained-samples'],
     pillar: 'flaxseed-quality',
     order: 2,
     sources: [SOURCE_FLAXSEED, SOURCE_MEAL, SOURCE_FDA],

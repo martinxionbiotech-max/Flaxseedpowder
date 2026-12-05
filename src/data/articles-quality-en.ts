@@ -8,9 +8,17 @@ const SOURCE_EDIBLE = {
   label: 'NHC — 2017 letter on edible flaxseed and GB 19300-2014',
   href: 'https://www.nhc.gov.cn/sps/c100088/201712/c3ed1ffd4b8f4ae5a72e450487e41f58.shtml',
 };
-const SOURCE_CONTAMINANTS_PORTAL = {
-  label: 'NHC — food safety standards portal (verify current GB 2761, GB 2762 and GB 2763)',
-  href: 'https://www.nhc.gov.cn/',
+const SOURCE_GB2761 = {
+  label: 'NHC — GB 2761-2017 mycotoxin limits (official interpretation)',
+  href: 'https://www.nhc.gov.cn/zwgk/jdjd/201704/ee3109697fa24ee4bb7a1030c924f406.shtml',
+};
+const SOURCE_GB2762 = {
+  label: 'NHC — GB 2762-2025 contaminant limits announcement',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml',
+};
+const SOURCE_GB2763 = {
+  label: 'NHC — GB 2763-2026 pesticide MRL announcement',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202602/c0c4a9266f7e43cda1bf3bec59fc2786.shtml',
 };
 const SOURCE_FEED = {
   label: 'MOA — Feed ingredient catalogue',
@@ -168,7 +176,7 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-cake', 'flaxseed-gum'],
     pillar: 'flaxseed-quality',
     order: 0,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_CONTAMINANTS_PORTAL, SOURCE_FEED, SOURCE_GUM, SOURCE_AAFCO, SOURCE_FDA],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED, SOURCE_GUM, SOURCE_AAFCO, SOURCE_FDA],
   },
 
   'flaxseed-contaminants-testing': {
@@ -244,11 +252,11 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
         a: 'No. Feed and food routes may use different standards, limits, intended uses and documents. A feed result does not establish that the material is suitable for food.',
       },
     ],
-    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-sampling-retained-samples'],
+    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-sampling-retained-samples', 'flaxseed-food-feed-grade-paths'],
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-cake'],
     pillar: 'flaxseed-quality',
     order: 1,
-    sources: [SOURCE_CONTAMINANTS_PORTAL, SOURCE_EDIBLE, SOURCE_GB13078, SOURCE_FEED, SOURCE_AAFCO],
+    sources: [SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_EDIBLE, SOURCE_GB13078, SOURCE_FEED, SOURCE_AAFCO],
   },
 
   'flaxseed-sampling-retained-samples': {
@@ -325,7 +333,7 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
         a: 'They can, but the decision rule should explain how the results will be compared. A pre-agreed referee laboratory is often clearer than choosing a new laboratory after a dispute.',
       },
     ],
-    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-food-feed-grade-paths'],
+    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-food-feed-grade-paths', 'flaxseed-contaminants-testing'],
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-oil'],
     pillar: 'flaxseed-quality',
     order: 3,
@@ -407,10 +415,10 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
         a: 'No. Flaxseed gum is a defined extracted food additive under GB 1886.175, with a separate identity and use path from whole seed or powder.',
       },
     ],
-    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-contaminants-testing'],
+    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-contaminants-testing', 'flaxseed-sampling-retained-samples'],
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-gum'],
     pillar: 'flaxseed-quality',
     order: 4,
-    sources: [SOURCE_EDIBLE, SOURCE_GUM, SOURCE_CONTAMINANTS_PORTAL, SOURCE_FEED, SOURCE_GB13078, SOURCE_AAFCO, SOURCE_FEDIAF, SOURCE_FDA],
+    sources: [SOURCE_EDIBLE, SOURCE_GUM, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED, SOURCE_GB13078, SOURCE_AAFCO, SOURCE_FEDIAF, SOURCE_FDA],
   },
 };

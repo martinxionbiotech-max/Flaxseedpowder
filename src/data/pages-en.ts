@@ -570,7 +570,7 @@ export const EN_PAGES: Record<string, PageContent> = {
   resources: {
     title: 'Flaxseed Ingredient Knowledge Hub',
     description:
-      'Pillar-first notes on flaxseed powder, quality and COA, China sourcing, cake, meal and oil, pet food, and fraction identity for B2B buyers.',
+      'Practical pillar-first notes on flaxseed powder, quality and COA, China sourcing, cake, meal and oil, pet food, and fraction identity for B2B buyers.',
     h1: 'Flaxseed ingredient notes for buyers and formulators',
     eyebrow: 'Resources',
     intro:
@@ -797,6 +797,29 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
+        heading: 'A packaging decision table',
+        body: [
+          'Use the product form to narrow the packaging question. The table is a starting point for a written proposal, not a catalogue of confirmed DINWEYS formats.',
+        ],
+        table: {
+          head: ['Product form', 'Primary risk', 'Checks for the proposal'],
+          rows: [
+            ['Whole seed', 'Moisture, insects, foreign matter and physical damage', 'Clean, food-contact liner; closure; pallet stability; fumigation only where required and permitted'],
+            ['Milled powder', 'Oxygen, moisture, dust and pack settlement', 'Barrier liner; headspace; fill weight; dust control; resealability; particle-size compatibility'],
+            ['Cake or meal', 'Residual oil, moisture, breakage and fines', 'Physical support; liner; piece size or grind; sampling access; pallet compression'],
+            ['Oil', 'Oxygen, light, heat and closure integrity', 'Container and closure material; headspace; light barrier; fill temperature; leak check'],
+            ['Gum or hull powder', 'Moisture pickup, dust and dispersion', 'Barrier; humidity control; dust handling; pack size; lot sampling access'],
+          ],
+        },
+      },
+      {
+        heading: 'The quotation must name the handling unit',
+        body: [
+          'A net weight without the bag, liner, pallet and container plan is not a complete packaging quote. Ask whether the price is per bag, per pallet or per delivered unit, and whether the buyer or the seller arranges the inner liner and pallet. Those details change handling, damage risk and the landed cost even when the product specification is unchanged.',
+          'Custom packaging should be checked against the actual filling line, the product bulk density and the destination labelling requirement. A print proof is not a packaging validation; request a fill trial or a documented packing record where the change is material.',
+        ],
+      },
+      {
         heading: 'Storage and shelf life',
         body: [
           'Shelf life should be supported by the product, the packaging and a stability basis. It should not be copied from another flaxseed product or stated as a round number without evidence. The same applies to storage conditions: “cool and dry” is a direction, not a specification.',
@@ -859,6 +882,28 @@ export const EN_PAGES: Record<string, PageContent> = {
           'Application and destination market.',
           'Document needed: TDS, specification, sample COA or packaging proposal.',
           'Any customer-specific test method or questionnaire.',
+        ],
+      },
+      {
+        heading: 'Build the request around the decision',
+        body: [
+          'A useful document request is tied to a decision, not to a document name alone. The same product may need a TDS for early screening, a specification for a contract and a lot COA for release. Sending all three requests at once without saying which decision is pending usually produces a generic reply.',
+        ],
+        table: {
+          head: ['Decision', 'Ask for', 'Do not accept as a substitute'],
+          rows: [
+            ['Is this the right product form?', 'TDS plus a specification with identity and analytical basis', 'A brochure or a photo of a generic certificate'],
+            ['Can this supplier meet our specification?', 'Signed specification, method list and a representative sample plan', 'A typical value without a tolerance or method'],
+            ['Can this lot be released?', 'Lot-specific COA with lot ID, sample date, methods, results and specification reference', 'A COA for another lot or a development sample'],
+            ['Can we ship to this destination?', 'Destination requirement summary, label text and the documents the importer requests', 'A claim that the product is “approved” everywhere'],
+          ],
+        },
+      },
+      {
+        heading: 'What a complete request contains',
+        body: [
+          'Name the product identity, the process route if known, the intended use, the destination and the decision you need to make. If a customer specification exists, send the version and the test methods. If the request is for a sample, say what the sample must represent and how it will be evaluated. This is more useful than asking for the “best price and COA” in one line.',
+          'Keep the document versions together. A specification without its version, a COA without a lot ID and a TDS without a date cannot be compared reliably. When a supplier sends a revised file, record what changed before the file enters the approval pack.',
         ],
       },
       {

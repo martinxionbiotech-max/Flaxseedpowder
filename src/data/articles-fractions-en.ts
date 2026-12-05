@@ -18,11 +18,19 @@ const SOURCE_GUM = {
 };
 const SOURCE_ADDITIVE_USE = {
   label: 'NHC — GB 2760-2024 food additive use standard and current food-safety standards',
-  href: 'https://www.nhc.gov.cn/',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202403/bda120e678df4a49a8beb90852559d7c.shtml',
 };
-const SOURCE_CONTAMINANTS = {
-  label: 'NHC — food safety standards portal (verify current GB 2761, GB 2762 and GB 2763)',
-  href: 'https://www.nhc.gov.cn/',
+const SOURCE_GB2761 = {
+  label: 'NHC — GB 2761-2017 mycotoxin limits (official interpretation)',
+  href: 'https://www.nhc.gov.cn/zwgk/jdjd/201704/ee3109697fa24ee4bb7a1030c924f406.shtml',
+};
+const SOURCE_GB2762 = {
+  label: 'NHC — GB 2762-2025 contaminant limits announcement',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml',
+};
+const SOURCE_GB2763 = {
+  label: 'NHC — GB 2763-2026 pesticide MRL announcement',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202602/c0c4a9266f7e43cda1bf3bec59fc2786.shtml',
 };
 const SOURCE_FEED = {
   label: 'MOA — Feed ingredient catalogue',
@@ -42,7 +50,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
     slug: 'flaxseed-fractions-guide',
     title: 'Flaxseed Fractions: Hulls, Gum and Kernel',
     description:
-      'Compare flaxseed hulls, gum, kernel, kernel oil and hull powder by starting material, separation route, particle form and specification.',
+      'Compare flaxseed hulls, gum, kernel, kernel oil and hull powder by starting material, separation route, particle form and specification for B2B buyers.',
     h1: 'Flaxseed Fractions: Hulls, Gum and Kernel',
     eyebrow: 'Pillar guide',
     intro:
@@ -177,7 +185,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
     ],
     pillar: 'flaxseed-fractions',
     order: 0,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_OIL, SOURCE_GUM, SOURCE_CONTAMINANTS, SOURCE_FEED],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_OIL, SOURCE_GUM, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED],
   },
   'flaxseed-hulls-fiber-specification': {
     slug: 'flaxseed-hulls-fiber-specification',
@@ -274,13 +282,13 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-hulls', 'flaxseed-hull-powder'],
     pillar: 'flaxseed-fractions',
     order: 1,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_CONTAMINANTS, SOURCE_FEED_HYGIENE, SOURCE_FEED],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED_HYGIENE, SOURCE_FEED],
   },
   'flaxseed-gum-viscosity-grade': {
     slug: 'flaxseed-gum-viscosity-grade',
     title: 'Flaxseed Gum: Viscosity, Grade and Function',
     description:
-      'Compare flaxseed gum by extraction identity, viscosity conditions, purity, microbiology and food-additive route. Viscosity values need full test conditions.',
+      'Compare flaxseed gum by extraction identity, viscosity conditions, purity, microbiology and food-additive route. Viscosity values need test conditions.',
     h1: 'Flaxseed Gum: Viscosity, Grade and Function',
     eyebrow: 'Fraction function',
     intro:
@@ -572,13 +580,13 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-kernel-oil', 'flaxseed-oil'],
     pillar: 'flaxseed-fractions',
     order: 4,
-    sources: [SOURCE_OIL, SOURCE_FLAXSEED, SOURCE_CONTAMINANTS, SOURCE_FEED],
+    sources: [SOURCE_OIL, SOURCE_FLAXSEED, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED],
   },
   'flaxseed-hull-powder-vs-hulls': {
     slug: 'flaxseed-hull-powder-vs-hulls',
     title: 'Flaxseed Hull Powder vs. Hulls',
     description:
-      'Flaxseed hulls and hull powder differ in particle form, dust, flow, fibre basis and sampling needs. Compare sieve method, purity, packaging and lot evidence.',
+      'Flaxseed hulls and hull powder differ in particle form, dust, flow, fibre basis and sampling. Compare sieve method, purity, packaging and lot evidence.',
     h1: 'Flaxseed Hull Powder vs. Hulls',
     eyebrow: 'Physical form',
     intro:
@@ -666,6 +674,6 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-hull-powder', 'flaxseed-hulls'],
     pillar: 'flaxseed-fractions',
     order: 5,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_CONTAMINANTS, SOURCE_FEED_HYGIENE, SOURCE_FEED],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED_HYGIENE, SOURCE_FEED],
   },
 };

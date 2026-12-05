@@ -8,9 +8,17 @@ const SOURCE_EDIBLE = {
   label: '国家卫生健康委 — 2017 年食用亚麻籽适用标准函件（GB 19300-2014）',
   href: 'https://www.nhc.gov.cn/sps/c100088/201712/c3ed1ffd4b8f4ae5a72e450487e41f58.shtml',
 };
-const SOURCE_CONTAMINANTS_PORTAL = {
-  label: '国家卫生健康委 — 食品安全国家标准查询入口（请核对 GB 2761、GB 2762、GB 2763 现行版本）',
-  href: 'https://www.nhc.gov.cn/',
+const SOURCE_GB2761 = {
+  label: '国家卫健委 — GB 2761-2017 真菌毒素限量（官方解读）',
+  href: 'https://www.nhc.gov.cn/zwgk/jdjd/201704/ee3109697fa24ee4bb7a1030c924f406.shtml',
+};
+const SOURCE_GB2762 = {
+  label: '国家卫健委 — GB 2762-2025 污染物限量公告',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml',
+};
+const SOURCE_GB2763 = {
+  label: '国家卫健委 — GB 2763-2026 农药最大残留限量公告',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202602/c0c4a9266f7e43cda1bf3bec59fc2786.shtml',
 };
 const SOURCE_FEED = {
   label: '农业农村部 —《饲料原料目录》',
@@ -167,7 +175,7 @@ export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-cake', 'flaxseed-gum'],
     pillar: 'flaxseed-quality',
     order: 0,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_CONTAMINANTS_PORTAL, SOURCE_FEED, SOURCE_GUM, SOURCE_AAFCO, SOURCE_FDA],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED, SOURCE_GUM, SOURCE_AAFCO, SOURCE_FDA],
   },
 
   'flaxseed-contaminants-testing': {
@@ -242,11 +250,11 @@ export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
         a: '不能。饲料和食品路线可能使用不同标准、限值、用途和单证；饲料结果不能证明适合食品。',
       },
     ],
-    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-sampling-retained-samples'],
+    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-sampling-retained-samples', 'flaxseed-food-feed-grade-paths'],
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-cake'],
     pillar: 'flaxseed-quality',
     order: 1,
-    sources: [SOURCE_CONTAMINANTS_PORTAL, SOURCE_EDIBLE, SOURCE_GB13078, SOURCE_FEED, SOURCE_AAFCO],
+    sources: [SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_EDIBLE, SOURCE_GB13078, SOURCE_FEED, SOURCE_AAFCO],
   },
 
   'flaxseed-sampling-retained-samples': {
@@ -323,7 +331,7 @@ export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
         a: '不一定，但判定规则要说明结果如何比较。事先约定仲裁实验室，比争议后再临时选择更清楚。',
       },
     ],
-    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-food-feed-grade-paths'],
+    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-food-feed-grade-paths', 'flaxseed-contaminants-testing'],
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-oil'],
     pillar: 'flaxseed-quality',
     order: 3,
@@ -404,10 +412,10 @@ export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
         a: '不是。亚麻籽胶是 GB 1886.175 定义的提取型食品添加剂，身份和使用路径都不同于整粒或粉。',
       },
     ],
-    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-contaminants-testing'],
+    related: ['flaxseed-quality-safety-guide', 'read-flaxseed-coa', 'flaxseed-contaminants-testing', 'flaxseed-sampling-retained-samples'],
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-gum'],
     pillar: 'flaxseed-quality',
     order: 4,
-    sources: [SOURCE_EDIBLE, SOURCE_GUM, SOURCE_CONTAMINANTS_PORTAL, SOURCE_FEED, SOURCE_GB13078, SOURCE_AAFCO, SOURCE_FEDIAF, SOURCE_FDA],
+    sources: [SOURCE_EDIBLE, SOURCE_GUM, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED, SOURCE_GB13078, SOURCE_AAFCO, SOURCE_FEDIAF, SOURCE_FDA],
   },
 };

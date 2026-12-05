@@ -18,11 +18,19 @@ const SOURCE_GUM = {
 };
 const SOURCE_ADDITIVE_USE = {
   label: '国家卫生健康委 — GB 2760-2024《食品添加剂使用标准》及食品安全标准查询入口',
-  href: 'https://www.nhc.gov.cn/',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202403/bda120e678df4a49a8beb90852559d7c.shtml',
 };
-const SOURCE_CONTAMINANTS = {
-  label: '国家卫生健康委 — 食品安全国家标准查询入口（请核对 GB 2761、GB 2762、GB 2763 现行版本）',
-  href: 'https://www.nhc.gov.cn/',
+const SOURCE_GB2761 = {
+  label: '国家卫健委 — GB 2761-2017 真菌毒素限量（官方解读）',
+  href: 'https://www.nhc.gov.cn/zwgk/jdjd/201704/ee3109697fa24ee4bb7a1030c924f406.shtml',
+};
+const SOURCE_GB2762 = {
+  label: '国家卫健委 — GB 2762-2025 污染物限量公告',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml',
+};
+const SOURCE_GB2763 = {
+  label: '国家卫健委 — GB 2763-2026 农药最大残留限量公告',
+  href: 'https://www.nhc.gov.cn/sps/c100088/202602/c0c4a9266f7e43cda1bf3bec59fc2786.shtml',
 };
 const SOURCE_FEED = {
   label: '农业农村部 —《饲料原料目录》',
@@ -176,7 +184,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     ],
     pillar: 'flaxseed-fractions',
     order: 0,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_OIL, SOURCE_GUM, SOURCE_CONTAMINANTS, SOURCE_FEED],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_OIL, SOURCE_GUM, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED],
   },
   'flaxseed-hulls-fiber-specification': {
     slug: 'flaxseed-hulls-fiber-specification',
@@ -269,7 +277,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-hulls', 'flaxseed-hull-powder'],
     pillar: 'flaxseed-fractions',
     order: 1,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_CONTAMINANTS, SOURCE_FEED_HYGIENE, SOURCE_FEED],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED_HYGIENE, SOURCE_FEED],
   },
   'flaxseed-gum-viscosity-grade': {
     slug: 'flaxseed-gum-viscosity-grade',
@@ -557,7 +565,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-kernel-oil', 'flaxseed-oil'],
     pillar: 'flaxseed-fractions',
     order: 4,
-    sources: [SOURCE_OIL, SOURCE_FLAXSEED, SOURCE_CONTAMINANTS, SOURCE_FEED],
+    sources: [SOURCE_OIL, SOURCE_FLAXSEED, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED],
   },
   'flaxseed-hull-powder-vs-hulls': {
     slug: 'flaxseed-hull-powder-vs-hulls',
@@ -650,6 +658,6 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     relatedProducts: ['flaxseed-hull-powder', 'flaxseed-hulls'],
     pillar: 'flaxseed-fractions',
     order: 5,
-    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_CONTAMINANTS, SOURCE_FEED_HYGIENE, SOURCE_FEED],
+    sources: [SOURCE_FLAXSEED, SOURCE_EDIBLE, SOURCE_GB2761, SOURCE_GB2762, SOURCE_GB2763, SOURCE_FEED_HYGIENE, SOURCE_FEED],
   },
 };

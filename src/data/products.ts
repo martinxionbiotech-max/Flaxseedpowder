@@ -460,6 +460,15 @@ export const PRODUCTS: Product[] = [
     identityCautionZh:
       '这是籽仁组分，不是整粒亚麻籽、整粒粉或皮壳组分。仍夹带种皮的籽仁物料是另一种身份；整粒规格也不能自动用于放行籽仁。',
     relatedSlugs: ['flaxseed-kernel-oil', 'flaxseed-hull-powder', 'full-fat-flaxseed-powder'],
+    image: {
+      src: '/images/products/flaxseed-kernel.webp',
+      alt: 'Dehulled golden flaxseed kernel reference sample in a glass dish',
+      altZh: '玻璃盘中的脱壳黄金亚麻籽仁参考样品',
+      width: 1000,
+      height: 1000,
+      caption: 'Reference photograph of dehulled flaxseed kernel from the DINWEYS product library. Colour and kernel size vary by lot; this image is not a specification or COA.',
+      captionZh: 'DINWEYS 产品库中的脱壳亚麻籽仁参考照片。颜色和籽仁大小随批次变化；本图不是规格书或 COA。',
+    },
     specificationStatus: 'to-be-agreed',
     status: 'extension',
   },

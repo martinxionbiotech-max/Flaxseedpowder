@@ -15,6 +15,7 @@ The photographs in `public/images/products/` and `public/images/factory/` were s
 | `flaxseed-hulls` | `products/flaxseed-hulls-dish.webp` | 1200 × 933 | Flaxseed hulls reference sample in a clear dish | 透明浅盘中的亚麻籽壳参考样品 |
 | `golden-flaxseed` | `products/golden-flaxseed.webp` | 800 × 800 | Golden flaxseed macro reference sample | 黄金亚麻籽微距参考样品 |
 | `flaxseed-oil` | `products/flaxseed-oil.webp` | 800 × 748 | Flaxseed oil being poured, serving reference photograph | 亚麻籽油倾倒参考照片 |
+| `flaxseed-kernel` | `products/flaxseed-kernel.webp` | 1000 × 1000 | Dehulled golden flaxseed kernel reference sample in a glass dish | 玻璃盘中的脱壳黄金亚麻籽仁参考样品 |
 
 Product captions state that appearance varies by lot and that the photograph is not a specification or COA. The Grade A caption for flaxseed gum identifies the sample shown only; it does not verify a certificate. The oil-pour image is a serving-reference photograph, not a lot photograph or evidence of extraction/refining.
 
@@ -34,3 +35,12 @@ Each factory caption states that the image was supplied by DINWEYS and that equi
 The branded bowl photographs were not published with their cards because the card wording is defective (`NORTHERN CHINA ORIGINING` / `ORIGITING` and `DNWAYS`). One owner-supplied bowl image was cropped below the card to produce `flaxseed-hulls-dish.webp`; the owner identified the material as flaxseed hulls, so it is used on the flaxseed-hulls page, not the brown-seed page. The crop contains no card or label. The brown-seed page keeps its unbranded macro. The `Flaxseed Meal Powder` photograph was not mapped to a SKU because the site has no exact meal product identity; it is not used as a full-fat or mesh-specific product image. No AI-generated images are used.
 
 The oil-pour image is used only with an explicit serving-reference caption; it is not presented as a lot photograph, extraction record or certificate.
+
+## Kernel image added (owner library)
+
+- File: `public/images/products/flaxseed-kernel.webp`
+- Source: DINWEYS / Flaxseedspro product library, `flaxseed-kernel-linseed-kernel-in-bulk` (owner-controlled asset).
+- Content: dehulled golden flaxseed kernel in a clear glass dish; no text, packaging or unrelated product.
+- Processing: square crop and WebP conversion only; no generative fill.
+- Limitation: image represents the kernel fraction generally; colour, size and residual hull must be specified per lot. It is not a COA or grade claim.
+- Remaining photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder` (do not substitute whole-seed oil, hulls, or another mesh powder).

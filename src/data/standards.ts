@@ -81,7 +81,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Permitted food additives, food categories and maximum use levels; confirm the current version and the specific category.',
     scopeZh: '允许使用的食品添加剂、食品类别和最大使用量；应核对现行版本和具体食品类别。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/sps/c100088/202403/bda120e678df4a49a8beb90852559d7c.shtml',
   },
   'GB 2761-2017': {
     key: 'GB 2761-2017',
@@ -91,7 +91,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Mycotoxin limits by food category, including aflatoxin B1 where applicable.',
     scopeZh: '按食品类别规定真菌毒素限量，包括适用的黄曲霉毒素 B1。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/zwgk/jdjd/201704/ee3109697fa24ee4bb7a1030c924f406.shtml',
   },
   'GB 2762-2025': {
     key: 'GB 2762-2025',
@@ -101,7 +101,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Lead, cadmium, arsenic, mercury and other contaminant limits by food category.',
     scopeZh: '按食品类别规定铅、镉、砷、汞等污染物限量。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml',
   },
   'GB 2763-2026': {
     key: 'GB 2763-2026',
@@ -111,7 +111,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Pesticide residue limits by commodity; check the current edition and amendments.',
     scopeZh: '按农产品/食品规定农药最大残留限量；应核对现行版本和增补。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/sps/c100088/202602/c0c4a9266f7e43cda1bf3bec59fc2786.shtml',
   },
   'GB 2716-2018': {
     key: 'GB 2716-2018',
@@ -121,7 +121,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Food-safety requirements for vegetable oils, including flaxseed oil.',
     scopeZh: '植物油（包括亚麻籽油）的食品安全要求。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/sps/c100088/201807/4457f24e712b43a18023d8a3db35cd93.shtml',
   },
   'GB 13078-2017': {
     key: 'GB 13078-2017',
@@ -131,7 +131,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Hygienic limits for feed ingredients and complete feed; relevant to pet-food ingredient use.',
     scopeZh: '饲料原料和配合饲料的卫生限量；适用于宠物食品配料路径。',
-    href: 'https://openstd.samr.gov.cn/bzgk/gb/',
+    href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9E5467EA1922E8342AF5F180319F34A0',
   },
   'GB 14881-2013': {
     key: 'GB 14881-2013',
@@ -141,7 +141,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'General hygiene, premises, process, storage and records for food production.',
     scopeZh: '食品生产的环境、工艺、储存和记录等通用卫生要求。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/sps/c100088/201306/998283ee924740e98d630ac660e887f3/files/1732844602251_63252.pdf',
   },
   'GB 7718-2011': {
     key: 'GB 7718-2011',
@@ -151,7 +151,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Prepackaged food labelling; applies only when the product is sold as prepackaged food.',
     scopeZh: '预包装食品标签；仅在产品作为预包装食品销售时适用。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/cmsresources/mohwsjdj/cmsrsdocument/doc11940.pdf',
   },
   'GB 28050-2011': {
     key: 'GB 28050-2011',
@@ -161,7 +161,7 @@ export const STANDARDS: Record<string, StandardRef> = {
     kind: 'GB',
     scope: 'Nutrition labelling for prepackaged food; not a substitute for a product specification.',
     scopeZh: '预包装食品营养标签要求；不能替代产品规格书。',
-    href: 'https://www.nhc.gov.cn/',
+    href: 'https://www.nhc.gov.cn/ewebeditor/uploadfile/2013/06/20130605104041625.pdf',
   },
   'NHC 2017 letter': {
     key: 'NHC 2017 letter',

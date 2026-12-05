@@ -79,18 +79,18 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     ],
     editorial: [
       { label: 'SAMR — national standards', href: 'https://openstd.samr.gov.cn/' },
-      { label: 'NHC — food safety standards', href: 'https://www.nhc.gov.cn/' },
+      { label: 'NHC — GB 2762-2025 contaminant limits announcement', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
       { label: 'MOA — feed ingredient catalogue', href: 'https://www.moa.gov.cn/ztzl/sqxzjcgs/xzjcbz/202506/t20250630_6475262.htm' },
     ],
     methodology: [
       { label: 'SAMR — national standards', href: 'https://openstd.samr.gov.cn/' },
-      { label: 'NHC — food safety standards', href: 'https://www.nhc.gov.cn/' },
+      { label: 'NHC — GB 2762-2025 contaminant limits announcement', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
       { label: 'GB/T 15681-2022 — flaxseed', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=92988A8B8B108232B0F8FD1D908B31E4' },
       { label: 'GB/T 8235-2019 — flaxseed oil', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=11AF26617BCDD0A38FD2C8C902F86A56' },
     ],
     corrections: [
       { label: 'SAMR — national standards', href: 'https://openstd.samr.gov.cn/' },
-      { label: 'NHC — food safety standards', href: 'https://www.nhc.gov.cn/' },
+      { label: 'NHC — GB 2762-2025 contaminant limits announcement', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
       { label: 'DINWEYS — existing company site', href: 'https://dinweys.com/about-us/' },
     ],
   },
@@ -175,19 +175,19 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     ],
     editorial: [
       { label: '市场监管总局 — 国家标准', href: 'https://openstd.samr.gov.cn/' },
-      { label: '国家卫健委 — 食品安全标准', href: 'https://www.nhc.gov.cn/' },
+      { label: '国家卫健委 — GB 2762-2025 污染物限量公告', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
       { label: 'MOA — feed ingredient catalogue', href: 'https://www.moa.gov.cn/ztzl/sqxzjcgs/xzjcbz/202506/t20250630_6475262.htm' },
     ],
 
     methodology: [
       { label: '市场监管总局 — 国家标准', href: 'https://openstd.samr.gov.cn/' },
-      { label: '国家卫健委 — 食品安全标准', href: 'https://www.nhc.gov.cn/' },
+      { label: '国家卫健委 — GB 2762-2025 污染物限量公告', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
       { label: 'GB/T 15681-2022 — 亚麻籽', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=92988A8B8B108232B0F8FD1D908B31E4' },
       { label: 'GB/T 8235-2019 — 亚麻籽油', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=11AF26617BCDD0A38FD2C8C902F86A56' },
     ],
     corrections: [
       { label: '市场监管总局 — 国家标准', href: 'https://openstd.samr.gov.cn/' },
-      { label: '国家卫健委 — 食品安全标准', href: 'https://www.nhc.gov.cn/' },
+      { label: '国家卫健委 — GB 2762-2025 污染物限量公告', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
       { label: 'DINWEYS 现有公司站', href: 'https://dinweys.com/about-us/' },
     ],
 

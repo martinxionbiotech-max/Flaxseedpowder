@@ -14,7 +14,7 @@ const SOURCE_OIL = {
 };
 const SOURCE_VEGETABLE_OIL = {
   label: '国家卫生健康委 — GB 2716-2018《植物油》及现行食品安全标准查询入口',
-  href: 'https://www.nhc.gov.cn/',
+  href: 'https://www.nhc.gov.cn/sps/c100088/201807/4457f24e712b43a18023d8a3db35cd93.shtml',
 };
 const SOURCE_EDIBLE = {
   label: '国家卫生健康委 — 2017 年食用亚麻籽适用标准函件（GB 19300-2014）',
@@ -149,7 +149,7 @@ export const PROCESSING_ARTICLES_ZH: Record<string, ArticleContent> = {
         a: '不能。储存期需要产品特定证据、包装与条件，以及不可接受状态的书面定义。',
       },
     ],
-    related: ['expeller-pressed-vs-defatted-flaxseed-meal', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging'],
+    related: ['expeller-pressed-vs-defatted-flaxseed-meal', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging', 'press-cake-vs-meal'],
     relatedProducts: ['flaxseed-cake', 'flaxseed-oil', 'flaxseed-kernel-oil'],
     pillar: 'flaxseed-processing',
     order: 0,
@@ -237,7 +237,7 @@ export const PROCESSING_ARTICLES_ZH: Record<string, ArticleContent> = {
         a: '低油可能减少一条路径，但蛋白、纤维、水分、颗粒和包装仍会影响结果。',
       },
     ],
-    related: ['flaxseed-cake-meal-oil-guide', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging'],
+    related: ['flaxseed-cake-meal-oil-guide', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging', 'press-cake-vs-meal'],
     relatedProducts: ['flaxseed-cake', 'flaxseed-powder-80-mesh'],
     pillar: 'flaxseed-processing',
     order: 2,

@@ -14,7 +14,7 @@ const SOURCE_OIL = {
 };
 const SOURCE_VEGETABLE_OIL = {
   label: 'NHC — GB 2716-2018 Vegetable oils and current food-safety standards',
-  href: 'https://www.nhc.gov.cn/',
+  href: 'https://www.nhc.gov.cn/sps/c100088/201807/4457f24e712b43a18023d8a3db35cd93.shtml',
 };
 const SOURCE_EDIBLE = {
   label: 'NHC — 2017 letter on edible flaxseed and GB 19300-2014',
@@ -156,7 +156,7 @@ export const PROCESSING_ARTICLES_EN: Record<string, ArticleContent> = {
         a: 'No. A storage life requires product-specific evidence, including the package, conditions, quality tests and agreement on when the product stops being acceptable.',
       },
     ],
-    related: ['expeller-pressed-vs-defatted-flaxseed-meal', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging'],
+    related: ['expeller-pressed-vs-defatted-flaxseed-meal', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging', 'press-cake-vs-meal'],
     relatedProducts: ['flaxseed-cake', 'flaxseed-oil', 'flaxseed-kernel-oil'],
     pillar: 'flaxseed-processing',
     order: 0,
@@ -248,7 +248,7 @@ export const PROCESSING_ARTICLES_EN: Record<string, ArticleContent> = {
         a: 'Lower oil may reduce one oxidation pathway, but protein, fibre, moisture, particle history and packaging still matter. Compare the actual product and storage plan rather than assuming the label settles the question.',
       },
     ],
-    related: ['flaxseed-cake-meal-oil-guide', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging'],
+    related: ['flaxseed-cake-meal-oil-guide', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging', 'press-cake-vs-meal'],
     relatedProducts: ['flaxseed-cake', 'flaxseed-powder-80-mesh'],
     pillar: 'flaxseed-processing',
     order: 2,

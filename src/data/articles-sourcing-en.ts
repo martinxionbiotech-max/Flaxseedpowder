@@ -395,6 +395,7 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
       'china-flaxseed-sourcing-guide',
       'china-flaxseed-supplier-checklist',
       'flaxseed-supplier-document-pack',
+      'flaxseed-moq-packaging-lead-time',
     ],
     relatedProducts: ['flaxseed-powder-80-mesh', 'flaxseed-oil'],
     pillar: 'flaxseed-sourcing',

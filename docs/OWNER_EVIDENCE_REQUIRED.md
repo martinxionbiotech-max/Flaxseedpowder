@@ -1,0 +1,77 @@
+# Owner evidence required before E-E-A-T claims can be published
+
+This file is an internal handoff. It records the evidence that cannot be invented or generated. Do not publish placeholder certificate numbers, reviewer names, laboratory results or product photos.
+
+## 1. Certificate and licence evidence
+
+For each document below, the public page can only state the scope after the owner supplies the original or a redacted copy:
+
+| Claim on site | Required fields |
+|---|---|
+| ISO management system certification | Standard and edition (e.g. ISO 9001 / ISO 22000), certificate number, certification body, certified site, scope, issue date, expiry date, surveillance status |
+| National food production licence | Licence number, licensee, production address, food category / product明细, issuing authority, issue and expiry dates |
+| Feed production licence | Licence number, licensee, production address, product category, issuing authority, issue and expiry dates |
+| China customs registration | Registration number (already public: 1307961A3J), registered entity, customs office, scope, current status |
+| Any other certificate (organic, non-GMO, halal, kosher, etc.) | Do not add the claim unless the certificate, issuer, product scope and destination scope are supplied; a certificate for one product or site does not cover the range |
+
+Rules:
+
+- A certificate scope must name the site and product/activity. A group certificate or a certificate for another legal entity is not enough.
+- A licence category must match the actual product form and use path. A food-production licence does not automatically cover feed, and a feed licence does not automatically cover food.
+- Do not publish bank account details, personal ID numbers or unredacted personal data.
+- If the owner wants the numbers private, keep them in the buyer document pack and state only “available to qualified buyers for verification” on the site.
+
+## 2. Named technical reviewer
+
+The site currently uses an institutional byline. To publish a named reviewer, supply:
+
+- Full name (or the name the owner wants public)
+- Role and employer
+- Relevant qualification or experience
+- Review scope (which pages / product families)
+- Review date
+- Written consent to publish the name and byline
+
+Do not invent a reviewer or imply that a named person reviewed pages they did not review.
+
+## 3. Product photography
+
+Current primary product images cover nine identities. Missing:
+
+1. `flaxseed-kernel` — dehulled kernel, not whole seed
+2. `flaxseed-kernel-oil` — oil from kernel, not whole-seed oil
+3. `flaxseed-hull-powder` — milled hull powder, not hulls
+4. `full-fat-flaxseed-powder` — full-fat powder family; do not use a defatted or partial product image
+
+For each new photo, record:
+
+- Product identity and lot/sample
+- Whether the image is a real DINWEYS product photo
+- Rights holder and permission
+- Capture date and location
+- Whether the image was cropped or colour-corrected
+- Alt text and caption
+
+No stock images, AI images or unrelated product photos. Packaging labels may contain Chinese; English pages must not contain Chinese page copy.
+
+## 4. Price policy
+
+The current `AggregateOffer` is an indicative site-wide range (CNY 4,000–7,500) with no unit. To make it a real offer, supply:
+
+- Unit (per tonne, per kg, per order or per batch)
+- Whether the range applies to all 13 identities or only selected SKUs
+- Incoterm / ex-works basis
+- Validity period
+- Whether tax is included
+- Whether the price is public or only a schema signal
+
+Until then, keep the visible “not a quotation” wording and do not add availability or delivery promises.
+
+## 5. What can be published without owner input
+
+- Standards references and official links
+- Process descriptions already supported by the current site
+- Specification-review values clearly labelled as review data
+- General quality-control logic
+- Product identity definitions and buyer questions
+- The company legal name, USCC and customs registration already approved

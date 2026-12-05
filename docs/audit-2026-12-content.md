@@ -386,3 +386,28 @@ Nine primary product images cover 40/80/120 mesh, cake, gum, brown seed, golden 
 4. Replace portal-level standards links with exact official pages where available.
 5. Deepen the three support pages.
 6. Obtain certificate scope/numbers, named reviewer and remaining product photos.
+
+
+## Round 9 — repair execution for findings 2–5
+
+### Fixed
+
+- **English descriptions:** all English interior descriptions are now 140–155 characters; the four outliers are gone.
+- **Contextual inbound links:** the seven articles below now each receive at least four internal links (counted across the built English site): press-cake-vs-meal **4**, contaminants-testing **5**, sampling-retained-samples **5**, food-feed-grade-paths **4**, MOQ-packaging-lead-time **4**, cat-food-formulation **4**, fiber-in-pet-food **4**.
+- **Official standards links:** the portal-level `https://www.nhc.gov.cn/` links were replaced with exact NHC announcements/PDFs or SAMR/openstd records for GB 2760-2024, GB 2761-2017, GB 2762-2025, GB 2763-2026, GB 2716-2018, GB 13078-2017, GB 14881-2013, GB 7718-2011 and GB 28050-2011 where an exact page was available. NHC pages may return 412 to command-line clients because of its WAF; the URLs are official, not invented.
+- **Support pages:** `/en/specifications/` 505 → **804 words**, `/en/packaging-logistics/` 461 → **727**, `/en/technical-data/` ~500 → **785**. Each now has a decision table; the packaging and technical pages also have request/decision sections.
+- **One product photo:** added the owner-library dehulled golden flaxseed kernel image to `flaxseed-kernel`; `docs/PHOTO_ASSETS.md` records the source and limits.
+
+### Still blocked / open
+
+- **Price range:** CNY 4,000–7,500 is still site-wide and unitless. It is not a SKU-level quote; either supply the unit and per-SKU ranges or remove `offers` from the schema.
+- **Certificate evidence:** certificate numbers, issuing bodies, scopes and expiry dates are not public. `docs/OWNER_EVIDENCE_REQUIRED.md` records the exact fields needed.
+- **Named reviewer:** no named reviewer or publication consent has been supplied; the site keeps the institutional byline.
+- **Remaining photos:** kernel oil, hull powder and full-fat powder; no substitutes were used.
+- **Legal review:** the legal pages still require qualified counsel review.
+
+### Post-repair estimate
+
+- Content-quality: **89.9 / 100** (up from 87.4; accuracy still held back by the price-range issue)
+- Structural site score: **93.5 / 100**
+- E-E-A-T: **82 / 100** (document evidence still missing)
