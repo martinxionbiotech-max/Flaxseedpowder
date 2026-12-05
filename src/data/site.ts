@@ -33,6 +33,7 @@ export const SITE = {
 export const NAV = {
   en: [
     { label: 'Products', href: '/en/products/' },
+    { label: 'Product Chain', href: '/en/product-chain/' },
     { label: 'Applications', href: '/en/applications/' },
     { label: 'Manufacturing & Quality', href: '/en/manufacturing-quality/' },
     { label: 'Export Supply', href: '/en/export-supply/' },
@@ -42,6 +43,7 @@ export const NAV = {
   ],
   zh: [
     { label: '产品中心', href: '/zh/products/' },
+    { label: '全产业链', href: '/zh/product-chain/' },
     { label: '应用领域', href: '/zh/applications/' },
     { label: '生产与质量', href: '/zh/manufacturing-quality/' },
     { label: '出口供应', href: '/zh/export-supply/' },
