@@ -315,3 +315,74 @@ Estimated post-repair site score: **93.8 / 100**; E-E-A-T remains evidence-limit
 - Added a visible “Indicative range / 指示性价格区间” band on all product pages, with “not a quotation” language.
 - Applied to all 13 product identities per language. This is a site-wide indicative range, not a per-SKU quote or a price per unit.
 - The schema price and visible price now match; no fake `Offer.price` or availability was added.
+
+## Round 8 — content-quality audit (final scope)
+
+- Audit object: **175 content pages + 404**, 87 English + 87 Chinese + root selector.
+- This is the content-quality lens, not only crawl/SEO checks. Six dimensions: accuracy 25%, depth 20%, originality 15%, reader value 15%, structure/internal links 10%, evidence 10%, coverage 5%.
+- **Content-quality score: 87.4 / 100**; structural site score: **92.2 / 100**; E-E-A-T: **82 / 100**.
+
+### Strengths
+
+- Six live pillars, 32 resource pages per language; every article has a pillar or is a pillar.
+- 64 Article pages and 64 FAQPage schemas; 175 Markdown sidecars; 350 llms links (175 HTML + 175 Markdown).
+- 0 broken links, 0 orphan/unreachable pages, 0 forms, 0 H1 mismatches.
+- Resources median: **1,233 English words**; overall English page median **965 words**.
+- Legacy five articles now 1,046–1,097 body words; Chinese equivalents 1,000+ Han characters.
+- Product pages now link to two contextual articles each; articles link to relevant product and specification pages.
+- Max same-language similarity **0.485**; no pair above 0.50. New pillar pages do not compete with the product head terms.
+- Claims scan found no unsupported treatment/certification claims; pet-food content explicitly avoids veterinary and disease claims.
+- Price schema and visible price now match: `AggregateOffer`, CNY 4,000–7,500 on every product page.
+
+### Content-quality findings
+
+**P1 — the price range is not yet a truthful SKU-level price.**
+
+All 13 product identities share `CNY 4,000–7,500` without a unit (per order, per tonne, per kg?) and without SKU differentiation. The visible page says “not a quotation”, but product schema is machine-readable and may be interpreted as a price signal. Oil, gum, powders and extension identities are not economically interchangeable. Before treating this as a commercial price, provide the unit and per-SKU ranges, or remove `offers` from the product schema.
+
+**P2 — four English descriptions are outside the 140–155 target.**
+
+- `flaxseed-fractions-guide` — 136
+- `resources` — 139
+- `flaxseed-gum-viscosity-grade` — 156
+- `flaxseed-hull-powder-vs-hulls` — 157
+
+Chinese descriptions are intentionally not measured against the Latin 140–155 rule.
+
+**P2 — seven resource articles have fewer than four contextual inbound links.**
+
+Lowest: `press-cake-vs-meal` (2), then `flaxseed-contaminants-testing`, `flaxseed-sampling-retained-samples`, `flaxseed-food-feed-grade-paths`, `flaxseed-moq-packaging-lead-time`, `flaxseed-in-cat-food-formulation` and `flaxseed-fiber-in-pet-food` (3 each). Add 1–2 natural links from the relevant pillar/product page; do not add a footer link.
+
+**P2 — evidence is broad but some sources are portal-level.**
+
+Several GB 2761/2762/2763 references point to the NHC portal instead of an exact standard page, and certificate numbers, issuing bodies, scopes and expiry dates are still unpublished. The pages correctly say what they do not prove; the gap is document-level evidence, not prose.
+
+**P3 — support pages remain thin.**
+
+`/en/specifications/` (505 words), `/en/packaging-logistics/` (461) and `/en/technical-data/` (about 500) are supporting pages, not pillars. Add one decision table each or fold them into the relevant pillar.
+
+**P3 — product photography is incomplete.**
+
+Nine primary product images cover 40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference and hulls. Kernel, kernel oil, hull powder and full-fat powder have no supplied photo; do not substitute stock or AI images.
+
+### Content-quality score calculation
+
+| Dimension | Weight | Score | Weighted |
+|---|---:|---:|---:|
+| Accuracy | 25% | 86 | 21.50 |
+| Depth | 20% | 89 | 17.80 |
+| Originality | 15% | 90 | 13.50 |
+| Reader value | 15% | 89 | 13.35 |
+| Structure / internal links | 10% | 86 | 8.60 |
+| Evidence | 10% | 82 | 8.20 |
+| Coverage | 5% | 88 | 4.40 |
+| **Content-quality total** | **100%** |  | **87.4 / 100** |
+
+### Repair order
+
+1. Define price unit and per-SKU ranges, or remove offers from schema.
+2. Fix the four English descriptions.
+3. Add contextual inbound links to the seven low-link articles.
+4. Replace portal-level standards links with exact official pages where available.
+5. Deepen the three support pages.
+6. Obtain certificate scope/numbers, named reviewer and remaining product photos.

@@ -71,7 +71,7 @@ H1 != 1: 0
 Title out of range: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-English descriptions: 140–155 characters on interior pages; homepage meta is 149 characters
+English descriptions: four known outliers: resources 139, fractions guide 136, gum viscosity 156, hull powder 157; the rest are 140–155; homepage meta is 149.
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
 True external citations: 80/87 English pages, 80/87 Chinese pages; legal/contact pages intentionally have none
 Markdown sidecars: 175; HTML pages with rel=alternate markdown: 175
