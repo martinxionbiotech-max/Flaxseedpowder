@@ -307,3 +307,11 @@ Still open:
 - Legal review by qualified counsel.
 
 Estimated post-repair site score: **93.8 / 100**; E-E-A-T remains evidence-limited at roughly **82 / 100**.
+
+
+### Round 7 — indicative price range
+
+- Added `AggregateOffer` to every Product schema: `priceCurrency: CNY`, `lowPrice: 4000`, `highPrice: 7500`.
+- Added a visible “Indicative range / 指示性价格区间” band on all product pages, with “not a quotation” language.
+- Applied to all 13 product identities per language. This is a site-wide indicative range, not a per-SKU quote or a price per unit.
+- The schema price and visible price now match; no fake `Offer.price` or availability was added.
