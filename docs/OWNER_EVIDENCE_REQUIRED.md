@@ -27,12 +27,13 @@ The owner has designated **DINWEYS Tech Team** as the technical reviewer. The by
 
 ## 3. Product photography
 
-Current primary product images cover nine identities. Missing:
+Current primary product images cover ten identities. Missing:
 
-1. `flaxseed-kernel` — dehulled kernel, not whole seed
-2. `flaxseed-kernel-oil` — oil from kernel, not whole-seed oil
-3. `flaxseed-hull-powder` — milled hull powder, not hulls
-4. `full-fat-flaxseed-powder` — full-fat powder family; do not use a defatted or partial product image
+1. `flaxseed-kernel-oil` — oil from kernel, not whole-seed oil
+2. `flaxseed-hull-powder` — milled hull powder, not hulls
+3. `full-fat-flaxseed-powder` — full-fat powder family; do not use a defatted or partial product image
+4. `flaxseed-cake-powder` — press-cake-derived powder, not whole-seed powder
+5. `defatted-flaxseed-powder` — defatted press-cake powder, not cake powder or whole-seed powder
 
 For each new photo, record:
 

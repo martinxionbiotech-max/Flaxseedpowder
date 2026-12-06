@@ -84,4 +84,4 @@ They are **not** whole-seed full-fat powder and not the same as each other. Both
 
 ## Deployment
 
-No push or production deployment was performed. Review `08-schema-validation.md`, `09-company-fact-conflicts.md` (now an independence note), and the two new product pages before approving deployment.
+Deployed to production on 2026-12-06 from `main`. The live sitemap has 183 URLs; all 183 returned 200 in the post-deploy check. The current deep audit is `reports/14-deep-audit-2026-12-06.md`.

@@ -19,13 +19,14 @@
 11. `11-geo-aio-audit.md` — llms.txt, sidecars, markdown headers and negotiation gap.
 12. `12-implementation-log.md` — exact changes and before/after.
 13. `13-final-qa-report.md` — tests, remaining issues and deployment gate.
+14. `14-deep-audit-2026-12-06.md` — retrospective deep audit against the master prompt: scores, P0/P1/P2, evidence and owner decisions.
 
 Source masters: `content/company-facts-master.md`, `content/product-identity-master.md`.
 The former draft identities are now public at `flaxseed-cake-powder` and `defatted-flaxseed-powder`; no draft files remain.
 
 ## Bottom line
 
-The site is structurally strong and buildable. The master prompt’s most important corrections are in the staged branch:
+The site is structurally strong and live. The current build includes:
 
 - duplicate breadcrumbs removed;
 - independent-site links removed; schema-only price restored;
@@ -35,4 +36,4 @@ The site is structurally strong and buildable. The master prompt’s most import
 - two powder product identities published in both languages;
 - company facts and evidence gaps documented rather than invented.
 
-It is **not deployed**. Production deployment requires explicit approval; the live site remains the previous build.
+It is **deployed**. The deep audit finds one P0 evidence issue (illustrative specification values presented as DINWEYS values) and several P1 item; see `14-deep-audit-2026-12-06.md`.

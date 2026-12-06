@@ -43,4 +43,4 @@ The oil-pour image is used only with an explicit serving-reference caption; it i
 - Content: dehulled golden flaxseed kernel in a clear glass dish; no text, packaging or unrelated product.
 - Processing: square crop and WebP conversion only; no generative fill.
 - Limitation: image represents the kernel fraction generally; colour, size and residual hull must be specified per lot. It is not a COA or grade claim.
-- Remaining photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder` (do not substitute whole-seed oil, hulls, or another mesh powder).
+- Remaining photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `flaxseed-cake-powder`, `defatted-flaxseed-powder` (do not substitute whole-seed oil, hulls, another mesh powder, or a generic powder).

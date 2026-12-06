@@ -69,7 +69,7 @@ The company legal entity, address, USCC, customs number and contact details are 
 5. Written confirmation of the legal entity used for contracts and invoices.
 6. ~~Confirmation of in-house vs contract manufacturing~~ — resolved: owner states all 15 identities are self-produced (2026-12-06).
 7. Real capacity only if the owner wants it published; otherwise keep it out.
-8. Three missing product photos: kernel oil, hull powder, full-fat powder.
+8. Five missing product photos: kernel oil, hull powder, full-fat powder, cake powder, defatted powder.
 
 ## 7. Verification method
 
