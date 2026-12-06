@@ -143,7 +143,7 @@ for (const page of pages) {
 const llms = [
   '# DINWEYS — Flaxseed ingredients',
   '',
-  '> B2B reference for flaxseed ingredients used in pet food manufacturing. DINWEYS publishes 15 internal control specifications; lot COAs, certificates and destination documents control individual shipments.',
+  '> B2B reference for flaxseed ingredients used in pet food manufacturing. DINWEYS publishes 15 internal control specifications; lot COAs and contracts control individual shipments, while certificates and destination documents are confirmed per order.',
   '',
   `All ${pages.length} indexable pages:`,
   '',
