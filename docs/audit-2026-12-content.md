@@ -410,3 +410,13 @@ Nine primary product images cover 40/80/120 mesh, cake, gum, brown seed, golden 
 - Content-quality: **89.9 / 100** (up from 87.4; accuracy still held back by the price-range issue)
 - Structural site score: **93.5 / 100**
 - E-E-A-T: **82 / 100** (document evidence still missing)
+
+
+## Round 10 — master-audit corrections
+
+- Removed the site-wide `AggregateOffer` from all 26 Product nodes. It was not a supportable per-SKU price; no visible price remains.
+- Fixed BreadcrumbList duplication: one Home node, current page retained, deduplicated by href. Result: 172 breadcrumb pages, 462 items, 0 duplicate Home nodes.
+- Added product-specific mailto RFQ links and fixed the contact page self-link CTA.
+- Added article date distinction (legacy 2026-12-04 vs newer 2026-12-05).
+- Added `content/company-facts-master.md`, `content/product-identity-master.md` and four draft files for cake meal / defatted meal.
+- Updated README counts and documentation; staged on `audit/master-2026-12`, not deployed.

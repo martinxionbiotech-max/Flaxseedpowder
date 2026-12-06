@@ -31,10 +31,15 @@ const markdownPath = path === '/' ? '/index.md' : `${path.replace(/\/$/, '')}/in
 const alternateMarkdown = base && !SITE.reviewMode && path !== '/404/' ? `${base}${markdownPath}` : undefined;
 const robots = SITE.reviewMode || noindex ? 'noindex,nofollow' : 'index,follow';
 const home = isZh ? '/zh/' : '/en/';
-const breadcrumbItems = [
-  { name: isZh ? '首页' : 'Home', href: home },
-  ...breadcrumbs.filter((item) => item.href !== path),
-];
+// One Home node, no duplicate current-page node. Keep the current page in the
+// BreadcrumbList when the caller passed it; deduplicate by href rather than
+// dropping it unconditionally.
+const breadcrumbItems: Breadcrumb[] = [];
+for (const item of [{ name: isZh ? '首页' : 'Home', href: home }, ...breadcrumbs]) {
+  if (!breadcrumbItems.some((existing) => existing.href === item.href)) {
+    breadcrumbItems.push(item);
+  }
+}
 const orgId = base ? `${base}/#organization` : undefined;
 const websiteId = base ? `${base}/#website` : undefined;
 const schema = [

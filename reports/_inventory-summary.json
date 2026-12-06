@@ -1,0 +1,120 @@
+{
+  "pages": 175,
+  "by_language": {
+    "en": 87,
+    "root": 1,
+    "zh": 87
+  },
+  "by_type": {
+    "Company / compliance": 20,
+    "Legal": 10,
+    "Application": 4,
+    "Contact / RFQ": 2,
+    "Manufacturing / quality": 12,
+    "Homepage": 2,
+    "Product category / chain": 2,
+    "Product detail": 26,
+    "Product category": 2,
+    "Technical resource": 64,
+    "Resource hub": 2,
+    "Specification": 26,
+    "Specification index": 2,
+    "Homepage / language selector": 1
+  },
+  "word_count": {
+    "en_median": 922,
+    "zh_cjk_median": 1395
+  },
+  "h1_not_one": [],
+  "missing_canonical": [],
+  "noindex": [],
+  "image_missing_alt_total": 0,
+  "breadcrumb_pages": 172,
+  "breadcrumb_duplicate_home": [],
+  "product_pages": 26,
+  "product_offer_pages": 0,
+  "low_inbound": [
+    [
+      0,
+      "/"
+    ],
+    [
+      3,
+      "/en/specifications/flaxseed-hull-powder/"
+    ],
+    [
+      3,
+      "/en/specifications/flaxseed-kernel/"
+    ],
+    [
+      3,
+      "/en/specifications/flaxseed-kernel-oil/"
+    ],
+    [
+      3,
+      "/en/specifications/full-fat-flaxseed-powder/"
+    ],
+    [
+      3,
+      "/zh/specifications/flaxseed-hull-powder/"
+    ],
+    [
+      3,
+      "/zh/specifications/flaxseed-kernel/"
+    ],
+    [
+      3,
+      "/zh/specifications/flaxseed-kernel-oil/"
+    ],
+    [
+      3,
+      "/zh/specifications/full-fat-flaxseed-powder/"
+    ],
+    [
+      4,
+      "/en/specifications/brown-flaxseed/"
+    ],
+    [
+      4,
+      "/en/specifications/flaxseed-cake/"
+    ],
+    [
+      4,
+      "/en/specifications/flaxseed-gum/"
+    ],
+    [
+      4,
+      "/en/specifications/flaxseed-hulls/"
+    ],
+    [
+      4,
+      "/en/specifications/flaxseed-oil/"
+    ],
+    [
+      4,
+      "/en/specifications/golden-flaxseed/"
+    ],
+    [
+      4,
+      "/zh/specifications/brown-flaxseed/"
+    ],
+    [
+      4,
+      "/zh/specifications/flaxseed-cake/"
+    ],
+    [
+      4,
+      "/zh/specifications/flaxseed-gum/"
+    ],
+    [
+      4,
+      "/zh/specifications/flaxseed-hulls/"
+    ],
+    [
+      4,
+      "/zh/specifications/flaxseed-oil/"
+    ]
+  ],
+  "types_without_breadcrumb": [],
+  "english_description_outliers": []
+}

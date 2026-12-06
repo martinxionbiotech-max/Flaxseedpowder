@@ -1,5 +1,6 @@
 ---
 import type { Lang } from '../data/types';
+import { SITE } from '../data/site';
 import { PRODUCTS, type Product } from '../data/products';
 import { PRODUCT_STANDARDS, STANDARDS } from '../data/standards';
 import { PRODUCT_READING } from '../data/productReading';
@@ -14,6 +15,29 @@ const productImage = product.image;
 const articleMap = isZh ? ZH_ARTICLES : EN_ARTICLES;
 const reading = (PRODUCT_READING[product.slug] ?? []).map((slug) => articleMap[slug]).filter(Boolean);
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
+const rfqSubject = encodeURIComponent(isZh ? `询价：${product.nameZh}（${product.slug}）` : `RFQ: ${product.name} (${product.slug})`);
+const rfqBody = encodeURIComponent(
+  isZh
+    ? `产品：${product.nameZh}
+产品 slug：${product.slug}
+规格书：https://chinaflaxseed.com/zh/specifications/${product.slug}/
+数量：
+包装：
+目的国：
+用途：
+需要文件：TDS / COA / 样品 / 报价
+`
+    : `Product: ${product.name}
+Product slug: ${product.slug}
+Specification: https://chinaflaxseed.com/en/specifications/${product.slug}/
+Quantity:
+Packaging:
+Destination:
+Application:
+Documents needed: TDS / COA / sample / quotation
+`,
+);
+const rfqHref = `mailto:${SITE.contactEmail}?subject=${rfqSubject}&body=${rfqBody}`;
 const range = isZh ? '/zh/products/' : '/en/products/';
 const chain = isZh ? '/zh/product-chain/' : '/en/product-chain/';
 const foodApplications = isZh ? '/zh/applications/food/' : '/en/applications/food/';
@@ -139,7 +163,8 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
       <p class="micro"><a class="text-link" href={`${specificationsPath}${product.slug}/`}>{isZh ? '产品规格书' : 'Specification sheet'} →</a></p>
       <p class="micro">{isZh ? '生产商：张家口鼎维生物科技有限公司' : 'Manufactured by Zhangjiakou Dingwei Biotechnology Co., Ltd.'} · <a class="text-link" href={factory}>{isZh ? '工厂' : 'Factory'}</a> · <a class="text-link" href={certifications}>{isZh ? '认证' : 'Certifications'}</a></p>
       <div class="hero-actions">
-        <a class="btn" href={contact}>{isZh ? '提出产品问题' : 'Ask about this product'}</a>
+        <a class="btn" href={rfqHref}>{isZh ? '询价 / 索取规格' : 'Request a quote or specification'}</a>
+        <a class="text-link" href={contact}>{isZh ? '联系页面' : 'Contact page'} →</a>
         <a class="text-link" href={range}>{isZh ? '返回产品中心' : 'Back to the range'} →</a>
         <a class="text-link" href={chain}>{isZh ? '查看产品全链' : 'See the full product chain'} →</a>
       </div>
