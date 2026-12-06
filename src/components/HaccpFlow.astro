@@ -8,12 +8,12 @@ const isZh = lang === 'zh';
 
 const copy = isZh
   ? {
-      legend: '六个 CCP 候选点按工艺顺序排列。储存、筛分和发运仍保留在工艺路线中，但在本审核计划中不作为单独的 CCP。',
+      legend: '六个控制点候选按工艺顺序排列。储存、筛分和发运仍保留在工艺路线中，但在本框架中不作为单独控制点。',
       caveat: 'CCP 候选点不是最终判定；限值和监控频率须由工厂验证。',
       step: (index: number) => `第 ${index + 1} 步，共 ${CCP_ROWS.length} 步`,
     }
   : {
-      legend: 'Six CCP candidates in process order. Storage, sieving and dispatch remain in the process routes but are not separate CCPs in this review plan.',
+      legend: 'Six control-point candidates in process order. Storage, sieving and dispatch remain in the process routes but are not separate control points in this framework.',
       caveat: 'CCP candidates are not final decisions; limits and monitoring frequencies require plant validation.',
       step: (index: number) => `Step ${index + 1} of ${CCP_ROWS.length}`,
     };

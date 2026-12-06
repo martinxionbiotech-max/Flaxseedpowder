@@ -1,8 +1,7 @@
 // Single source of truth for brand, navigation and publication state.
 // Production domain confirmed by the owner. Override with PUBLIC_SITE_URL for staging.
 const siteUrl = (import.meta.env.PUBLIC_SITE_URL || 'https://chinaflaxseed.com').replace(/\/$/, '');
-// Review mode is opt-in; production is indexable by default after domain confirmation.
-const reviewMode = import.meta.env.PUBLIC_REVIEW === 'true';
+// Production site: all published pages are indexable unless a page is explicitly noindex.
 
 export const SITE = {
   brand: 'DINWEYS',
@@ -12,8 +11,7 @@ export const SITE = {
   tagline: 'Specialized in Flaxseed. Focused on Pet Food Ingredients.',
   taglineZh: '专注亚麻籽，聚焦宠物食品配料。',
   url: siteUrl,
-  reviewMode,
-  indexable: Boolean(siteUrl) && !reviewMode,
+  indexable: Boolean(siteUrl),
   legalName: 'Zhangjiakou Dingwei Biotechnology Co., Ltd.',
   legalNameZh: '张家口鼎维生物科技有限公司',
   contactEmail: import.meta.env.PUBLIC_CONTACT_EMAIL || 'martin@dinweys.com',
@@ -51,11 +49,6 @@ export const NAV = {
     { label: '行业知识', href: '/zh/resources/' },
     { label: '联系询盘', href: '/zh/contact/' },
   ],
-} as const;
-
-export const REVIEW_NOTICE = {
-  en: 'Review build — factory and certification details are supplied by the owner; certificate scopes and product specifications remain under final review. No specification, certificate or price on this site is a quotation.',
-  zh: '审核版 — 工厂与认证资料由业主提供；证书范围和产品规格仍在最终核对中。本站展示的规格、证书或价格均不构成报价。',
 } as const;
 
 export const CONTACT_COPY = {

@@ -76,7 +76,7 @@ const versionLabel = spec.version;
 
     {reviewNotes && (
       <section class="content-section">
-        <h2>{isZh ? '本身份的复核问题' : 'Review checks specific to this identity'}</h2>
+        <h2>{isZh ? '本身份的核对问题' : 'Checks specific to this identity'}</h2>
         {(isZh ? reviewNotes.zh : reviewNotes.en).map((item) => <p>{item}</p>)}
       </section>
     )}

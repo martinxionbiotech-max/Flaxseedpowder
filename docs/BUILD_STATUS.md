@@ -1,7 +1,7 @@
 # Build status — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-06
-- Build: `npm run build` → 184 files (183 HTML pages + 404), Astro 5.18.2
+- Build: `npm run build` → 186 files (185 HTML pages + 404), Astro 5.18.2
 - Mode: production build — domain `https://chinaflaxseed.com`, canonical/hreflang/sitemap enabled
 - Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
 - Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
@@ -19,13 +19,14 @@
   - resources
   - contact
   - home
-- 6 legal / compliance pages × 2 languages:
+- 7 legal / compliance pages × 2 languages:
   - privacy
   - terms
   - cookies
   - accessibility
   - disclaimer
   - compliance
+  - declarations
 - 6 company / E-E-A-T pages × 2 languages:
   - factory
   - certifications
@@ -52,7 +53,7 @@
 - AboutPage / ContactPage / Product / TechArticle / Article schema
 - Visible author and reviewer byline on resource articles
 - Footer company-site and registry verification links
-- Production index/follow by default; `PUBLIC_REVIEW=true` for noindex staging
+- Production index/follow for every published page; no review or test build is exposed
 - `public/robots.txt`, `public/_headers`, `favicon.svg`, `logo.svg`, `og-dinweys.png`
 - 404 page
 
@@ -61,7 +62,7 @@
 ```text
 HTTP routes: /, /en/, /zh/, all core pages, all product, specification, process and HACCP pages = 200
 Unknown route = 404
-HTML pages (site audit): 183
+HTML pages (site audit): 185
 Article pages: 64
 FAQPage pages: 94
 Broken internal links: 0
@@ -73,10 +74,10 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 English descriptions: 0 outliers; all interior English descriptions are 140–155; homepage meta is 149.
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
-External links: 168/183 pages have at least one external reference; the 15 legal/contact/root pages intentionally have none. Article pages carry 4–8 distinct external hosts.
-Markdown sidecars: 183; HTML pages with rel=alternate markdown: 183
+External links: 168/185 pages have at least one external reference; the legal/contact/root pages intentionally have none. Article pages carry 4–8 distinct external hosts.
+Markdown sidecars: 185; HTML pages with rel=alternate markdown: 185
 Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; plus five labelled vector illustrations for the remaining identities; all WebP/SVG, no AI photographs
-Product schema image URLs: 30/30 (real photographs where available; illustrative vectors for the five identities without an owner photo); offers: AggregateOffer CNY 4,000–7,500 on all 30 Product nodes, schema-only; no visible price. All 15 identities owner-confirmed self-produced.
+Product schema image URLs: 30/30 (real photographs where available; illustrative vectors for the five identities without an owner photo); offers: none; the site is quotation-only and does not publish a schema-only price. All 15 identities owner-confirmed self-produced.
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
 Near-duplicate pairs: 352 (max 0.693); specification pages share a standard parameter table, while values and review notes are identity-specific. The article and company-page pairs remain substantially lower.
 ```
@@ -84,7 +85,7 @@ Near-duplicate pairs: 352 (max 0.693); specification pages share a standard para
 ## Deliberately not done
 
 - Production domain / canonical / hreflang: `https://chinaflaxseed.com`.
-- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 183 URLs, `llms.txt` and 183 Markdown sidecars on the production build.
+- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 185 URLs, `llms.txt` and 185 Markdown sidecars on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification internal control values, standard 25 kg/OEM packaging, 500 kg MOQ and 24-month shelf life are included; lot COA, certificate numbers and HACCP plant validation still need verification.
 - Product photos: 10 real product photographs and 4 factory photographs integrated; kernel oil, hull powder and full-fat powder still need owner-supplied photos. No stock or AI substitutes.
@@ -96,7 +97,7 @@ Near-duplicate pairs: 352 (max 0.693); specification pages share a standard para
 1. Owner fills `docs/EXECUTION_PLAN.md` Phase 0 inputs.
 2. Deploy the production build to `chinaflaxseed.com` and connect Cloudflare Pages or the chosen host.
 3. Attach lot COA and HACCP plant validation; add certificate numbers and scopes after owner approval. The version 1.0 internal control sheets are owner-authorized, not lot results.
-4. Add named reviewer(s), factory/laboratory photos and privacy/terms pages if the owner wants them.
+4. Add real factory/laboratory photos, certificate copies and lot evidence where the owner authorises publication.
 5. Rebuild and run full link/meta/schema/translation checks.
 
 ## Reviewer

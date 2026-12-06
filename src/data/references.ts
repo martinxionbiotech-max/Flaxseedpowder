@@ -23,7 +23,7 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     ],
     'export-supply': [
       { label: 'MOFCOM — Ministry of Commerce', href: 'https://www.mofcom.gov.cn/' },
-      { label: 'GACC — General Administration of Customs', href: 'http://www.customs.gov.cn/' },
+      { label: 'GACC — General Administration of Customs', href: 'https://www.customs.gov.cn/' },
       { label: 'CFIA — Canadian feed ingredients', href: 'https://inspection.canada.ca/en/animal-health/livestock-feeds/documents-incorporated-reference/canadian-feed-ingredients-table' },
     ],
     resources: [
@@ -57,16 +57,13 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     ],
     about: [
       { label: 'National Enterprise Credit Information Publicity System (China)', href: 'https://www.gsxt.gov.cn/' },
-      { label: 'Qichacha — company verification', href: 'https://www.qcc.com/' },
     ],
     factory: [
       { label: 'National Enterprise Credit Information Publicity System (China)', href: 'https://www.gsxt.gov.cn/' },
     ],
     certifications: [
       { label: 'National Enterprise Credit Information Publicity System (China)', href: 'https://www.gsxt.gov.cn/' },
-      { label: 'Qichacha — company verification', href: 'https://www.qcc.com/' },
-      { label: 'RegisterChina.com', href: 'https://www.registerchina.com/' },
-      { label: 'China Customs', href: 'http://www.customs.gov.cn/' },
+      { label: 'China Customs', href: 'https://www.customs.gov.cn/' },
     ],
     'rnd-lab': [
       { label: 'GB/T 27341-2009 — HACCP', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FAC276BE3CC48070156D8BA81E554D5D' },
@@ -109,7 +106,7 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     ],
     'export-supply': [
       { label: '商务部 — 中国官方贸易信息', href: 'https://www.mofcom.gov.cn/' },
-      { label: '海关总署 — 中国海关', href: 'http://www.customs.gov.cn/' },
+      { label: '海关总署 — 中国海关', href: 'https://www.customs.gov.cn/' },
       { label: 'CFIA — 加拿大饲料原料', href: 'https://inspection.canada.ca/en/animal-health/livestock-feeds/documents-incorporated-reference/canadian-feed-ingredients-table' },
     ],
     resources: [
@@ -146,16 +143,13 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
 
     about: [
       { label: '国家企业信用信息公示系统', href: 'https://www.gsxt.gov.cn/' },
-      { label: '企查查 — 企业信息核验', href: 'https://www.qcc.com/' },
     ],
     factory: [
       { label: '国家企业信用信息公示系统', href: 'https://www.gsxt.gov.cn/' },
     ],
     certifications: [
       { label: '国家企业信用信息公示系统', href: 'https://www.gsxt.gov.cn/' },
-      { label: '企查查 — 企业信息核验', href: 'https://www.qcc.com/' },
-      { label: 'RegisterChina.com', href: 'https://www.registerchina.com/' },
-      { label: '中国海关', href: 'http://www.customs.gov.cn/' },
+      { label: '中国海关', href: 'https://www.customs.gov.cn/' },
     ],
     'rnd-lab': [
       { label: 'GB/T 27341-2009 — HACCP', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FAC276BE3CC48070156D8BA81E554D5D' },

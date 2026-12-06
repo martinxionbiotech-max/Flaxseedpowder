@@ -1,8 +1,8 @@
 # E-E-A-T build — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: production build, domain `https://chinaflaxseed.com`, 183 HTML pages + 404
-- Status: `index,follow`, canonical/hreflang and 175-URL sitemap enabled
+- Build: production build, domain `https://chinaflaxseed.com`, 185 HTML pages + 404
+- Status: `index,follow`, canonical/hreflang and 185-URL sitemap enabled
 - Company source: owner-supplied facts in `src/data/site.ts`; this site is independent of other domains
 
 ## Company identity used on the site
@@ -43,26 +43,26 @@ The 20,000 m² site figure and 4,000 m² production-line figure are owner-suppli
 ## Schema and visible trust signals
 
 - `Organization`: legal name, postal address, email, telephone, 308 employees, USCC, customs registration, no external `sameAs`, `hasCredential` owner-reported, factory facts.
-- `AboutPage`, `ContactPage`, `Product` (18 product pages), `Article` (10 article pages), `TechArticle` (2 methodology pages), `WebPage` with author/reviewer for company pages.
+- `AboutPage`, `ContactPage`, `Product` (30 product pages), `Article` (10 article pages), `TechArticle` (2 methodology pages), `WebPage` with author/reviewer for company pages.
 - Visible byline: “By DINWEYS Technical Editorial Team · Reviewed by Quality & R&D · Updated 5 Dec 2026” on articles and company pages.
-- `reviewedBy` appears on 26 built pages.
+- `reviewedBy` is used on company, product, specification and legal pages with the owner-designated team name; no individual person is invented.
 - Exactly 0 Chinese characters in English pages after cleanup.
 
 ## Verification
 
 ```text
-HTML pages (site audit): 175
+HTML pages (site audit): 185
 English descriptions: 140–155 characters, 0 out of range
 H1 != 1: 0
 Duplicate titles: 0
 Broken internal links: 0
 Unreachable pages: 0
-Pages with external links: 175/175
+Pages with external links: 168/185
 JSON-LD parse errors: 0
 Forms in dist: 0
 ```
 
-Production build generated 183 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
+Production build generated 185 sitemap URLs, canonical/hreflang and 185 Markdown sidecars. No review or test build is exposed.
 
 ## Owner inputs still required
 

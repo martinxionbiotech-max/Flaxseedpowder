@@ -4,9 +4,12 @@ import PageView from '../../components/PageView.astro';
 import ProductGrid from '../../components/ProductGrid.astro';
 import ArticleGrid from '../../components/ArticleGrid.astro';
 import { ZH_PAGES } from '../../data/pages-zh';
+import { LEGAL_ZH } from '../../data/legal-zh';
+
+const LEGAL_KEYS = ['privacy', 'terms', 'cookies', 'accessibility', 'disclaimer', 'compliance', 'declarations'];
 
 export function getStaticPaths() {
-  return Object.entries(ZH_PAGES)
+  return Object.entries({ ...ZH_PAGES, ...LEGAL_ZH })
     .filter(([key]) => key !== 'home' && key !== 'food-applications')
     .map(([key, page]) => ({ params: { page: key }, props: { page, pageKey: key } }));
 }
@@ -17,7 +20,7 @@ const pageSchema = pageKey === 'about' ? {
   '@type': 'AboutPage',
   name: page.title,
   description: page.description,
-  dateModified: '2026-12-05',
+  dateModified: '2026-12-06',
   author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
   reviewedBy: { '@type': 'Organization', name: 'DINWEYS Tech Team' },
   mainEntity: {
@@ -36,7 +39,7 @@ const pageSchema = pageKey === 'about' ? {
   '@type': 'ContactPage',
   name: page.title,
   description: page.description,
-  dateModified: '2026-12-05',
+  dateModified: '2026-12-06',
   author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
   reviewedBy: { '@type': 'Organization', name: 'DINWEYS Tech Team' },
   mainEntity: {
@@ -50,7 +53,7 @@ const pageSchema = pageKey === 'about' ? {
   '@type': 'WebPage',
   name: page.title,
   description: page.description,
-  dateModified: '2026-12-05',
+  dateModified: '2026-12-06',
   author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
   reviewedBy: { '@type': 'Organization', name: 'DINWEYS Tech Team' },
   inLanguage: 'zh-CN',
@@ -59,7 +62,7 @@ const pageSchema = pageKey === 'about' ? {
   headline: page.title,
   description: page.description,
   datePublished: '2026-12-05',
-  dateModified: '2026-12-05',
+  dateModified: '2026-12-06',
   author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
   reviewedBy: { '@type': 'Organization', name: 'DINWEYS Tech Team' },
   inLanguage: 'zh-CN',
@@ -68,7 +71,15 @@ const pageSchema = pageKey === 'about' ? {
   '@type': 'WebPage',
   name: page.title,
   description: page.description,
-  dateModified: '2026-12-05',
+  dateModified: '2026-12-06',
+  author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
+  reviewedBy: { '@type': 'Organization', name: 'DINWEYS Tech Team' },
+  inLanguage: 'zh-CN',
+} : LEGAL_KEYS.includes(pageKey) ? {
+  '@type': 'WebPage',
+  name: page.title,
+  description: page.description,
+  dateModified: page.lastUpdated ?? '2026-12-06',
   author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
   reviewedBy: { '@type': 'Organization', name: 'DINWEYS Tech Team' },
   inLanguage: 'zh-CN',

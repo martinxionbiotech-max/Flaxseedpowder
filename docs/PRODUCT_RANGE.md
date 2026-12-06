@@ -2,7 +2,7 @@
 
 - Source of truth: owner product list, updated 2026-12-06
 - Status: 15 product identities; all owner-confirmed in-house
-- Public mode: indexed production build (183 pages)
+- Public mode: indexed production build (185 pages)
 - Specification version: 1.0 internal control
 - Standards: see `docs/STANDARDS_MATRIX.md` and `/standards/`; not every product has a dedicated GB product standard
 

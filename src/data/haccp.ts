@@ -35,18 +35,18 @@ export type CcpRow = {
 export const HACCP_EN: HaccpText = {
   title: 'HACCP Management Framework',
   description:
-    'A plant-level HACCP plan for flaxseed ingredients: hazards, CCP logic, monitoring, corrective actions, verification and records, with review values filled.',
+    'A public HACCP management framework for flaxseed ingredients: hazards, control-point logic, monitoring, corrective actions, verification and records for the nine core product identities.',
   h1: 'HACCP management for flaxseed ingredients',
   eyebrow: 'HACCP · management plan',
   intro:
-    'This page is a complete review HACCP management plan for the nine original core flaxseed products. It follows the GB/T 27341-2009 structure and the relevant food or feed hygiene standards. The plant name and monitoring records are review data for layout checking, not a real certification.',
-  status: 'HACCP plan · review data',
+    'This page describes the HACCP management framework for the nine original core flaxseed products. It follows the GB/T 27341-2009 structure and the relevant food or feed hygiene standards. The site-specific HACCP study, plant layout, validated critical limits and monitoring records are controlled plant documents; this public page explains the framework and is not a certificate or a substitute for that study.',
+  status: 'HACCP framework · plant plan controlled separately',
   sections: [
     {
       heading: 'Scope and status',
       body: [
-        'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine original core product identities. Different product forms do not share the same hazard profile. The six extension and newer powder identities are outside this review; they require a separate process validation and HACCP review before coverage is claimed.',
-        'This document is a test dataset. The plant name, limits and records are illustrative; a real site still needs its own signed HACCP plan and validation evidence.',
+        'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine original core product identities. Different product forms do not share the same hazard profile. The six extension and newer powder identities are outside this framework; they require separate process validation and a HACCP study before coverage is claimed.',
+        'The control targets below are design targets for the framework. The signed plant HACCP study, equipment validation and monitoring records control release; a value is not a lot result unless it appears in the lot record.',
       ],
       bullets: [
         'GB/T 27341-2009: general HACCP requirements for food processing plants.',
@@ -84,9 +84,9 @@ export const HACCP_EN: HaccpText = {
       ],
     },
     {
-      heading: 'CCP logic — review plan',
+      heading: 'Control-point logic — framework',
       body: [
-        'The vertical flow below combines the review plan’s CCP schedule with the hazard, control, limit, monitoring, corrective-action and verification fields. The values are review limits for the nine original core products; a real plant must validate its own line, equipment and customer requirements.',
+        'The vertical flow below combines the framework’s control-point schedule with the hazard, control, target, monitoring, corrective-action and verification fields. The values are design targets for the nine original core products; the plant-specific HACCP study validates the line, equipment and customer requirements.',
         'Metal detection, thermal treatment and sealing are common CCP candidates, but the final decision depends on the product, process, equipment and customer requirement.',
       ],
     },
@@ -98,9 +98,9 @@ export const HACCP_EN: HaccpText = {
       ],
     },
     {
-      heading: 'Review assumptions and limits',
+      heading: 'Framework assumptions and boundaries',
       body: [
-        'This review plan assumes a single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing. The thermal step is shown as an option for direct-edible seed. The values are review values, not a site validation.',
+        'This framework assumes a single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing. The thermal step is shown as an option for direct-edible seed. The plant-specific study validates equipment, line layout, critical limits and monitoring frequencies; the values shown are design targets, not a lot result.',
       ],
     },
   ],
@@ -121,18 +121,18 @@ export const HACCP_EN: HaccpText = {
 export const HACCP_ZH: HaccpText = {
   title: 'HACCP 管理计划',
   description:
-    '亚麻籽原料工厂级 HACCP 管理计划：危害分析、CCP 判定逻辑、监控、纠偏、验证和记录；数值为审核数据。',
+    '面向亚麻籽原料的 HACCP 管理框架：危害分析、控制点逻辑、监控、纠偏、验证和记录；适用于九项原有核心产品身份。',
   h1: '亚麻籽原料的 HACCP 管理',
   eyebrow: 'HACCP · 管理计划',
   intro:
-    '本页是九项原有核心亚麻籽产品的完整审核版 HACCP 管理计划，按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂名称和监控记录为审核数据，不是真实认证。',
-  status: 'HACCP 计划 · 审核数据',
+    '本页说明九项原有核心亚麻籽产品的 HACCP 管理框架，按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂特定的 HACCP 研究、车间布局、经验证的关键限值和监控记录属于受控工厂文件；本页只说明框架，不构成证书，也不能替代该研究。',
+  status: 'HACCP 框架 · 工厂计划另行受控',
   sections: [
     {
       heading: '范围与状态',
       body: [
-        '范围覆盖九项原有核心产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。六项产业链延伸和新增粉体身份不在本审查范围内；在声称覆盖前，必须单独完成工艺验证和 HACCP 审查。',
-        '本文件为审核数据集。限值和记录为审核用；真实工厂仍需自己的 HACCP 计划、验证记录和监控证据。',
+        '范围覆盖九项原有核心产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。六项产业链延伸和新增粉体身份不在本框架范围内；在声称覆盖前，必须单独完成工艺验证和 HACCP 研究。',
+        '下方控制目标是框架的设计目标。签署的工厂 HACCP 研究、设备验证和监控记录控制放行；只有出现在批次记录中的数值才是批次结果。',
       ],
       bullets: [
         'GB/T 27341-2009：食品生产企业 HACCP 体系通用要求。',
@@ -170,9 +170,9 @@ export const HACCP_ZH: HaccpText = {
       ],
     },
     {
-      heading: 'CCP 判定逻辑 — 审核计划',
+      heading: '控制点判定逻辑 — 框架',
       body: [
-        '下方纵向流程图把审核计划的 CCP 安排与危害、控制、限值、监控、纠偏和验证字段合在一起。数值是九项原有核心产品的审核限值；真实工厂必须按自己的产线、设备和客户要求验证。',
+        '下方纵向流程图把框架的控制点安排与危害、控制、目标值、监控、纠偏和验证字段合在一起。数值是九项原有核心产品的设计目标；工厂特定 HACCP 研究负责验证产线、设备和客户要求。',
         '金属检测、热处理和封口是常见的 CCP 候选，但最终判定取决于产品、工艺、设备和客户要求。',
       ],
     },
@@ -184,9 +184,9 @@ export const HACCP_ZH: HaccpText = {
       ],
     },
     {
-      heading: '审核假设与限值',
+      heading: '框架假设与边界',
       body: [
-        '本审核计划假设一条干法加工线：风筛清理、去石、磁选、研磨或压榨、金属检测和 25 kg 包装。热处理作为直接食用籽实的可选步骤。所有数值均为审核值，不是现场验证结论。',
+        '本框架假设一条干法加工线：风筛清理、去石、磁选、研磨或压榨、金属检测和 25 kg 包装。热处理作为直接食用籽实的可选步骤。工厂特定研究负责验证设备、布局、关键限值和监控频率；页面数值是设计目标，不是批次结果。',
       ],
     },
   ],
@@ -218,8 +218,8 @@ export const CCP_ROWS: CcpRow[] = [
     monitoringZh: '每批；供应商证书和接收记录',
     corrective: 'Reject, hold, return or require re-test; supplier corrective action',
     correctiveZh: '拒收、扣留、退货或要求复检；供应商纠偏',
-    verification: 'COA review, supplier audit, periodic confirmatory testing',
-    verificationZh: 'COA 审核、供应商审核、定期确认检测',
+    verification: 'COA check, supplier audit, periodic confirmatory testing',
+    verificationZh: 'COA 核对、供应商审核、定期确认检测',
   },
   {
     step: 'CCP 2 — Cleaning / destoning / screening',
@@ -234,8 +234,8 @@ export const CCP_ROWS: CcpRow[] = [
     monitoringZh: '开机、每班以及筛网或磁选更换后',
     corrective: 'Stop, re-clean, inspect the lot, replace damaged parts and record',
     correctiveZh: '停机、重新清理、检查批次、更换损坏部件并记录',
-    verification: 'Screen/magnet checks, challenge tests, foreign-material trend review',
-    verificationZh: '筛网/磁选检查、挑战测试、异物趋势复核',
+    verification: 'Screen/magnet checks, challenge tests, foreign-material trend check',
+    verificationZh: '筛网/磁选检查、挑战测试、异物趋势检查',
   },
   {
     step: 'CCP 3 — Milling / pressing / extraction',
@@ -250,8 +250,8 @@ export const CCP_ROWS: CcpRow[] = [
     monitoringZh: '每批或按设定间隔；维护和工艺记录',
     corrective: 'Stop, inspect, segregate affected product, maintain/repair and re-qualify',
     correctiveZh: '停机、检查、隔离受影响产品、维护/修理并重新确认',
-    verification: 'Maintenance review, product inspection, metal-wear trend',
-    verificationZh: '维护复核、产品检查、金属磨损趋势',
+    verification: 'Maintenance check, product inspection, metal-wear trend',
+    verificationZh: '维护检查、产品检查、金属磨损趋势',
   },
   {
     step: 'CCP 4 — Metal detection',
@@ -282,8 +282,8 @@ export const CCP_ROWS: CcpRow[] = [
     monitoringZh: '连续温度/时间记录；批次记录',
     corrective: 'Re-process, hold or reject; validate the deviation before release',
     correctiveZh: '重新处理、扣留或拒收；偏差验证后再放行',
-    verification: 'Thermal validation, record review, periodic product testing',
-    verificationZh: '热验证、记录复核、定期产品检测',
+    verification: 'Thermal validation, record check, periodic product testing',
+    verificationZh: '热验证、记录检查、定期产品检测',
   },
   {
     step: 'CCP 6 — Packing / sealing',

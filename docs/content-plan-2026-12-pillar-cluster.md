@@ -13,7 +13,7 @@
 - **Wave 1, Pillar 3 is live:** `/en/resources/china-flaxseed-sourcing-guide/` and its Chinese counterpart, with document-pack, factory-audit and MOQ/packaging/lead-time chapters.
 - **P1 is live:** Cake/Meal/Oil and Pet Food pillars, with processing, oil-quality, dog, cat, oil-vs-ground and fiber chapters.
 - **P2 is live:** Fractions pillar with hulls, gum, kernel, kernel-oil and hull-powder chapters.
-- Current build after owner additions: **183 HTML pages + 404**; 183 sitemap URLs; 183 Markdown sidecars.
+- Current build after owner additions: **185 HTML pages + 404**; 185 sitemap URLs; 185 Markdown sidecars.
 - All six planned pillars are live. The next work is evidence maintenance: product-level reading links, legacy article depth, remaining photos, certificate scope and named review.
 
 ## 1. Executive verdict
@@ -317,7 +317,7 @@ Use the existing static deployment but stage new URLs: publish 2 pages per day r
 
 The following cannot be invented and will block specific clusters:
 
-- Actual lot values and released specifications for each SKU; current values are review data.
+- Actual lot COA values and signed contract specifications; current public values are DINWEYS internal control specification 1.0.
 - Certificate numbers, issuing bodies, scopes and expiry dates for ISO/food/feed/customs.
 - Named technical reviewer and job title.
 - Remaining product photos for hulls, kernel, kernel oil, hull powder and the full-fat family.

@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { SITE, REVIEW_NOTICE } from '../data/site';
+import { SITE } from '../data/site';
 import type { Lang } from '../data/types';
 
 interface Breadcrumb { name: string; href: string }
@@ -26,10 +26,10 @@ const fullTitle = title.includes(SITE.brand)
     ? `${title} | ${SITE.brand}`
     : title;
 const base = SITE.url;
-const canonical = base && !SITE.reviewMode ? `${base}${path}` : undefined;
+const canonical = base ? `${base}${path}` : undefined;
 const markdownPath = path === '/' ? '/index.md' : `${path.replace(/\/$/, '')}/index.md`;
-const alternateMarkdown = base && !SITE.reviewMode && path !== '/404/' ? `${base}${markdownPath}` : undefined;
-const robots = SITE.reviewMode || noindex ? 'noindex,nofollow' : 'index,follow';
+const alternateMarkdown = base && path !== '/404/' ? `${base}${markdownPath}` : undefined;
+const robots = noindex ? 'noindex,nofollow' : 'index,follow';
 const home = isZh ? '/zh/' : '/en/';
 // One Home node, no duplicate current-page node. Keep the current page in the
 // BreadcrumbList when the caller passed it; deduplicate by href rather than
@@ -121,7 +121,7 @@ const schema = [
     <meta name="robots" content={robots} />
     {canonical && <link rel="canonical" href={canonical} />}
     {alternateMarkdown && <link rel="alternate" type="text/markdown" href={alternateMarkdown} />}
-    {base && !SITE.reviewMode && alts.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={`${base}${alt.href}`} />)}
+    {base && alts.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={`${base}${alt.href}`} />)}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE.brand} />
     <meta property="og:title" content={fullTitle} />
@@ -135,14 +135,6 @@ const schema = [
   </head>
   <body>
     <a class="skip-link" href="#main">{isZh ? '跳到正文' : 'Skip to content'}</a>
-    {SITE.reviewMode && (
-      <div class="review-bar">
-        <div class="container">
-          <strong>{isZh ? '暂存版' : 'Staging build'}</strong>
-          <span>{REVIEW_NOTICE[lang]}</span>
-        </div>
-      </div>
-    )}
     <Header lang={lang} path={path} />
     <main id="main">
       <slot />

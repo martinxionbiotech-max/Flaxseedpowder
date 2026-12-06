@@ -1,5 +1,7 @@
 # 全站内容与配置深度审计
 
+> Historical pre-remediation snapshot. The P0/P1/P2 findings were addressed in `reports/18-production-legal-remediation-2026-12-06.md`; use that report for the current 185-page build.
+
 **站点：** https://chinaflaxseed.com  
 **审计时间：** 2026-12-06 17:13 CST  
 **代码基线：** `c8fbd39`（main，工作区干净）  

@@ -33,7 +33,7 @@ npm run dev
 npm run preview
 ```
 
-## Review / production flags
+## Production build
 
 默认是生产构建，域名 `https://chinaflaxseed.com`：
 
@@ -41,13 +41,7 @@ npm run preview
 npm run build
 ```
 
-构建会输出 canonical、hreflang、sitemap-index.xml、sitemap-0.xml、robots.txt 和 llms.txt。
-
-需要 noindex 审核版时：
-
-```bash
-PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
-```
+构建会输出 canonical、hreflang、sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 185 份 Markdown 侧车。所有已发布页面均为 `index,follow`；不存在未发布或测试构建入口。
 
 联系方式：`martin@dinweys.com` / `+86 13323237275`。本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
 
@@ -75,6 +69,7 @@ PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
 /en/accessibility/  /zh/accessibility/
 /en/disclaimer/  /zh/disclaimer/
 /en/compliance/  /zh/compliance/
+/en/declarations/  /zh/declarations/
 /en/resources/  /zh/resources/
 /en/contact/  /zh/contact/
 /en/quality-assurance/  /zh/quality-assurance/
@@ -138,7 +133,7 @@ full-fat-flaxseed-powder
 Audit object: local production build, current branch. These are build facts, not a promise that a particular deploy is live.
 
 ```text
-HTML pages: 183 (+ 404 = 184 files)
+HTML pages: 185 (+ 404 = 186 files)
 Languages: en 91 / zh 91 / root selector 1
 Articles: 64 (32 EN + 32 ZH)
 Product detail pages: 30 (15 identities x 2)
@@ -151,14 +146,14 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 Noindex pages: 0 (production build)
 Article / FAQPage schema: 64 / 94
-Markdown sidecars: 183
-llms.txt: 366 URL links (183 HTML + 183 markdown)
-Pages with external links: 168/183 (legal/contact/root intentionally none)
+Markdown sidecars: 185
+llms.txt: 370 URL links (185 HTML + 185 markdown)
+Pages with external links: 168/185 (legal/contact/root intentionally none)
 Near-duplicate pairs: 352 (max 0.693; shared specification-table template, identity-specific values)
-Product schema offers: 30 (AggregateOffer; schema only, not visible)
+Product schema offers: 0 (quotation-only; no schema-only price)
 ```
 
-生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 183 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
+生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 185 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
 
 中文页面的搜索引擎描述按中文字符写作，不使用英文 140–155 字符的阈值；英文页面的 description 已按 140–155 字符校验。
 
@@ -168,7 +163,7 @@ Product schema offers: 30 (AggregateOffer; schema only, not visible)
 - 交期、月供应量（包装 25 kg/OEM、MOQ 500 kg、保质期 24 个月已按业主指令发布）
 - 证书编号、机构、范围、有效期
 - 籽仁油、壳粉、全脂粉、饼粉、脱脂粉五张真实产品实拍（当前为标注清楚的矢量说明图）
-- 价格单位与按 SKU 的区间；当前 Product schema 有 30 个 schema-only `AggregateOffer`，页面不显示价格
+- 价格单位与按 SKU 的区间；当前 Product schema 不放 schema-only 价格，报价通过邮件/合同确认
 - 法定主体、地址、签约/开票主体的最终书面确认
 - 工厂/产品/包装实拍
 - 官方邮箱、电话、WhatsApp、工作时间
@@ -199,4 +194,4 @@ Flaxseedpowder/
 
 ## Branch note
 
-The 2026-12 full-site audit is on branch `audit/master-2026-12`; its corrected build was merged to `main` and deployed on 2026-12-06. The production sitemap has 183 URLs, all returning 200.
+The 2026-12 full-site audit is on branch `audit/master-2026-12`; its corrected build was merged to `main` and deployed on 2026-12-06. The production sitemap has 185 URLs, all returning 200.

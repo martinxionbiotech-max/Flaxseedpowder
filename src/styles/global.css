@@ -51,17 +51,6 @@ button, input, textarea, select { font: inherit; }
   text-transform: uppercase;
 }
 
-/* Review banner */
-.review-bar {
-  background: var(--ink);
-  color: var(--paper);
-  font-size: .78rem;
-  line-height: 1.5;
-  padding: 9px 0;
-}
-.review-bar .container { display: flex; gap: 12px; align-items: baseline; }
-.review-bar strong { color: var(--flax-soft); font-family: var(--mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
-
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); background: rgba(247,243,233,.96); position: sticky; top: 0; z-index: 20; }
 .header-inner { display: flex; align-items: center; gap: 28px; min-height: 78px; }
@@ -321,8 +310,6 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .container { width: min(100% - 32px, 680px); }
-  .review-bar .container { display: block; }
-  .review-bar strong { display: block; margin-bottom: 2px; }
   .header-inner { min-height: 68px; gap: 16px; }
   .lang-switch { border-left: 0; padding-left: 0; }
   .page-hero { padding: 48px 0 42px; }
@@ -858,7 +845,6 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
   @page { margin: 16mm 15mm; }
   body:has(.legal-page) { background: #fff !important; color: #000 !important; font-size: 10.5pt; line-height: 1.55; }
   body:has(.legal-page) .site-header,
-  body:has(.legal-page) .review-bar,
   body:has(.legal-page) .skip-link,
   body:has(.legal-page) .side-rail,
   body:has(.legal-page) .footer-grid,

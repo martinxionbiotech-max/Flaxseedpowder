@@ -13,7 +13,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
     <div>
       <p class="eyebrow">{isZh ? '工艺路线' : 'Process routes'}</p>
       <h1>{isZh ? '9 条核心工艺路线' : 'Core process routes for nine products'}</h1>
-      <p class="lede">{isZh ? '以下矢量图把清理、研磨、皮壳分离、压榨、油脂和胶质提取分开表达。本页使用工艺数据：设备、顺序和参数用于展示工厂结构，不构成对真实工厂的审核声明。' : 'These vector diagrams separate cleaning, milling, hull separation, pressing, oil and gum extraction. This page uses a process dataset: the equipment, sequence and parameters show the plant structure and are not an audit statement about a real facility.'}</p>
+      <p class="lede">{isZh ? '以下矢量图把清理、研磨、皮壳分离、压榨、油脂和胶质提取分开表达。本页用工艺参考说明设备顺序和参数边界；具体工厂的设备、布局和验证记录以技术协议和工厂文件为准。' : 'These vector diagrams separate cleaning, milling, hull separation, pressing, oil and gum extraction. This page uses a process reference to explain equipment sequence and parameter boundaries; the actual plant equipment, layout and validation records are controlled by the technical agreement and plant documents.'}</p>
       <div class="hero-actions">
         <a class="btn" href={specs}>{isZh ? '查看产品规格书' : 'See product specifications'}</a>
         <a class="text-link" href={haccp}>{isZh ? '查看 HACCP 管理' : 'See HACCP management'} →</a>
@@ -106,7 +106,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
     </div>
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '证据边界' : 'Evidence boundary'}</span>
-      <p>{isZh ? '本页是工艺文件，不用于真实工厂审核或认证声明。' : 'This page is a process document and is not an audit or certification statement for a real plant.'}</p>
+      <p>{isZh ? '本页是工艺参考文件，具体工厂的设备、布局、参数和验证记录以技术协议和受控工厂文件为准。' : 'This page is a process reference; the actual plant equipment, layout, parameters and validation records are controlled by the technical agreement and plant documents.'}</p>
     </div>
   </aside>
 </div>

@@ -8,7 +8,7 @@ export function getStaticPaths() {
 const { spec } = Astro.props;
 const path = `/en/specifications/${spec.slug}/`;
 const raw = `DINWEYS internal control specification for ${spec.product}: parameters, methods, 25 kg packaging, 500 kg MOQ and 24-month shelf life.`;
-const description = raw.length < 140 ? `${raw} Review copy.` : raw.length > 155 ? `${raw.slice(0, 152).replace(/[,; ]+$/, '')}.` : raw;
+const description = raw.length < 140 ? `${raw} Lot COA governs.` : raw.length > 155 ? `${raw.slice(0, 152).replace(/[,; ]+$/, '')}.` : raw;
 ---
 <BaseLayout
   lang="en"

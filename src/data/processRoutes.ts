@@ -50,7 +50,7 @@ export const PROCESS_EQUIPMENT: Record<string, { en: string; zh: string }> = {
   'flaxseed-powder-40-mesh': { en: 'Air-screen cleaner, destoner, magnetic separator, hammer mill, 40 mesh screener, metal detector, 25 kg packing line.', zh: '风筛清理机、去石机、磁选机、锤式磨、40 目筛分机、金属检测机、25 kg 包装线。' },
   'flaxseed-powder-80-mesh': { en: 'Air-screen cleaner, destoner, magnetic separator, hammer mill, 80 mesh screener, metal detector, 25 kg packing line.', zh: '风筛清理机、去石机、磁选机、锤式磨、80 目筛分机、金属检测机、25 kg 包装线。' },
   'flaxseed-powder-120-mesh': { en: 'Air-screen cleaner, destoner, magnetic separator, hammer mill, 120 mesh screener, metal detector, 25 kg packing line.', zh: '风筛清理机、去石机、磁选机、锤式磨、120 目筛分机、金属检测机、25 kg 包装线。' },
-  'flaxseed-hulls': { en: 'Seed cleaner, dehuller, aspirator, vibratory screener, metal detector, 20 kg packing line.', zh: '籽实清理机、脱壳机、风选机、振动筛、金属检测机、20 kg 包装线。' },
+  'flaxseed-hulls': { en: 'Seed cleaner, dehuller, aspirator, vibratory screener, metal detector, 25 kg packing line.', zh: '籽实清理机、脱壳机、风选机、振动筛、金属检测机、25 kg 包装线。' },
   'flaxseed-cake': { en: 'Seed cleaner, screw press, cake cooler, metal detector, 25 kg packing line.', zh: '籽实清理机、螺旋压榨机、饼冷却机、金属检测机、25 kg 包装线。' },
   'flaxseed-oil': { en: 'Seed cleaner, screw press, filter press, refining line (if used), filling line.', zh: '籽实清理机、螺旋压榨机、板框过滤机、精炼线（如使用）、灌装线。' },
   'flaxseed-gum': { en: 'Seed/hull cleaner, aqueous extractor, decanter, vacuum concentrator, dryer, mill, metal detector, 25 kg packing line.', zh: '籽实/皮壳清理机、水提罐、卧螺离心机、真空浓缩器、干燥机、粉碎机、金属检测机、25 kg 包装线。' },
@@ -102,8 +102,8 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     coProductZh: '本路线无联产品',
     control: `Mesh distribution, moisture, oil exposure and metal control`,
     controlZh: `目数分布、水分、油脂暴露和金属控制`,
-    note: 'The review route uses a hammer mill and the named screener; the review specification presents the powder as full-fat.',
-    noteZh: '审核路线使用锤式磨和对应目数筛分机；审核规格按全脂粉展示。'
+    note: 'The production route uses a hammer mill and the named screener; the product specification presents the powder as full-fat.',
+    noteZh: '生产工艺使用锤式磨和对应目数筛分机；产品规格按全脂粉展示。'
   })),
   {
     slug: 'flaxseed-hulls',
@@ -188,7 +188,7 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     steps: [
       { en: 'Receiving', zh: '接收', noteEn: 'Seed or hull identity and lot check', noteZh: '籽实或皮壳身份和批次检查' },
       { en: 'Cleaning', zh: '清理', noteEn: 'Foreign matter removal', noteZh: '去除异物' },
-      { en: 'Aqueous extraction', zh: '水提', noteEn: 'Review extraction: 85°C for 90 min', noteZh: '审核提取：85°C、90 分钟' },
+      { en: 'Aqueous extraction', zh: '水提', noteEn: 'Reference extraction conditions: 85°C for 90 min', noteZh: '参考提取条件：85°C、90 分钟' },
       { en: 'Separation', zh: '分离', noteEn: 'Solid/liquid separation', noteZh: '固液分离' },
       { en: 'Concentration', zh: '浓缩', noteEn: 'Water removal', noteZh: '去除水分' },
       { en: 'Purification / drying', zh: '纯化/干燥', noteEn: 'Grade and viscosity control', noteZh: '等级和黏度控制' },
@@ -200,7 +200,7 @@ export const PROCESS_ROUTES: ProcessRoute[] = [
     coProductZh: '取决于提取路线',
     control: 'Viscosity, purity, ash, heavy metals and microbiology',
     controlZh: '黏度、纯度、灰分、重金属和微生物',
-    note: 'The review route uses aqueous extraction from seed, followed by separation, concentration, purification, drying and milling.',
-    noteZh: '审核路线以籽实为原料，经水提、分离、浓缩、纯化、干燥和粉碎。'
+    note: 'The production route uses aqueous extraction from seed, followed by separation, concentration, purification, drying and milling.',
+    noteZh: '生产工艺以籽实为原料，经水提、分离、浓缩、纯化、干燥和粉碎。'
   },
 ];
