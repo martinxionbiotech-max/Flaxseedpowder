@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-06  
 **Scope:** restore public product specifications and set common commercial terms, as instructed by the owner  
-**Status:** implemented and verified in the local build; live deployment follows
+**Status:** deployed to `https://chinaflaxseed.com` at `8b90d70`; live checks pass
 
 ## 1. Owner instruction
 
@@ -67,6 +67,6 @@ The values are **DINWEYS internal control specifications**, not lot test results
 
 ## 6. Live deployment
 
-The build is committed and pushed to `main`; live verification uses the published sitemap and the new product/specification pages.
+Live verification: sitemap **183 URLs**, **183/183 HTTP 200**; checked 60 specification/product URLs for both languages: **0 “To be agreed”** and **0 missing 500 kg**; live spec page shows ≥40.0%, 500 kg, 24 months and OEM; live product page shows the internal-control table, FAQPage and schema properties.
 
 The legacy `reports/14-deep-audit-2026-12-06.md` is the pre-remediation audit record; its finding that demo values were public no longer describes the current build.
