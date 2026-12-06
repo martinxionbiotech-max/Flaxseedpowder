@@ -2,6 +2,7 @@
 
 **站点：** https://chinaflaxseed.com  
 **范围：** 185 个可索引页面 + 404；92 组中英文页面；15 个产品身份。  
+**提交：** `082736b` (`fix: align product master, specifications and launch evidence`)。  
 **本轮目标：** 逐项关闭用户列出的 3 个 P0、5 个 P1、4 个 P2 问题，不以“再写几篇文章”代替数据、状态和结构修复。
 
 ## 1. 结论
