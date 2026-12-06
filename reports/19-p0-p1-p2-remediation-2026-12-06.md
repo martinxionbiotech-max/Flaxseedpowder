@@ -199,6 +199,17 @@ Root main text: 944 words
 Mobile 390px: no horizontal overflow on checked page types
 ```
 
+### 5.1 线上验证（2026-12-06）
+
+- 线上 sitemap：**185 URL / 185 lastmod = 2026-12-06**；185/185 返回 200，0 个非 200。
+- 线上 92 个英文页：canonical、`en` 自指、`zh-CN` 对应、`x-default` 根域全部通过；**0 错误**。
+- 线上 schema：**30 Product / 182 BreadcrumbList / 185 Organization / 185 WebSite / 94 FAQPage**；Product URL、sku、image 字段 0 错误。
+- 线上根页：包含商业 H1 和 “15 identities, three publication states”；无 `<form>`。
+- 线上 40 目产品页：包含 `Full-fat whole-seed powder`、`natural seed oil retained`、`no prior oil extraction`；无 `partially defatted`。
+- 线上 40 目规格页：包含 `Analytical basis and standard applicability` 与 `Scope:` 行。
+- 线上隐私页：英文 `Cloudflare Web Analytics` / `real-user monitoring (RUM)`，中文 `真实用户监测（RUM）`。
+- `www` → 301 裸域；`http` → 301 HTTPS；未知路径 404；HSTS/CSP/X-Content-Type-Options 存在。
+
 ## 6. 仍需业主提供的材料
 
 以下不能由写作或代码修复，也不应编造：
