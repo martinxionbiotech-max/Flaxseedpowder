@@ -22,6 +22,7 @@
 14. `14-deep-audit-2026-12-06.md` — retrospective deep audit against the master prompt: scores, P0/P1/P2, evidence and owner decisions.
 15. `15-remediation-2026-12-06.md` — executed fixes: specification data, claims, vector images, product modules, HACCP scope, standards, language, links, security and AIO.
 16. `16-internal-specifications-2026-12-06.md` — owner-authorized internal control specifications, 25 kg/OEM packaging, 500 kg MOQ and 24-month shelf life.
+17. `17-content-config-deep-audit-2026-12-06.md` — current full-site content/config audit: 84.2/100 conditional pass, 4 P0 review-label findings, 3 P1 consistency findings, 10 P2 evidence/config items.
 
 Source masters: `content/company-facts-master.md`, `content/product-identity-master.md`.
 The former draft identities are now public at `flaxseed-cake-powder` and `defatted-flaxseed-powder`; no draft files remain.
@@ -38,4 +39,4 @@ The site is structurally strong and live. The current build includes:
 - two powder product identities published in both languages;
 - company facts and evidence gaps documented rather than invented.
 
-It is **deployed**. The deep audit finds one P0 evidence issue (illustrative specification values presented as DINWEYS values) and several P1 item; see `14-deep-audit-2026-12-06.md`.
+It is **deployed**. The current deep audit (`17-content-config-deep-audit-2026-12-06.md`) is a **conditional pass at 84.2/100**: the 15 internal control specifications are published, but four public review/test labels and three commercial-content conflicts remain.
