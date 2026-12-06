@@ -292,6 +292,11 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
 .site-footer ul a:hover { color: var(--flax-soft); text-decoration: underline; text-underline-offset: .2em; }
 .footer-tagline { color: var(--flax-soft) !important; margin: 0; max-width: 390px; }
 .footer-library { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; margin-top: 34px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); font-family: var(--mono); font-size: .68rem; letter-spacing: .02em; }
+.footer-contact { display: flex; flex-wrap: wrap; gap: 16px 48px; margin-top: 34px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+.footer-contact-item { display: grid; gap: 5px; min-width: 190px; }
+.footer-contact-item h2 { margin: 0; color: var(--flax-soft); text-transform: none; letter-spacing: .04em; }
+.footer-contact-item a { color: #eef3ec; font-family: var(--mono); font-size: .8rem; line-height: 1.45; text-decoration: none; overflow-wrap: anywhere; }
+.footer-contact-item a:hover { color: var(--flax-soft); text-decoration: underline; text-underline-offset: .2em; }
 .footer-library-label { color: var(--flax-soft); text-transform: uppercase; letter-spacing: .1em; }
 .footer-library a { color: #cbd5c8; text-decoration: none; }
 .footer-library a:hover { color: var(--flax-soft); text-decoration: underline; text-underline-offset: .2em; }
@@ -343,6 +348,7 @@ details p { margin: 12px 0 0; color: var(--ink-soft); }
 }
 @media (max-width: 620px) {
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 24px; }
+  .footer-contact { gap: 14px; margin-top: 28px; }
   h1, .page-hero h1, .legal-hero h1 { font-size: clamp(2rem, 8.6vw, 2.6rem); line-height: 1.08; }
   .brand-text small { font-size: .58rem; letter-spacing: .055em; }
   .site-footer { padding-top: 46px; }

@@ -76,6 +76,17 @@ const legalLinks = [
     ))}
   </div>
 
+  <div class="container footer-contact">
+    <div class="footer-contact-item">
+      <h2>Email</h2>
+      <a href="mailto:martin@dinweys.com">martin@dinweys.com</a>
+    </div>
+    <div class="footer-contact-item">
+      <h2>{isZh ? '电话 / WhatsApp / 微信' : 'Phone / WhatsApp / WeChat'}</h2>
+      <a href="tel:+8613323237275">+86 13323237275</a>
+    </div>
+  </div>
+
   <div class="container footer-library">
     <span class="footer-library-label">{isZh ? '技术资料' : 'Technical library'}</span>
     <a href={`${prefix}/packaging-logistics/`}>{isZh ? '包装与物流' : 'Packaging & logistics'}</a>
