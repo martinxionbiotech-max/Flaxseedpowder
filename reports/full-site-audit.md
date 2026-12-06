@@ -2,12 +2,12 @@
 
 **Date:** 2026-12-06  
 **Branch:** `main` (deployed 2026-12-06)  
-**Build:** 183 content pages + 404; 91 EN / 91 ZH / 1 root.
+**Build:** 185 content pages + 404; 92 EN / 92 ZH / 1 root.
 
 ## Read in this order
 
 1. `01-executive-summary.md` — scope, P0/P1/P2 and fixed/open issues.
-2. `02-full-site-url-inventory.csv` — 183 rows with URL, language, type, title, description, H1, H2 count, canonical, hreflang, schema, words, incoming/outgoing links, indexability and action.
+2. `02-full-site-url-inventory.csv` — 185 rows with URL, language, type, title, description, H1, H2 count, canonical, hreflang, schema, words, incoming/outgoing links, indexability and action.
 3. `03-technical-seo-audit.md` — status, metadata, hreflang, internal links, schema, images, responsive and security.
 4. `04-product-identity-audit.md` — 15 public identities, including two confirmed powder identities, supply/spec evidence.
 5. `05-keyword-url-mapping.csv` — page-level inferred query/intent map; no volume claims.
@@ -22,7 +22,8 @@
 14. `14-deep-audit-2026-12-06.md` — retrospective deep audit against the master prompt: scores, P0/P1/P2, evidence and owner decisions.
 15. `15-remediation-2026-12-06.md` — executed fixes: specification data, claims, vector images, product modules, HACCP scope, standards, language, links, security and AIO.
 16. `16-internal-specifications-2026-12-06.md` — owner-authorized internal control specifications, 25 kg/OEM packaging, 500 kg MOQ and 24-month shelf life.
-17. `17-content-config-deep-audit-2026-12-06.md` — current full-site content/config audit: 84.2/100 conditional pass, 4 P0 review-label findings, 3 P1 consistency findings, 10 P2 evidence/config items.
+17. `17-content-config-deep-audit-2026-12-06.md` — historical pre-remediation audit: 84.2/100 conditional pass, 4 P0 review-label findings, 3 P1 consistency findings, 10 P2 evidence/config items.
+18. `18-production-legal-remediation-2026-12-06.md` — current production remediation: review/test labels removed, commercial terms aligned, seven-page legal library per language, 185-page verification.
 
 Source masters: `content/company-facts-master.md`, `content/product-identity-master.md`.
 The former draft identities are now public at `flaxseed-cake-powder` and `defatted-flaxseed-powder`; no draft files remain.
@@ -39,4 +40,4 @@ The site is structurally strong and live. The current build includes:
 - two powder product identities published in both languages;
 - company facts and evidence gaps documented rather than invented.
 
-It is **deployed**. The current deep audit (`17-content-config-deep-audit-2026-12-06.md`) is a **conditional pass at 84.2/100**: the 15 internal control specifications are published, but four public review/test labels and three commercial-content conflicts remain.
+It is **deployed**. The current production remediation (`18-production-legal-remediation-2026-12-06.md`) covers 185 pages: the 15 internal control specifications, seven legal/compliance pages per language, and removal of the review/test labels and commercial-term contradictions. Certificate numbers, lot COAs, real photos for five identities and plant-specific HACCP validation remain owner evidence gaps.
