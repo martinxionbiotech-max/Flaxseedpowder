@@ -43,12 +43,18 @@ npm run build
 
 构建会输出 canonical、hreflang、sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 185 份 Markdown 侧车。所有已发布页面均为 `index,follow`；不存在未发布或测试构建入口。
 
-联系方式：`martin@dinweys.com` / `+86 13323237275`。本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
+发布前验证：
+
+```bash
+npm run verify        # 15 product statuses, 92 pairs hreflang, Product/Breadcrumb/Organization schema
+```
+
+联系方式：`martin@dinweys.com` / `+86 13323237275`。本站按业主决定**不做表单**；移动端使用固定邮件/电话询盘条。详见 `docs/EXECUTION_PLAN.md`。
 
 ## Routes
 
 ```text
-/                          language selector
+/                          commercial root landing
 /en/  /zh/                 home
 /en/products/  /zh/products/
 /en/product-chain/  /zh/product-chain/
@@ -115,7 +121,7 @@ flaxseed-hull-powder
 full-fat-flaxseed-powder
 ```
 
-十五项产品身份均由业主确认为自产；十一项核心产品包括原有九项加亚麻籽饼粉、脱脂亚麻籽粉，四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页。十五项均已有版本 1.0 的 DINWEYS 内控规格：参数参照国家标准/行业标准制定，凡标准设有同类限值的项目，内控目标等于或严于该限值；内控值用于采购和打样，不是批次 COA。统一商业条款：标准 25 公斤包装、可提供 OEM 包装、MOQ 500 kg/单品、未开封保质期 24 个月。产品页与 `/standards/` 标准页已接入中国标准路径；新增 15 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
+十五项产品身份均由公司确认为自产；十一项现有核心形态包括原有九项加亚麻籽饼粉、脱脂亚麻籽粉；三项产业链延伸为籽仁、籽仁油、壳粉；全脂粉家族页是第 15 个页面，但不是第四种目数身份。40/80/120 目粉统一为全脂整粒粉：整粒研磨、天然油脂保留，没有预先提油或脱脂步骤。十五项均已有版本 1.0 的 DINWEYS 内控规格：参数参照国家标准/行业标准制定，凡标准设有同类限值的项目，内控目标等于或严于该限值；内控值用于采购和打样，不是批次 COA。统一商业条款：标准 25 公斤包装、可提供 OEM 包装、MOQ 500 kg/单品、未开封保质期 24 个月。产品页与 `/standards/` 标准页已接入中国标准路径；15 份规格书逐项列出参数、基准、标准适用性、内控值和方法；产品页与规格页均说明批次 COA 与合同的控制作用。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
 
 ## Content rules
 
@@ -134,10 +140,10 @@ Audit object: local production build, current branch. These are build facts, not
 
 ```text
 HTML pages: 185 (+ 404 = 186 files)
-Languages: en 91 / zh 91 / root selector 1
+Languages: en 92 / zh 92 / commercial root 1
 Articles: 64 (32 EN + 32 ZH)
 Product detail pages: 30 (15 identities x 2)
-Specification pages: 30 (15 x 2)
+Specification pages: 30 (15 x 2), each with basis and standard-applicability fields
 Resource pillars: 6 per language
 Broken internal links: 0
 Unreachable pages: 0
@@ -145,11 +151,14 @@ H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
 Noindex pages: 0 (production build)
+Hreflang: 92 pairs, 0 errors (bidirectional + canonical + x-default)
 Article / FAQPage schema: 64 / 94
+Schema validation: 30 Product / 182 BreadcrumbList / 185 Organization / 185 WebSite; 0 parse errors
+Sitemap: 185 URLs, each with lastmod 2026-12-06
 Markdown sidecars: 185
 llms.txt: 370 URL links (185 HTML + 185 markdown)
 Pages with external links: 168/185 (legal/contact/root intentionally none)
-Near-duplicate pairs: 352 (max 0.693; shared specification-table template, identity-specific values)
+Near-duplicate pairs: 426 (max 0.758; shared specification-table template, identity-specific values and basis)
 Product schema offers: 0 (quotation-only; no schema-only price)
 ```
 

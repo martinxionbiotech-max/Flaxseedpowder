@@ -10,7 +10,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
     h1: 'Privacy Policy',
     eyebrow: 'Legal / compliance',
     intro:
-      'This Privacy Policy explains how Zhangjiakou Dingwei Biotechnology Co., Ltd. handles personal data in connection with the DINWEYS website at chinaflaxseed.com. The site is a static B2B reference and enquiry gateway. It has no account area, form, checkout, newsletter or first-party analytics, so the data footprint is deliberately small.',
+      'This Privacy Policy explains how Zhangjiakou Dingwei Biotechnology Co., Ltd. handles personal data in connection with the DINWEYS website at chinaflaxseed.com. The site is a static B2B reference and enquiry gateway. It has no account area, form, checkout or newsletter, and it sets no first-party advertising or profiling cookies. Cloudflare Web Analytics, a cookieless measurement service, may be used for aggregate page and performance statistics as described below.',
     pageType: 'legal',
     lastUpdated: UPDATED,
     sections: [
@@ -39,7 +39,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
       {
         heading: 'What we do not collect',
         body: [
-          'The public site does not operate user accounts, a shopping cart, a payment page, a newsletter, a first-party analytics product or an advertising pixel. We do not ask for payment-card data, government identity numbers, health data or other special-category data through the website. Please do not send such information in an initial email unless a specific transaction genuinely requires it and a secure route has been agreed.',
+          'The public site does not operate user accounts, a shopping cart, a payment page, a newsletter, a first-party advertising pixel or a first-party profiling analytics product. We do not ask for payment-card data, government identity numbers, health data or other special-category data through the website. Please do not send such information in an initial email unless a specific transaction genuinely requires it and a secure route has been agreed.',
           'Cloudflare, our hosting and content-delivery provider, may process security signals and set strictly necessary security cookies as described in the Cookie Policy. Those signals support availability, abuse prevention and challenge handling; they are not used by DINWEYS to build advertising audiences.',
         ],
       },
@@ -64,6 +64,15 @@ export const LEGAL_EN: Record<string, PageContent> = {
         heading: 'Cookies and similar technologies',
         body: [
           'The site does not set first-party analytics, advertising, personalisation or preference cookies. It does not load a consent-management script or a first-party cookie banner because it does not deploy non-essential first-party tracking. The hosting layer may set strictly necessary security cookies such as __cf_bm or cf_clearance when a challenge applies. The Cookie Policy explains the known names, purposes and browser controls, and forms part of this Privacy Policy.',
+        ],
+        links: [{ label: 'Read the Cookie Policy', href: '/en/cookies/' }],
+      },
+      {
+        heading: 'Cloudflare Web Analytics and performance measurement',
+        body: [
+          'The site may use Cloudflare Web Analytics, a cookieless real-user monitoring (RUM) and performance-measurement service provided by Cloudflare. When enabled, it records aggregate page views, referrers, approximate country, browser and device category, and Core Web Vitals such as Largest Contentful Paint, Interaction to Next Paint and Cumulative Layout Shift. These metrics show whether pages load and respond reliably; they are not used to identify a visitor, build an advertising audience or profile behavior across unrelated websites.',
+          'Cloudflare Web Analytics does not set first-party analytics cookies, does not use localStorage for a visitor identifier and does not require a consent banner for non-essential tracking because it is designed as a cookieless, aggregate measurement service. Cloudflare processes the request data on its network under its own terms. DINWEYS does not combine these aggregate metrics with an email enquiry, a quotation or a customer record. If a particular deployment does not enable Cloudflare Web Analytics, no analytics beacon is loaded and no such measurement occurs.',
+          'We treat this as a measurement layer, not as a marketing system. We do not run Google Analytics, advertising pixels, cross-site retargeting, session recording or fingerprinting on this site. If that changes, this policy will be updated before the new processing begins, and a consent mechanism will be added where the law requires one.',
         ],
         links: [{ label: 'Read the Cookie Policy', href: '/en/cookies/' }],
       },
@@ -303,7 +312,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
       {
         heading: 'What these cookies are not used for',
         body: [
-          'These host cookies are not used by DINWEYS to build advertising audiences, track visitors across unrelated websites, personalise product content or measure marketing campaigns. The site does not operate a first-party analytics tool. A security cookie may support aggregate availability and abuse investigations, but it is not a customer database and does not identify a business contact by itself.',
+          'These host cookies are not used by DINWEYS to build advertising audiences, track visitors across unrelated websites, personalise product content or measure marketing campaigns. The site does not operate a first-party analytics tool. Cloudflare Web Analytics, when enabled, is a cookieless aggregate measurement service and does not add an analytics cookie; it is described in the Privacy Policy. A security cookie may support aggregate availability and abuse investigations, but it is not a customer database and does not identify a business contact by itself.',
         ],
       },
       {
@@ -550,7 +559,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
         heading: 'Certificates, licenses and scope',
         body: [
           'Company facts state that the manufacturer holds an ISO management system certification, a food production license, a feed production license and a China Customs registration. Each document has a scope, site, product category and validity period. A certificate for a management system does not certify every product; a food production license does not automatically authorize a feed product; and a customs registration does not replace an import permit in the destination country. Current documents should be requested and checked against the product and transaction.',
-          'The site does not publish invented certificate numbers or treat a general credential as a product-specific approval. Where a buyer’s qualification process requires the certificate number, issuing body, scope, expiry date and product coverage, those details should be verified directly in the supplied document. Certificate copies and scope documents are available to qualified buyers on request; the site does not publish bank details or certificate numbers that the owner has not approved for publication.',
+          'The site does not publish invented certificate numbers or treat a general credential as a product-specific approval. Where a buyer’s qualification process requires the certificate number, issuing body, scope, expiry date and product coverage, those details should be verified directly in the supplied document. Certificate copies and scope documents are available to qualified buyers on request; the site does not publish bank details or certificate numbers that has not been approved for publication.',
         ],
       },
       {
@@ -634,7 +643,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
             ['China Customs registration', '1307961A3J'],
             ['Registered location', 'Zhangjiakou City, Hebei Province, China'],
             ['Business contact', 'martin@dinweys.com; +86 13323237275'],
-            ['Production model', 'The owner confirms in-house production for the 15 listed product identities (2026-12-06).'],
+            ['Production model', 'The company confirms in-house production for the 15 listed product identities (2026-12-06).'],
           ],
         },
       },
@@ -647,7 +656,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
       {
         heading: 'Certificates and licenses',
         body: [
-          'The owner reports an ISO management system certification, a food production license, a feed production license and a China Customs registration. The existence, scope, site, product coverage and validity of each document must be verified in the current copy issued to the buyer. The website does not publish certificate numbers that the owner has not approved for publication. A management-system certificate is not a product certificate; a food license is not a feed license; and a customs registration is not an import permit.',
+          'The company reports an ISO management system certification, a food production license, a feed production license and a China Customs registration. The existence, scope, site, product coverage and validity of each document must be verified in the current copy issued to the buyer. The website does not publish certificate numbers that has not been approved for publication. A management-system certificate is not a product certificate; a food license is not a feed license; and a customs registration is not an import permit.',
         ],
       },
       {

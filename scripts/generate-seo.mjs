@@ -3,6 +3,10 @@ import { join, relative, dirname } from 'node:path';
 
 const site = (process.env.PUBLIC_SITE_URL || 'https://chinaflaxseed.com').replace(/\/$/, '');
 const dist = 'dist';
+// The content and legal library were last reviewed on this date. This is a
+// content date, not the build clock: every page currently in dist was part of
+// the same published review, so it is a defensible sitemap lastmod value.
+const CONTENT_LAST_MODIFIED = '2026-12-06';
 
 if (!site) {
   console.log('[seo] PUBLIC_SITE_URL is empty; skipping production sitemap and llms.txt.');
@@ -120,11 +124,11 @@ const urls = pages.map((p) => `${site}${p.path}`);
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map((p) => `  <url><loc>${site}${p.path}</loc></url>`).join('\n')}
+${pages.map((p) => `  <url><loc>${site}${p.path}</loc><lastmod>${CONTENT_LAST_MODIFIED}</lastmod></url>`).join('\n')}
 </urlset>`;
 const index = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>${site}/sitemap-0.xml</loc></sitemap>
+  <sitemap><loc>${site}/sitemap-0.xml</loc><lastmod>${CONTENT_LAST_MODIFIED}</lastmod></sitemap>
 </sitemapindex>`;
 
 writeFileSync(join(dist, 'sitemap-0.xml'), sitemap);

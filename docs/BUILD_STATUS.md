@@ -8,7 +8,7 @@
 
 ## Implemented
 
-- Language selector `/`
+- Commercial root landing `/` with manufacturer, product, evidence and language sections
 - English and Chinese homes
 - 8 core pages × 2 languages:
   - products
@@ -35,20 +35,22 @@
   - methodology
   - corrections
 - 15 product detail routes × 2 languages:
-  - eleven core forms: brown / golden flaxseed; 40 / 80 / 120 mesh powder; hulls; cake; oil; gum; cake powder; defatted powder
-  - chain extensions: kernel, kernel oil, hull powder and full-fat powder family
-- 32 resource articles × 2 languages (64 pages), each with Article + FAQPage JSON-LD
+  - 11 current core forms: brown / golden flaxseed; 40 / 80 / 120 mesh full-fat powder; hulls; cake; oil; gum; cake powder; defatted powder
+  - 3 chain extensions: kernel, kernel oil and hull powder
+  - 1 family entry: full-fat powder family page
+- Product master data: `src/data/productMaster.ts` is the single source for the 11 / 3 / 1 status language used by the home page, product centre and product chain
+- 32 resource articles × 2 languages (64 pages), each with Article + FAQPage JSON-LD and a page-specific search-intent scope block
 - 3 support pages × 2 languages: Quality Assurance, Packaging & Logistics, Technical Data
 - 1 food-grade applications page × 2 languages (`/en/applications/food/`, `/zh/applications/food/`)
 - 1 standards matrix page × 2 languages (`/en/standards/`, `/zh/standards/`) with product-level standard links
-- 15 specification sheets × 2 languages (`/en/specifications/`, `/zh/specifications/`)
+- 15 specification sheets × 2 languages (`/en/specifications/`, `/zh/specifications/`), each with parameter, basis, standard applicability, internal control value and method
 - 1 product-chain page × 2 languages (`/en/product-chain/`, `/zh/product-chain/`)
 - 1 process-route page × 2 languages with nine vector diagrams (`/en/process/`, `/zh/process/`)
 - 1 HACCP management framework page × 2 languages (`/en/haccp/`, `/zh/haccp/`)
-- Header, footer, language switch, mobile navigation
-- PageView, ProductView, ProductGrid, ReferenceLinks
+- Header, footer, language switch, mobile navigation and a fixed mobile email/phone enquiry bar (no form)
+- PageView, ProductView, ProductGrid, ProductChain, SpecificationView, ReferenceLinks
 - Responsive CSS design system
-- Organization / WebSite / WebPage / Breadcrumb JSON-LD
+- Organization / WebSite / WebPage / Breadcrumb / Product / FAQPage JSON-LD
 - Organization: legal name, address, 308 employees, 20,000 m² site, USCC, customs registration, no external `sameAs`, `hasCredential` certificate scope and number available on request
 - AboutPage / ContactPage / Product / TechArticle / Article schema
 - Visible author and reviewer byline on resource articles
@@ -72,14 +74,20 @@ H1 != 1: 0
 Title out of range: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-English descriptions: 0 outliers; all interior English descriptions are 140–155; homepage meta is 149.
+English descriptions: 0 outliers; all interior English descriptions are 140–155; root meta 143, English home 147.
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
+Hreflang: 92 English / 92 Chinese / 92 pairs; bidirectional hreflang, canonical and x-default verified; 0 errors.
+Schema: 30 Product, 182 BreadcrumbList, 185 Organization, 185 WebSite, 94 FAQPage; 0 JSON-LD parse errors (validator: `npm run verify:schema`).
+Sitemap: 185 URLs, each with `<lastmod>2026-12-06</lastmod>`; sitemap index carries the same date.
+Mobile: 390 px viewport has no horizontal page overflow on root, product centre, product, specification and contact pages; the fixed enquiry bar is 59 px high and body padding is 68 px.
+Forms: 0 `<form>` elements; enquiry uses `mailto:` and `tel:` only.
+Public provenance labels: 0 hits for `owner-reported`, `illustrative` or `design target` in the built site.
 External links: 168/185 pages have at least one external reference; the legal/contact/root pages intentionally have none. Article pages carry 4–8 distinct external hosts.
 Markdown sidecars: 185; HTML pages with rel=alternate markdown: 185
 Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; plus five labelled vector illustrations for the remaining identities; all WebP/SVG, no AI photographs
 Product schema image URLs: 30/30 (real photographs where available; vector product visuals for the five identities without a product photo); offers: none; the site is quotation-only and does not publish a schema-only price. All 15 identities are produced in-house.
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
-Near-duplicate pairs: 352 (max 0.693); specification pages share a standard parameter table, while values and identity notes are product-specific. The article and company-page pairs remain substantially lower.
+Near-duplicate pairs: 426 (max 0.758); specification pages share a standard parameter table and basis columns, while values, product identity notes and applicability text are product-specific. The article and company-page pairs remain substantially lower.
 ```
 
 ## Deliberately not done
@@ -88,7 +96,7 @@ Near-duplicate pairs: 352 (max 0.693); specification pages share a standard para
 - Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 185 URLs, `llms.txt` and 185 Markdown sidecars on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification internal control values, standard 25 kg/OEM packaging, 500 kg MOQ and 24-month shelf life are included; lot COA, certificate numbers and HACCP plant validation still need verification.
-- Product photos: 10 real product photographs and 4 factory photographs integrated; kernel oil, hull powder and full-fat powder still need product photos. No stock or AI substitutes.
+- Product photos: 10 real product photographs and 4 factory photographs integrated; kernel oil, hull powder, full-fat powder, cake powder and defatted powder still use labelled vector product visuals rather than real photographs. No stock or AI substitutes.
 - All six planned pillars are live; further work is evidence maintenance, not another pillar batch.
 - Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
 

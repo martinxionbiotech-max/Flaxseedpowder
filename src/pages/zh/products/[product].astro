@@ -28,17 +28,22 @@ const faqSchema = productFaqs.length > 0 ? {
 } : null;
 const productSchema = {
   '@type': 'Product',
+  '@id': `${SITE.url}${path}#product`,
   name: product.nameZh,
   alternateName: product.name,
-  description: product.description,
+  sku: product.slug,
+  description: product.summaryZh,
+  url: `${SITE.url}${path}`,
   ...(productImages.length > 0 ? { image: productImages } : {}),
   brand: { '@type': 'Brand', name: 'DINWEYS' },
   manufacturer: {
     '@type': 'Organization',
+    '@id': `${SITE.url}/#organization`,
     name: '张家口鼎维生物科技有限公司',
-    url: 'https://chinaflaxseed.com/',
+    url: SITE.url,
   },
   category: '亚麻籽原料',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE.url}${path}` },
   additionalProperty: [
     { '@type': 'PropertyValue', name: '形态', value: product.formZh },
     ...(product.mesh ? [{ '@type': 'PropertyValue', name: '目数', value: product.mesh }] : []),

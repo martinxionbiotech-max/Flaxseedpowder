@@ -41,7 +41,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
       'Test moisture, fat, protein and fiber on the agreed basis.',
       'Check acid value and peroxide value for the actual lot category.',
       'Inspect for metal, screen wire, stones and visible foreign material.',
-      'Confirm whether the lot is full-fat or partially defatted in writing.',
+      'Confirm that the lot follows the full-fat whole-seed route with no prior defatting; record the oil content.',
       'For food use, add the GB 19300 and contaminant tests; for feed, use the feed label values.',
     ],
     zh: [
@@ -49,7 +49,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
       '按约定基准测水分、脂肪、蛋白和纤维。',
       '按实际批次类别检查酸价和过氧化值。',
       '检查金属、筛网丝、石块和可见异物。',
-      '书面确认该批是全脂还是部分脱脂。',
+      '书面确认该批走全脂整粒路线，没有预先脱脂，并记录含油量。',
       '食品用途增加 GB 19300 和污染物检测；饲料用途使用饲料标签值。',
     ],
   },
@@ -59,7 +59,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
       'Test flow, dispersion and dusting in the actual mixing or baking trial.',
       'Test moisture, fat, protein and fiber on the agreed basis.',
       'Check acid value and peroxide value on the actual lot.',
-      'Confirm full-fat or partially defatted status and the milling route.',
+      'Confirm the full-fat whole-seed route with no prior defatting, and record the oil content.',
       'For direct-edible use, add the GB 19300 path and the NHC label point.',
     ],
     zh: [
@@ -67,7 +67,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
       '在实际混合或烘焙试验中检查流动性、分散性和扬尘。',
       '按约定基准测水分、脂肪、蛋白和纤维。',
       '在实际批次上检查酸价和过氧化值。',
-      '确认全脂或部分脱脂状态以及研磨路线。',
+      '确认全脂整粒路线、没有预先脱脂，并记录含油量。',
       '直接食用时增加 GB 19300 路径和卫健委标签提示。',
     ],
   },
@@ -78,7 +78,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
       'Test moisture, fat, protein and fiber on the agreed basis.',
       'Check acid value and peroxide value, with a defined holding time.',
       'Confirm the packaging oxygen/moisture barrier for the finer powder.',
-      'Confirm full-fat or partially defatted status before selecting the standard path.',
+      'Confirm the full-fat whole-seed route and no prior defatting before selecting the standard path.',
     ],
     zh: [
       '在实际产线上检查细粉比例、扬尘和静电表现。',
@@ -86,7 +86,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
       '按约定基准测水分、脂肪、蛋白和纤维。',
       '检查酸价和过氧化值，并规定暂存时间。',
       '确认细粉包装的隔氧/防潮性能。',
-      '选择标准路径前确认全脂或部分脱脂状态。',
+      '选择标准路径前确认全脂整粒路线、没有预先脱脂。',
     ],
   },
   'flaxseed-hulls': {

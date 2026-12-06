@@ -82,6 +82,17 @@ const versionLabel = spec.version;
     )}
 
     <section class="content-section">
+      <h2>{isZh ? '分析基准与标准适用性' : 'Analytical basis and standard applicability'}</h2>
+      <p>{isZh ? '每个数值都要连同单位、检测方法、分析基准和标准适用范围一起读。下表逐项列出基准与标准作用；同一标准号不自动等于产品批准，标准限值也不等于本批实测结果。' : 'Read every value with its unit, test method, analytical basis and the scope of the cited standard. The table below states the basis and the role of the standard for each row; a standard number is not a product approval, and a standard limit is not a lot result.'}</p>
+      <ul class="check-list">
+        <li>{isZh ? '原样基准：结果按交付物料计算，除非该行明确写“干基”或“占总脂肪酸”。' : 'As-received basis: the result is calculated on the delivered material unless the row states “dry basis” or “of total fatty acids”.'}</li>
+        <li>{isZh ? '单位写在数值内；方法列给出方法编号或“供应商方法/工艺记录”，不把未注明的方法当成标准方法。' : 'Units are carried in the value; the method column names a method number or a declared supplier/process method. An unnamed method is not treated as a standard method.'}</li>
+        <li>{isZh ? '标准适用范围按产品类别、用途和目的国判断；GB 2761、GB 2762、GB 2763 和 GB 29921 的限值不能跨类别套用。' : 'Standard scope follows the product category, use and destination; limits in GB 2761, GB 2762, GB 2763 and GB 29921 cannot be transferred across categories.'}</li>
+        <li>{isZh ? '表内是 DINWEYS 内控规格，不是批次 COA；实际发货以合同规格和批次 COA 为准。' : 'The table contains DINWEYS internal control limits, not a lot COA; the contract specification and lot COA control the actual shipment.'}</li>
+      </ul>
+    </section>
+
+    <section class="content-section">
       <h2>{isZh ? '规格表' : 'Specification table'}</h2>
       <p class="micro">{isZh ? '本表列出 DINWEYS 内控规格。凡公开标准设有同类限值的项目，内控目标等于或严于该限值；没有专门国标的产品，按 GB 19300、GB 2761、GB 2762、GB 2763 等框架和客户约定建立内控值。实际发货以批次 COA 为准。' : 'This table lists DINWEYS internal control limits. Where a published standard sets a comparable limit, the internal target is equal to or stricter than that limit; where no dedicated product standard exists, the control is built on the GB 19300, GB 2761, GB 2762 and GB 2763 frameworks and the customer agreement. The lot COA controls the actual shipment.'}</p>
       <div class="table-wrap">
@@ -89,7 +100,8 @@ const versionLabel = spec.version;
           <thead>
             <tr>
               <th>{isZh ? '项目' : 'Parameter'}</th>
-              <th>{isZh ? '标准依据/参考' : 'Standard reference'}</th>
+              <th>{isZh ? '基准' : 'Basis'}</th>
+              <th>{isZh ? '标准依据/适用性' : 'Standard reference / applicability'}</th>
               <th>{isZh ? 'DINWEYS 内控规格' : 'DINWEYS internal control'}</th>
               <th>{isZh ? '方法' : 'Method'}</th>
             </tr>
@@ -98,7 +110,11 @@ const versionLabel = spec.version;
             {spec.rows.map((row) => (
               <tr>
                 <td><strong>{isZh ? row.parameterZh : row.parameter}</strong></td>
-                <td>{isZh ? row.referenceZh : row.reference}</td>
+                <td>{isZh ? row.basisZh : row.basis}</td>
+                <td>
+                  {isZh ? row.referenceZh : row.reference}
+                  <span class="micro spec-applicability">{isZh ? '适用性：' : 'Scope: '}{isZh ? row.applicabilityZh : row.applicability}</span>
+                </td>
                 <td><strong>{isZh ? row.valueZh : row.value}</strong></td>
                 <td>{isZh ? row.methodZh : row.method}</td>
               </tr>

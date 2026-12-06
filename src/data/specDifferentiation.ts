@@ -33,12 +33,12 @@ export const SPEC_DIFFERENTIATION: Record<string, SpecDifferentiation> = {
   'flaxseed-powder-40-mesh': {
     en: [
       'For 40 mesh, review the screen stack and oversize fraction before comparing price. The coarse fraction may separate in a dry blend if the mixer is not matched to it; request a production-style sample for the trial.',
-      'Confirm whether the powder is full-fat or partially defatted. The mesh label does not answer that question, and the oil status must be stated on the same specification sheet.',
+      'Confirm the full-fat whole-seed route: no prior oil extraction or defatting. The mesh label does not replace the oil status, which must be stated on the same specification sheet.',
       'A 40 mesh purchase specification should also state the oversize fraction and how it is handled. If the buyer’s mixer cannot handle the coarse end, a finer trial may be more useful than a lower price.',
     ],
     zh: [
       '40 目要先审筛组和筛上物比例，再比较价格。如果混合机不匹配，粗颗粒可能在干混中分离；应索取生产状态样品做试验。',
-      '确认粉体是全脂还是部分脱脂。目数不能回答这个问题，油脂状态必须写在同一份规格中。',
+      '确认全脂整粒路线：没有预先提油或脱脂。目数不能替代油脂状态，后者必须写在同一份规格中。',
       '40 目规格还应写明筛上物比例和处理方式。如果买方混合机无法处理粗端，先做更细的试验可能比压价更有用。',
       '粗颗粒的取样要覆盖袋底和输送死角，不能只取料面；否则筛分报告与交付物料可能对不上。',
       '40 目的粗端可能在袋底、溜槽和混合机死角富集，取样计划要覆盖这些位置；只取料面会高估通过率。',

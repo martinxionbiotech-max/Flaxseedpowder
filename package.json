@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/generate-seo.mjs",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "verify:hreflang": "node scripts/verify-hreflang.mjs",
+    "verify:schema": "node scripts/verify-schema.mjs",
+    "verify:products": "node scripts/verify-products.mjs",
+    "verify": "npm run verify:products && npm run verify:hreflang && npm run verify:schema"
   },
   "dependencies": {
     "astro": "5.18.2"

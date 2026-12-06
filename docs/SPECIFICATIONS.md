@@ -20,9 +20,9 @@
 |---|---|---|---|
 | DINWEYS-SPEC-001 | Brown Flaxseed | GB/T 15681-2022; GB 19300-2014 for direct-edible use | `/en/specifications/brown-flaxseed/` |
 | DINWEYS-SPEC-002 | Golden Flaxseed | GB/T 15681-2022; GB 19300-2014 for direct-edible use | `/en/specifications/golden-flaxseed/` |
-| DINWEYS-SPEC-003 | 40 Mesh Flaxseed Powder | GB 19300-2014 framework + internal sieve control | `/en/specifications/flaxseed-powder-40-mesh/` |
-| DINWEYS-SPEC-004 | 80 Mesh Flaxseed Powder | GB 19300-2014 framework + internal sieve control | `/en/specifications/flaxseed-powder-80-mesh/` |
-| DINWEYS-SPEC-005 | 120 Mesh Flaxseed Powder | GB 19300-2014 framework + internal sieve control | `/en/specifications/flaxseed-powder-120-mesh/` |
+| DINWEYS-SPEC-003 | 40 Mesh Flaxseed Powder | Full-fat whole-seed powder; GB 19300-2014 framework + internal sieve control | `/en/specifications/flaxseed-powder-40-mesh/` |
+| DINWEYS-SPEC-004 | 80 Mesh Flaxseed Powder | Full-fat whole-seed powder; GB 19300-2014 framework + internal sieve control | `/en/specifications/flaxseed-powder-80-mesh/` |
+| DINWEYS-SPEC-005 | 120 Mesh Flaxseed Powder | Full-fat whole-seed powder; GB 19300-2014 framework + internal sieve control | `/en/specifications/flaxseed-powder-120-mesh/` |
 | DINWEYS-SPEC-006 | Flaxseed Hulls | GB 19300-2014 framework + internal fraction control | `/en/specifications/flaxseed-hulls/` |
 | DINWEYS-SPEC-007 | Flaxseed Cake | LS/T 3317-2019; NY/T 216-2023 for feed; GB 13078-2017 | `/en/specifications/flaxseed-cake/` |
 | DINWEYS-SPEC-008 | Flaxseed Oil | GB/T 8235-2019; GB 2716-2018 | `/en/specifications/flaxseed-oil/` |
@@ -38,7 +38,8 @@
 
 - Product identity, form and document number.
 - Standard basis and scope.
-- Parameter table: standard reference, DINWEYS internal control value, test method.
+- Parameter table: parameter, analytical basis, standard reference and applicability, DINWEYS internal control value, test method.
+- A visible note that the values are internal control limits, not lot results, and that the lot COA and contract control the actual shipment.
 - Packaging, MOQ and shelf life.
 - Intended use and the food/feed/additive path.
 - Lot release checks and product-specific evaluation.

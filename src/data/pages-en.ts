@@ -4,11 +4,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   home: {
     title: 'DINWEYS | China Flaxseed Ingredients Manufacturer & Supplier',
     description:
-      'DINWEYS supplies flaxseed ingredients for pet food manufacturing, including full-fat powder, meal, press cake and other flaxseed products from China.',
+      'DINWEYS manufactures 15 flaxseed identities in China: full-fat mesh powders, seed, hulls, cake, oil and kernel fractions for pet food and food use.',
     h1: 'Specialized Flaxseed Ingredients for Pet Food Manufacturing',
     eyebrow: 'DINWEYS · CHINA FLAXSEED INGREDIENTS',
     intro:
-      'DINWEYS is a specialized supplier of flaxseed processing ingredients from China, focusing on bulk supply, product quality, and international sourcing support for pet food manufacturers. Specialized in Flaxseed. Focused on Pet Food Ingredients.',
+      'DINWEYS is the flaxseed ingredient brand of Zhangjiakou Dingwei Biotechnology Co., Ltd., a 20,000 m² manufacturer in Zhangjiakou, Hebei. The range covers whole seed, full-fat 40/80/120 mesh powders, hulls, cake, oil, gum and kernel fractions for pet food and food-grade evaluation. Specialized in Flaxseed. Focused on Pet Food Ingredients.',
     sections: [
       {
         heading: 'Start with the form and the mesh',
@@ -18,15 +18,15 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
         bullets: [
           'Brown or golden flaxseed: whole-seed identity, cleaning, purity and moisture.',
-          '40, 80 or 120 mesh powder: grinding route, particle size, oil retention and oxidation control.',
+          '40, 80 or 120 mesh powder: full-fat whole-seed powder; sieve distribution, natural oil retention and oxidation control.',
           'Flaxseed hulls: separation route, fiber, purity and foreign-material control.',
           'Flaxseed cake: pressed solid; residual oil, moisture and downstream handling.',
-          'Flaxseed oil: extraction, refining, fatty-acid profile and oxidation indicators.',
+          'Flaxseed oil: pressing and filtration; refining status, fatty-acid profile and oxidation indicators.',
           'Flaxseed gum: extraction, purity, viscosity method and microbiology.',
-          'Flaxseed kernel and kernel oil: separated kernel input, residual hull, extraction and refining status.',
-          'Flaxseed hull powder: milled hull fraction, fiber basis, mesh and foreign material.',
-          'Full-fat powder family: 40, 80 and 120 mesh variants, each controlled by its own release sheet.',
-          'Cake-derived powder: a route and identity to specify, not a current SKU or a full-fat equivalent.',
+          'Flaxseed kernel and kernel oil: separated kernel input, residual hull, pressing and refining status.',
+          'Flaxseed hull powder: milled hull fraction, fiber basis, 80 mesh and foreign material.',
+          'Full-fat powder family: 40, 80 and 120 mesh variants, each controlled by its own internal control sheet.',
+          'Cake powder and defatted powder: current milled press-cake identities, each with a separate internal control sheet.',
         ],
       },
       {
@@ -39,25 +39,42 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'The product range at a glance',
         body: [
-          'The range contains eleven core product forms plus four chain-extension identities. Each product page is a separate identity, and the full-fat family is an entry point to three existing mesh pages. The list below is a map, not a claim that every item is in stock or produced in the same way.',
+          'The current range has 15 product identities: 11 current core forms, 3 chain extensions and 1 full-fat powder family entry. Each product page is a separate identity; the family page is an entry point to the three existing mesh products. The list below is a map, not a claim that every item is in stock or produced in the same way. Supply, stock and lead time are confirmed per order.',
         ],
         table: {
-          head: ['Product', 'Form', 'Primary buying question'],
+          head: ['Product', 'Status', 'Form', 'Primary buying question'],
           rows: [
-            ['Brown Flaxseed', 'Whole seed', 'color identity, cleaning, purity and moisture'],
-            ['Golden Flaxseed', 'Whole seed', 'color consistency, cleaning and moisture'],
-            ['40 Mesh Flaxseed Powder', 'Powder', 'Mesh, grinding route, oil and moisture'],
-            ['80 Mesh Flaxseed Powder', 'Powder', 'Mesh, particle distribution and oxidation'],
-            ['120 Mesh Flaxseed Powder', 'Powder', 'Fineness, dispersion and oxidation control'],
-            ['Flaxseed Hulls', 'Hulls', 'Separation route, fiber and foreign material'],
-            ['Flaxseed Cake', 'Cake', 'Press form, residual oil and handling'],
-            ['Flaxseed Oil', 'Oil', 'Extraction, refining, PV and AV'],
-            ['Flaxseed Gum', 'Gum', 'Extraction, purity and viscosity method'],
-            ['Flaxseed Kernel', 'Kernel fraction', 'Dehulling, residual hull, oil and purity'],
-            ['Flaxseed Kernel Oil', 'Kernel-derived oil', 'Starting kernel, extraction, refining and ALA'],
-            ['Flaxseed Hull Powder', 'Milled hull fraction', 'Hull purity, fiber basis, mesh and ash'],
-            ['Full-Fat Flaxseed Powder', 'Powder family', 'Select 40, 80 or 120 mesh; the mesh sheet controls internal values'],
-            ['Flaxseed cake powder and defatted powder', 'Powder', 'Milled press-cake identities; separate internal control sheets'],
+            ['Brown Flaxseed', 'Core', 'Whole seed', 'Color identity, cleaning, purity and moisture'],
+            ['Golden Flaxseed', 'Core', 'Whole seed', 'Color consistency, cleaning and moisture'],
+            ['40 Mesh Flaxseed Powder', 'Core', 'Full-fat powder', 'Sieve distribution, oil retention and oxidation'],
+            ['80 Mesh Flaxseed Powder', 'Core', 'Full-fat powder', 'Particle distribution, flow and oxidation'],
+            ['120 Mesh Flaxseed Powder', 'Core', 'Full-fat powder', 'Fineness, dust control and oxidation'],
+            ['Flaxseed Hulls', 'Core', 'Hulls', 'Separation route, fiber and foreign material'],
+            ['Flaxseed Cake', 'Core', 'Press cake', 'Cake form, residual oil and handling'],
+            ['Flaxseed Oil', 'Core', 'Oil', 'Pressing, refining status, PV and AV'],
+            ['Flaxseed Gum', 'Core', 'Gum', 'Extraction, purity and viscosity method'],
+            ['Flaxseed Cake Powder', 'Core', 'Milled press cake', 'Press-cake input, residual oil and particle size'],
+            ['Defatted Flaxseed Powder', 'Core', 'Milled defatted cake', 'Defatting route, residual oil and protein basis'],
+            ['Flaxseed Kernel', 'Extension', 'Kernel fraction', 'Dehulling, residual hull, oil and purity'],
+            ['Flaxseed Kernel Oil', 'Extension', 'Kernel-derived oil', 'Starting kernel, pressing, refining and ALA'],
+            ['Flaxseed Hull Powder', 'Extension', 'Milled hull fraction', 'Hull purity, fiber basis, 80 mesh and ash'],
+            ['Full-Fat Flaxseed Powder', 'Family', 'Powder family', 'Select 40, 80 or 120 mesh; the mesh sheet controls internal values'],
+          ],
+        },
+      },
+      {
+        heading: 'Manufacturing and evidence behind the range',
+        body: [
+          'The company operates a 20,000 m² site with 4,000 m² of flaxseed processing lines, 308 employees, an R&D department and a laboratory. The factory covers cleaning, destoning, magnetic separation, dehulling, hull separation, milling, sieving, pressing, oil handling and gum extraction. The product route determines which of those steps apply.',
+          'Every identity is presented as in-house production. The public evidence is deliberately separated into four layers: the company registration and factory facts, the product-specific DINWEYS internal control specification, the documents available on request (certificate scope, licence scope and supplier questionnaire), and the lot-specific COA and traceability record that can only exist after production. A certificate does not replace a specification, and a specification does not replace the lot COA.',
+        ],
+        table: {
+          head: ['Evidence layer', 'What is public now', 'What is available on request'],
+          rows: [
+            ['Company and factory', 'Legal name, USCC, customs registration, site and line area, employee count, R&D and laboratory', 'Certificate scope and numbers, licence product list, supplier questionnaire, site visit or audit'],
+            ['Product identity', 'Product page, internal control specification, process route and standard references', 'Product-specific TDS, packaging proposal and sample plan'],
+            ['Lot evidence', 'No lot COA is published as a generic page', 'Lot COA, batch record fields, sampling point, retained-sample link and release decision'],
+            ['Traceability', 'Route from raw material to dispatch is described', 'Raw-material lot, production batch, packing lot and dispatch link for the actual order'],
           ],
         },
       },
@@ -94,34 +111,36 @@ export const EN_PAGES: Record<string, PageContent> = {
   products: {
     title: 'Flaxseed Products & Product Chain | DINWEYS',
     description:
-      'Compare eleven core DINWEYS flaxseed forms plus four chain extensions: seed, mesh powders, kernel, kernel oil, hull powder, cake, oil and gum.',
+      'DINWEYS flaxseed products: 15 identities across seed, full-fat 40/80/120 mesh powders, hulls, cake, oil, gum, kernel fractions and press-cake powders.',
     h1: 'Flaxseed products across the full processing chain',
     eyebrow: 'Products · China Flaxseed Ingredients',
     intro:
-      'The range is a set of distinct ingredient forms, not a list of interchangeable names. Use the chain map and table to place whole seed, kernel, hull, cake, oil and powders on the correct route; then open the product page for the release boundaries.',
+      'The range is a set of 15 distinct ingredient identities, not a list of interchangeable names. Use the chain map and table to place whole seed, kernel, hull, cake, oil and powders on the correct route; then open the product page for the internal control and release boundaries.',
     sections: [
       {
-        heading: 'Eleven core product forms plus four chain-extension identities',
+        heading: '15 product identities: 11 core, 3 extensions and 1 family entry',
         body: [
-          'The eleven core forms are brown and golden seed, the 40/80/120 mesh powders, hulls, cake, oil, gum, cake powder and defatted powder. The chain extensions are kernel, kernel oil, hull powder and the full-fat powder family page. Kernel, kernel oil and hull powder have product pages and internal control specifications; the lot COA controls shipment. The full-fat page is not a fourth mesh identity.',
+          'The 11 current core forms are brown and golden seed, the 40/80/120 mesh full-fat powders, hulls, cake, oil, gum, cake powder and defatted powder. The 3 chain extensions are kernel, kernel oil and hull powder. The full-fat powder family is a fourth page but not a fourth mesh identity: it routes buyers to the 40, 80 or 120 mesh product and its specification.',
+          'All 15 identities are presented as in-house production. Kernel, kernel oil and hull powder have current product pages and internal control specifications; the lot COA controls shipment. Cake powder and defatted powder are current core product pages, not “routes to specify”, and they are not equivalent to full-fat powder.',
         ],
         table: {
-          head: ['Product', 'Process route', 'Typical buying focus'],
+          head: ['Product', 'Status', 'Process route', 'Typical buying focus'],
           rows: [
-            ['Brown Flaxseed', 'Cleaning and sorting', 'color, purity, moisture, foreign material'],
-            ['Golden Flaxseed', 'Cleaning and sorting', 'color consistency, purity, moisture'],
-            ['40 Mesh Flaxseed Powder', 'Milling route TBC; 40 mesh', 'Mesh, oil, moisture, oxidation'],
-            ['80 Mesh Flaxseed Powder', 'Milling route TBC; 80 mesh', 'Mesh, distribution, oxidation'],
-            ['120 Mesh Flaxseed Powder', 'Milling route TBC; 120 mesh', 'Fineness, dispersion, oxidation'],
-            ['Flaxseed Hulls', 'Hull separation', 'fiber, purity, foreign material'],
-            ['Flaxseed Cake', 'Mechanical pressing', 'Cake form, residual oil, moisture'],
-            ['Flaxseed Oil', 'Pressing / extraction', 'Fatty acid profile, PV, AV, refining'],
-            ['Flaxseed Gum', 'Mucilage extraction', 'Purity, viscosity, microbiology'],
-            ['Flaxseed Kernel', 'Dehulling / separation TBC', 'Residual hull, oil, purity, damaged kernels'],
-            ['Flaxseed Kernel Oil', 'Kernel pressing / extraction TBC', 'Starting fraction, refining, ALA, PV and AV'],
-            ['Flaxseed Hull Powder', 'Hull separation / milling TBC', 'Mesh, fiber basis, purity, ash'],
-            ['Full-Fat Flaxseed Powder', 'Whole-seed milling family', 'Select the 40, 80 or 120 mesh internal control sheet'],
-            ['Flaxseed cake powder and defatted powder', 'Powder', 'Milled press-cake identities; separate internal control sheets'],
+            ['Brown Flaxseed', 'Core', 'Cleaning and sorting', 'Color, purity, moisture, foreign material'],
+            ['Golden Flaxseed', 'Core', 'Cleaning and sorting', 'Color consistency, purity, moisture'],
+            ['40 Mesh Flaxseed Powder', 'Core', 'Whole-seed milling; 40 mesh', 'Sieve distribution, oil retention, oxidation'],
+            ['80 Mesh Flaxseed Powder', 'Core', 'Whole-seed milling; 80 mesh', 'Particle distribution, flow, oxidation'],
+            ['120 Mesh Flaxseed Powder', 'Core', 'Whole-seed milling; 120 mesh', 'Fineness, dust control, oxidation'],
+            ['Flaxseed Hulls', 'Core', 'Hull separation', 'Fiber, purity, foreign material'],
+            ['Flaxseed Cake', 'Core', 'Mechanical pressing', 'Cake form, residual oil, moisture'],
+            ['Flaxseed Oil', 'Core', 'Pressing and filtration', 'Refining status, fatty-acid profile, PV, AV'],
+            ['Flaxseed Gum', 'Core', 'Mucilage extraction', 'Purity, viscosity method, microbiology'],
+            ['Flaxseed Cake Powder', 'Core', 'Press cake; milling and sieving', 'Press-cake input, residual oil, particle size'],
+            ['Defatted Flaxseed Powder', 'Core', 'Defatted cake; milling and sieving', 'Defatting route, residual oil, protein basis'],
+            ['Flaxseed Kernel', 'Extension', 'Dehulling and kernel separation', 'Residual hull, oil, purity, damaged kernels'],
+            ['Flaxseed Kernel Oil', 'Extension', 'Kernel pressing and filtration', 'Starting fraction, refining, ALA, PV and AV'],
+            ['Flaxseed Hull Powder', 'Extension', 'Hull separation, drying and milling', '80 mesh, fiber basis, purity, ash'],
+            ['Full-Fat Flaxseed Powder', 'Family', 'Whole-seed milling family', 'Select the 40, 80 or 120 mesh internal control sheet'],
           ],
         },
       },
@@ -129,7 +148,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'What the product name must tell you',
         body: [
           'A product name should answer four questions: which seed color, what physical form, which mesh (for powders), and what was removed or separated. “Flaxseed powder” alone answers none of them. “40 mesh” and “120 mesh” are different products until the specification proves otherwise.',
-          'Where a product is made to order, partner-supplied or not yet confirmed, the page must say so. A catalogue can include a product without pretending it is a regularly stocked, own-produced line.',
+          'Every identity on this site is presented as in-house production. The pages do not describe a partner-supplied or pending product; supply status, stock and lead time are still confirmed per order.',
         ],
       },
       {
@@ -177,7 +196,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       'The chain is a map of starting fractions and process routes, not a claim that every branch is a released SKU. This page separates current product pages, the full-fat powder family and identities with internal control specifications.',
     sections: [
       {
-        heading: 'Three chain families from the owner’s map',
+        heading: 'Three chain families from whole seed to finished forms',
         body: [
           'The map has three families. The press route starts with whole flaxseed and separates oil from cake; the solid cake can later become a milled powder, but that powder is not a full-fat product. The fraction route separates kernel and hull, then sends kernel to oil and hull to gum or hull powder. The whole-seed milling route produces the full-fat powder family directly.',
         ],
@@ -204,16 +223,15 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Current pages, family pages and internal control specifications',
         body: [
-          'The site has eleven core product forms and four chain-extension identities. The eleven core forms remain the existing product pages. Kernel, kernel oil and hull powder have addition pages and internal control specifications; the lot COA controls shipment. The full-fat family links to the three existing mesh pages and states that the selected mesh sheet controls the internal values.',
-          'Cake powder and defatted powder are current product pages with internal control specifications. They are not presented as equivalent to full-fat powder; their starting fractions and process routes remain distinct.',
+          'The site has 15 product identities: 11 current core forms, 3 chain extensions and 1 full-fat powder family entry. The 11 core identities are the current product pages. Kernel, kernel oil and hull powder have additional chain-extension pages and internal control specifications; the lot COA controls shipment. The full-fat family links to the three existing mesh pages and states that the selected mesh sheet controls the internal values.',
+          'Cake powder and defatted powder are current core product pages with internal control specifications. They are not presented as equivalent to full-fat powder; their starting fractions and process routes remain distinct.',
         ],
         table: {
           head: ['Status', 'Identity', 'What the page represents'],
           rows: [
-            ['Current product page', 'Eleven core forms', 'Seed, 40/80/120 mesh, hulls, cake, oil, gum, cake powder and defatted powder'],
-            ['Family entry page', 'Full-fat flaxseed powder', 'Routes buyers to the 40, 80 or 120 mesh internal control sheet'],
-            ['Chain-extension page', 'Kernel, kernel oil, hull powder', 'Product identity and internal control specification'],
-            ['Current product page', 'Cake powder and defatted powder', 'Milled press-cake identities with separate internal control specifications'],
+            ['Current core form (11)', 'Seed, 40/80/120 mesh, hulls, cake, oil, gum, cake powder and defatted powder', 'Current product page with an in-house internal control specification'],
+            ['Chain extension (3)', 'Kernel, kernel oil, hull powder', 'Current product page on a downstream chain, with an internal control specification'],
+            ['Family entry (1)', 'Full-fat flaxseed powder', 'Routes buyers to the 40, 80 or 120 mesh internal control sheet'],
           ],
         },
       },
@@ -334,7 +352,7 @@ export const EN_PAGES: Record<string, PageContent> = {
   'manufacturing-quality': {
     title: 'Flaxseed Processing Manufacturer | DINWEYS',
     description:
-      'Inside a 20,000 m² flaxseed factory with 308 employees and R&D: process routes, quality controls and certifications for eleven core forms plus extensions.',
+      'Inside a 20,000 m² flaxseed factory in China with 308 staff: process routes, quality controls and certifications for 15 flaxseed product identities.',
     h1: 'Flaxseed processing manufacturer in China',
     eyebrow: 'Manufacturing & quality · China Flaxseed Ingredients',
     intro:
@@ -558,7 +576,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'How to verify the company',
         body: [
-          'The legal entity, Unified Social Credit Code and customs registration can be checked through the Chinese enterprise credit system and the company’s existing public profiles. Certificate copies and scope documents are available to qualified buyers on request; the site does not publish certificate numbers without the owner’s final approval.',
+          'The legal entity, Unified Social Credit Code and customs registration can be checked through the Chinese enterprise credit system and the company’s existing public profiles. Certificate copies and scope documents are available to qualified buyers on request; the site does not publish certificate numbers without final approval.',
         ],
       },
     ],
@@ -702,6 +720,12 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Customs registration', '1307961A3J'],
           ],
         },
+      },
+      {
+        heading: 'Mobile enquiry',
+        body: [
+          'On a phone, a fixed enquiry bar stays at the bottom of the page. It opens a pre-addressed email or the published phone / WhatsApp / WeChat number; it does not submit a web form or create an account. The same address and number are in the footer on every page.',
+        ],
       },
     ],
     faqs: [
@@ -1182,6 +1206,26 @@ export const EN_PAGES: Record<string, PageContent> = {
           'The factory page describes the site and capability. It does not replace the product specification, the HACCP plan or a buyer’s own audit.',
         ],
       },
+      {
+        heading: 'Evidence pack for a supplier file',
+        body: [
+          'A buyer’s supplier file usually needs more than a certificate image. The table separates what is published now, what can be requested for a specific product, and what can only be issued for an actual lot. This is the same evidence chain used on the quality and certification pages, kept in one place for a factory discussion.',
+          'The traceability chain is: raw-material supplier and receiving lot → production batch and process record → in-process and finished-product sampling → lot COA and retained sample → packing lot and dispatch documents. A document that cannot be linked to that chain is a reference document, not release evidence.',
+        ],
+        table: {
+          head: ['Evidence', 'What it should establish', 'Status'],
+          rows: [
+            ['Company registration', 'Legal name, USCC, registered address and customs registration', 'USCC 91130702MADY9DX57U and customs 1307961A3J are public; verify current status with the official registry'],
+            ['Factory and lines', 'Site area, processing-line area, employees, R&D and laboratory', 'Published; site visit or buyer audit can be discussed'],
+            ['ISO certificate', 'Management-system standard, certification body, scope, site and validity', 'Scope and number available on request; the public page does not invent them'],
+            ['Food production licence', 'Licensed product categories, production address and validity', 'Licence scope and product list available on request'],
+            ['Feed production licence', 'Licensed feed-ingredient scope and production address', 'Licence scope and product list available on request'],
+            ['Product specification', 'Identity, standard reference, method, basis and internal control value', '15 DINWEYS internal control specifications are public'],
+            ['Lot COA', 'Results for a named lot, with method, unit, basis and specification reference', 'Issued per lot; no generic COA is published'],
+            ['Traceability record', 'Raw-material lot, production batch, packing lot and dispatch link', 'Available for the actual order, subject to confidentiality'],
+          ],
+        },
+      },
     ],
     faqs: [
       {
@@ -1216,7 +1260,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     sections: [
       {
         heading: 'Company credentials',
-        body: ['Certificate numbers and scope are available to qualified buyers for verification. The site does not invent a certificate number or a scope that the owner has not approved.'],
+        body: ['Certificate numbers and scope are available to qualified buyers for verification. The site does not invent a certificate number or a scope that has not been approved.'],
         table: {
           head: ['Credential', 'Status', 'What it covers'],
           rows: [
@@ -1253,8 +1297,28 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What is not claimed',
         body: [
-          'This page does not claim FDA approval, organic certification, non-GMO certification, halal or kosher certification, BRC or a customer approval that the owner has not supplied. Those claims require their own certificate and scope.',
+          'This page does not claim FDA approval, organic certification, non-GMO certification, halal or kosher certification, BRC or a customer approval that has not been supplied. Those claims require their own certificate and scope.',
         ],
+      },
+      {
+        heading: 'Evidence pack: certificate, COA, production and traceability',
+        body: [
+          'A supplier approval file is stronger when each document answers a different question. The certificate establishes that a system or production activity was assessed within a scope; the product specification establishes what the product should be; the lot COA establishes what a named lot was tested for; the traceability record connects the delivered pack to the material and the production batch.',
+          'The table below is the evidence route we can support. It does not claim that every document is already published, and it does not substitute a certificate for a lot result. Items marked “on request” are released to a qualified buyer after the product, destination and confidentiality basis are clear.',
+        ],
+        table: {
+          head: ['Evidence', 'Question it answers', 'Public status'],
+          rows: [
+            ['ISO certificate and scope', 'Which management system, site and activities were certified?', 'Scope and number on request; category described publicly'],
+            ['Food production licence', 'Which food categories and production address are licensed?', 'Licence and product list on request'],
+            ['Feed production licence', 'Which feed-ingredient scope and production address are licensed?', 'Licence and product list on request'],
+            ['Product internal control specification', 'What identity, methods, basis and control values apply?', '15 specifications public'],
+            ['Lot COA', 'What results were obtained for this specific lot?', 'Per lot; not published as a generic page'],
+            ['Batch record', 'How was the lot sampled, tested, released or held?', 'Fields described publicly; actual record on request'],
+            ['Retained sample', 'Can the released lot be checked later?', 'Retention and link on request'],
+            ['Traceability record', 'Which raw material, production batch and dispatch pack belong together?', 'On request for the actual order'],
+          ],
+        },
       },
     ],
     faqs: [
@@ -1478,7 +1542,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What this site will not do',
         body: [
-          'The site does not publish a certificate number that the owner has not approved, a customer name without permission, or a laboratory result that cannot be tied to a lot. It does not use a typical value to fill a missing release result, and it does not treat a standard limit as a company guarantee.',
+          'The site does not publish a certificate number that has not been approved, a customer name without permission, or a laboratory result that cannot be tied to a lot. It does not use a typical value to fill a missing release result, and it does not treat a standard limit as a company guarantee.',
           'Where a page is a draft, the page says so. Where a value is a company target rather than a measured result, the page should say that too. The distinction is more useful than a more precise-looking number.',
         ],
       },

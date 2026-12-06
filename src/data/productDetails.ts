@@ -19,16 +19,16 @@ export const PRODUCT_OIL_STATUS: Record<string, { en: string; zh: string }> = {
     zh: '整粒种子；天然籽油保留。',
   },
   'flaxseed-powder-40-mesh': {
-    en: 'Milled whole seed; natural oil remains; confirm the oil status for the actual lot.',
-    zh: '整粒研磨；天然油脂保留；实际批次的油脂状态需确认。',
+    en: 'Full-fat whole-seed powder; natural seed oil retained; no prior oil extraction or defatting.',
+    zh: '全脂整粒粉；天然籽油保留；没有预先提油或脱脂。',
   },
   'flaxseed-powder-80-mesh': {
-    en: 'Milled whole seed; natural oil remains; confirm the oil status for the actual lot.',
-    zh: '整粒研磨；天然油脂保留；实际批次的油脂状态需确认。',
+    en: 'Full-fat whole-seed powder; natural seed oil retained; no prior oil extraction or defatting.',
+    zh: '全脂整粒粉；天然籽油保留；没有预先提油或脱脂。',
   },
   'flaxseed-powder-120-mesh': {
-    en: 'Milled whole seed; natural oil remains; confirm the oil status for the actual lot.',
-    zh: '整粒研磨；天然油脂保留；实际批次的油脂状态需确认。',
+    en: 'Full-fat whole-seed powder; natural seed oil retained; no prior oil extraction or defatting.',
+    zh: '全脂整粒粉；天然籽油保留；没有预先提油或脱脂。',
   },
   'flaxseed-hulls': {
     en: 'Separated hull fraction; residual kernel and oil must be defined.',
@@ -236,9 +236,9 @@ export const PRODUCT_FAQS: Record<string, ProductFaq[]> = {
     },
     {
       qEn: 'What mesh is available?',
-      aEn: 'The mesh and sieve method are not yet released for this identity. Ask for the proposed screen stack, passing fraction and sample; do not infer a mesh from the word “powder”.',
+      aEn: 'The internal control specification lists an 80 mesh screen with at least 95.0% passing 0.180 mm, using a stated sieve method. Confirm the production lot’s sieve report and oversize fraction; do not infer the delivered distribution from the word “powder”.',
       qZh: '有哪些目数？',
-      aZh: '这个身份的目数和筛分方法尚未放行。应索取拟议筛组、通过率和样品；不能从“粉”这个字推断目数。',
+      aZh: '内控规格书写明 80 目筛网、至少 95.0% 通过 0.180 mm，并规定筛分方法。应核对生产批次的筛分报告和筛上物比例；不能从“粉”这个字推断交付粒度分布。',
     },
   ],
   'full-fat-flaxseed-powder': [

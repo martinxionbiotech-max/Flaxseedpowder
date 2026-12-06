@@ -1,5 +1,6 @@
 ---
 import type { Lang } from '../data/types';
+import { PRODUCT_COUNTS, productStatusLabel } from '../data/productMaster';
 import ReferenceLinks from './ReferenceLinks.astro';
 
 interface Props { lang: Lang }
@@ -11,7 +12,7 @@ const overviewSrc = isZh
   ? '/diagrams/zh/product-chain-overview.svg'
   : '/diagrams/en/product-chain-overview.svg';
 
-type NodeState = 'current' | 'extension' | 'family' | 'route';
+type NodeState = 'current' | 'extension' | 'family';
 
 type ChainNode = {
   title: string;
@@ -34,24 +35,29 @@ type ChainFamily = {
 };
 
 const statusLabels: Record<NodeState, string> = {
-  current: isZh ? '现有产品页' : 'Current product page',
-  extension: isZh ? '产业链延伸 · 内控规格' : 'Chain extension · internal control spec',
-  family: isZh ? '产品家族页' : 'Family page',
-  route: isZh ? '参考路线 · 非现有产品页' : 'Reference route · no current product page',
+  current: productStatusLabel('core', isZh),
+  extension: productStatusLabel('extension', isZh),
+  family: productStatusLabel('family', isZh),
 };
 
 const legend: { state: NodeState; detail: string }[] = [
   {
     state: 'current',
-    detail: isZh ? '已在现有核心产品目录中的独立身份。' : 'A distinct identity already in the eleven-product core catalogue.',
+    detail: isZh
+      ? `已在当前核心产品目录中的独立身份；共 ${PRODUCT_COUNTS.core} 项。`
+      : `A distinct identity already in the ${PRODUCT_COUNTS.core}-product core catalogue.`,
   },
   {
     state: 'extension',
-    detail: isZh ? '新增的产业链延伸产品页；已有内控规格，实际发货以批次 COA 为准。' : 'A new chain-extension product page with an internal control specification; the lot COA controls the actual shipment.',
+    detail: isZh
+      ? `下游产业链上的产品页；共 ${PRODUCT_COUNTS.extension} 项，均有内控规格。`
+      : `A downstream chain product page; ${PRODUCT_COUNTS.extension} identities, each with an internal control specification.`,
   },
   {
     state: 'family',
-    detail: isZh ? '只作为入口，实际内控值由选定的 40、80 或 120 目规格书控制。' : 'An entry page only; the selected 40, 80 or 120 mesh sheet controls the internal values.',
+    detail: isZh
+      ? `全脂粉家族入口；实际内控值由选定的 40、80 或 120 目规格书控制。`
+      : 'The full-fat powder family entry; the selected 40, 80 or 120 mesh sheet controls the internal values.',
   },
 ];
 
@@ -199,19 +205,19 @@ const families: ChainFamily[] = [
             title: isZh ? '40 目亚麻籽粉' : '40 mesh flaxseed powder',
             state: 'current',
             href: product('flaxseed-powder-40-mesh'),
-            note: isZh ? '现有产品页及规格书；较粗粒度。' : 'Current product page and sheet; coarse granulation.',
+            note: isZh ? '现有产品页及规格书；全脂整粒粉，较粗粒度。' : 'Current product page and sheet; full-fat whole-seed powder, coarse granulation.',
           },
           {
             title: isZh ? '80 目亚麻籽粉' : '80 mesh flaxseed powder',
             state: 'current',
             href: product('flaxseed-powder-80-mesh'),
-            note: isZh ? '现有产品页及规格书；中间粒度。' : 'Current product page and sheet; mid-range granulation.',
+            note: isZh ? '现有产品页及规格书；全脂整粒粉，中间粒度。' : 'Current product page and sheet; full-fat whole-seed powder, mid-range granulation.',
           },
           {
             title: isZh ? '120 目亚麻籽粉' : '120 mesh flaxseed powder',
             state: 'current',
             href: product('flaxseed-powder-120-mesh'),
-            note: isZh ? '现有产品页及规格书；细粒度。' : 'Current product page and sheet; fine granulation.',
+            note: isZh ? '现有产品页及规格书；全脂整粒粉，细粒度。' : 'Current product page and sheet; full-fat whole-seed powder, fine granulation.',
           },
         ],
       },
@@ -263,8 +269,8 @@ const families: ChainFamily[] = [
     <h2 id="chain-map-title">{isZh ? '三条路线，三种发布状态' : 'Three routes, three release states'}</h2>
     <p>
       {isZh
-        ? '每张节点卡先写产品身份，再写发布状态。颜色只是辅助，状态文字本身说明它是不是现有产品、家族入口或延伸身份。'
-        : 'Each node names the product identity first, then its release state. color supports the label; the visible status text says whether it is a current product, family entry or extension identity.'}
+        ? `每张节点卡先写产品身份，再写发布状态。当前范围共 ${PRODUCT_COUNTS.total} 个身份：${PRODUCT_COUNTS.core} 个现有核心形态、${PRODUCT_COUNTS.extension} 个产业链延伸和 ${PRODUCT_COUNTS.family} 个家族入口。颜色只是辅助，状态文字本身说明它属于哪一类。`
+        : `Each node names the product identity first, then its release state. The current range has ${PRODUCT_COUNTS.total} identities: ${PRODUCT_COUNTS.core} current core forms, ${PRODUCT_COUNTS.extension} chain extensions and ${PRODUCT_COUNTS.family} family entry. color supports the label; the visible status text says which group it belongs to.`}
     </p>
   </div>
 

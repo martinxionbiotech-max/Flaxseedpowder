@@ -5,6 +5,7 @@ import { PRODUCTS, type Product } from '../data/products';
 import { PRODUCT_STANDARDS, STANDARDS } from '../data/standards';
 import { PRODUCT_READING } from '../data/productReading';
 import { PRODUCT_FAQS, PRODUCT_OIL_STATUS } from '../data/productDetails';
+import { productStatusLabel } from '../data/productMaster';
 import { getSpecification } from '../data/specifications';
 import { SPEC_COMMERCIAL } from '../data/specifications';
 import { EN_ARTICLES } from '../data/articles-en';
@@ -68,13 +69,7 @@ const statusClass = product.status === 'pending'
     : product.status === 'family'
       ? 'family'
       : 'core';
-const statusLabel = product.status === 'pending'
-  ? (isZh ? '资料待确认' : 'Data pending')
-  : product.status === 'extension'
-    ? (isZh ? '产业链延伸 · 内控规格' : 'Chain extension · internal control spec')
-    : product.status === 'family'
-      ? (isZh ? '家族页 · 选定目数规格控制' : 'Family page · selected mesh controls')
-      : (isZh ? '核心产品形态 · 内控规格' : 'Core product form · internal control spec');
+const statusLabel = productStatusLabel(product.status, isZh);
 const specificationStatusLabel = product.specificationStatus === 'mesh-controlled'
   ? (isZh ? '40 / 80 / 120 目规格书分别控制内控值' : '40 / 80 / 120 mesh sheets control internal values')
   : (isZh ? '内控规格 · 非批次 COA' : 'Internal control spec · not a lot COA');
@@ -92,7 +87,7 @@ const evidenceNote = product.status === 'extension'
         ? '本页定义全脂粉家族。实际交付由选定的 40、80 或 120 目产品及其规格书控制；家族页本身不是第四种粉体身份。'
         : 'This page defines the full-fat powder family. The selected 40, 80 or 120 mesh product and specification control delivery; the family page is not a fourth powder identity.')
     : (isZh
-        ? '产品名称和目数来自业主提供的产品清单；页面规格为 DINWEYS 内控值，不是批次 COA。未提供证书时不写认证。'
+        ? '产品名称和目数来自当前产品清单；页面规格为 DINWEYS 内控值，不是批次 COA。未提供证书时不写认证。'
         : 'Product names and mesh values come from the current range. Page specifications are DINWEYS internal control values; the lot COA controls the shipment.');
 const documentsNote = product.status === 'extension'
   ? (isZh
@@ -115,16 +110,16 @@ const detailNotes: Record<string, { en: string; zh: string }> = {
     zh: '黄金亚麻籽因种皮颜色较浅而被选择。在可见食品或宠物食品中，颜色一致性可能重要，但它不是营养规格。应索取真实样品和颜色控制说明，不能只凭图库照片选择。',
   },
   'flaxseed-powder-40-mesh': {
-    en: 'Choose 40 mesh when the process can handle a coarser granulation and the buyer wants less dusting than a fine powder. Do not treat 40 mesh as a lower grade of 80 mesh: the screen specification, flow and hydration behavior are different, and the analytical basis still has to be agreed. In a dry blend, the coarse fraction may separate from smaller ingredients if the mixer is not matched to it. Ask for the sieve method and the oversize fraction, then run a small trial with the actual recipe rather than choosing the number in isolation. A 40 mesh product may be the right starting point for a dry blend that cannot tolerate a very fine dust, but it is not automatically the cheapest or the best yield. Test the actual lot in the mixer before setting a purchase specification. For food use, the specification should name the applicable GB 19300 tests and the contaminant, mycotoxin and pesticide checks; for pet food, the feed route and label values apply. The mesh number alone does not choose the regulatory path.',
-    zh: '如果工艺能处理较粗颗粒、且希望比细粉少一些扬尘，可以优先考虑 40 目。不要把 40 目当成 80 目的低等级；筛网规格、流动性和吸水行为不同，检测口径仍要单独约定。在干混体系中，如果混合机不匹配，粗颗粒还可能与其他小料分离。应索取筛分方法和筛上物比例，再用实际配方做小试，而不是孤立地选一个目数。如果干混体系不能承受很细的扬尘，40 目可能是合适起点，但它不自动等于最低成本或最高得率；在定采购规格前，应把实际批次放进混合机试验。',
+    en: 'Choose 40 mesh when the process can handle a coarser granulation and the buyer wants less dusting than a fine powder. The identity is a full-fat whole-seed powder: the natural seed oil remains and there is no prior extraction or defatting step. Do not treat 40 mesh as a lower grade of 80 mesh: the screen specification, flow and hydration behavior are different, and the analytical basis is stated in the specification. In a dry blend, the coarse fraction may separate from smaller ingredients if the mixer is not matched to it. Ask for the sieve method and the oversize fraction, then run a small trial with the actual recipe rather than choosing the number in isolation. A 40 mesh product may be the right starting point for a dry blend that cannot tolerate a very fine dust, but it is not automatically the cheapest or the best yield. Test the actual lot in the mixer before setting a purchase specification. For food use, the specification should name the applicable GB 19300 tests and the contaminant, mycotoxin and pesticide checks; for pet food, the feed route and label values apply. The mesh number alone does not choose the regulatory path.',
+    zh: '如果工艺能处理较粗颗粒、且希望比细粉少一些扬尘，可以优先考虑 40 目。这个身份是全脂整粒粉：天然籽油保留，没有预先提油或脱脂步骤。不要把 40 目当成 80 目的低等级；筛网规格、流动性和吸水行为不同，分析基准已在规格书中写明。在干混体系中，如果混合机不匹配，粗颗粒还可能与其他小料分离。应索取筛分方法和筛上物比例，再用实际配方做小试，而不是孤立地选一个目数。如果干混体系不能承受很细的扬尘，40 目可能是合适起点，但它不自动等于最低成本或最高得率；在定采购规格前，应把实际批次放进混合机试验。',
   },
   'flaxseed-powder-80-mesh': {
-    en: 'The 80 mesh product is a middle granulation, not a default answer for every formula. Compare its flow, dispersion and dusting against the actual mixing or baking step. Ask whether the powder is sieved after milling and what happens to the oversize fraction. A supplier may call two lots “80 mesh” while their distributions differ at the fine and coarse ends; the sieve stack and the test method are therefore part of the comparison, not paperwork that can be skipped. If the buyer intends direct edible use, the NHC interpretation and the “consume after cooking” label point belong in the approval; if the powder is an ingredient for further processing, the customer’s process and finished-product rules still control.',
-    zh: '80 目是中间粒度，不是所有配方的默认答案。应结合实际混合或烘焙步骤比较流动性、分散性和扬尘；同时确认研磨后是否筛分、筛上物如何处理。两个批次都可能叫“80 目”，但细端和粗端分布不同，因此筛网组合和检测方法也是比较内容，不是可以跳过的纸面工作。',
+    en: 'The 80 mesh product is a full-fat whole-seed powder, not a default answer for every formula. Compare its flow, dispersion and dusting against the actual mixing or baking step. Ask whether the powder is sieved after milling and what happens to the oversize fraction. A supplier may call two lots “80 mesh” while their distributions differ at the fine and coarse ends; the sieve stack and the test method are therefore part of the comparison, not paperwork that can be skipped. If the buyer intends direct edible use, the NHC interpretation and the “consume after cooking” label point belong in the approval; if the powder is an ingredient for further processing, the customer’s process and finished-product rules still control.',
+    zh: '80 目是全脂整粒粉，不是所有配方的默认答案。应结合实际混合或烘焙步骤比较流动性、分散性和扬尘；同时确认研磨后是否筛分、筛上物如何处理。两个批次都可能叫“80 目”，但细端和粗端分布不同，因此筛网组合和检测方法也是比较内容，不是可以跳过的纸面工作。',
   },
   'flaxseed-powder-120-mesh': {
-    en: 'A 120 mesh powder has more surface area per unit of weight than a 40 or 80 mesh product. That can help dispersion, but it also increases exposure to oxygen and makes dust control more important. The packaging and holding time belong in the same conversation as the mesh number. If the buyer’s line cannot contain fine dust or the packing does not exclude oxygen and moisture, a finer powder can create a new problem rather than solve the old one. The finer powder is not automatically the better food ingredient. Dust, static and oxidation can change the handling and the analytical result; ask for a sample that represents the production lot, not a hand-sieved laboratory sample.',
-    zh: '120 目粉的单位重量比表面积高于 40 目或 80 目，可能有利于分散，但也增加氧气暴露，让扬尘控制更重要。包装和暂存时间应与目数一起讨论。如果买方产线无法控制细粉扬尘，或包装不能阻隔氧气和水分，更细的粉可能制造新问题，而不是解决旧问题。',
+    en: 'A full-fat 120 mesh whole-seed powder has more surface area per unit of weight than a 40 or 80 mesh product. That can help dispersion, but it also increases exposure to oxygen and makes dust control more important. The packaging and holding time belong in the same conversation as the mesh number. If the buyer’s line cannot contain fine dust or the packing does not exclude oxygen and moisture, a finer powder can create a new problem rather than solve the old one. The finer powder is not automatically the better food ingredient. Dust, static and oxidation can change the handling and the analytical result; ask for a sample that represents the production lot, not a hand-sieved laboratory sample.',
+    zh: '120 目全脂整粒粉的单位重量比表面积高于 40 目或 80 目，可能有利于分散，但也增加氧气暴露，让扬尘控制更重要。包装和暂存时间应与目数一起讨论。如果买方产线无法控制细粉扬尘，或包装不能阻隔氧气和水分，更细的粉可能制造新问题，而不是解决旧问题。',
   },
   'flaxseed-hulls': {
     en: 'Hulls are a separated fraction, not a whole-seed powder with a different label. The buyer should ask what remains attached to the hull, how the fraction is screened and whether the fiber value is measured on the delivered material or on a different basis.',
@@ -230,7 +225,7 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
     {productSpec && (
       <section class="content-section product-spec-section">
         <h2>{isZh ? '产品规格（DINWEYS 内控）' : 'Product specification (DINWEYS internal control)'}</h2>
-        <p class="micro">{isZh ? '下列内控值用于采购、打样和批次比较。凡公开标准设有同类限值的项目，内控目标等于或严于该限值；实际发货以批次 COA 和合同为准。' : 'These internal control values support procurement, sampling and lot comparison. Where a published standard sets a comparable limit, the internal target is equal to or stricter than that limit; the lot COA and contract control the actual shipment.'}</p>
+        <p class="micro">{isZh ? '下列内控值用于采购、打样和批次比较。每个数值都带单位、分析基准和检测方法；凡公开标准设有同类限值的项目，内控目标等于或严于该限值。实际发货以批次 COA 和合同为准。' : 'These internal control values support procurement, sampling and lot comparison. Each value carries its unit, analytical basis and method; where a published standard sets a comparable limit, the internal target is equal to or stricter than that limit. The lot COA and contract control the actual shipment.'}</p>
         <div class="table-wrap">
           <table>
             <thead>
@@ -243,7 +238,10 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
             <tbody>
               {productSpec.rows.map((row) => (
                 <tr>
-                  <td>{isZh ? row.parameterZh : row.parameter}</td>
+                  <td>
+                    <strong>{isZh ? row.parameterZh : row.parameter}</strong>
+                    <span class="micro spec-applicability">{isZh ? row.basisZh : row.basis}</span>
+                  </td>
                   <td><strong>{isZh ? row.valueZh : row.value}</strong></td>
                   <td>{isZh ? row.methodZh : row.method}</td>
                 </tr>

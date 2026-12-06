@@ -1,3 +1,5 @@
+import { basisFor, applicabilityFor } from './specBasis';
+
 export type SpecRow = {
   parameter: string;
   parameterZh: string;
@@ -7,6 +9,10 @@ export type SpecRow = {
   valueZh: string;
   method: string;
   methodZh: string;
+  basis: string;
+  basisZh: string;
+  applicability: string;
+  applicabilityZh: string;
 };
 
 export type Specification = {
@@ -41,7 +47,24 @@ const row = (
   valueZh: string,
   method: string,
   methodZh: string,
-): SpecRow => ({ parameter, parameterZh, reference, referenceZh, value, valueZh, method, methodZh });
+): SpecRow => {
+  const basis = basisFor(parameter);
+  const applicability = applicabilityFor(reference);
+  return {
+    parameter,
+    parameterZh,
+    reference,
+    referenceZh,
+    value,
+    valueZh,
+    method,
+    methodZh,
+    basis: basis.en,
+    basisZh: basis.zh,
+    applicability: applicability.en,
+    applicabilityZh: applicability.zh,
+  };
+};
 
 export const SPEC_COMMERCIAL = {
   moq: '500 kg per SKU',
@@ -593,18 +616,18 @@ export const SPECIFICATIONS: Specification[] = [
     version: '1.0',
     form: 'Powder',
     formZh: '粉体',
-    standard: `GB 19300-2014 + product specification; ${mesh} mesh owner identity`,
-    standardNote: 'No dedicated published GB product standard for the mesh; the product specification and food-safety/feed path still have to be defined.',
-    standardNoteZh: '目前没有专门的已发布国标粉体产品标准；仍需产品规格书和食品安全/饲料路径。',
-    scope: `${mesh} mesh flaxseed powder for pet food ingredient and food-grade evaluation.`,
-    scopeZh: `${mesh}目亚麻籽粉，用于宠物食品配料与食品级评估。`,
+    standard: `Full-fat whole-seed powder; GB 19300-2014 framework + product specification; ${mesh} mesh identity`,
+    standardNote: 'The powder is full-fat whole-seed material with natural oil retained; no prior extraction or defatting is part of this identity. There is no dedicated published GB product standard for the mesh; the product specification and the food-safety/feed path still have to be defined. The mesh number is a screen classification, not a grade.',
+    standardNoteZh: '该粉体为全脂整粒物料，天然油脂保留；这个身份不包含预先提油或脱脂。目前没有专门的已发布国标粉体产品标准；仍需产品规格书和食品安全/饲料路径。目数是筛分分类，不是等级。',
+    scope: `Full-fat ${mesh} mesh flaxseed powder milled from whole seed, with natural oil retained and no prior oil extraction or defatting.`,
+    scopeZh: `以整粒亚麻籽研磨到 ${mesh} 目的全脂粉，天然油脂保留，没有预先提油或脱脂。`,
     rows: powderRows(mesh),
     packaging: PACKAGING_EN,
     packagingZh: PACKAGING_ZH,
     storage: STORAGE_EN,
     storageZh: STORAGE_ZH,
-    use: 'Pet food ingredient and food-grade evaluation; direct-edible use needs the GB 19300 path and a product specification.',
-    useZh: '宠物食品配料与食品级评估；直接食用需走 GB 19300 路径并建立产品规格书。',
+    use: 'Pet food ingredient and food-grade evaluation as a full-fat whole-seed powder. Direct-edible use needs the GB 19300 path and a product specification; no prior extraction or defatting is part of this identity.',
+    useZh: '作为全脂整粒粉用于宠物食品配料与食品级评估。直接食用需走 GB 19300 路径并建立产品规格书；这个身份不包含预先提油或脱脂。',
     routeSlug: `flaxseed-powder-${mesh}-mesh`,
   })),
   {
@@ -793,8 +816,8 @@ export const SPECIFICATIONS: Specification[] = [
     form: 'Milled press-cake powder',
     formZh: '压榨饼研磨粉',
     standard: 'LS/T 3317-2019 cake reference; GB 19300-2014 framework; GB 2761-2017; GB 2762-2025; GB 2763-2026; MOA feed catalogue where feed use applies',
-    standardNote: 'Cake-derived powder is not a dedicated published powder standard. The cake standard, food-safety framework and feed-catalogue entry are references; LS/T 3317 applies to the cake/meal input, not as a powder product approval. This page is not a released specification or COA.',
-    standardNoteZh: '饼来源粉没有专门的已发布粉体产品标准。饼标准、食品安全框架和饲料原料目录只是参考；LS/T 3317 适用于饼/粕输入，不是粉体产品批准。本页不是已放行规格或 COA。',
+    standardNote: 'Cake-derived powder is not a dedicated published powder standard. The cake standard, food-safety framework and feed-catalogue entry are references; LS/T 3317 applies to the cake/meal input, not as a powder product approval. This page is a DINWEYS internal control specification, not a lot COA or a signed contract annex.',
+    standardNoteZh: '饼来源粉没有专门的已发布粉体产品标准。饼标准、食品安全框架和饲料原料目录只是参考；LS/T 3317 适用于饼/粕输入，不是粉体产品批准。本页是 DINWEYS 内控规格，不是批次 COA 或已签合同附件。',
     scope: 'Flaxseed powder milled from the press cake left after oil extraction. Residual oil, particle size, moisture and the pressing route are controlled in this specification; the lot COA controls the actual shipment.',
     scopeZh: '亚麻籽压榨取油后，将饼研磨制成的粉。本规格书控制残油、粒度、水分和压榨路线；实际发货以批次 COA 为准。',
     rows: cakePowderRows(),

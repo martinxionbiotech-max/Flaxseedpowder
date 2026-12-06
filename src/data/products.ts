@@ -139,21 +139,21 @@ export const PRODUCTS: Product[] = [
     nameZh: '40目亚麻籽粉',
     form: 'Powder',
     formZh: '粉体',
-    process: 'Milling route to be confirmed; 40 mesh',
-    processZh: '研磨路线；40 目',
+    process: 'Whole-seed milling and screen classification; 40 mesh',
+    processZh: '整粒研磨与筛分分级；40 目',
     mesh: '40 mesh',
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
-      'A flaxseed powder specified at 40 mesh. The coarser particle size can suit applications where a bigger granulation is preferred; whether the powder is full-fat or partially defatted, and which grinding and sieving route is used, still require confirmation.',
+      'A full-fat flaxseed powder milled from whole seed to a 40 mesh screen. The natural seed oil remains in the powder; no prior oil extraction or defatting step is part of this identity. The coarser granulation can suit a dry blend that prefers a larger particle, while the sieve method, particle distribution and lot data still control acceptance.',
     summaryZh:
-      '按 40 目规格供应的亚麻籽粉。较粗的粒度适合需要较大颗粒感的配方；是否全脂或部分脱脂、采用什么研磨和筛分路线，仍要确认。',
+      '以整粒亚麻籽直接研磨到 40 目筛网的全脂粉。天然籽油保留在粉中，这个身份不包含预先提油或脱脂步骤。较粗的粒度适合希望颗粒感更大的干混体系；筛分方法、粒度分布和批次数据仍决定验收。',
     description:
-      '40 mesh flaxseed powder for pet food and food-grade use. Confirm the grinding route, natural oil retention, moisture, particle size and oxidation.',
+      'Full-fat 40 mesh flaxseed powder milled from whole seed. Natural oil is retained; confirm sieve distribution, moisture, oxidation and the lot COA.',
     processNote:
-      'The product identity specifies 40 mesh. Whether the powder is full-fat, the grinding equipment, sieving method, cooling step and actual particle-size distribution should still be documented in the product specification.',
+      'The identity is full-fat whole-seed powder at 40 mesh: cleaning, whole-seed milling, screen classification and packing. No prior oil extraction or defatting belongs to this route. The sieve stack, particle-size distribution, cooling or holding step and packing condition are stated in the specification; the lot COA controls the actual shipment.',
     processNoteZh:
-      '业主提供的产品身份是 40 目。是否全脂、研磨设备、筛分方法、冷却步骤和实际粒度分布，仍应在产品规格中说明。',
+      '这个身份是 40 目全脂整粒粉：清理、整粒研磨、筛分分级和包装。该路线不包含预先提油或脱脂。筛组、粒度分布、冷却或暂存步骤以及包装条件写入规格书；实际发货以批次 COA 为准。',
     buyerNotes: [
       'Mesh is a screen reference, not a full particle-size distribution. Ask for the sieve method and the share of material passing or retained on the stated screen.',
       'A coarser powder can behave differently in mixing and hydration from an 80 or 120 mesh product. Compare the form on the actual process, not by mesh number alone.',
@@ -186,21 +186,21 @@ export const PRODUCTS: Product[] = [
     nameZh: '80目亚麻籽粉',
     form: 'Powder',
     formZh: '粉体',
-    process: 'Milling route to be confirmed; 80 mesh',
-    processZh: '研磨路线；80 目',
+    process: 'Whole-seed milling and screen classification; 80 mesh',
+    processZh: '整粒研磨与筛分分级；80 目',
     mesh: '80 mesh',
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
-      'A flaxseed powder specified at 80 mesh. It sits between the coarser 40 mesh and the finer 120 mesh products; whether it is full-fat or partially defatted, and the actual milling route, still need confirmation.',
+      'A full-fat flaxseed powder milled from whole seed to an 80 mesh screen. The natural seed oil remains in the powder; no prior oil extraction or defatting step is part of this identity. It sits between the coarser 40 mesh and the finer 120 mesh products, so the sieve stack and particle distribution matter as much as the nominal mesh.',
     summaryZh:
-      '按 80 目规格供应的亚麻籽粉，介于较粗的 40 目和较细的 120 目之间。是否全脂或部分脱脂、实际研磨路线如何，仍要确认；适用性不能只看目数。',
+      '以整粒亚麻籽直接研磨到 80 目筛网的全脂粉。天然籽油保留在粉中，这个身份不包含预先提油或脱脂步骤。它介于较粗的 40 目和较细的 120 目之间，因此筛组和粒度分布与名义目数同样重要。',
     description:
-      '80 mesh flaxseed powder for pet food and food-grade use. Confirm the grinding and sieving method, oil retention, moisture and particle distribution.',
+      'Full-fat 80 mesh flaxseed powder milled from whole seed. Natural oil is retained; confirm sieve stack, particle distribution, moisture and oxidation.',
     processNote:
-      'The product identity specifies 80 mesh. Whether the powder is full-fat, the actual sieve stack, milling temperature and particle-size distribution should be stated, because two 80 mesh products can still behave differently.',
+      'The identity is full-fat whole-seed powder at 80 mesh: cleaning, whole-seed milling, screen classification and packing. No prior oil extraction or defatting belongs to this route. Two powders can both be called “80 mesh” while their fine and coarse ends differ; the specification states the sieve stack, sample preparation and particle-size distribution, and the lot COA controls the actual shipment.',
     processNoteZh:
-      '业主提供的产品身份是 80 目。是否全脂、实际筛网组合、研磨温度和粒度分布应写入规格，因为两个都叫 80 目的产品也可能表现不同。',
+      '这个身份是 80 目全脂整粒粉：清理、整粒研磨、筛分分级和包装。该路线不包含预先提油或脱脂。两个批次都可能叫“80 目”，但细端和粗端不同；规格书写明筛组、样品制备和粒度分布，实际发货以批次 COA 为准。',
     buyerNotes: [
       'Do not choose 80 mesh simply because it is “in the middle”. Compare the dispersion, dusting and oil exposure against the actual mixing or baking step.',
       'Ask whether the powder is sieved after milling and how the oversize fraction is handled; that answer affects yield and consistency.',
@@ -233,21 +233,21 @@ export const PRODUCTS: Product[] = [
     nameZh: '120目亚麻籽粉',
     form: 'Powder',
     formZh: '粉体',
-    process: 'Milling route to be confirmed; 120 mesh',
-    processZh: '研磨路线；120 目',
+    process: 'Whole-seed milling and screen classification; 120 mesh',
+    processZh: '整粒研磨与筛分分级；120 目',
     mesh: '120 mesh',
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
-      'A finer flaxseed powder specified at 120 mesh. Finer particles can improve dispersion but may increase dusting and oxidation exposure; whether it is full-fat or partially defatted, and the actual milling route, must be confirmed.',
+      'A full-fat flaxseed powder milled from whole seed to a 120 mesh screen. The natural seed oil remains in the powder; no prior oil extraction or defatting step is part of this identity. Finer particles can improve dispersion but may increase dusting and oxidation exposure, so the packaging barrier and holding time belong to the same specification.',
     summaryZh:
-      '按 120 目规格供应的亚麻籽粉。更细的颗粒可能改善分散，也可能增加扬尘和氧化暴露；是否全脂或部分脱脂、实际研磨路线如何，必须确认。',
+      '以整粒亚麻籽直接研磨到 120 目筛网的全脂粉。天然籽油保留在粉中，这个身份不包含预先提油或脱脂步骤。更细的颗粒可能改善分散，也可能增加扬尘和氧化暴露，因此包装阻隔和暂存时间属于同一份规格。',
     description:
-      '120 mesh flaxseed powder for pet food and food-grade use. Confirm the milling and sieving route, natural oil, moisture and oxidation control.',
+      'Full-fat 120 mesh flaxseed powder milled from whole seed. Natural oil is retained; confirm sieve distribution, dust control, oxidation and packing.',
     processNote:
-      'The product identity specifies 120 mesh. Whether the powder is full-fat and how it is milled still need confirmation; finer milling increases surface area, so cooling, holding time and the oxidation sampling point should also be documented.',
+      'The identity is full-fat whole-seed powder at 120 mesh: cleaning, whole-seed milling, screen classification and packing. No prior oil extraction or defatting belongs to this route. Finer milling increases surface area, so cooling, holding time, the oxidation sampling point and the packaging barrier are stated with the sieve specification; the lot COA controls the actual shipment.',
     processNoteZh:
-      '业主提供的产品身份是 120 目。是否全脂、如何研磨仍要确认；更细的研磨增加比表面积，冷却、暂存时间和氧化指标取样点也应说明。',
+      '这个身份是 120 目全脂整粒粉：清理、整粒研磨、筛分分级和包装。该路线不包含预先提油或脱脂。更细的研磨增加比表面积，因此冷却、暂存时间、氧化指标取样点和包装阻隔与筛分规格一起写明；实际发货以批次 COA 为准。',
     buyerNotes: [
       'Finer is not automatically better. Check whether the process can handle the dusting, flow and hydration behavior of a 120 mesh powder before choosing it over 80 mesh.',
       'Because the surface area is higher, the packaging and storage proposal matter as much as the mesh number. Ask how the powder is protected after milling.',
@@ -280,8 +280,8 @@ export const PRODUCTS: Product[] = [
     nameZh: '亚麻籽皮',
     form: 'Hulls',
     formZh: '皮壳',
-    process: 'Hull separation; method to be confirmed',
-    processZh: '皮壳分离；工艺路线',
+    process: 'Hull separation; route declared in the specification',
+    processZh: '皮壳分离；路线在规格书中声明',
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
@@ -366,8 +366,8 @@ export const PRODUCTS: Product[] = [
     nameZh: '亚麻籽油',
     form: 'Oil',
     formZh: '油脂',
-    process: 'Pressing or extraction; refining to be confirmed',
-    processZh: '压榨或提取；精炼过滤',
+    process: 'Mechanical pressing and filtration; refined status declared in the specification',
+    processZh: '机械压榨与过滤；精炼状态在规格书中声明',
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
@@ -377,9 +377,9 @@ export const PRODUCTS: Product[] = [
     description:
       'Flaxseed oil for pet food and food-grade use. Confirm the extraction route, refining status, fatty-acid profile, peroxide value and acid value.',
     processNote:
-      'The source does not confirm whether the oil is pressed, solvent-extracted, filtered or refined. Those steps should be stated per product rather than inferred from the name.',
+      'The product identity is mechanically pressed and filtered flaxseed oil; the specification declares the refined status, acid value, peroxide value and moisture. A crude or solvent-extracted route is a different product identity and must not be inferred from this page. The lot COA controls the actual shipment.',
     processNoteZh:
-      '现有资料尚未确认油脂是压榨、溶剂提取、过滤还是精炼。应按实际产品说明，不能从名称反推。',
+      '这个身份是机械压榨并过滤的亚麻籽油；规格书声明精炼状态、酸价、过氧化值和水分。原油或溶剂提取路线属于不同产品身份，不能从本页推断。实际发货以批次 COA 为准。',
     buyerNotes: [
       'Refining status matters as much as the fatty-acid profile. Crude, filtered and refined oils can share a profile while behaving differently in storage and application.',
       'Ask for peroxide value and acid value together with the extraction route; a fatty-acid table alone does not describe the oxidation state of the lot.',
@@ -409,8 +409,8 @@ export const PRODUCTS: Product[] = [
     nameZh: '亚麻籽胶',
     form: 'Gum',
     formZh: '胶质',
-    process: 'Mucilage extraction; method to be confirmed',
-    processZh: '黏液质提取；方式待确认',
+    process: 'Mucilage extraction; route declared in the specification',
+    processZh: '黏液质提取；路线在规格书中声明',
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
@@ -729,7 +729,7 @@ export const PRODUCTS: Product[] = [
   },
 ];
 
-// Vector illustrations for identities without an owner photograph.
+// Vector illustrations for identities without a real photograph.
 // They are vector product visuals; they are not presented as
 // evidence of a real lot, a specification or a COA.
 const VECTOR_PRODUCT_IMAGES: Record<string, ProductImage> = {

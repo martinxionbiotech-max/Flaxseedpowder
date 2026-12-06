@@ -6,6 +6,7 @@ import { PRODUCTS } from '../data/products';
 import ReferenceLinks from './ReferenceLinks.astro';
 import StanceBlock from './StanceBlock.astro';
 import { EN_STANCES, ZH_STANCES } from '../data/stances';
+import { ARTICLE_INTENT } from '../data/articleIntent';
 
 interface Props { article: ArticleContent; lang: Lang }
 const { article, lang } = Astro.props;
@@ -19,6 +20,7 @@ const relatedProducts = (article.relatedProducts ?? []).map((slug) => productMap
 const productHref = (slug: string) => `${isZh ? '/zh' : '/en'}/products/${slug}/`;
 const editorial = isZh ? '/zh/editorial/' : '/en/editorial/';
 const stance = (isZh ? ZH_STANCES : EN_STANCES)[article.slug];
+const intent = ARTICLE_INTENT[article.slug];
 ---
 
 <section class="page-hero article-hero">
@@ -43,6 +45,16 @@ const stance = (isZh ? ZH_STANCES : EN_STANCES)[article.slug];
     </aside>
   </div>
 </section>
+
+{intent && (
+  <section class="article-scope-band" aria-label={isZh ? '本文范围' : 'Scope of this note'}>
+    <div class="container article-scope">
+      <p class="eyebrow">{isZh ? '本文范围' : 'Scope of this note'}</p>
+      <p><strong>{isZh ? '本文回答：' : 'This note answers: '}</strong>{isZh ? intent.answersZh : intent.answersEn}</p>
+      <p class="micro"><strong>{isZh ? '不替代：' : 'It does not replace: '}</strong>{isZh ? intent.notZh : intent.notEn}</p>
+    </div>
+  </section>
+)}
 
 <div class="container page-body">
   <div class="content-column">

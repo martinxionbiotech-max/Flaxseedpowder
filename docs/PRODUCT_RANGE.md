@@ -17,7 +17,7 @@
 | 5 | 120 Mesh Flaxseed Powder | 120目亚麻籽粉 | Powder | Whole-seed milling; 120 mesh |
 | 6 | Flaxseed Hulls | 亚麻籽皮 | Hulls | Hull separation |
 | 7 | Flaxseed Cake | 亚麻籽饼 | Cake | Mechanical pressing |
-| 8 | Flaxseed Oil | 亚麻籽油 | Oil | Pressing/extraction; refined and filtered |
+| 8 | Flaxseed Oil | 亚麻籽油 | Oil | Mechanical pressing and filtration; refined status declared |
 | 9 | Flaxseed Gum | 亚麻籽胶 | Gum | Mucilage extraction and purification |
 | 10 | Flaxseed Kernel | 亚麻籽仁 | Kernel fraction | Dehulling and kernel separation |
 | 11 | Flaxseed Kernel Oil | 亚麻籽仁油 | Oil | Kernel pressing/extraction; refining declared |
@@ -26,7 +26,7 @@
 | 14 | Flaxseed Cake Powder | 亚麻籽饼粉 | Powder | Press cake; milling and sieving; 80 mesh |
 | 15 | Defatted Flaxseed Powder | 脱脂亚麻籽粉 | Powder | Defatted cake; milling and sieving; 80 mesh |
 
-All 15 identities are produced **in-house**. The 40/80/120 mesh products are separate delivered identities; the full-fat family page is an entry point, not a fourth mesh.
+All 15 identities are produced **in-house**. The 40/80/120 mesh products are full-fat whole-seed powders: natural oil is retained and no prior extraction or defatting is part of those identities. They are separate delivered identities; the full-fat family page is an entry point, not a fourth mesh.
 
 ## Internal control specifications
 

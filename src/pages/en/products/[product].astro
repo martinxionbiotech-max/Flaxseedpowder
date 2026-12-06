@@ -28,16 +28,21 @@ const faqSchema = productFaqs.length > 0 ? {
 } : null;
 const productSchema = {
   '@type': 'Product',
+  '@id': `${SITE.url}${path}#product`,
   name: product.name,
+  sku: product.slug,
   description: product.description,
+  url: `${SITE.url}${path}`,
   ...(productImages.length > 0 ? { image: productImages } : {}),
   brand: { '@type': 'Brand', name: 'DINWEYS' },
   manufacturer: {
     '@type': 'Organization',
+    '@id': `${SITE.url}/#organization`,
     name: 'Zhangjiakou Dingwei Biotechnology Co., Ltd.',
-    url: 'https://chinaflaxseed.com/',
+    url: SITE.url,
   },
   category: 'Flaxseed ingredient',
+  mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE.url}${path}` },
   additionalProperty: [
     { '@type': 'PropertyValue', name: 'Form', value: product.form },
     ...(product.mesh ? [{ '@type': 'PropertyValue', name: 'Mesh', value: product.mesh }] : []),
