@@ -1,7 +1,7 @@
 # chinaflaxseed.com — full-site audit
 
 **Date:** 2026-12-06  
-**Branch:** `audit/master-2026-12` (staged; not deployed)  
+**Branch:** `main` (deployed 2026-12-06)  
 **Build:** 183 content pages + 404; 91 EN / 91 ZH / 1 root.
 
 ## Read in this order

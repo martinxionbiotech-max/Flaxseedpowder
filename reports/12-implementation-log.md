@@ -1,8 +1,8 @@
 # 12 — Implementation log
 
-Branch: `audit/master-2026-12`  
+Branch: `main`  
 Build: `npm run build` → 184 files / 183 content pages + 404  
-Deployment: **not performed**; local/staged only.
+Deployment: **completed** 2026-12-06 from `main` (`87f79a3`); live sitemap 183 URLs, all 183 returning 200.
 
 ## 1. Changes made
 

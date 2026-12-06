@@ -20,7 +20,7 @@
 | Markdown sidecars | 183 |
 | Product schema offers | 30 (schema only; no visible price) |
 
-The live production build had 175 pages at the time of the earlier audit; the new build adds four product pages and four specification pages for the two confirmed powder identities. **None of the staged changes are deployed.**
+The previous production build had 175 pages. The current build adds four product pages and four specification pages for the two confirmed powder identities. **Deployed 2026-12-06**; the live sitemap has 183 URLs and all 183 returned 200 in the post-deploy check.
 
 ## Owner corrections applied
 

@@ -1,6 +1,6 @@
 # 03 — Technical SEO audit
 
-**Object:** local `dist` at `audit/master-2026-12`; production is the previously deployed build. The previous production build (175-page sitemap) returned 200 for all checked URLs on 2026-12-05. The local 183-page build includes staged changes and is not deployed.
+**Object:** `main` at `87f79a3`; deployed 2026-12-06. The production sitemap now has 183 URLs and all 183 returned 200 in the post-deploy check.
 
 ## 1. Crawl and status
 
@@ -8,7 +8,7 @@
 |---|---|
 | Local content pages | 183 (plus 404 = 184 HTML files) |
 | sitemap-0.xml URLs | 183 |
-| Live production URLs returning 200 | 175 / 175 (previous build); local build 183 |
+| Live production URLs returning 200 | **183 / 183** (post-deploy) |
 | Apex HTTPS | 200 |
 | `www` | 301 → `https://chinaflaxseed.com/` |
 | HTTP | 301 → HTTPS |

@@ -1,8 +1,8 @@
 # 13 — Final QA report
 
-**Build object:** local `dist` on `audit/master-2026-12`  
+**Build object:** `main` at `87f79a3`  
 **Build result:** `npm run build` success — 184 files, 183 content pages + 404  
-**Deployment:** not performed. The live domain is the previous production build; its 175 sitemap URLs returned 200 in the earlier live check.
+**Deployment:** deployed to production on 2026-12-06; live sitemap has 183 URLs and all 183 returned 200 in the post-deploy check.
 
 ## 1. Automated checks
 
@@ -35,7 +35,7 @@
 | `llms.txt` sitemap coverage | 183/183; 366 absolute URLs total |
 | Near-duplicate 5-gram max | **0.483** (< 0.50) |
 | Responsive check | 390 / 768 / 1280; no page-level overflow on sampled pages |
-| Live sitemap URLs 200 | 175 / 175 (previous production, not this branch) |
+| Live sitemap URLs 200 | **183 / 183** (post-deploy) |
 
 ## 2. Owner corrections verified
 
