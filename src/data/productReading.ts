@@ -14,4 +14,6 @@ export const PRODUCT_READING: Record<string, string[]> = {
   'flaxseed-kernel': ['flaxseed-kernel-vs-whole-seed', 'flaxseed-kernel-oil-vs-seed-oil'],
   'flaxseed-kernel-oil': ['flaxseed-kernel-oil-vs-seed-oil', 'flaxseed-oil-av-pv-ala'],
   'flaxseed-gum': ['flaxseed-gum-viscosity-grade', 'read-flaxseed-coa'],
+  'flaxseed-cake-powder': ['press-cake-vs-meal', 'flaxseed-cake-meal-oil-guide'],
+  'defatted-flaxseed-powder': ['expeller-pressed-vs-defatted-flaxseed-meal', 'press-cake-vs-meal'],
 };

@@ -2,8 +2,8 @@
 
 ## 1. Current link graph
 
-- Pages: 175; broken internal links 0; orphan pages 0; unreachable 0.
-- BreadcrumbLists: 172; duplicate Home nodes 0.
+- Pages: 183; broken internal links 0; orphan pages 0; unreachable 0.
+- BreadcrumbLists: 180; duplicate Home nodes 0.
 - Product pages link to their specification, product chain, food application, related products, product reading articles and contact/RFQ.
 - Resource articles link to their pillar, sibling chapters and related products.
 - Specification pages link to product, standards, process, HACCP and factory.
@@ -15,7 +15,7 @@ The lowest contextual incoming pages are specifications:
 
 | Page | Incoming links | Assessment |
 |---|---:|---|
-| All four extension specification pages (kernel, kernel oil, hull powder, full-fat) | 3 | Thin but not orphaned; product page and specification index reach them |
+| The four extension specification pages (kernel, kernel oil, hull powder, full-fat) | 3 | Thin but not orphaned; product page and specification index reach them |
 | Core specification pages | 4 | Adequate |
 | Product pages | 5+ | Adequate; product category, footer, articles, specification and chain paths |
 | Resource articles | 4+ after the previous repair | Adequate |
@@ -36,7 +36,7 @@ The rule is **context over volume**. Do not add a footer link to every specifica
 - Use the delivered identity, not a generic “learn more”: `flaxseed hull powder specification`, `40 mesh flaxseed powder`, `flaxseed kernel oil`.
 - Do not use the same anchor for two different identities.
 - Do not link a page to itself; the layout deduplicates by href.
-- Do not create links to draft cake-meal/defatted pages until they are routed and approved.
+- Link to the two new powder product pages from the cake/full-fat context; they are now public.
 
 ## 5. Verification
 

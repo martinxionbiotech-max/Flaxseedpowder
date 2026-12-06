@@ -7,7 +7,7 @@ This is a content/architecture gap analysis, not a keyword-volume report. Querie
 | Prompt cluster | Existing coverage | Assessment |
 |---|---|---|
 | A. Flaxseed powder and milling | Pillar `flaxseed-powder-guide` + 5 chapters; 3 mesh product pages + family page | Strong |
-| B. Flaxseed cake and meal | Pillar `flaxseed-cake-meal-oil-guide`; expeller-vs-defatted and press-cake-vs-meal articles; one `flaxseed-cake` product page | **Partial** — no public cake-meal or defatted-meal product identity |
+| B. Flaxseed cake and meal | Pillar `flaxseed-cake-meal-oil-guide`; expeller-vs-defatted and press-cake-vs-meal articles; cake, cake-powder and defatted-powder product pages | **Strong** — the two new powder identities are public; release values still need owner data |
 | C. Flaxseed oil and oil quality | Pillar `flaxseed-cake-meal-oil-guide`; AV/PV/ALA and storage chapters; oil product page | Strong |
 | D. Flaxseed hulls and fractions | Fractions pillar + hulls, hull-powder, kernel and kernel-oil chapters; hulls and hull-powder pages | Strong, but two extension specs are still “to be agreed” |
 | E. Flaxseed gum | Fractions pillar + gum viscosity chapter; gum product page | Strong on identity; viscosity evidence still needs a real test method |
@@ -19,17 +19,9 @@ This is a content/architecture gap analysis, not a keyword-volume report. Querie
 
 ## 2. Highest-value gaps
 
-### P1 — missing product identities
+### P1 — specification depth, not missing identity
 
-1. **Expeller-pressed flaxseed cake meal**
-   - Why it matters: buyers search for “flaxseed meal” and “flaxseed cake meal” as feed/food ingredients; the current site has press cake but not the milled solid.
-   - What is missing: process route, residual-oil range, particle size, packaging, supply status.
-   - Action: owner review of `content/product-drafts/flaxseed-cake-meal.*`; publish only after the route and specification are confirmed.
-
-2. **Defatted flaxseed meal**
-   - Why it matters: a defatted product has different residual oil and protein economics; it is not interchangeable with press-cake meal.
-   - What is missing: defatting route, residual oil, solvent/residue status, protein/fibre basis, supply.
-   - Action: owner review of `content/product-drafts/defatted-flaxseed-meal.*`; do not publish a “low-oil” claim without analysis.
+The former cake-meal/defatted-meal gap is closed by `flaxseed-cake-powder` and `defatted-flaxseed-powder`. The remaining P1 is **release data**: residual oil, protein, moisture, particle size, defatting route and allergen/residue fields are still “to be agreed”. Do not turn those into numeric claims without owner data.
 
 ### P1 — missing commercial application landing
 
@@ -58,8 +50,8 @@ This is a content/architecture gap analysis, not a keyword-volume report. Querie
 
 ## 4. Recommended next content actions
 
-1. Owner review of the two draft product identities (no public route yet).
-2. Confirm supply status for all 13 public identities and add a `supplyStatus` field to the product data model.
+1. Replace the “to be agreed” fields in SPEC-014 and SPEC-015 with owner-approved values when available.
+2. Supply status is confirmed: all 15 identities are owner-confirmed in-house; capacity/stock still need confirmation.
 3. Add the pet-food application decision only if it can link to the existing pillar and products without duplicating them.
 4. Add one procurement FAQ per product only after real answers exist for document pack, packaging and lead time.
 5. Add a verified packaging table when the owner supplies formats; do not turn the current “confirm actual format” language into a catalogue guess.

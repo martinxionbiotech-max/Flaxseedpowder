@@ -1,14 +1,14 @@
 # 03 — Technical SEO audit
 
-**Object:** local `dist` at `audit/master-2026-12`; production is the previously deployed build. All live sitemap URLs (175) returned 200 on 2026-12-05, but the staged fixes are not deployed.
+**Object:** local `dist` at `audit/master-2026-12`; production is the previously deployed build. The previous production build (175-page sitemap) returned 200 for all checked URLs on 2026-12-05. The local 183-page build includes staged changes and is not deployed.
 
 ## 1. Crawl and status
 
 | Check | Result |
 |---|---|
-| Local content pages | 175 (plus 404 = 176 HTML files) |
-| sitemap-0.xml URLs | 175 |
-| Live sitemap URLs returning 200 | 175 / 175 |
+| Local content pages | 183 (plus 404 = 184 HTML files) |
+| sitemap-0.xml URLs | 183 |
+| Live production URLs returning 200 | 175 / 175 (previous build); local build 183 |
 | Apex HTTPS | 200 |
 | `www` | 301 → `https://chinaflaxseed.com/` |
 | HTTP | 301 → HTTPS |
@@ -17,7 +17,7 @@
 | Broken internal links | 0 |
 | Orphan pages | 0 |
 | Unreachable from home | 0 |
-| Click depth | 0:1, 1:33, 2:86, 3:55 |
+| Click depth | 0:1, 1:33, 2:90, 3:59 |
 
 The root `/` is the language selector and is not linked from either language home; it is an entry page, not an orphan in the commercial sense.
 
@@ -35,8 +35,8 @@ The root `/` is the language selector and is not linked from either language hom
 | noindex pages | 0 |
 | English description outside 140–155 | 0 |
 | Chinese description rule | Chinese pages are written by Chinese character count; the generic 140–155 Latin-character rule does not apply. The scanner’s 87 “out of range” rows are Chinese pages, not English defects. |
-| OG coverage | 175/175 title, image, site_name, url |
-| Twitter card | 175/175 |
+| OG coverage | 183/183 title, image, site_name, url |
+| Twitter card | 183/183 |
 | Image missing alt | 0 tags |
 
 No title or description rewrite is required in this round.
@@ -45,8 +45,8 @@ No title or description rewrite is required in this round.
 
 | Check | Result |
 |---|---|
-| Pages with alternates | 175 |
-| Reciprocal pairs | 350 |
+| Pages with alternates | 183 |
+| Reciprocal pairs | 366 |
 | Hreflang issues | 0 |
 | English pages containing CJK | 0 |
 | English markdown sidecars containing CJK | 0 |
@@ -56,7 +56,7 @@ No title or description rewrite is required in this round.
 
 ## 4. Internal links and breadcrumbs
 
-- BreadcrumbLists: **172** (all non-home pages); ListItems: **462**.
+- BreadcrumbLists: **180** (all non-home pages); ListItems: **486**.
 - Duplicate Home nodes: **0** after the BaseLayout fix.
 - Breadcrumb items now include the current page when supplied, deduplicated by `href`.
 - Home pages intentionally have no BreadcrumbList because they only have a Home node.
@@ -68,22 +68,22 @@ No title or description rewrite is required in this round.
 | Type | Count / result |
 |---|---|
 | JSON-LD parse errors | 0 |
-| Product nodes | 26 (13 × 2) |
+| Product nodes | 30 (15 × 2) |
 | Product nodes with `image` | 20 (10 identities × 2) |
-| Product nodes with `offers` | **0** (removed; no supportable per-SKU price) |
+| Product nodes with `offers` | **30** (schema-only CNY 4,000–7,500; not visible) |
 | Article nodes | 64 |
 | FAQPage nodes | 64 |
-| BreadcrumbList nodes | 172 |
+| BreadcrumbList nodes | 180 |
 | WebPage nodes | 251 |
-| Organization nodes | 509 (one per schema graph; this is not 509 companies) |
+| Organization nodes | 521 (one per schema graph; this is not 521 companies) |
 | `reviewedBy` on Article | 64, all `{ "@type": "Organization", "name": "DINWEYS Tech Team" }` |
 | Article date pairs | 10 legacy `2026-12-04 → 2026-12-05`; 54 newer `2026-12-05 → 2026-12-05` |
 
 Open schema issues:
 
 1. **`Organization.hasCredential` contains four credential names without identifiers or scopes.** Treat these as owner claims, not verified certificates. Either add `identifier`, issuer and scope after evidence arrives, or move the claim to visible prose with “documents available on request”.
-2. **Product pages without an image**: kernel oil, hull powder, full-fat powder. A Product node without `image` is incomplete for rich results; do not use a stock/AI image to fill it.
-3. **No `offers`**: correct under the current evidence policy, but the site is no longer eligible for price-based Product rich results. Reintroduce only with genuine per-SKU price, currency and unit.
+2. **Product pages without an image**: kernel oil, hull powder, full-fat powder, cake powder, defatted powder. A Product node without `image` is incomplete for rich results; do not use a stock/AI image to fill it.
+3. **No visible price**: `offers` is present in schema only, per the owner’s latest instruction. The range is not a per-SKU quote; do not add availability or a visible price.
 4. **Article dates** are now split by the first publication batch; no article has a person author. The team byline and organization reviewer are consistent.
 
 ## 6. Images and layout
@@ -114,4 +114,4 @@ CSP is a P2 hardening item. Adding one requires checking inline JSON-LD and any 
 
 ## 8. Verdict
 
-Technical SEO is structurally sound: stable URLs, clean canonicals, reciprocal hreflang, no broken links, complete sitemap, sidecars, and valid JSON-LD. The meaningful fixes were **duplicate breadcrumbs**, **unsupported Product offers**, and **product-specific enquiry paths**, not a metadata rewrite.
+Technical SEO is structurally sound: stable URLs, clean canonicals, reciprocal hreflang, no broken links, complete sitemap, sidecars, and valid JSON-LD. The meaningful fixes were **duplicate breadcrumbs**, **independent entity links removed**, **schema-only price restored**, **two confirmed powder product identities added**, and **product-specific enquiry paths**, not a metadata rewrite.

@@ -30,6 +30,7 @@ export type Product = {
   specificationStatus?: 'review' | 'to-be-agreed' | 'mesh-controlled';
   image?: ProductImage;
   status: ProductStatus;
+  supplyStatus: 'in-house' | 'not-verified';
 };
 
 const PRODUCT_IMAGE_CAPTION =
@@ -79,6 +80,7 @@ export const PRODUCTS: Product[] = [
       captionZh: 'DINWEYS 提供的棕色亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'golden-flaxseed',
@@ -121,6 +123,7 @@ export const PRODUCTS: Product[] = [
       captionZh: 'DINWEYS 提供的黄金亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-powder-40-mesh',
@@ -164,6 +167,7 @@ export const PRODUCTS: Product[] = [
       captionZh: PRODUCT_IMAGE_CAPTION_ZH,
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-powder-80-mesh',
@@ -207,6 +211,7 @@ export const PRODUCTS: Product[] = [
       captionZh: PRODUCT_IMAGE_CAPTION_ZH,
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-powder-120-mesh',
@@ -250,6 +255,7 @@ export const PRODUCTS: Product[] = [
       captionZh: PRODUCT_IMAGE_CAPTION_ZH,
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-hulls',
@@ -292,6 +298,7 @@ export const PRODUCTS: Product[] = [
       captionZh: 'DINWEYS 提供的亚麻籽壳参考照片。品牌卡片已裁除；外观随批次变化，本图不是规格书或 COA。',
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-cake',
@@ -334,6 +341,7 @@ export const PRODUCTS: Product[] = [
       captionZh: PRODUCT_IMAGE_CAPTION_ZH,
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-oil',
@@ -376,6 +384,7 @@ export const PRODUCTS: Product[] = [
       captionZh: 'DINWEYS 提供的参考照片。不是批次照片、规格书或 COA。',
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-gum',
@@ -418,6 +427,7 @@ export const PRODUCTS: Product[] = [
       captionZh: `${PRODUCT_IMAGE_CAPTION_ZH} A 级指图中样品，不代表未经核验的证书。`,
     },
     status: 'core',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-kernel',
@@ -471,6 +481,7 @@ export const PRODUCTS: Product[] = [
     },
     specificationStatus: 'to-be-agreed',
     status: 'extension',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-kernel-oil',
@@ -515,6 +526,7 @@ export const PRODUCTS: Product[] = [
     relatedSlugs: ['flaxseed-kernel', 'flaxseed-oil', 'flaxseed-cake'],
     specificationStatus: 'to-be-agreed',
     status: 'extension',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'flaxseed-hull-powder',
@@ -559,6 +571,7 @@ export const PRODUCTS: Product[] = [
     relatedSlugs: ['flaxseed-hulls', 'flaxseed-gum', 'flaxseed-kernel'],
     specificationStatus: 'to-be-agreed',
     status: 'extension',
+    supplyStatus: 'in-house',
   },
   {
     slug: 'full-fat-flaxseed-powder',
@@ -608,5 +621,93 @@ export const PRODUCTS: Product[] = [
     ],
     specificationStatus: 'mesh-controlled',
     status: 'family',
+    supplyStatus: 'in-house',
+  },
+
+  {
+    slug: 'flaxseed-cake-powder',
+    name: 'Flaxseed Cake Powder',
+    nameZh: '亚麻籽饼粉',
+    form: 'Milled press-cake powder',
+    formZh: '压榨饼研磨粉',
+    process: 'Oil pressing; press cake; milling and sieving',
+    processZh: '压榨取油；亚麻籽饼；研磨与筛分',
+    startingFraction: 'Press cake remaining after mechanical flaxseed oil extraction',
+    startingFractionZh: '亚麻籽机械压榨取油后剩余的饼',
+    grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
+    summary:
+      'A flaxseed powder made by milling the press cake left after oil extraction. It is a cake-derived powder with residual oil, not whole-seed full-fat powder and not a defatted powder.',
+    summaryZh:
+      '亚麻籽压榨取油后，将剩余的亚麻籽饼研磨制成的粉。它是带残油的饼来源粉，不是整粒全脂粉，也不是脱脂粉。',
+    description:
+      'Flaxseed cake powder milled from the press cake after oil extraction. Confirm residual oil, particle size, moisture and the actual pressing route.',
+    processNote:
+      'The identity starts with mechanically pressed flaxseed cake. The cake is milled and screened into powder. Residual oil, particle size, moisture and the press route must be stated; a cake-derived powder is not the same as whole-seed full-fat powder. If the cake is further defatted before milling, the product belongs to the defatted powder identity instead.',
+    processNoteZh:
+      '这个身份从机械压榨后的亚麻籽饼开始，经研磨和筛分制成粉。必须说明残油、粒度、水分和压榨路线；饼来源粉不等于整粒全脂粉。如果饼在研磨前又经过脱脂，则应归入脱脂亚麻籽粉身份。',
+    buyerNotes: [
+      'Ask whether the input is press cake from a single pressing step and whether any defatting occurred before milling. The answer determines whether this is cake powder or defatted powder.',
+      'Residual oil is the main commercial difference from defatted powder. Ask for the value, method and basis, then compare the powder on the same analytical basis rather than on the name alone.',
+      'A cake-derived powder can have a different flow, oil exposure and dispersion behaviour from whole-seed powder. Run a trial with the actual powder and packaging, not only a sieve certificate.',
+    ],
+    buyerNotesZh: [
+      '先确认原料是否来自单次压榨的亚麻籽饼，以及研磨前是否又脱脂；这决定它是饼粉还是脱脂粉。',
+      '残油是与脱脂粉的主要商业差异。应索取数值、方法和基准，再按同一分析口径比较，不能只看名称。',
+      '饼来源粉的流动性、油脂暴露和分散行为可能不同于整粒粉。应使用实际粉体和包装做试验，不能只看筛分证明。',
+    ],
+    applications: ['Pet food powder blends', 'Food powder applications subject to specification', 'Further milling or blending'],
+    applicationsZh: ['宠物食品粉体复配', '按规格评估的食品粉体应用', '进一步研磨或复配'],
+    identityCaution:
+      'This is not whole-seed full-fat flaxseed powder. It is also not defatted flaxseed powder unless a further defatting step is declared. The starting material is press cake, and residual oil is part of the identity.',
+    identityCautionZh:
+      '这不是整粒全脂亚麻籽粉；除非明确声明进一步脱脂，也不是脱脂亚麻籽粉。起始原料是压榨饼，残油属于产品身份的一部分。',
+    relatedSlugs: ['defatted-flaxseed-powder', 'flaxseed-cake', 'full-fat-flaxseed-powder'],
+    specificationStatus: 'to-be-agreed',
+    status: 'core',
+    supplyStatus: 'in-house',
+  },
+  {
+    slug: 'defatted-flaxseed-powder',
+    name: 'Defatted Flaxseed Powder',
+    nameZh: '脱脂亚麻籽粉',
+    form: 'Milled defatted press-cake powder',
+    formZh: '脱脂饼研磨粉',
+    process: 'Oil pressing and defined defatting; defatted cake; milling and sieving',
+    processZh: '压榨取油与明确脱脂；脱脂饼；研磨与筛分',
+    startingFraction: 'Defatted press cake from flaxseed oil extraction',
+    startingFractionZh: '亚麻籽取油后经脱脂处理的饼',
+    grades: ['Pet food ingredient', 'Food grade'],
+    gradesZh: ['宠物食品配料', '食品级'],
+    summary:
+      'A flaxseed powder made by milling a defatted press cake. It is not whole-seed full-fat powder and not ordinary cake powder; the defatting route and residual oil must be declared.',
+    summaryZh:
+      '将脱脂后的亚麻籽饼研磨制成的粉。它不是整粒全脂粉，也不是普通饼粉；必须说明脱脂路线和残油。',
+    description:
+      'Defatted flaxseed powder milled from defatted press cake. Confirm the defatting route, residual oil, protein basis, particle size and lot evidence.',
+    processNote:
+      'The identity begins with a defatted press cake produced by a declared defatting route, then milling and screening. The route may involve additional pressing or another approved process; the actual route, residual oil and any process residue must be stated. Do not infer a low oil content from the product name.',
+    processNoteZh:
+      '这个身份从明确脱脂路线得到的亚麻籽饼开始，再经研磨和筛分。脱脂可能是进一步压榨或其他已批准工艺；实际路线、残油和过程残留必须说明。不能仅凭名称推断低油脂。',
+    buyerNotes: [
+      'Ask which defatting route was used and whether any solvent or processing aid remains relevant. The route is part of the product identity and the destination review.',
+      'Compare residual oil and protein on the same basis. A defatted powder is not automatically a better food or feed ingredient; the application and complete formula still decide suitability.',
+      'Confirm that the powder is milled from the defatted cake, not blended from whole-seed powder and a separate defatted stream.',
+    ],
+    buyerNotesZh: [
+      '要确认采用哪种脱脂路线，以及是否有溶剂或加工助剂残留需要评估；路线属于产品身份和目的国审核的一部分。',
+      '残油和蛋白应在同一基准上比较。脱脂粉不自动等于更好的食品或饲料原料，适用性仍由应用和完整配方决定。',
+      '确认粉体是由脱脂饼研磨而成，不是整粒粉与另一股脱脂物料混合。',
+    ],
+    applications: ['Pet food powder blends', 'Food powder applications subject to specification', 'Low-residual-oil formulation trials'],
+    applicationsZh: ['宠物食品粉体复配', '按规格评估的食品粉体应用', '低残油配方试验'],
+    identityCaution:
+      'This is not whole-seed full-fat powder and not ordinary cake powder. It is defined by a declared defatting route and a residual-oil specification, not by the word “defatted”.',
+    identityCautionZh:
+      '这不是整粒全脂粉，也不是普通饼粉。它由明确的脱脂路线和残油规格定义，不能只靠“脱脂”两个字。',
+    relatedSlugs: ['flaxseed-cake-powder', 'flaxseed-cake', 'full-fat-flaxseed-powder'],
+    specificationStatus: 'to-be-agreed',
+    status: 'core',
+    supplyStatus: 'in-house',
   },
 ];

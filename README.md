@@ -49,7 +49,7 @@ npm run build
 PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
 ```
 
-联系方式：`martin@dinweys.com` / `+86 13323237275`。本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
+联系方式：`sales@chinaflaxseed.com` / `+86 13323237275`。本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
 
 ## Routes
 
@@ -100,7 +100,7 @@ Flaxseed for Pet Food (5)
 Flaxseed Fractions: Hulls, Gum & Kernel (6)
 ```
 
-13 项产品身份（9 项核心 + 4 项产业链延伸）：
+15 项产品身份（11 项核心 + 4 项产业链延伸）：
 
 ```text
 brown-flaxseed
@@ -112,13 +112,15 @@ flaxseed-hulls
 flaxseed-cake
 flaxseed-oil
 flaxseed-gum
+flaxseed-cake-powder
+defatted-flaxseed-powder
 flaxseed-kernel
 flaxseed-kernel-oil
 flaxseed-hull-powder
 full-fat-flaxseed-powder
 ```
 
-九项核心产品均已列入业主提供的产品范围；四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页，规格待约定。测试版已填入演示规格值、包装、储存和 MOQ。数值仅用于网站测试，不是真实 COA。产品页与 `/standards/` 标准页已接入中国标准路径；新增 13 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
+十五项产品身份均由业主确认为自产；十一项核心产品包括原有九项加亚麻籽饼粉、脱脂亚麻籽粉，四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页。饼粉和脱脂粉的规格数值仍待约定。测试版已填入演示规格值、包装、储存和 MOQ；数值仅用于网站测试，不是真实 COA。产品页与 `/standards/` 标准页已接入中国标准路径；新增 15 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
 
 ## Content rules
 
@@ -136,11 +138,11 @@ full-fat-flaxseed-powder
 Audit object: local production build, current branch. These are build facts, not a promise that a particular deploy is live.
 
 ```text
-HTML pages: 175 (+ 404 = 176 files)
-Languages: en 87 / zh 87 / root selector 1
+HTML pages: 183 (+ 404 = 184 files)
+Languages: en 91 / zh 91 / root selector 1
 Articles: 64 (32 EN + 32 ZH)
-Product detail pages: 26 (13 identities x 2)
-Specification pages: 26 (13 x 2)
+Product detail pages: 30 (15 identities x 2)
+Specification pages: 30 (15 x 2)
 Resource pillars: 6 per language
 Broken internal links: 0
 Unreachable pages: 0
@@ -149,20 +151,20 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 Noindex pages: 0 (production build)
 Article / FAQPage schema: 64 / 64
-Markdown sidecars: 175
-llms.txt: 350 URL links (175 HTML + 175 markdown)
+Markdown sidecars: 183
+llms.txt: 366 URL links (183 HTML + 183 markdown)
 Pages with external links: 80/87 EN, 80/87 ZH
-Near-duplicate pairs: 157 (max below 0.50)
-Product schema offers: 0 (removed; no supportable per-SKU price)
+Near-duplicate pairs: 211 (max 0.483)
+Product schema offers: 30 (AggregateOffer; schema only, not visible)
 ```
 
-生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 175 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
+生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 183 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
 
 中文页面的搜索引擎描述按中文字符写作，不使用英文 140–155 字符的阈值；英文页面的 description 已按 140–155 字符校验。
 
 ## Pending owner inputs
 
-- 13 项产品中尚未提供的真实 COA、食品/饲料生产资质与目的国准入（当前为审核值）
+- 15 项产品中尚未提供的真实 COA、食品/饲料生产资质与目的国准入（当前为审核值）
 - 包装、MOQ、交期、月供应量
 - 证书编号、机构、范围、有效期
 - 籽仁油、壳粉、全脂粉三张产品实拍（籽仁已补）

@@ -70,7 +70,7 @@ const schema = [
       { '@type': 'PropertyValue', name: 'Production line area', value: SITE.productionArea },
       { '@type': 'PropertyValue', name: 'Local government key project', value: 'Yes' },
     ],
-    sameAs: SITE.sameAs,
+    ...(SITE.sameAs.length > 0 ? { sameAs: SITE.sameAs } : {}),
     knowsAbout: ['Flaxseed', 'Flaxseed powder', 'Flaxseed oil', 'Flaxseed gum', 'Pet food ingredients'],
     hasCredential: [
       { '@type': 'EducationalOccupationalCredential', name: 'ISO management system certification' },

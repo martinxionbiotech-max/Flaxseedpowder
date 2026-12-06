@@ -58,12 +58,8 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     about: [
       { label: 'National Enterprise Credit Information Publicity System (China)', href: 'https://www.gsxt.gov.cn/' },
       { label: 'Qichacha — company verification', href: 'https://www.qcc.com/' },
-      { label: 'DINWEYS — existing company site', href: 'https://dinweys.com/about-us/' },
-      { label: 'Flaxseedspro — existing flaxseed site', href: 'https://flaxseedspro.com/about/' },
     ],
     factory: [
-      { label: 'DINWEYS — existing company site', href: 'https://dinweys.com/about-us/' },
-      { label: 'Flaxseedspro — existing flaxseed site', href: 'https://flaxseedspro.com/about/' },
       { label: 'National Enterprise Credit Information Publicity System (China)', href: 'https://www.gsxt.gov.cn/' },
     ],
     certifications: [
@@ -73,8 +69,6 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: 'China Customs', href: 'http://www.customs.gov.cn/' },
     ],
     'rnd-lab': [
-      { label: 'DINWEYS — existing company site', href: 'https://dinweys.com/about-us/' },
-      { label: 'Flaxseedspro — existing flaxseed site', href: 'https://flaxseedspro.com/about/' },
       { label: 'GB/T 27341-2009 — HACCP', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FAC276BE3CC48070156D8BA81E554D5D' },
     ],
     editorial: [
@@ -91,7 +85,6 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     corrections: [
       { label: 'SAMR — national standards', href: 'https://openstd.samr.gov.cn/' },
       { label: 'NHC — GB 2762-2025 contaminant limits announcement', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
-      { label: 'DINWEYS — existing company site', href: 'https://dinweys.com/about-us/' },
     ],
   },
   zh: {
@@ -154,12 +147,8 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     about: [
       { label: '国家企业信用信息公示系统', href: 'https://www.gsxt.gov.cn/' },
       { label: '企查查 — 企业信息核验', href: 'https://www.qcc.com/' },
-      { label: 'DINWEYS 现有公司站', href: 'https://dinweys.com/about-us/' },
-      { label: 'Flaxseedspro 现有亚麻籽站', href: 'https://flaxseedspro.com/about/' },
     ],
     factory: [
-      { label: 'DINWEYS 现有公司站', href: 'https://dinweys.com/about-us/' },
-      { label: 'Flaxseedspro 现有亚麻籽站', href: 'https://flaxseedspro.com/about/' },
       { label: '国家企业信用信息公示系统', href: 'https://www.gsxt.gov.cn/' },
     ],
     certifications: [
@@ -169,8 +158,6 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
       { label: '中国海关', href: 'http://www.customs.gov.cn/' },
     ],
     'rnd-lab': [
-      { label: 'DINWEYS 现有公司站', href: 'https://dinweys.com/about-us/' },
-      { label: 'Flaxseedspro 现有亚麻籽站', href: 'https://flaxseedspro.com/about/' },
       { label: 'GB/T 27341-2009 — HACCP', href: 'https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FAC276BE3CC48070156D8BA81E554D5D' },
     ],
     editorial: [
@@ -188,7 +175,6 @@ export const REFERENCES: Record<string, Record<string, Reference[]>> = {
     corrections: [
       { label: '市场监管总局 — 国家标准', href: 'https://openstd.samr.gov.cn/' },
       { label: '国家卫健委 — GB 2762-2025 污染物限量公告', href: 'https://www.nhc.gov.cn/sps/c100088/202509/5dc5e1e2b26d4d27a7913b9e71bbe931.shtml' },
-      { label: 'DINWEYS 现有公司站', href: 'https://dinweys.com/about-us/' },
     ],
 
   },

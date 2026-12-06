@@ -1,68 +1,60 @@
 # 04 — Product identity audit
 
-**Scope:** 13 public product identities (26 pages), 13 specification sheets (26 pages), 2 prompt-required identities without public pages, plus the full-fat family page.
-
-The full matrix is in `content/product-identity-master.md`. This report states the audit conclusion, not a new product catalogue.
+**Scope:** 15 public product identities (30 pages), 15 specification sheets (30 pages), including the full-fat family page. All 15 are owner-confirmed as self-produced (2026-12-06).
 
 ## 1. Public identities
 
-| Identity | Public page | Specification | Supply status |
+| Identity | Public page | Specification | Supply |
 |---|---|---|---|
-| Brown Flaxseed | `/en/products/brown-flaxseed/` + ZH | SPEC-001 | Owner-confirmed name; in-house status **NEEDS_VERIFICATION** |
-| Golden Flaxseed | `/en/products/golden-flaxseed/` + ZH | SPEC-002 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| 40 Mesh Flaxseed Powder | `/en/products/flaxseed-powder-40-mesh/` + ZH | SPEC-003 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| 80 Mesh Flaxseed Powder | `/en/products/flaxseed-powder-80-mesh/` + ZH | SPEC-004 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| 120 Mesh Flaxseed Powder | `/en/products/flaxseed-powder-120-mesh/` + ZH | SPEC-005 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| Flaxseed Hulls | `/en/products/flaxseed-hulls/` + ZH | SPEC-006 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| Flaxseed Cake (Press Cake) | `/en/products/flaxseed-cake/` + ZH | SPEC-007 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| Flaxseed Oil | `/en/products/flaxseed-oil/` + ZH | SPEC-008 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| Flaxseed Gum | `/en/products/flaxseed-gum/` + ZH | SPEC-009 | Owner-confirmed; **NEEDS_VERIFICATION** |
-| Flaxseed Kernel | `/en/products/flaxseed-kernel/` + ZH | SPEC-010 (to be agreed) | Extension; **NOT VERIFIED** |
-| Flaxseed Kernel Oil | `/en/products/flaxseed-kernel-oil/` + ZH | SPEC-011 (to be agreed) | Extension; **NOT VERIFIED** |
-| Flaxseed Hull Powder | `/en/products/flaxseed-hull-powder/` + ZH | SPEC-012 (to be agreed) | Extension; **NOT VERIFIED** |
-| Full-Fat Flaxseed Powder (family) | `/en/products/full-fat-flaxseed-powder/` + ZH | Family page; 40/80/120 sheets control release | Owner-confirmed family; **NOT VERIFIED** |
+| Brown Flaxseed | `/en/products/brown-flaxseed/` + ZH | SPEC-001 | In-house, owner-confirmed |
+| Golden Flaxseed | `/en/products/golden-flaxseed/` + ZH | SPEC-002 | In-house |
+| 40 Mesh Flaxseed Powder | `/en/products/flaxseed-powder-40-mesh/` + ZH | SPEC-003 | In-house |
+| 80 Mesh Flaxseed Powder | `/en/products/flaxseed-powder-80-mesh/` + ZH | SPEC-004 | In-house |
+| 120 Mesh Flaxseed Powder | `/en/products/flaxseed-powder-120-mesh/` + ZH | SPEC-005 | In-house |
+| Flaxseed Hulls | `/en/products/flaxseed-hulls/` + ZH | SPEC-006 | In-house |
+| Flaxseed Cake (Press Cake) | `/en/products/flaxseed-cake/` + ZH | SPEC-007 | In-house |
+| Flaxseed Oil | `/en/products/flaxseed-oil/` + ZH | SPEC-008 | In-house |
+| Flaxseed Gum | `/en/products/flaxseed-gum/` + ZH | SPEC-009 | In-house |
+| Flaxseed Kernel | `/en/products/flaxseed-kernel/` + ZH | SPEC-010 (to be agreed) | In-house |
+| Flaxseed Kernel Oil | `/en/products/flaxseed-kernel-oil/` + ZH | SPEC-011 (to be agreed) | In-house |
+| Flaxseed Hull Powder | `/en/products/flaxseed-hull-powder/` + ZH | SPEC-012 (to be agreed) | In-house |
+| Full-Fat Flaxseed Powder (family) | `/en/products/full-fat-flaxseed-powder/` + ZH | Family page; 40/80/120 sheets control release | In-house |
+| **Flaxseed Cake Powder** | `/en/products/flaxseed-cake-powder/` + ZH | SPEC-014 (values to be agreed) | In-house |
+| **Defatted Flaxseed Powder** | `/en/products/defatted-flaxseed-powder/` + ZH | SPEC-015 (values to be agreed) | In-house |
 
-## 2. Required identities that are missing
+## 2. The two new powder identities
 
-### Expeller-pressed flaxseed cake meal
+The owner corrected the former `meal` names:
 
-The prompt requires a distinct page for `/en/products/flaxseed-cake-meal/` and `/zh/products/flaxseed-cake-meal/`. The current site has **Flaxseed Cake (Press Cake)**, which is the solid that leaves the press. A cake meal is the milled solid after pressing; it is a different delivered form. Publishing it as “flaxseed cake” would conflate two identities.
+- **Flaxseed Cake Powder / 亚麻籽饼粉**: the press cake left after flaxseed oil extraction is milled and screened into powder. Residual oil remains part of the identity. It is not whole-seed full-fat powder.
+- **Defatted Flaxseed Powder / 脱脂亚麻籽粉**: a declared defatting route produces the cake, which is then milled. It is not ordinary cake powder and not whole-seed full-fat powder.
 
-Status: **draft only, not routed**. Draft at `content/product-drafts/flaxseed-cake-meal.en.md` / `.zh.md`.
+The pages are live in the local build. Their specifications are public review templates, not released values; residual oil, protein, moisture, particle size and processing route remain “to be agreed” where data is missing. No numeric values were invented.
 
-### Defatted flaxseed meal
+## 3. Identity rules checked
 
-The prompt requires `/en/products/defatted-flaxseed-meal/` and `/zh/products/defatted-flaxseed-meal/`. No defatting route, residual-oil range, solvent/residue status or specification exists. It is not the same as expeller-pressed cake meal.
+- Whole-seed full-fat powder is not cake-derived powder: **pass**.
+- Cake powder is not defatted powder: **pass**; the residual-oil/defatting boundary is stated on both pages and specifications.
+- Hulls are not hull powder: **pass**.
+- Kernel oil is not whole-seed oil: **pass**.
+- Full-fat family is not a fourth mesh SKU: **pass**.
+- “Food grade” is not a universal certificate: **pass** in prose.
+- All 15 are self-produced: **owner-confirmed**, not independently audited for capacity or lot release.
 
-Status: **draft only, not routed**. Draft at `content/product-drafts/defatted-flaxseed-meal.en.md` / `.zh.md`.
+## 4. Remaining product-page gaps
 
-## 3. Identity rules checked against the site
+1. **Specification values**: the four extensions and two new powders still have “to be agreed” fields; release values need owner data.
+2. **Packaging / MOQ / lead time**: not published because no verified values exist.
+3. **Product FAQ**: product pages use a procurement table, not a structured FAQ. Add only when real answers exist.
+4. **Photos**: 10 of 15 identities have images. Missing: kernel oil, hull powder, full-fat powder, cake powder, defatted powder.
+5. **Capacity/stock**: no verified production capacity, inventory or lead time; self-produced is confirmed, but capacity is not.
 
-- Whole-seed full-fat powder is not press-cake meal: **pass**. Product notes and the full-fat family page distinguish them.
-- Press-cake meal is not defatted meal: **partial**. The current product page distinguishes cake from meal in prose, but no public cake-meal/defatted identities exist.
-- Hulls are not hull powder: **pass**. Separate pages and specification numbers exist.
-- Kernel oil is not whole-seed oil: **pass**. Separate pages and specifications exist.
-- Full-fat family is not a fourth mesh SKU: **pass**. The family page routes to the 40/80/120 sheets and says the selected sheet controls release.
-- “Food grade” is not a universal certificate: **pass** in prose; no universal certificate claim was found.
-- Product names and map values come from the owner-supplied range: **owner-reported**, not independently verified.
+## 5. Evidence required before a released commercial SKU page
 
-## 4. Product page content gaps
-
-The templates already contain identity, process, buyer notes, boundary, applications, a pre-order table, documents, related products and further reading. Missing or weak:
-
-1. **Supply capability** is not stated per identity, because no verified capacity, MOQ, lead time or stock status exists.
-2. **Nutritional/chemical parameters** live mostly on the specification pages; product pages link to the sheet but do not repeat ranges. This is acceptable and avoids conflicting values.
-3. **Packaging options** are generic (“confirm actual format”), not a published option list. Correct until the owner supplies packaging data.
-4. **Product-specific FAQ** is absent; the product page has a procurement table instead. Not a defect, but a structured FAQ could improve extraction once real answers exist.
-5. **Product images**: 10 of 13 identities. Missing: kernel oil, hull powder, full-fat powder. No substitute images were used.
-
-## 5. Required evidence before a product page can become a commercial SKU page
-
-- Actual manufacturing/supply route and site.
-- Released specification with value, unit, basis, method and specification type.
+- Released specification with value, unit, basis, method and type.
 - Lot COA, sampling plan and retained sample.
 - Food/feed licence scope and destination requirements.
 - Packaging, MOQ, lead time and shelf-life basis.
-- Product photo matching the identity.
+- A real photo matching the identity.
 
-Until then, the pages correctly remain **identity + review specification**, not stock or offer pages.
+Until then, the pages correctly remain **identity + review specification**, not stock or offer pages. The Product schema carries the owner-directed schema-only price range but the product page does not show it.

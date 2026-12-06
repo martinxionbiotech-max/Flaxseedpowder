@@ -420,3 +420,12 @@ Nine primary product images cover 40/80/120 mesh, cake, gum, brown seed, golden 
 - Added article date distinction (legacy 2026-12-04 vs newer 2026-12-05).
 - Added `content/company-facts-master.md`, `content/product-identity-master.md` and four draft files for cake meal / defatted meal.
 - Updated README counts and documentation; staged on `audit/master-2026-12`, not deployed.
+
+
+## Round 11 — owner identity and evidence corrections (2026-12-06)
+
+- Website is now independent: all external `sameAs`, manufacturer URL and source links to dinweys.com / flaxseedspro.com removed.
+- Product schema price restored as a schema-only AggregateOffer (CNY 4,000–7,500); product page remains price-free.
+- All 15 identities are owner-confirmed self-produced; `supplyStatus: in-house` and visible `Production: In-house`.
+- `flaxseed-cake-powder` and `defatted-flaxseed-powder` are public; the old meal drafts were removed. Both have review specifications with values marked to be agreed.
+- 183 content pages; 30 product pages; 30 specification pages; 180 breadcrumbs; 30 Product offers; 0 duplicate Home.

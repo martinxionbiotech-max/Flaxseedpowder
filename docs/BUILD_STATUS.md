@@ -1,7 +1,7 @@
 # Build status — DINWEYS Flaxseedpowder
 
-- Date: 2026-12-05
-- Build: `npm run build` → 176 files (175 HTML pages + 404), Astro 5.18.2
+- Date: 2026-12-06
+- Build: `npm run build` → 184 files (183 HTML pages + 404), Astro 5.18.2
 - Mode: production build — domain `https://chinaflaxseed.com`, canonical/hreflang/sitemap enabled
 - Source pack: `source/DINWEYS_Flaxseed_Powder_Documents_v1.zip`
 - Pack SHA-256: `b832e4feb85279357ea6e0dd72c4909decb5bf907b7cc7f9a9847cd4bb64912f`
@@ -33,14 +33,14 @@
   - editorial
   - methodology
   - corrections
-- 13 product detail routes × 2 languages:
-  - nine core forms: brown / golden flaxseed; 40 / 80 / 120 mesh powder; hulls; cake; oil; gum
+- 15 product detail routes × 2 languages:
+  - eleven core forms: brown / golden flaxseed; 40 / 80 / 120 mesh powder; hulls; cake; oil; gum; cake powder; defatted powder
   - chain extensions: kernel, kernel oil, hull powder and full-fat powder family
 - 5 resource articles × 2 languages (10 pages), each with Article + FAQPage JSON-LD
 - 3 support pages × 2 languages: Quality Assurance, Packaging & Logistics, Technical Data
 - 1 food-grade applications page × 2 languages (`/en/applications/food/`, `/zh/applications/food/`)
 - 1 standards matrix page × 2 languages (`/en/standards/`, `/zh/standards/`) with product-level standard links
-- 13 specification sheets × 2 languages (`/en/specifications/`, `/zh/specifications/`)
+- 15 specification sheets × 2 languages (`/en/specifications/`, `/zh/specifications/`)
 - 1 product-chain page × 2 languages (`/en/product-chain/`, `/zh/product-chain/`)
 - 1 process-route page × 2 languages with nine vector diagrams (`/en/process/`, `/zh/process/`)
 - 1 HACCP management framework page × 2 languages (`/en/haccp/`, `/zh/haccp/`)
@@ -48,7 +48,7 @@
 - PageView, ProductView, ProductGrid, ReferenceLinks
 - Responsive CSS design system
 - Organization / WebSite / WebPage / Breadcrumb JSON-LD
-- Organization: legal name, address, 308 employees, 20,000 m² site, USCC, customs registration, `sameAs`, `hasCredential`
+- Organization: legal name, address, 308 employees, 20,000 m² site, USCC, customs registration, no external `sameAs`, `hasCredential` owner-reported
 - AboutPage / ContactPage / Product / TechArticle / Article schema
 - Visible author and reviewer byline on resource articles
 - Footer company-site and registry verification links
@@ -61,7 +61,7 @@
 ```text
 HTTP routes: /, /en/, /zh/, all core pages, all product, specification, process and HACCP pages = 200
 Unknown route = 404
-HTML pages (site audit): 175
+HTML pages (site audit): 183
 Article pages: 64
 FAQPage pages: 64
 Broken internal links: 0
@@ -74,9 +74,9 @@ Duplicate descriptions: 0
 English descriptions: 0 outliers; all interior English descriptions are 140–155; homepage meta is 149.
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
 True external citations: 80/87 English pages, 80/87 Chinese pages; legal/contact pages intentionally have none
-Markdown sidecars: 175; HTML pages with rel=alternate markdown: 175
+Markdown sidecars: 183; HTML pages with rel=alternate markdown: 183
 Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; all WebP, no AI substitutes
-Product schema image URLs: 10 English + 10 Chinese (brown-seed gallery moved to hulls; kernel image added from owner library); offers: removed from all 26 Product nodes; no supportable per-SKU price or unit. No visible price.
+Product schema image URLs: 10 English + 10 Chinese (brown-seed gallery moved to hulls; kernel image added from owner library); offers: AggregateOffer CNY 4,000–7,500 on all 30 Product nodes, schema-only; no visible price. All 15 identities owner-confirmed self-produced.
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
 Near-duplicate pairs: 157 (max 0.485); product, article and specification families share templates, but each has product- or topic-specific notes
 ```
@@ -84,7 +84,7 @@ Near-duplicate pairs: 157 (max 0.485); product, article and specification famili
 ## Deliberately not done
 
 - Production domain / canonical / hreflang: `https://chinaflaxseed.com`.
-- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 175 URLs, `llms.txt` and 175 Markdown sidecars on the production build.
+- Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 183 URLs, `llms.txt` and 183 Markdown sidecars on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
 - Product photos: 10 real product photographs and 4 factory photographs integrated; kernel oil, hull powder and full-fat powder still need owner-supplied photos. No stock or AI substitutes.

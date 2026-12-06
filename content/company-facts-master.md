@@ -1,6 +1,6 @@
 # DINWEYS company facts master
 
-Status: **working source-of-truth, not a certificate file**. Last review: 2026-12-05.
+Status: **working source-of-truth, not a certificate file**. Last review: 2026-12-06.
 This file separates what the owner supplied, what was observed in the repository/live sites, and what still needs independent verification. It does not authorize a public claim.
 
 ## 1. Entity and contact
@@ -14,9 +14,8 @@ This file separates what the owner supplied, what was observed in the repository
 | Customs registration | 1307961A3J | `src/data/site.ts`; footer | Owner-supplied; scope/status not supplied |
 | Registered / operating address | 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China | `src/data/site.ts`; footer | Owner-supplied, not site-visited |
 | Chinese address | 河北省张家口市桥东区北方硅谷 3 号楼 | `src/data/site.ts` | Owner-supplied |
-| Contact email | martin@dinweys.com | `src/data/site.ts`; Contact page | Owner-supplied; mailbox control not tested |
+| Contact email | sales@chinaflaxseed.com | `src/data/site.ts`; Contact page | Owner-supplied; mailbox control not tested |
 | Contact phone | +86 13323237275 | `src/data/site.ts`; Contact page | Owner-supplied; not independently tested |
-| Existing public sites | dinweys.com; flaxseedspro.com; data.flaxseedspro.com | `SITE.sameAs` | Owner-linked; live HTTP checked only |
 
 ## 2. Facility and organisation
 
@@ -27,8 +26,8 @@ This file separates what the owner supplied, what was observed in the repository
 | Employees | 308 | `src/data/site.ts`; About/Factory copy | Owner-reported; no payroll/HR evidence |
 | R&D / laboratory | Department and laboratory exist; 15+ technical specialists including 3 PhD-level, per owner-provided company text | Factory / R&D pages; source documents | Owner-reported; names, qualifications and lab scope not supplied |
 | Production capacity | **NOT SUPPLIED** | — | NEEDS_VERIFICATION; do not publish a number |
-| Actual in-house manufacturing by SKU | **NOT SUPPLIED** | — | NEEDS_VERIFICATION; do not turn the product list into an in-house capability claim |
-| Contract manufacturing / sourcing / trading split | **NOT SUPPLIED** | — | NEEDS_VERIFICATION |
+| Actual in-house manufacturing by SKU | **All 15 identities owner-confirmed in-house** | Owner instruction, 2026-12-06 | Confirmed for manufacturing relationship; capacity/yield/stock still not supplied |
+| Contract manufacturing / sourcing / trading split | No split claimed; owner states all self-produced | Owner instruction, 2026-12-06 | Manufacturing relationship confirmed; SKU-level capacity still pending |
 
 ## 3. Certifications and licences
 
@@ -48,15 +47,11 @@ Rules:
 - Do not publish a certificate number until the owner supplies the certificate and approves publication.
 - Do not describe a customer’s certificate, a supplier’s certificate or an ISO claim as a product approval.
 
-## 4. Cross-site conflicts / wording to resolve
+## 4. Independence and external-site policy
 
-| Observation | Evidence | Treatment |
-|---|---|---|
-| `dinweys.com/about-us/` describes the company as a China/New Zealand/Taiwan joint venture whose “core expertise” is deep-processed potato products, while `chinaflaxseed.com` presents a flaxseed-focused manufacturer. | Live `dinweys.com/about-us/` and `src/data/site.ts`/About copy | Not necessarily a contradiction (portfolio vs brand focus), but the relationship and priority must be confirmed by the owner before “core business” wording is treated as verified. |
-| `dinweys.com` / `flaxseedspro.com` use a 4,000 m² figure; `chinaflaxseed.com` uses 20,000 m² site area and 4,000 m² production line. | Existing sites vs `site.ts` | The fields can coexist if one is site area and one is production area. Keep both labels; do not replace 20,000 with 4,000 or vice versa. Confirm both with the owner. |
-| “Dinweys Biotech Co., Ltd.” appears on the existing site; the legal entity used here is “Zhangjiakou Dingwei Biotechnology Co., Ltd.” | Live pages / `site.ts` | Treat the full Chinese legal name as the contracting entity; confirm the English trading name and invoice entity. |
-| `martin@dinweys.com` contains a personal first name; the site otherwise uses a company identity. | `site.ts` | Owner-supplied. Do not invent a `hello@` alias; if a company alias is required, create and test it before replacing. |
-| Product list includes 13 identities, while “nine core products” appears in some copy. | `products.ts`; `ProductGrid`; HACCP | “Nine core + four chain extensions” is accurate. Do not shorten it to “nine products” when the page also shows 13 identities. |
+This website is an independent site. It does not use `dinweys.com`, `flaxseedspro.com`, `data.flaxseedspro.com` or any other external site as a `sameAs`, manufacturer URL, source link or authority reference. Those domains are not part of this site's entity graph or public navigation.
+
+The company legal entity, address, USCC, customs number and contact details are owner-supplied facts from `src/data/site.ts`; they are not derived from another website. The public contact address is `sales@chinaflaxseed.com` on the independent domain. Its MX/forwarding state has not been verified; the owner must provision it. Do not invent a different alias.
 
 ## 5. What the public site may state now
 
@@ -72,7 +67,7 @@ Rules:
 3. Feed production licence: number, categories, address, issuer, dates.
 4. Customs registration scope/status (number is already public).
 5. Written confirmation of the legal entity used for contracts and invoices.
-6. Confirmation of which of the 13 identities are manufactured in-house, contract-manufactured, sourced or traded.
+6. ~~Confirmation of in-house vs contract manufacturing~~ — resolved: owner states all 15 identities are self-produced (2026-12-06).
 7. Real capacity only if the owner wants it published; otherwise keep it out.
 8. Three missing product photos: kernel oil, hull powder, full-fat powder.
 
@@ -80,5 +75,5 @@ Rules:
 
 - Registry: National Enterprise Credit Information Publicity System (GSXT) — `https://www.gsxt.gov.cn/`.
 - Standards: SAMR/openstd and NHC links in `src/data/standards.ts`; do not infer a certificate from a standard.
-- Existing public sites: `https://dinweys.com/`, `https://flaxseedspro.com/`; these are owner-linked, not independent certification.
+- No external site is used as a verification source for this independent website.
 - No bank account, personal ID or unredacted personal data belongs in this file or on the public site.

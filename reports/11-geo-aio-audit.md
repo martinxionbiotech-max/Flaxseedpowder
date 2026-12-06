@@ -4,13 +4,13 @@
 
 | Asset | Result |
 |---|---|
-| `llms.txt` | 350 absolute URLs: **175 HTML + 175 Markdown**; sitemap set difference **0** |
-| Markdown sidecars | 175 (`/…/index.md` convention) |
-| HTML `rel="alternate" type="text/markdown"` | 175 |
+| `llms.txt` | 366 absolute URLs: **183 HTML + 183 Markdown**; sitemap set difference **0** |
+| Markdown sidecars | 183 (`/…/index.md` convention) |
+| HTML `rel="alternate" type="text/markdown"` | 183 |
 | `_headers` Markdown content type | present for `/index.md` and `/*/index.md`; live response is `text/markdown; charset=utf-8` |
 | `llms-full.txt` | absent; not required by the prompt |
-| XML sitemap | 175 URLs; robots.txt points to the sitemap index |
-| JSON-LD | 175/175 pages; 0 parse errors |
+| XML sitemap | 183 URLs; robots.txt points to the sitemap index |
+| JSON-LD | 183/183 pages; 0 parse errors |
 | AI crawler rules | `robots.txt` allows all; no AI-specific block |
 | Content negotiation | **not implemented**; the `.md` URL is served, but the site does not vary HTML vs Markdown on `Accept: text/markdown` |
 
@@ -43,7 +43,7 @@ Some titles/descriptions contain `&amp;` and `&#38;` in the generated file (for 
 
 ### P3 — no `llms-full.txt`
 
-Not necessary for 175 pages; the sidecars and `llms.txt` are sufficient. Adding a large full dump would duplicate the site without a clear consumer.
+Not necessary for 183 pages; the sidecars and `llms.txt` are sufficient. Adding a large full dump would duplicate the site without a clear consumer.
 
 ## 4. Recommended changes
 
@@ -65,4 +65,4 @@ PY
 curl -sI https://chinaflaxseed.com/en/index.md | grep -i content-type
 ```
 
-Current result: `175 350 0`; Markdown content type is live.
+Current result: `183 366 0`; Markdown content type is live.

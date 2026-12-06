@@ -153,6 +153,7 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
         <span>{isZh ? '加工路线' : 'Process'}: {isZh ? product.processZh : product.process}</span>
         {meshLabel && <span>{isZh ? '目数' : 'Mesh'}: {meshLabel}</span>}
         <span class:list={['status-pill', statusClass]}>{statusLabel}</span>
+        <span>{isZh ? '生产：自产' : 'Production: In-house'}</span>
       </div>
 
       <p class="micro">{isZh ? '规格审核：DINWEYS Tech Team' : 'Specification review: DINWEYS Tech Team'}</p>
