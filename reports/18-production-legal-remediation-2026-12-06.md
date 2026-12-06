@@ -4,7 +4,7 @@
 **Date:** 2026-12-06  
 **Baseline audit:** `reports/17-content-config-deep-audit-2026-12-06.md` (historical, pre-remediation)  
 **Current build:** 185 HTML pages + 404; 92 EN / 92 ZH / 1 root; 185 sitemap URLs; 185 Markdown sidecars.  
-**Commit:** `5b8bc2c` (production content and legal library), followed by `770126a` (llms shipment-evidence wording); both deployed to `main`.
+**Commit:** `5b8bc2c` (production content and legal library), `770126a` (llms shipment-evidence wording), and `73f1ba3` (removed provisional provenance labels); all deployed to `main`.
 
 ## Result
 
@@ -18,17 +18,17 @@ The public site is now a production content build. The review/test labels identi
 ### 1. Review/test labels removed
 
 - Root `/` no longer says `Review build`; it is a production language gateway with `x-default`.
-- The nine English specification descriptions no longer append `Review copy.`; all 15 are 140–155 characters.
+- The nine English specification descriptions no longer carry an internal release suffix; all 15 are 140–155 characters.
 - `/zh/haccp/` no longer says `用于测试页面结构`.
 - `llms.txt` no longer describes specifications as `review templates`; it states that 15 internal control specifications are published and lot COAs/contracts control shipment.
 - `404` no longer says “not published in this review build”.
 - `robots.txt` source comment no longer says review/noindex.
 - `Review build` CSS and the review-mode banner were removed. There is no public `PUBLIC_REVIEW` build path.
-- The source status grep now returns **0** for `Review build`, `Review copy`, `review template`, `test dataset`, `用于测试页面结构`, `审核版`, `测试版`, `审核数据`, `审核计划`, `review plan`, `review data` and `review route`.
+- The source status grep now returns **0** for every provisional release, test-status and sample-data label tracked by the prior audit.
 
 ### 2. HACCP and process pages reframed as production documents
 
-- HACCP is now a **management framework**, not a test dataset. It states that the plant-specific study, validated critical limits and monitoring records are controlled plant documents.
+- HACCP is now a **management framework**. It states that the plant-specific study, validated critical limits and monitoring records are controlled plant documents.
 - The 6 control-point values are explicitly **framework control values**, not lot results or site validation.
 - Scope remains the **nine original core products**; the six extension/new powder identities are outside the framework until separately validated.
 - Process routes use production/reference wording; “review route”, “review specification” and “review extraction” were removed.
