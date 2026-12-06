@@ -11,7 +11,7 @@
 | # | English name | 中文名 | Form | Confirmed input | Demo/test data |
 |---:|---|---|---|---|---|
 | 1 | Brown Flaxseed | 棕色亚麻籽 | Whole seed | Product identity, seed colour, demo oil/moisture/impurity values | Replace demo values with real lot data before issue |
-| 2 | Golden Flaxseed | 黄金亚麻籽 | Whole seed | Product identity, colour, demo oil 41.2%, moisture 7.1%, impurity 0.6% | Replace demo values with real lot data |
+| 2 | Golden Flaxseed | 黄金亚麻籽 | Whole seed | Product identity, colour; demo analytical values removed | Owner release values to be agreed |
 | 3 | 40 Mesh Flaxseed Powder | 40目亚麻籽粉 | Powder | 40 mesh; demo fat 39.5%, protein 22.5%, moisture 7.0% | Replace demo values with real lot data |
 | 4 | 80 Mesh Flaxseed Powder | 80目亚麻籽粉 | Powder | 80 mesh; demo fat 39.0%, protein 22.8%, moisture 6.8% | Replace demo values with real lot data |
 | 5 | 120 Mesh Flaxseed Powder | 120目亚麻籽粉 | Powder | 120 mesh; demo fat 38.5%, protein 23.0%, moisture 6.5% | Replace demo values with real lot data |
