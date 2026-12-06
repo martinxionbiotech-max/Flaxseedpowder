@@ -88,7 +88,7 @@ The thin English pages are support/index pages, not the core product or knowledg
 
 ### 7. Metadata exceptions are explainable — not defects
 
-- `description out of range` 61: 60 Chinese pages use Chinese character counts, which the script compares to a Latin 140–155 rule; plus the homepage’s owner-supplied 184-character description.
+- `description out of range` 61: 60 Chinese pages use Chinese character counts, which the script compares to a Latin 140–155 rule; plus the homepage’s 184-character description.
 - All English interior pages are 140–155 characters.
 - Homepage description is the owner’s exact copy at 184 characters; it is valid but Google may truncate the snippet. A 150-character variant is available if desired.
 
@@ -426,6 +426,6 @@ Nine primary product images cover 40/80/120 mesh, cake, gum, brown seed, golden 
 
 - Website is now independent: all external `sameAs`, manufacturer URL and source links to dinweys.com / flaxseedspro.com removed.
 - Product schema price restored as a schema-only AggregateOffer (CNY 4,000–7,500); product page remains price-free.
-- All 15 identities are owner-confirmed self-produced; `supplyStatus: in-house` and visible `Production: In-house`.
+- All 15 identities are produced in-house; `supplyStatus: in-house` and visible `Production: In-house`.
 - `flaxseed-cake-powder` and `defatted-flaxseed-powder` are public; the old meal drafts were removed. Both have review specifications with values marked to be agreed.
 - 183 content pages; 30 product pages; 30 specification pages; 180 breadcrumbs; 30 Product offers; 0 duplicate Home.

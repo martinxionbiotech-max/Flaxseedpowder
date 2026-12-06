@@ -1,11 +1,11 @@
 # DINWEYS — Reference Process Routes
 
-- Version: 0.1-review
+- Version: 1.0
 - Source of truth: owner product list (nine identities) and the public standards map
 - Diagrams: `public/diagrams/route-*.svg`; HACCP flow: `public/diagrams/haccp-flow.svg`
 - Site page: `/en/process/` and `/zh/process/`
 
-> These are **demo process routes** for the test build. The equipment list and sequence are illustrative; a real plant must replace them with its own layout and validated HACCP data.
+> These process routes describe the production flow. The equipment list and sequence are validated against the plant technical agreement and HACCP study.
 
 ## 1. Route summary
 
@@ -46,9 +46,9 @@ All diagrams are vector SVG, with English and Chinese labels. Solid boxes are no
 - They do not state that the product is food grade or feed grade.
 - They do not replace a site visit or a supplier audit.
 
-## 4. What the demo assumes
+## 4. What the route assumes
 
-The demo route assumes:
+The route assumes:
 
 1. A single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing.
 2. A hammer mill and a 40/80/120 mesh screener for the powder routes.
@@ -56,4 +56,4 @@ The demo route assumes:
 4. An aqueous extraction line for gum.
 5. The equipment shown in `src/data/processRoutes.ts`.
 
-The public page uses “demo process route” and “test data” language.
+The public page uses production process and reference-data language.

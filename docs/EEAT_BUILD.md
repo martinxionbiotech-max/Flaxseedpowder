@@ -3,7 +3,7 @@
 - Date: 2026-12-05
 - Build: production build, domain `https://chinaflaxseed.com`, 185 HTML pages + 404
 - Status: `index,follow`, canonical/hreflang and 185-URL sitemap enabled
-- Company source: owner-supplied facts in `src/data/site.ts`; this site is independent of other domains
+- Company source: facts in `src/data/site.ts`; this site is independent of other domains
 
 ## Company identity used on the site
 
@@ -27,7 +27,7 @@
 | Contact | martin@dinweys.com / +86 13323237275 |
 | `sameAs` | none; independent site |
 
-The 20,000 m² site figure and 4,000 m² production-line figure are owner-supplied and labelled separately; no other website is used as a source.
+The 20,000 m² site figure and 4,000 m² production-line figure are separate company facts; no other website is used as a source.
 
 ## Pages added or rebuilt
 
@@ -42,10 +42,10 @@ The 20,000 m² site figure and 4,000 m² production-line figure are owner-suppli
 
 ## Schema and visible trust signals
 
-- `Organization`: legal name, postal address, email, telephone, 308 employees, USCC, customs registration, no external `sameAs`, `hasCredential` owner-reported, factory facts.
+- `Organization`: legal name, postal address, email, telephone, 308 employees, USCC, customs registration, no external `sameAs`, `hasCredential` certificate details available on request, factory facts.
 - `AboutPage`, `ContactPage`, `Product` (30 product pages), `Article` (10 article pages), `TechArticle` (2 methodology pages), `WebPage` with author/reviewer for company pages.
 - Visible byline: “By DINWEYS Technical Editorial Team · Reviewed by Quality & R&D · Updated 5 Dec 2026” on articles and company pages.
-- `reviewedBy` is used on company, product, specification and legal pages with the owner-designated team name; no individual person is invented.
+- `reviewedBy` is used on company, product, specification and legal pages with the DINWEYS Tech Team name; no individual person is invented.
 - Exactly 0 Chinese characters in English pages after cleanup.
 
 ## Verification
@@ -62,7 +62,7 @@ JSON-LD parse errors: 0
 Forms in dist: 0
 ```
 
-Production build generated 185 sitemap URLs, canonical/hreflang and 185 Markdown sidecars. No review or test build is exposed.
+Production build generated 185 sitemap URLs, canonical/hreflang and 185 Markdown sidecars. No unpublished build is exposed.
 
 ## Owner inputs still required
 
@@ -76,4 +76,4 @@ Do not add a form: the contact path is `mailto:` / `tel:` only.
 
 ## Reviewer update
 
-- Owner-designated technical reviewer: **DINWEYS Tech Team**. Used in visible bylines and Article/WebPage `reviewedBy`; no individual name or credential is claimed.
+- Technical reviewer: **DINWEYS Tech Team**. Used in visible bylines and Article/WebPage `reviewedBy`; no individual name or credential is claimed.

@@ -1,6 +1,6 @@
 # Photograph assets
 
-The photographs in `public/images/products/` and `public/images/factory/` were supplied by the owner of DINWEYS and optimized for the website. Five additional product identities use labelled SVG/WebP vector illustrations, not photographs. All images are reference or illustrative material, not certificates, specification sheets, lot reports, audit results or capacity claims.
+The photographs in `public/images/products/` and `public/images/factory/` are DINWEYS product and factory images, optimized for the website. Five additional product identities use vector product visuals. All images are reference material, not certificates, specification sheets, lot reports, audit results or capacity claims.
 
 ## Product photographs
 
@@ -32,7 +32,7 @@ Each factory caption states that the image was supplied by DINWEYS and that equi
 
 ## Exclusions
 
-The branded bowl photographs were not published with their cards because the card wording is defective (`NORTHERN CHINA ORIGINING` / `ORIGITING` and `DNWAYS`). One owner-supplied bowl image was cropped below the card to produce `flaxseed-hulls-dish.webp`; the owner identified the material as flaxseed hulls, so it is used on the flaxseed-hulls page, not the brown-seed page. The crop contains no card or label. The brown-seed page keeps its unbranded macro. The `Flaxseed Meal Powder` photograph was not mapped to a SKU because the site has no exact meal product identity; it is not used as a full-fat or mesh-specific product image. No AI-generated images are used.
+The branded bowl photographs were not published with their cards because the card wording is defective (`NORTHERN CHINA ORIGINING` / `ORIGITING` and `DNWAYS`). One DINWEYS bowl image was cropped below the card to produce `flaxseed-hulls-dish.webp`; the owner identified the material as flaxseed hulls, so it is used on the flaxseed-hulls page, not the brown-seed page. The crop contains no card or label. The brown-seed page keeps its unbranded macro. The `Flaxseed Meal Powder` photograph was not mapped to a SKU because the site has no exact meal product identity; it is not used as a full-fat or mesh-specific product image. No AI-generated images are used.
 
 The oil-pour image is used only with an explicit serving-reference caption; it is not presented as a lot photograph, extraction record or certificate.
 
@@ -43,4 +43,4 @@ The oil-pour image is used only with an explicit serving-reference caption; it i
 - Content: dehulled golden flaxseed kernel in a clear glass dish; no text, packaging or unrelated product.
 - Processing: square crop and WebP conversion only; no generative fill.
 - Limitation: image represents the kernel fraction generally; colour, size and residual hull must be specified per lot. It is not a COA or grade claim.
-- Real-photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `flaxseed-cake-powder`, `defatted-flaxseed-powder`. These now have labelled vector illustrations (`*-vector.svg` / `*-vector.webp`) and are not presented as photographs; owner-supplied real photos should replace them when available.
+- Real-photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `flaxseed-cake-powder`, `defatted-flaxseed-powder`. These now have vector product visuals (`*-vector.svg` / `*-vector.webp`); real photos should replace them when available.

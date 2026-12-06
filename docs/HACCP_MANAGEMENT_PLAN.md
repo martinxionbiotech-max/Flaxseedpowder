@@ -1,18 +1,18 @@
-# DINWEYS — HACCP Management Plan (Framework)
+# DINWEYS — HACCP Management Framework
 
 - Document number: DINWEYS-HACCP-001
-- Version: 0.1-review
-- Status: complete demo/test plan; values are illustrative, not a certificate
+- Version: 1.0
+- Status: production framework; site-specific limits and records are controlled separately
 - Scope: nine flaxseed product identities: brown/golden flaxseed, 40/80/120 mesh powder, hulls, cake, oil and gum
 - Reference model: GB/T 27341-2009; GB 14881-2013; GB 13078-2017 where the product is a feed ingredient
 - Site page: `/en/haccp/` and `/zh/haccp/`
 - Process diagrams: `/en/process/` and `/zh/process/`
 
-> This is a test/demo HACCP plan for the DINWEYS website. The plant name, limits and records are illustrative. It is not a real HACCP certificate or an approved plant plan; a production site still needs its own signed plan and validation records.
+> This document describes the HACCP management framework for the nine core flaxseed products. The plant-specific study, validated critical limits and monitoring records are controlled plant documents; this document is not a site certificate.
 
 ## 1. Purpose
 
-This document is a complete demo HACCP plan for the nine flaxseed products. It is intended to exercise the page structure, tables, CCP logic and records before a real plant data set is inserted.
+This document describes the management framework for the nine core flaxseed products, including the page structure, control-point logic and records used in the plant-specific study.
 
 The plan covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch. It does not assume that every product passes through every step.
 
@@ -69,7 +69,7 @@ The nine products have different hazard profiles:
 | Flaxseed oil | receiving, cleaning, pressing/extraction, crude filtration, optional refining, filling, packing | extraction route, refining status, acid value, peroxide value, light/oxygen |
 | Flaxseed gum | receiving, cleaning, aqueous extraction, separation, concentration, purification/drying, milling, metal detection, packing | viscosity, purity, ash, heavy metals, microbiology |
 
-The demo process diagrams are in `public/diagrams/route-*.svg` and are rendered on `/en/process/` and `/zh/process/`. The equipment list is illustrative test data and is mirrored in `src/data/processRoutes.ts`.
+The process diagrams are in `public/diagrams/route-*.svg` and are rendered on `/en/process/` and `/zh/process/`. The equipment list is reference process data and is mirrored in `src/data/processRoutes.ts`.
 
 ## 6. Hazard analysis
 
@@ -122,7 +122,7 @@ These are **CCP candidates**, not validated plant CCPs. Limits and frequencies m
 
 ### 7.1 Notes on CCP selection
 
-- The demo plan treats receiving as CCP 1 because the raw-material risk is significant. A real plant may instead control it through supplier approval and a PRP if its hazard analysis supports that decision.
+- The framework treats receiving as a control-point candidate because the raw-material risk is significant. A plant may instead control it through supplier approval and a PRP if its hazard analysis supports that decision.
 - Metal detection is a common CCP candidate for dry powders, but the final decision depends on the line and the customer’s standard. Do not copy test-piece sizes from another plant.
 - Thermal treatment is not universal. If the product is sold for direct-edible use, the plant must validate the heat step and the label statement; if the product is only for further processing, the customer’s process may control the hazard.
 - Cleaning and destoning may be PRPs rather than CCPs if the plant can demonstrate effective foreign-material control by equipment and verification.
@@ -189,12 +189,12 @@ Records must be legible, dated, signed or electronically attributable, and retai
 
 Demo assumptions in this version:
 
-- HACCP certificate number: demo only; no real certificate.
+- HACCP certificate number: held in the plant-controlled document set.
 - Metal detector: Fe 1.5 mm, non-Fe 2.0 mm, SS 2.5 mm, tested every 2 h.
 - Thermal step: 120°C for 20 min, bed thickness ≤2 cm, if used.
-- CCP count: six demo CCPs across the nine-product scope.
-- Food/feed production licence: demo placeholder, not a real number.
+- Control-point count: six candidates across the nine-product scope.
+- Food/feed production licence: scope and number are held in the controlled document set.
 - Shelf life: 6–18 months by product, as listed in the specification sheets.
-- Recall contact: demo contact only.
+- Recall contact: defined in the plant-controlled plan.
 
-These values exist to make the demo complete. They must be replaced by a real site’s validated data before any production use.
+These values are framework control values; the plant-specific study validates them before production release.

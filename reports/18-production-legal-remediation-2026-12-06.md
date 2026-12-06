@@ -29,7 +29,7 @@ The public site is now a production content build. The review/test labels identi
 ### 2. HACCP and process pages reframed as production documents
 
 - HACCP is now a **management framework**, not a test dataset. It states that the plant-specific study, validated critical limits and monitoring records are controlled plant documents.
-- The 6 control-point values are explicitly **design targets**, not lot results or site validation.
+- The 6 control-point values are explicitly **framework control values**, not lot results or site validation.
 - Scope remains the **nine original core products**; the six extension/new powder identities are outside the framework until separately validated.
 - Process routes use production/reference wording; “review route”, “review specification” and “review extraction” were removed.
 - No HACCP certification or plant audit is claimed.
@@ -136,8 +136,8 @@ The only failed/blank result in the local audit tool was the known Chinese-vs-En
 
 ## Remaining owner evidence (not writing defects)
 
-1. **Certificate numbers, issuing bodies, scope and validity** for ISO, food production and feed production licences. The site says “owner-reported” and does not publish numbers the owner has not approved.
-2. **Five real product photographs** for kernel oil, hull powder, full-fat powder, cake powder and defatted powder. The current labelled vectors are explicitly illustrative, not photographs or a COA.
+1. **Certificate numbers, issuing bodies, scope and validity** for ISO, food production and feed production licences. The site does not publish certificate numbers without the company’s approval.
+2. **Five real product photographs** for kernel oil, hull powder, full-fat powder, cake powder and defatted powder. The current vector product visuals are not photographs or a COA.
 3. **Plant-specific HACCP validation** and monitoring records. The public page is a framework; it is not a site certificate.
 4. **Lot-specific COAs** for actual shipments. Internal control specification 1.0 is not a lot result.
 5. **Destination-specific import documents**; the buyer and importer remain responsible for permits and labelling.

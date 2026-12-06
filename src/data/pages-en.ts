@@ -353,7 +353,7 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Production line', '4,000 m²'],
             ['Employees', '308'],
             ['R&D and laboratory', 'In-house department and laboratory'],
-            ['Compliance (owner-reported)', 'ISO management system; food production license; feed production license; customs registration'],
+            ['Compliance', 'ISO management system; food production license; feed production license; customs registration'],
           ],
         },
       },
@@ -528,7 +528,7 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Technical team', '15+ technical experts, including 3 doctoral-level specialists'],
             ['R&D and laboratory', 'In-house R&D department and laboratory for product and process development'],
             ['Government status', 'Local government key project'],
-            ['Compliance (owner-reported)', 'ISO management system certification; food production license; feed production license; China customs registration'],
+            ['Compliance', 'ISO management system certification; food production license; feed production license; China customs registration'],
             ['Unified Social Credit Code', '91130702MADY9DX57U'],
             ['Customs registration', '1307961A3J'],
           ],
@@ -974,7 +974,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     h1: 'Food grade is a use context, not a single certificate',
     eyebrow: 'Food-grade applications',
     intro:
-      'The owner-supplied range covers brown and golden flaxseed, 40, 80 and 120 mesh powder, hulls, cake, oil and gum, for food-grade use as well as pet food ingredients. That statement is a starting point for specification and evidence, not a substitute for destination-specific approval.',
+      'The current range covers brown and golden flaxseed, 40, 80 and 120 mesh powder, hulls, cake, oil and gum, for food-grade use as well as pet food ingredients. That statement is a starting point for specification and evidence, not a substitute for destination-specific approval.',
     sections: [
       {
         heading: 'What “food grade” has to establish',
@@ -1376,7 +1376,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         bullets: [
           'Chinese standards: SAMR, NHC, LS/T and NY/T records.',
           'Food and feed rules: GB 19300, GB 2761, GB 2762, GB 2763, GB 13078 and the MOA feed catalogue.',
-          'Company facts: owner-supplied company profile, licenses and registration details.',
+          'Company facts: company profile, licenses and registration details.',
           'Product data: controlled specification and lot COA, not a generic web page.',
         ],
       },

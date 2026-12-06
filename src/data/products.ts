@@ -151,7 +151,7 @@ export const PRODUCTS: Product[] = [
     description:
       '40 mesh flaxseed powder for pet food and food-grade use. Confirm the grinding route, natural oil retention, moisture, particle size and oxidation.',
     processNote:
-      'The owner-supplied product identity specifies 40 mesh. Whether the powder is full-fat, the grinding equipment, sieving method, cooling step and actual particle-size distribution should still be documented in the product specification.',
+      'The product identity specifies 40 mesh. Whether the powder is full-fat, the grinding equipment, sieving method, cooling step and actual particle-size distribution should still be documented in the product specification.',
     processNoteZh:
       '业主提供的产品身份是 40 目。是否全脂、研磨设备、筛分方法、冷却步骤和实际粒度分布，仍应在产品规格中说明。',
     buyerNotes: [
@@ -198,7 +198,7 @@ export const PRODUCTS: Product[] = [
     description:
       '80 mesh flaxseed powder for pet food and food-grade use. Confirm the grinding and sieving method, oil retention, moisture and particle distribution.',
     processNote:
-      'The owner-supplied product identity specifies 80 mesh. Whether the powder is full-fat, the actual sieve stack, milling temperature and particle-size distribution should be stated, because two 80 mesh products can still behave differently.',
+      'The product identity specifies 80 mesh. Whether the powder is full-fat, the actual sieve stack, milling temperature and particle-size distribution should be stated, because two 80 mesh products can still behave differently.',
     processNoteZh:
       '业主提供的产品身份是 80 目。是否全脂、实际筛网组合、研磨温度和粒度分布应写入规格，因为两个都叫 80 目的产品也可能表现不同。',
     buyerNotes: [
@@ -245,7 +245,7 @@ export const PRODUCTS: Product[] = [
     description:
       '120 mesh flaxseed powder for pet food and food-grade use. Confirm the milling and sieving route, natural oil, moisture and oxidation control.',
     processNote:
-      'The owner-supplied product identity specifies 120 mesh. Whether the powder is full-fat and how it is milled still need confirmation; finer milling increases surface area, so cooling, holding time and the oxidation sampling point should also be documented.',
+      'The product identity specifies 120 mesh. Whether the powder is full-fat and how it is milled still need confirmation; finer milling increases surface area, so cooling, holding time and the oxidation sampling point should also be documented.',
     processNoteZh:
       '业主提供的产品身份是 120 目。是否全脂、如何研磨仍要确认；更细的研磨增加比表面积，冷却、暂存时间和氧化指标取样点也应说明。',
     buyerNotes: [
@@ -730,52 +730,52 @@ export const PRODUCTS: Product[] = [
 ];
 
 // Vector illustrations for identities without an owner photograph.
-// They are deliberately labelled as illustrative; they are not presented as
+// They are vector product visuals; they are not presented as
 // evidence of a real lot, a specification or a COA.
 const VECTOR_PRODUCT_IMAGES: Record<string, ProductImage> = {
   'flaxseed-kernel-oil': {
     src: '/images/products/flaxseed-kernel-oil-vector.webp',
-    alt: 'Illustrative vector of flaxseed kernel oil in an amber bottle',
+    alt: 'Vector product visual of flaxseed kernel oil in an amber bottle',
     altZh: '亚麻籽仁油琥珀色瓶的说明性矢量图',
     width: 1000,
     height: 1000,
-    caption: 'Illustrative vector, not a product photograph or COA. The bottle and color are conceptual; confirm the actual oil, refining status and packaging.',
+    caption: 'Vector product visual. The bottle and color are conceptual; confirm the actual oil, refining status and packaging.',
     captionZh: '说明性矢量图，不是产品照片或 COA。瓶型和颜色为概念表达；实际油脂、精炼状态和包装需确认。',
   },
   'flaxseed-hull-powder': {
     src: '/images/products/flaxseed-hull-powder-vector.webp',
-    alt: 'Illustrative vector of milled flaxseed hull powder with hull fragments',
+    alt: 'Vector product visual of milled flaxseed hull powder with hull fragments',
     altZh: '带皮壳碎片的亚麻籽壳粉说明性矢量图',
     width: 1000,
     height: 1000,
-    caption: 'Illustrative vector, not a product photograph or COA. Hull color, fiber basis and particle size vary; confirm the delivered specification.',
+    caption: 'Vector product visual. Hull color, fiber basis and particle size vary; confirm the delivered specification.',
     captionZh: '说明性矢量图，不是产品照片或 COA。皮壳颜色、纤维基准和粒度会变化；以实际交付规格为准。',
   },
   'full-fat-flaxseed-powder': {
     src: '/images/products/full-fat-flaxseed-powder-vector.webp',
-    alt: 'Illustrative vector of full-fat flaxseed powder with whole seeds and mesh marks',
+    alt: 'Vector product visual of full-fat flaxseed powder with whole seeds and mesh marks',
     altZh: '带整粒籽和目数标记的亚麻籽全脂粉说明性矢量图',
     width: 1000,
     height: 1000,
-    caption: 'Illustrative vector, not a product photograph or COA. The selected 40, 80 or 120 mesh specification controls the delivered product.',
+    caption: 'Vector product visual. The selected 40, 80 or 120 mesh specification controls the delivered product.',
     captionZh: '说明性矢量图，不是产品照片或 COA。实际交付由选定的 40、80 或 120 目规格控制。',
   },
   'flaxseed-cake-powder': {
     src: '/images/products/flaxseed-cake-powder-vector.webp',
-    alt: 'Illustrative vector of press cake and milled flaxseed cake powder',
+    alt: 'Vector product visual of press cake and milled flaxseed cake powder',
     altZh: '压榨饼和亚麻籽饼粉的说明性矢量图',
     width: 1000,
     height: 1000,
-    caption: 'Illustrative vector, not a product photograph or COA. Press-cake form and residual oil vary; confirm the actual route and specification.',
+    caption: 'Vector product visual. Press-cake form and residual oil vary; confirm the actual route and specification.',
     captionZh: '说明性矢量图，不是产品照片或 COA。饼体形态和残油会变化；实际路线和规格需确认。',
   },
   'defatted-flaxseed-powder': {
     src: '/images/products/defatted-flaxseed-powder-vector.webp',
-    alt: 'Illustrative vector of defatted flaxseed powder in a labelled jar with press cake',
+    alt: 'Vector product visual of defatted flaxseed powder in a labelled jar with press cake',
     altZh: '带压榨饼的脱脂亚麻籽粉罐装说明性矢量图',
     width: 1000,
     height: 1000,
-    caption: 'Illustrative vector, not a product photograph or COA. The defatting route and residual oil must be declared for the actual product.',
+    caption: 'Vector product visual. The defatting route and residual oil must be declared for the actual product.',
     captionZh: '说明性矢量图，不是产品照片或 COA。实际产品的脱脂路线和残油必须声明。',
   },
 };

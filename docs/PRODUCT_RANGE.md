@@ -1,7 +1,7 @@
 # DINWEYS — Product Range and Commercial Terms
 
-- Source of truth: owner product list, updated 2026-12-06
-- Status: 15 product identities; all owner-confirmed in-house
+- Source: product master list, updated 2026-12-06
+- Status: 15 product identities; in-house production
 - Public mode: indexed production build (185 pages)
 - Specification version: 1.0 internal control
 - Standards: see `docs/STANDARDS_MATRIX.md` and `/standards/`; not every product has a dedicated GB product standard
@@ -26,7 +26,7 @@
 | 14 | Flaxseed Cake Powder | 亚麻籽饼粉 | Powder | Press cake; milling and sieving; 80 mesh |
 | 15 | Defatted Flaxseed Powder | 脱脂亚麻籽粉 | Powder | Defatted cake; milling and sieving; 80 mesh |
 
-All 15 identities are **owner-confirmed in-house**. The 40/80/120 mesh products are separate delivered identities; the full-fat family page is an entry point, not a fourth mesh.
+All 15 identities are produced **in-house**. The 40/80/120 mesh products are separate delivered identities; the full-fat family page is an entry point, not a fourth mesh.
 
 ## Internal control specifications
 

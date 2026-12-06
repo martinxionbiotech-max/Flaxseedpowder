@@ -46,7 +46,7 @@ export const HACCP_EN: HaccpText = {
       heading: 'Scope and status',
       body: [
         'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine original core product identities. Different product forms do not share the same hazard profile. The six extension and newer powder identities are outside this framework; they require separate process validation and a HACCP study before coverage is claimed.',
-        'The control targets below are design targets for the framework. The signed plant HACCP study, equipment validation and monitoring records control release; a value is not a lot result unless it appears in the lot record.',
+        'The control values below are framework control values. The signed plant HACCP study, equipment validation and monitoring records control release; a value is not a lot result unless it appears in the lot record.',
       ],
       bullets: [
         'GB/T 27341-2009: general HACCP requirements for food processing plants.',
@@ -86,7 +86,7 @@ export const HACCP_EN: HaccpText = {
     {
       heading: 'Control-point logic — framework',
       body: [
-        'The vertical flow below combines the framework’s control-point schedule with the hazard, control, target, monitoring, corrective-action and verification fields. The values are design targets for the nine original core products; the plant-specific HACCP study validates the line, equipment and customer requirements.',
+        'The vertical flow below combines the framework’s control-point schedule with the hazard, control, target, monitoring, corrective-action and verification fields. The values are framework control values for the nine original core products; the plant-specific HACCP study validates the line, equipment and customer requirements.',
         'Metal detection, thermal treatment and sealing are common CCP candidates, but the final decision depends on the product, process, equipment and customer requirement.',
       ],
     },
@@ -100,7 +100,7 @@ export const HACCP_EN: HaccpText = {
     {
       heading: 'Framework assumptions and boundaries',
       body: [
-        'This framework assumes a single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing. The thermal step is shown as an option for direct-edible seed. The plant-specific study validates equipment, line layout, critical limits and monitoring frequencies; the values shown are design targets, not a lot result.',
+        'This framework assumes a single dry-processing line with air-screen cleaning, destoning, magnetic separation, milling or pressing, metal detection and 25 kg packing. The thermal step is shown as an option for direct-edible seed. The plant-specific study validates equipment, line layout, critical limits and monitoring frequencies; the values shown are framework control values, not a lot results.',
       ],
     },
   ],

@@ -93,7 +93,7 @@ const evidenceNote = product.status === 'extension'
         : 'This page defines the full-fat powder family. The selected 40, 80 or 120 mesh product and specification control delivery; the family page is not a fourth powder identity.')
     : (isZh
         ? '产品名称和目数来自业主提供的产品清单；页面规格为 DINWEYS 内控值，不是批次 COA。未提供证书时不写认证。'
-        : 'Product names and mesh values come from the owner-supplied range. Page specifications are DINWEYS internal control values, not a lot COA. No certificate claim without a certificate.');
+        : 'Product names and mesh values come from the current range. Page specifications are DINWEYS internal control values; the lot COA controls the shipment.');
 const documentsNote = product.status === 'extension'
   ? (isZh
       ? '这个延伸身份已有内控规格；规格、包装和 MOQ 可用于询盘，实际发货仍需要批次 COA 和目的国文件。'

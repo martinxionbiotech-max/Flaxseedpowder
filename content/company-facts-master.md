@@ -1,7 +1,7 @@
 # DINWEYS company facts master
 
 Status: **working source-of-truth, not a certificate file**. Last review: 2026-12-06.
-This file separates what the owner supplied, what was observed in the repository/live sites, and what still needs independent verification. It does not authorize a public claim.
+This file separates company facts, repository/live-site observations and items that still need independent verification. It does not authorize a public claim beyond the written company facts.
 
 ## 1. Entity and contact
 
@@ -26,7 +26,7 @@ This file separates what the owner supplied, what was observed in the repository
 | Employees | 308 | `src/data/site.ts`; About/Factory copy | Owner-reported; no payroll/HR evidence |
 | R&D / laboratory | Department and laboratory exist; 15+ technical specialists including 3 PhD-level, per owner-provided company text | Factory / R&D pages; source documents | Owner-reported; names, qualifications and lab scope not supplied |
 | Production capacity | **NOT SUPPLIED** | — | NEEDS_VERIFICATION; do not publish a number |
-| Actual in-house manufacturing by SKU | **All 15 identities owner-confirmed in-house** | Owner instruction, 2026-12-06 | Confirmed for manufacturing relationship; capacity/yield/stock still not supplied |
+| Actual in-house manufacturing by SKU | **All 15 identities produced in-house** | Owner instruction, 2026-12-06 | Confirmed for manufacturing relationship; capacity/yield/stock still not supplied |
 | Contract manufacturing / sourcing / trading split | No split claimed; owner states all self-produced | Owner instruction, 2026-12-06 | Manufacturing relationship confirmed; SKU-level capacity still pending |
 
 ## 3. Certifications and licences
@@ -51,13 +51,13 @@ Rules:
 
 This website is an independent site. It does not use `dinweys.com`, `flaxseedspro.com`, `data.flaxseedspro.com` or any other external site as a `sameAs`, manufacturer URL, source link or authority reference. The only public `dinweys.com` string is the owner-operated brand contact email `martin@dinweys.com`; `flaxseedspro.com` does not appear.
 
-The company legal entity, address, USCC, customs number and contact details are owner-supplied facts from `src/data/site.ts`; they are not derived from another website. The public contact address is `martin@dinweys.com`, the owner-operated DINWEYS brand mailbox. It is a contact channel, not a `sameAs`, manufacturer or source link. `flaxseedspro.com` is not used at all.
+The company legal entity, address, USCC, customs number and contact details are company facts in `src/data/site.ts`; they are not derived from another website. The public contact address is `martin@dinweys.com`, the owner-operated DINWEYS brand mailbox. It is a contact channel, not a `sameAs`, manufacturer or source link. `flaxseedspro.com` is not used at all.
 
 ## 5. What the public site may state now
 
-- The legal name, USCC, customs registration and address as **owner-supplied company information**, with a verification route.
+- The legal name, USCC, customs registration and address as **company information**, with a verification route.
 - “Owner reports” / “company states” for ISO, food and feed licences, until documents are supplied.
-- Product identity definitions, process logic and specification review values that are visibly labelled as review data.
+- Product identity definitions, process logic and internal control specification 1.0 values.
 - That no certificate number, COA, customer case, capacity, MOQ, lead time or price is published as verified unless it appears in the owner document pack.
 
 ## 6. Owner inputs still needed

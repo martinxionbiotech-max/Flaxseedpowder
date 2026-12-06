@@ -440,18 +440,18 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
         },
       },
       {
-        heading: 'Illustrative arithmetic for pack handling',
+        heading: 'Worked arithmetic for pack handling',
         body: [
           'The table below compares two hypothetical 1,000 kg order scenarios. It uses invented handling units to show arithmetic only. The units are not currency, DINWEYS prices, market rates, freight quotes or benchmarks. The purpose is to show why pack count belongs in a total-cost comparison.',
         ],
         table: {
-          head: ['Illustrative line', '25 kg packs', '50 kg packs', 'Arithmetic', 'What to verify'],
+          head: ['Example line', '25 kg packs', '50 kg packs', 'Arithmetic', 'What to verify'],
           rows: [
             ['Primary packs', '40', '20', '1,000 kg ÷ pack size', 'Actual net weight and order tolerance'],
             ['Label applications', '40', '20', 'One label per pack', 'Whether labels are applied by supplier or buyer'],
             ['Pallet positions', '2', '1', '20 packs per pallet in this example', 'Pallet pattern, height, weight and stability'],
             ['Freight handling steps', '4', '2', 'Two moves per pallet position', 'Loading method, container fill and receiving equipment'],
-            ['Illustrative handling total', '86 units', '43 units', '40 + 40 + 2 + 4 versus 20 + 20 + 1 + 2', 'Do not read the total as money or a full cost'],
+            ['Example handling total', '86 units', '43 units', '40 + 40 + 2 + 4 versus 20 + 20 + 1 + 2', 'Do not read the total as money or a full cost'],
           ],
         },
         links: [
