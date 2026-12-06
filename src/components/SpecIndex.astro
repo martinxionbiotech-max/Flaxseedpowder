@@ -19,7 +19,7 @@ const isZh = lang === 'zh';
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件状态' : 'Document status'}</span>
-      <p>{isZh ? '标准限值来自公开标准；DINWEYS 数值为规格数据，不用于真实贸易。' : 'Reference limits come from public standards; DINWEYS values are specification data and are not for real trade.'}</p>
+      <p>{isZh ? '标准限值来自公开标准；DINWEYS 放行值尚未发布，页面以“待约定”标注，不用于真实贸易。' : 'Reference limits come from public standards; DINWEYS release values are not published and are marked “to be agreed”; they are not for real trade.'}</p>
       <span class="status-dot">{isZh ? '产品规格 · 非 COA' : 'Specification · not a COA'}</span>
       <p class="micro">{isZh ? '技术审核：DINWEYS Tech Team' : 'Technical review: DINWEYS Tech Team'}</p>
     </aside>
@@ -47,10 +47,10 @@ const isZh = lang === 'zh';
       <table>
         <thead><tr><th>{isZh ? '交付形态' : 'Delivered form'}</th><th>{isZh ? '打开哪份文件' : 'Open which sheet'}</th><th>{isZh ? '先核对什么' : 'Check first'}</th></tr></thead>
         <tbody>
-          <tr><td>{isZh ? '整粒棕色或黄金亚麻籽' : 'Whole brown or golden seed'}</td><td>{isZh ? '对应颜色规格书' : 'The matching colour sheet'}</td><td>{isZh ? '色泽、水分、杂质、完整粒与用途路径' : 'Colour, moisture, foreign matter, whole-seed form and use path'}</td></tr>
+          <tr><td>{isZh ? '整粒棕色或黄金亚麻籽' : 'Whole brown or golden seed'}</td><td>{isZh ? '对应颜色规格书' : 'The matching color sheet'}</td><td>{isZh ? '色泽、水分、杂质、完整粒与用途路径' : 'color, moisture, foreign matter, whole-seed form and use path'}</td></tr>
           <tr><td>{isZh ? '40 / 80 / 120 目粉' : '40 / 80 / 120 mesh powder'}</td><td>{isZh ? '对应目数规格书' : 'The matching mesh sheet'}</td><td>{isZh ? '粒径分布、筛分方法、脂肪、水分和流动性' : 'Particle distribution, sieve method, fat, moisture and flow'}</td></tr>
           <tr><td>{isZh ? '全脂粉家族' : 'Full-fat powder family'}</td><td>{isZh ? '全脂粉家族页' : 'The full-fat family page'}</td><td>{isZh ? '是否全籽、是否去壳、目数和氧化控制' : 'Whole-seed input, hull status, mesh and oxidation control'}</td></tr>
-          <tr><td>{isZh ? '亚麻籽壳或壳粉' : 'Hulls or hull powder'}</td><td>{isZh ? '壳 / 壳粉对应规格书' : 'The hulls or hull-powder sheet'}</td><td>{isZh ? '纤维基准、纯度、粒径、粉尘和异物控制' : 'Fibre basis, purity, particle size, dust and foreign-matter control'}</td></tr>
+          <tr><td>{isZh ? '亚麻籽壳或壳粉' : 'Hulls or hull powder'}</td><td>{isZh ? '壳 / 壳粉对应规格书' : 'The hulls or hull-powder sheet'}</td><td>{isZh ? '纤维基准、纯度、粒径、粉尘和异物控制' : 'fiber basis, purity, particle size, dust and foreign-matter control'}</td></tr>
           <tr><td>{isZh ? '饼或粕' : 'Cake or meal'}</td><td>{isZh ? '饼 / 粕规格书' : 'The cake or meal sheet'}</td><td>{isZh ? '残油、蛋白、水分、形态和热处理' : 'Residual oil, protein, moisture, form and heat treatment'}</td></tr>
           <tr><td>{isZh ? '油、胶、籽仁或仁油' : 'Oil, gum, kernel or kernel oil'}</td><td>{isZh ? '对应独立规格书' : 'The separate matching sheet'}</td><td>{isZh ? '起点、工艺、特征指标和用途路径' : 'Starting material, process, characteristic values and use path'}</td></tr>
         </tbody>
@@ -59,12 +59,12 @@ const isZh = lang === 'zh';
     </section>
     <section class="content-section">
       <h2>{isZh ? '横向比较时先统一口径' : 'Make the basis comparable before comparing'}</h2>
-      <p>{isZh ? '同一字段在不同规格书里可能使用不同基准。比较脂肪、蛋白、纤维或灰分时，先确认是原样还是干基；比较粒径时，先确认筛分方法；比较黏度时，先确认浓度、温度、水合时间和测量方法。数字只有连同条件一起看，才有采购意义。' : 'The same field can use a different basis across sheets. Before comparing fat, protein, fibre or ash, confirm as-is versus dry matter. Before comparing particle size, confirm the sieve method. Before comparing viscosity, confirm concentration, temperature, hydration time and measurement method. A number becomes procurement evidence only when its conditions travel with it.'}</p>
+      <p>{isZh ? '同一字段在不同规格书里可能使用不同基准。比较脂肪、蛋白、纤维或灰分时，先确认是原样还是干基；比较粒径时，先确认筛分方法；比较黏度时，先确认浓度、温度、水合时间和测量方法。数字只有连同条件一起看，才有采购意义。' : 'The same field can use a different basis across sheets. Before comparing fat, protein, fiber or ash, confirm as-is versus dry matter. Before comparing particle size, confirm the sieve method. Before comparing viscosity, confirm concentration, temperature, hydration time and measurement method. A number becomes procurement evidence only when its conditions travel with it.'}</p>
       <p>{isZh ? '规格书是审核起点，不是批次放行结论。最终文件应把产品身份、规格版本、抽样方法、检测方法、批次结果和包装要求连到同一份记录。' : 'A specification sheet is the start of a review, not a batch-release conclusion. The final file should connect product identity, specification version, sampling method, test method, lot result and packaging requirement in one record.'}</p>
     </section>
     <section class="content-section">
       <h2>{isZh ? '这些文件能做什么，不能做什么' : 'What these documents can and cannot do'}</h2>
-      <p>{isZh ? '能做：展示产品身份、标准路径、检测方法和审核值；不能做：替代真实批次 COA、食品生产许可、合同规格或目的国准入判断。' : 'They can show product identity, standard path, test methods and review values. They cannot replace a real lot COA, food-production licence, contract specification or destination approval.'}</p>
+      <p>{isZh ? '能做：展示产品身份、标准路径、检测方法和审核模板；不能做：替代真实批次 COA、食品生产许可、合同规格或目的国准入判断。' : 'They can show product identity, standard path, test methods and review templates. They cannot replace a real lot COA, food-production license, contract specification or destination approval.'}</p>
     </section>
     <ReferenceLinks lang={lang} pageKey="standards" />
   </div>
@@ -74,7 +74,7 @@ const isZh = lang === 'zh';
       <dl class="mini-spec">
         <dt>{isZh ? '版本' : 'Version'}</dt><dd>{isZh ? '1.0' : '1.0'}</dd>
         <dt>{isZh ? '数量' : 'Sheets'}</dt><dd>15</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格数据' : 'Specification data'}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格模板 · 数值待约定' : 'Review template · values to be agreed'}</dd>
       </dl>
     </div>
     <div class="rail-card">

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-label="Hull powder illustrative vector">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f0df"/><stop offset="1" stop-color="#e8dcc4"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3b45e"/><stop offset="0.55" stop-color="#b97832"/><stop offset="1" stop-color="#7d3f22"/></linearGradient>
+  <linearGradient id="pale" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dca8"/><stop offset="0.6" stop-color="#d2a35c"/><stop offset="1" stop-color="#9b6332"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf4" stop-opacity="0.85"/><stop offset="0.6" stop-color="#e4c887" stop-opacity="0.55"/><stop offset="1" stop-color="#8c542a" stop-opacity="0.75"/></linearGradient>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#16382d" stop-opacity="0.28"/><stop offset="1" stop-color="#16382d" stop-opacity="0"/></radialGradient>
+  <pattern id="seedPattern" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M12 23 C10 16, 20 8, 28 11 C30 20, 19 28, 12 23Z" fill="#8b5a2b" opacity="0.16"/><circle cx="34" cy="34" r="1.8" fill="#1f5a49" opacity="0.14"/></pattern>
+  <filter id="soft"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1d3b31" flood-opacity="0.18"/></filter>
+</defs>
+<rect width="1000" height="1000" fill="url(#bg)"/><rect width="1000" height="1000" fill="url(#seedPattern)"/>
+<rect x="34" y="34" width="932" height="932" rx="18" fill="none" stroke="#173f34" stroke-opacity="0.28" stroke-width="2"/>
+<path d="M70 120 H930" stroke="#173f34" stroke-opacity="0.18"/>
+<text x="70" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="6" fill="#173f34">DINWEYS · FLAXSEED INGREDIENTS</text>
+<text x="70" y="958" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4" fill="#173f34" opacity="0.72">ILLUSTRATIVE VECTOR · NOT A PRODUCT PHOTOGRAPH OR COA</text>
+<g opacity="0.85"><path d="M735 120 C760 170, 810 170, 835 120" fill="none" stroke="#a56a35" stroke-width="2"/><circle cx="786" cy="158" r="5" fill="#c69343"/></g>
+
+<g filter="url(#soft)">
+  <ellipse cx="500" cy="770" rx="280" ry="58" fill="url(#shadow)"/>
+  <path d="M300 580 C315 730, 400 790, 500 790 C600 790, 685 730, 700 580Z" fill="#f0e4ca" stroke="#173f34" stroke-width="4"/>
+  <ellipse cx="500" cy="580" rx="200" ry="58" fill="#d7ad68" stroke="#173f34" stroke-width="4"/>
+  <path d="M330 570 C385 535, 450 520, 500 520 C550 520, 615 535, 670 570 C610 610, 560 625, 500 625 C440 625, 390 610, 330 570Z" fill="#c58d4f"/>
+  <path d="M360 555 C420 535, 455 545, 480 565 C455 585, 410 590, 360 555Z" fill="#f7e6bd" opacity="0.65"/>
+  <path d="M635 510 C700 475, 760 470, 800 505 C780 555, 700 580, 645 545Z" fill="#d7ad68" stroke="#173f34" stroke-width="3"/>
+  <path d="M665 515 C705 500, 750 505, 775 522" fill="none" stroke="#fff4d9" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#8b5a2b"><path d="M390 470 C372 450, 388 425, 414 438 C426 458, 410 478, 390 470Z"/><path d="M455 455 C438 430, 465 410, 488 430 C492 452, 474 468, 455 455Z" fill="#c58d4f" stroke="#7c4b2c" stroke-width="2"/><path d="M580 455 C565 435, 585 415, 608 428 C618 448, 600 465, 580 455Z"/><path d="M690 450 C676 432, 694 412, 716 424 C725 444, 708 460, 690 450Z"/></g>
+  <g stroke="#173f34" stroke-width="2" fill="none" opacity="0.75"><circle cx="515" cy="585" r="135"/><circle cx="515" cy="585" r="118" stroke-dasharray="4 10"/><path d="M380 585 H650 M515 450 V720"/></g>
+</g>
+<g stroke="#173f34" stroke-width="2" fill="none" opacity="0.85"><path d="M230 650 C195 570, 200 460, 250 360"/><path d="M770 650 C805 570, 800 460, 750 360"/><path d="M250 360 C230 338, 238 318, 258 310 M750 360 C770 338, 762 318, 742 310"/></g>
+<g fill="#2a604d"><circle cx="250" cy="360" r="8"/><circle cx="750" cy="360" r="8"/></g>
+<g transform="translate(285,815)"><rect width="430" height="58" rx="29" fill="#173f34"/><text x="215" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="3" fill="#f7efdc">HULL POWDER</text><text x="215" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3" fill="#e8c98b">FIBRE-RICH HULL FRACTION</text></g>
+<g transform="translate(70,890)"><path d="M0 0 C30 -25, 55 -20, 72 2 C50 28, 22 32, 0 0Z" fill="none" stroke="#173f34" stroke-width="1.4"/><path d="M0 0 L36 8" stroke="#173f34" stroke-width="1.4"/><text x="92" y="13" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#173f34" opacity="0.75">FLAX · LINUM USITATISSIMUM</text></g>
+</svg>

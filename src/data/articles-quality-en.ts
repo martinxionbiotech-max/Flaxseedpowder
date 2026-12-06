@@ -136,9 +136,9 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Path', 'Identity and context', 'Main references to verify', 'What changes'],
           rows: [
-            ['Food: whole seed or powder', 'Edible flaxseed or a milled food ingredient', 'GB 19300-2014; current GB 2761, GB 2762 and GB 2763; destination food rules', 'Intended-use evidence, food production controls and licence scope, contaminant scope, labelling and customer specification'],
-            ['Feed or pet-food ingredient', 'Seed, powder, cake or meal used in animal food', 'GB 13078-2017; MOA feed catalogue; AAFCO, FDA or FEDIAF context for the destination', 'Feed hygiene, species and label declarations, licence scope where applicable, feed specifications and customer documents'],
-            ['Flaxseed gum additive', 'An extracted and purified food additive', 'GB 1886.175-2016; current GB 2760 for use scope; destination additive rules', 'Additive identity, permitted food category, use conditions, purity and licence scope'],
+            ['Food: whole seed or powder', 'Edible flaxseed or a milled food ingredient', 'GB 19300-2014; current GB 2761, GB 2762 and GB 2763; destination food rules', 'Intended-use evidence, food production controls and license scope, contaminant scope, labelling and customer specification'],
+            ['Feed or pet-food ingredient', 'Seed, powder, cake or meal used in animal food', 'GB 13078-2017; MOA feed catalogue; AAFCO, FDA or FEDIAF context for the destination', 'Feed hygiene, species and label declarations, license scope where applicable, feed specifications and customer documents'],
+            ['Flaxseed gum additive', 'An extracted and purified food additive', 'GB 1886.175-2016; current GB 2760 for use scope; destination additive rules', 'Additive identity, permitted food category, use conditions, purity and license scope'],
           ],
         },
       },
@@ -202,10 +202,10 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Contaminant group', 'Why it matters', 'Example test scope', 'What the result cannot prove'],
           rows: [
-            ['Mycotoxins', 'Mould growth around harvest or storage can produce compounds such as aflatoxins, ochratoxin A, deoxynivalenol or zearalenone; relevance depends on risk and destination', 'Named toxins or groups, with method and reporting range', 'That every mycotoxin is absent, that the whole lot matches, or that the product meets every market'],
+            ['Mycotoxins', 'mold growth around harvest or storage can produce compounds such as aflatoxins, ochratoxin A, deoxynivalenol or zearalenone; relevance depends on risk and destination', 'Named toxins or groups, with method and reporting range', 'That every mycotoxin is absent, that the whole lot matches, or that the product meets every market'],
             ['Heavy metals', 'Soil, environment, equipment or process can introduce lead, cadmium, arsenic or mercury', 'Named elements, digestion method and, where relevant, a specified species', 'That the sample covers the lot, or that an unspecified arsenic result answers a species-specific question'],
             ['Pesticide residues', 'Crop protection and storage practice may leave residues; a screen has a defined list and reporting range', 'Multi-residue screen plus targeted compounds based on risk and destination', 'A non-detect result does not mean zero residue, nor does it cover compounds outside the method scope'],
-            ['Foreign matter and microbiology', 'Stones, metal, glass, insects, dust, moulds and bacteria can indicate process or storage problems', 'Visual or physical checks and named microbiological tests where applicable', 'That the whole lot is uniform, that pathogens are absent, or that process hygiene is controlled'],
+            ['Foreign matter and microbiology', 'Stones, metal, glass, insects, dust, molds and bacteria can indicate process or storage problems', 'Visual or physical checks and named microbiological tests where applicable', 'That the whole lot is uniform, that pathogens are absent, or that process hygiene is controlled'],
           ],
         },
       },
@@ -359,9 +359,9 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Path', 'Typical identity', 'Main standards or context to verify', 'What changes'],
           rows: [
-            ['Food: whole seed or powder', 'Edible flaxseed or a milled food ingredient', 'GB 19300-2014; current GB 2761, GB 2762 and GB 2763; destination food rules', 'Intended-use evidence, food production controls and licence scope, contaminant scope, labelling and customer specification'],
-            ['Feed or pet-food ingredient', 'Seed, powder, cake or meal for animal food', 'GB 13078-2017; MOA feed catalogue; AAFCO, FDA or FEDIAF context for the destination', 'Feed hygiene, species declarations, licence scope where applicable, feed labelling and customer documents'],
-            ['Flaxseed gum additive', 'An extracted and purified food additive', 'GB 1886.175-2016; current GB 2760 for permitted use; destination additive rules', 'Additive identity, permitted food category, use conditions, purity and licence scope'],
+            ['Food: whole seed or powder', 'Edible flaxseed or a milled food ingredient', 'GB 19300-2014; current GB 2761, GB 2762 and GB 2763; destination food rules', 'Intended-use evidence, food production controls and license scope, contaminant scope, labelling and customer specification'],
+            ['Feed or pet-food ingredient', 'Seed, powder, cake or meal for animal food', 'GB 13078-2017; MOA feed catalogue; AAFCO, FDA or FEDIAF context for the destination', 'Feed hygiene, species declarations, license scope where applicable, feed labelling and customer documents'],
+            ['Flaxseed gum additive', 'An extracted and purified food additive', 'GB 1886.175-2016; current GB 2760 for permitted use; destination additive rules', 'Additive identity, permitted food category, use conditions, purity and license scope'],
           ],
         },
       },
@@ -375,7 +375,7 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Why feed declarations do not become food specifications',
         body: [
-          'Feed documents are written for feed. They may declare protein, fat, fibre, moisture, species suitability and feed-hygiene results. Those declarations support an animal-food use, but they do not answer the food standard, food contaminant scope, food labelling or edible-use question.',
+          'Feed documents are written for feed. They may declare protein, fat, fiber, moisture, species suitability and feed-hygiene results. Those declarations support an animal-food use, but they do not answer the food standard, food contaminant scope, food labelling or edible-use question.',
           'A feed COA can still be useful evidence about a lot and process. It is not automatically transferable to a food specification, and the word “grade” does not bridge the difference.',
         ],
       },
@@ -396,7 +396,7 @@ export const QUALITY_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Match the document pack to the route',
         body: [
-          'The product name, specification version, lot COA, labels, licence scope where applicable and destination review should all describe the same route. If one document says food, another says feed and a third says additive, stop and clarify before comparing price.',
+          'The product name, specification version, lot COA, labels, license scope where applicable and destination review should all describe the same route. If one document says food, another says feed and a third says additive, stop and clarify before comparing price.',
           'A Chinese standard may inform the review, but it is not automatic acceptance in another market. Verify the importer and destination requirements for the exact identity and use.',
         ],
       },

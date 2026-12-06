@@ -45,7 +45,7 @@ export const HACCP_EN: HaccpText = {
     {
       heading: 'Scope and status',
       body: [
-        'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine original core product identities. Different product forms do not share the same hazard profile.',
+        'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine original core product identities. Different product forms do not share the same hazard profile. The six extension and newer powder identities are outside this review; they require a separate process validation and HACCP review before coverage is claimed.',
         'This document is a test dataset. The plant name, limits and records are illustrative; a real site still needs its own signed HACCP plan and validation evidence.',
       ],
       bullets: [
@@ -56,9 +56,9 @@ export const HACCP_EN: HaccpText = {
       ],
     },
     {
-      heading: 'Prerequisite programmes come first',
+      heading: 'Prerequisite programs come first',
       body: [
-        'HACCP sits on top of prerequisite programmes. If the prerequisites are weak, a CCP table will not make the process safe. The plant should document and verify the following before relying on CCPs.',
+        'HACCP sits on top of prerequisite programs. If the prerequisites are weak, a CCP table will not make the process safe. The plant should document and verify the following before relying on CCPs.',
       ],
       bullets: [
         'GMP and sanitation standard operating procedures.',
@@ -74,10 +74,10 @@ export const HACCP_EN: HaccpText = {
       heading: 'Hazard analysis, by product family',
       body: [
         'The hazard analysis has to be product-specific. Whole seed, powder, hulls, cake, oil and gum have different process steps and different exposure routes.',
-        'A useful analysis separates biological, chemical and physical hazards, then asks whether a prerequisite programme is sufficient or whether a CCP is needed.',
+        'A useful analysis separates biological, chemical and physical hazards, then asks whether a prerequisite program is sufficient or whether a CCP is needed.',
       ],
       bullets: [
-        'Biological: moulds, Salmonella and other pathogens, sanitation failures, water or pest contamination.',
+        'Biological: molds, Salmonella and other pathogens, sanitation failures, water or pest contamination.',
         'Chemical: mycotoxins, pesticide residues, heavy metals, cyanogenic glycosides, cleaning chemicals, lubricants and undeclared additives.',
         'Physical: stones, glass, metal, plastic, screen wire and other foreign material.',
         'Allergen/cross-contact: only where the customer’s allergen assessment requires it; do not make a generic “allergen-free” claim.',
@@ -131,7 +131,7 @@ export const HACCP_ZH: HaccpText = {
     {
       heading: '范围与状态',
       body: [
-        '范围覆盖九项原有核心产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。',
+        '范围覆盖九项原有核心产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。六项产业链延伸和新增粉体身份不在本审查范围内；在声称覆盖前，必须单独完成工艺验证和 HACCP 审查。',
         '本文件为审核数据集。限值和记录为审核用；真实工厂仍需自己的 HACCP 计划、验证记录和监控证据。',
       ],
       bullets: [

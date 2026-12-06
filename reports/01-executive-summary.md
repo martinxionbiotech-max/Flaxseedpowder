@@ -76,8 +76,8 @@ They are **not** whole-seed full-fat powder and not the same as each other. Both
 
 - Certificate numbers, issuers, scopes and expiry dates are not supplied; `Organization.hasCredential` remains an unverified claim.
 - Capacity, stock, MOQ and lead time are not supplied.
-- Five product identities lack photos: kernel oil, hull powder, full-fat powder, cake powder, defatted powder.
-- Specification values for the two new powders and the four extensions remain “to be agreed”.
+- Five product identities lack real photographs; they now use labelled vector illustrations (kernel oil, hull powder, full-fat powder, cake powder, defatted powder).
+- Specification release values across the range remain “to be agreed”; public demo values were removed. Packaging/MOQ/shelf-life values were also neutralized until owner approval.
 - No CSP header.
 - Some images are 145–285 KB.
 - The contact address is `martin@dinweys.com`, the owner-operated DINWEYS brand mailbox. It is treated as a contact channel, not as an external site association.

@@ -1,6 +1,6 @@
 # Photograph assets
 
-The photographs in `public/images/products/` and `public/images/factory/` were supplied by the owner of DINWEYS and optimized for the website. They are reference photographs, not certificates, specification sheets, lot reports, audit results or capacity claims.
+The photographs in `public/images/products/` and `public/images/factory/` were supplied by the owner of DINWEYS and optimized for the website. Five additional product identities use labelled SVG/WebP vector illustrations, not photographs. All images are reference or illustrative material, not certificates, specification sheets, lot reports, audit results or capacity claims.
 
 ## Product photographs
 
@@ -43,4 +43,4 @@ The oil-pour image is used only with an explicit serving-reference caption; it i
 - Content: dehulled golden flaxseed kernel in a clear glass dish; no text, packaging or unrelated product.
 - Processing: square crop and WebP conversion only; no generative fill.
 - Limitation: image represents the kernel fraction generally; colour, size and residual hull must be specified per lot. It is not a COA or grade claim.
-- Remaining photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `flaxseed-cake-powder`, `defatted-flaxseed-powder` (do not substitute whole-seed oil, hulls, another mesh powder, or a generic powder).
+- Real-photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `flaxseed-cake-powder`, `defatted-flaxseed-powder`. These now have labelled vector illustrations (`*-vector.svg` / `*-vector.webp`) and are not presented as photographs; owner-supplied real photos should replace them when available.

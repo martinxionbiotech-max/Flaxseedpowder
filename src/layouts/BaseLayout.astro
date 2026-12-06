@@ -73,10 +73,10 @@ const schema = [
     ...(SITE.sameAs.length > 0 ? { sameAs: SITE.sameAs } : {}),
     knowsAbout: ['Flaxseed', 'Flaxseed powder', 'Flaxseed oil', 'Flaxseed gum', 'Pet food ingredients'],
     hasCredential: [
-      { '@type': 'EducationalOccupationalCredential', name: 'ISO management system certification' },
-      { '@type': 'EducationalOccupationalCredential', name: 'Food Production License (SC)' },
-      { '@type': 'EducationalOccupationalCredential', name: 'Feed Production License' },
-      { '@type': 'EducationalOccupationalCredential', name: 'China Customs Registration' },
+      { '@type': 'EducationalOccupationalCredential', name: 'ISO management system certification', description: 'Owner-reported; certificate scope and number available on request.' },
+      { '@type': 'EducationalOccupationalCredential', name: 'Food Production License (SC)', description: 'Owner-reported; license scope and number available on request.' },
+      { '@type': 'EducationalOccupationalCredential', name: 'Feed Production License', description: 'Owner-reported; license scope and number available on request.' },
+      { '@type': 'EducationalOccupationalCredential', name: 'China Customs Registration', description: 'Registration number 1307961A3J; current status to be verified.' },
     ],
   },
   {
@@ -127,7 +127,7 @@ const schema = [
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     {canonical && <meta property="og:url" content={canonical} />}
-    <meta property="og:image" content={`${base || ''}/og-dinweys.svg`} />
+    <meta property="og:image" content={`${base || ''}/og-dinweys.png`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#20352b" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

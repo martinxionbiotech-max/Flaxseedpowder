@@ -54,7 +54,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         body: [
           'Full-fat flaxseed powder is normally whole flaxseed that has been cleaned and milled without prior oil extraction. “Flaxseed meal” is a broader trade term: it may mean a full-fat ground product, a mechanically pressed solid that has been milled, or a defatted product. The name alone does not tell you which one you are buying or define a release specification.',
           'Start with the process route. Ask what entered the mill, whether oil was removed, how the solid was handled after pressing or extraction, and how the final particle size is demonstrated. If the supplier cannot answer those questions in writing, two quotations are not yet comparable; they may be prices for different ingredients.',
-          'The route changes fat and moisture exposure, bulk behaviour, oxidation risk, sampling, packaging and the questions a laboratory should answer. A useful comparison therefore begins with product identity and only then moves to analysis, sample performance and price.'
+          'The route changes fat and moisture exposure, bulk behavior, oxidation risk, sampling, packaging and the questions a laboratory should answer. A useful comparison therefore begins with product identity and only then moves to analysis, sample performance and price.'
         ],
       },
       {
@@ -114,7 +114,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         heading: 'How to compare powder and meal without false equivalence',
         body: [
           'Compare like documents before comparing results. Use the same analytical methods where possible, report every value on the stated basis, and keep the sampling point visible. If one supplier reports fat on an as-is basis and another on a dry basis, do not place the numbers side by side without the calculation and method that explain the difference. Do not silently normalise a result to make a comparison look tidy; record the conversion and have both parties accept it.',
-          'Protein can appear higher after oil is removed because the other components have changed, not because the ingredient has become the same product. Compare fat, moisture, protein, fibre and particle size as a set. Then compare what the buyer must do with the delivered form: break cake, mill, sieve, dry, blend, convey or protect it after opening. A lower material price can disappear behind extra handling, yield loss or a rejected trial.',
+          'Protein can appear higher after oil is removed because the other components have changed, not because the ingredient has become the same product. Compare fat, moisture, protein, fiber and particle size as a set. Then compare what the buyer must do with the delivered form: break cake, mill, sieve, dry, blend, convey or protect it after opening. A lower material price can disappear behind extra handling, yield loss or a rejected trial.',
           'Ask for matched sample quantities and a sealed reference sample. Run the comparison in the intended process, not only in a beaker or on a photograph. Record dust, flow, mixing, dispersion, visible particles, clean-down and any change after storage under the proposed pack. Those observations help define the next specification revision without pretending that a laboratory result alone predicts factory performance.'
         ],
       },
@@ -133,7 +133,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       },
       {
         q: 'Which one has more protein?',
-        a: 'Protein percentage can rise when oil is removed, but the number depends on the starting seed, the process and the analytical basis. Compare protein, fat, fibre and moisture together, not protein alone.',
+        a: 'Protein percentage can rise when oil is removed, but the number depends on the starting seed, the process and the analytical basis. Compare protein, fat, fiber and moisture together, not protein alone.',
       },
     ],
     related: ['flaxseed-powder-guide', 'flaxseed-powder-mesh-selection', 'full-fat-flaxseed-specifications'],
@@ -256,7 +256,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
     slug: 'full-fat-flaxseed-specifications',
     title: 'Key Specifications for Full-Fat Flaxseed Powder',
     description:
-      'Which specifications matter for full-fat flaxseed powder: fat, moisture, protein, fibre, particle size and oxidation, with the basis and method to confirm.',
+      'Which specifications matter for full-fat flaxseed powder: fat, moisture, protein, fiber, particle size and oxidation, with the basis and method to confirm.',
     h1: 'Key specifications for full-fat flaxseed powder',
     eyebrow: 'Specification guide',
     intro:
@@ -281,7 +281,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
             ['Fat', 'Value/range, method, unit, basis', 'Identity, oxidation, handling'],
             ['Moisture', 'Limit/range, method, basis', 'Caking, flow, microbial risk'],
             ['Protein', 'Method, factor, unit, basis', 'Nutritional comparison'],
-            ['Fibre', 'Measure, method, unit, basis', 'Formulation and labelling'],
+            ['fiber', 'Measure, method, unit, basis', 'Formulation and labelling'],
             ['Particle size', 'Aperture, stack, residue, sample method', 'Makes mesh testable'],
             ['Bulk density', 'Method, condition, unit', 'Conveying and filling'],
             ['Oxidation indicators', 'Indicator, method, sampling point', 'Packing versus storage'],
@@ -324,7 +324,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
           'Identity and labels: product, route, lot ID, pack count and seal condition agree across the delivery.',
           'Packaging integrity: record damage, staining, odour, insects, moisture and the opening condition.',
           'Sampling: state tool, points, sample size, splitting, date and operator; keep the sample representative.',
-          'Moisture and appearance: compare the method, result, colour, caking, foreign material and visible particles with the specification.',
+          'Moisture and appearance: compare the method, result, color, caking, foreign material and visible particles with the specification.',
           'Particle-size verification: link the sieve method, stack, residue and sample to the lot, so the mesh claim can be reproduced.',
           'Oxidation check: record the indicator, method, sampling point, result and limit type.',
           'Retained sample: store a sealed reference portion with a location and retrieval record.',
@@ -400,7 +400,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       {
         heading: 'Handling and packaging comparison',
         body: [
-          'The following comparison is a set of questions for the trial, not a universal handling rule. Actual behaviour depends on the press, cake size, residual oil, moisture, milling equipment, temperature and package. Test the offered form in the receiving and production environment.'
+          'The following comparison is a set of questions for the trial, not a universal handling rule. Actual behavior depends on the press, cake size, residual oil, moisture, milling equipment, temperature and package. Test the offered form in the receiving and production environment.'
         ],
         table: {
           head: ['Dimension', 'Cake', 'Meal', 'Receiving question'],
@@ -488,7 +488,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         heading: 'Document consistency table',
         body: [
           'Do not assess each document in isolation. Lay them side by side and look for the same product identity, seller, process route, specification version and, where relevant, lot identifier. The table below is intentionally narrow: it covers the documents that usually determine whether a first call can advance.',
-          'The legal seller deserves its own check. A trading company may legitimately sell a product made by another entity, but it should be able to explain that relationship and the scope of the documents it holds. A licence or registration does not automatically cover every product in the catalogue. Ask which entity, product and activity the document covers, and compare that answer with the quotation. A vague statement that “all documents are available” is not a consistency check.'
+          'The legal seller deserves its own check. A trading company may legitimately sell a product made by another entity, but it should be able to explain that relationship and the scope of the documents it holds. A license or registration does not automatically cover every product in the catalogue. Ask which entity, product and activity the document covers, and compare that answer with the quotation. A vague statement that “all documents are available” is not a consistency check.'
         ],
         table: {
           head: ['Document', 'Check', 'Supports', 'Does not settle'],
@@ -497,7 +497,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
             ['TDS', 'Identity and typical properties agree', 'Product description', 'Lot release result'],
             ['Specification', 'Version, limits, methods, basis, types', 'Agreed requirements', 'Lot conformity'],
             ['Sample COA', 'Sample ID, lot, date, method, basis, result', 'Sample evidence', 'Future consistency'],
-            ['Licence and scope', 'Issuer, entity, scope, validity', 'Named permission', 'Quality or market approval'],
+            ['license and scope', 'Issuer, entity, scope, validity', 'Named permission', 'Quality or market approval'],
             ['Packing list', 'Product, lot, packs and weights agree', 'Order traceability', 'Protection without storage basis'],
           ],
         },
@@ -529,7 +529,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
           'The seller cannot identify who manufactures the product or who is responsible for the specification.',
           'The COA has no lot or sample ID, no method, no basis or no limit comparison.',
           'The specification mixes typical values and guaranteed limits without saying which is which.',
-          'A claimed certificate or licence is presented as product approval without a visible scope and issuer.',
+          'A claimed certificate or license is presented as product approval without a visible scope and issuer.',
           'Packaging or supply terms are confirmed only verbally and conflict with the packing list or quotation.',
           'The supplier answers a question about one product with a generic category statement instead of lot-level evidence.',
         ],
@@ -603,14 +603,14 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         heading: 'What “powder” can mean',
         body: [
           'Powder is a physical form, not a process identity. A full-fat powder is normally whole flaxseed that has been cleaned and milled without prior oil extraction. A partially defatted powder has had some oil removed by a stated route. A cake-derived powder is milled from press cake, so its residual oil depends on the pressing step. A defatted powder has oil removed by a declared extraction method.',
-          'The same “80 mesh” label can sit on any of these products. Mesh describes a screening claim; it does not tell you what entered the mill or what was removed. Ask for the starting fraction, the oil status and the process sequence before comparing fat, protein, colour or price.',
+          'The same “80 mesh” label can sit on any of these products. Mesh describes a screening claim; it does not tell you what entered the mill or what was removed. Ask for the starting fraction, the oil status and the process sequence before comparing fat, protein, color or price.',
         ],
       },
       {
         heading: 'How mesh is set and tested',
         body: [
           'Mesh is a nominal sieve classification, not a complete particle-size measurement. A supplier should state the aperture standard and any conversion table used, the sieve stack and the order of screens, the sample size, the sieving motion and time, and how residue is reported. “Through 80 mesh” can mean almost everything passed one screen, while the delivered powder may still contain a wide range of coarse and fine particles.',
-          'A sieve stack shows where material sits across several screens; screen residue describes what stays on a named screen. Neither replaces bulk density, moisture, flow or a trial in the buyer’s equipment. Do not convert 40, 80 or 120 mesh to one universal micron figure and assume equivalent behaviour: aperture definitions and test methods can differ, so the stated method is part of the specification.',
+          'A sieve stack shows where material sits across several screens; screen residue describes what stays on a named screen. Neither replaces bulk density, moisture, flow or a trial in the buyer’s equipment. Do not convert 40, 80 or 120 mesh to one universal micron figure and assume equivalent behavior: aperture definitions and test methods can differ, so the stated method is part of the specification.',
           'Request the report and a production-style sample together. If the report cannot be tied to the sample or the lot, it is useful background but not release evidence.',
         ],
       },
@@ -623,7 +623,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
           head: ['Mesh', 'Typical starting point', 'Dust', 'Flow', 'Dispersion', 'Hydration', 'Clean-down', 'Oxidation exposure'],
           rows: [
             ['40', 'Coarser dry blends where heavy dusting is a known constraint', 'Usually less airborne than finer cuts; test transfer points', 'Often easier to convey; oil and moisture can still cause bridging', 'May need more mixing; visible particles can remain', 'Test wetting speed and lump formation', 'Coarse residue can collect in dead spots', 'Lower exposed area than finer cuts, but oil and temperature dominate'],
-            ['80', 'General powder work where neither a coarse nor a fine extreme is required', 'Moderate; check bag opening, weighing and conveying', 'A practical middle point, not automatically the best', 'Check dispersion and lumps in the real recipe', 'Confirm behaviour in slurry, dough or coating', 'Fines and oil can make surfaces tacky', 'More surface than 40; packaging and holding remain decisive'],
+            ['80', 'General powder work where neither a coarse nor a fine extreme is required', 'Moderate; check bag opening, weighing and conveying', 'A practical middle point, not automatically the best', 'Check dispersion and lumps in the real recipe', 'Confirm behavior in slurry, dough or coating', 'Fines and oil can make surfaces tacky', 'More surface than 40; packaging and holding remain decisive'],
             ['120', 'Fine blends, coatings or suspensions where smoother dispersion is useful', 'Highest tendency; control dust at every transfer', 'Can be cohesive or static; test feed rate and hang-up', 'Often easier to distribute, but poor wetting can create dust balls', 'Test clumping, mixing time and water addition', 'Finer deposits reach more surfaces and take longer to clean', 'Largest surface area; cooling, holding, packaging and sampling point matter'],
           ],
         },
@@ -638,7 +638,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
           rows: [
             ['Identity and route', 'Whole-seed, cake-derived, full-fat, partially defatted or defatted; dehulling if used', 'Prevents quotes for different products'],
             ['Fat and moisture', 'Value or range, method and as-is or dry basis', 'Changes stability, flow and nutritional comparison'],
-            ['Protein and fibre', 'Value or range, method and basis', 'Prevents headline-only comparisons'],
+            ['Protein and fiber', 'Value or range, method and basis', 'Prevents headline-only comparisons'],
             ['Particle size', 'Aperture standard, sieve stack, residue, distribution and test method', 'Makes mesh claims checkable'],
             ['Bulk density', 'Method and unit', 'Links powder form to conveying and packing'],
             ['Oxidation indicators', 'Indicators, methods and sampling point', 'Separates packing condition from later storage'],
@@ -654,7 +654,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
         ],
         bullets: [
           'Cleaning and sorting: what removal points exist for stones, metal, glass, dust and foreign seed?',
-          'Dehulling, if used: what fraction is removed, and how does the change affect fat and fibre?',
+          'Dehulling, if used: what fraction is removed, and how does the change affect fat and fiber?',
           'Milling: which equipment, temperature control, cooling and hold time apply before sieving?',
           'Sieving: which aperture, stack and oversize handling route are used, and how is screen integrity checked?',
           'Metal detection: where is the check, what reject mechanism is used, and how is the test recorded?',
@@ -723,7 +723,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
     h1: '40 vs 80 vs 120 mesh flaxseed powder',
     eyebrow: 'Selection guide',
     intro:
-      'A mesh number can narrow a shortlist, but it cannot choose the powder for you. The useful comparison combines product identity, test method, handling behaviour and a trial in the actual line.',
+      'A mesh number can narrow a shortlist, but it cannot choose the powder for you. The useful comparison combines product identity, test method, handling behavior and a trial in the actual line.',
     sections: [
       {
         heading: 'What mesh means and what it does not mean',
@@ -832,7 +832,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
             ['Sieve stack', 'Aperture standard, screen order, sample size and sieving action', 'Defines how the mesh claim was generated'],
             ['Screen residue', 'Mass retained on each named screen and the basis for reporting', 'Shows the coarse tail, not just the passing fraction'],
             ['Particle distribution', 'Complete distribution across the stack, including fines', 'Explains dust and dispersion differences'],
-            ['Bulk density', 'Method, container, tapping or settling condition and unit', 'Links powder mass to feeder and pack behaviour'],
+            ['Bulk density', 'Method, container, tapping or settling condition and unit', 'Links powder mass to feeder and pack behavior'],
             ['Flow observation', 'Hopper, feeder or simple funnel condition and the result', 'Reveals bridging, rat-holing or erratic feed'],
             ['Dust observation', 'Transfer point, sample mass, air movement and visible result', 'Connects the laboratory sample to the buyer’s handling step'],
             ['Sample size and reduction', 'Mass taken, reduction method and whether the sample represents the lot', 'Prevents fines or coarse particles from being over- or under-represented'],
@@ -850,7 +850,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
             ['Mixer', 'Use the production mixer or the closest available scale and geometry', 'Load level, speed, mixing time and any dead spots'],
             ['Addition rate', 'Test the planned rate and one lower and higher rate if practical', 'Feed stability, lumps and time to distribute'],
             ['Dust control', 'Observe bag opening, weighing and charging with normal controls in place', 'Visible dust, escape points and filter or extraction response'],
-            ['Segregation', 'Sample top, middle and bottom after mixing and after a short hold', 'Variation in colour, particle size or fines'],
+            ['Segregation', 'Sample top, middle and bottom after mixing and after a short hold', 'Variation in color, particle size or fines'],
             ['Clean-down', 'Clean the trial equipment using the normal procedure', 'Time, surfaces affected and residue that remains'],
           ],
         },
@@ -871,7 +871,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       },
       {
         q: 'Can bulk density replace a sieve test?',
-        a: 'No. Bulk density describes packing and flow context; it does not define particle distribution. Ask for both when mesh behaviour matters.',
+        a: 'No. Bulk density describes packing and flow context; it does not define particle distribution. Ask for both when mesh behavior matters.',
       },
       {
         q: 'How large should the trial sample be?',
@@ -898,7 +898,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       {
         heading: 'Oil-bearing powder, defatted powder and surface area',
         body: [
-          'A full-fat or partially defatted powder contains oil dispersed through the particle structure. Milling creates fresh surface, and finer particles expose more area to oxygen. Heat from milling, time held before packing and headspace oxygen can all contribute to early oxidation. A defatted powder has less residual oil, but its fibre and protein fraction can still pick up moisture and odour; “defatted” is not a storage blank cheque.',
+          'A full-fat or partially defatted powder contains oil dispersed through the particle structure. Milling creates fresh surface, and finer particles expose more area to oxygen. Heat from milling, time held before packing and headspace oxygen can all contribute to early oxidation. A defatted powder has less residual oil, but its fiber and protein fraction can still pick up moisture and odour; “defatted” is not a storage blank cheque.',
           'Compare products by identity first. A 120 mesh full-fat powder and a 120 mesh defatted powder have different oil loads and different relevant indicators. The mesh number cannot tell you which one you have or how it was protected after milling.',
           'The process point matters as much as the average oil level. Powder held warm in an open bin before packing can begin changing before the package is sealed. Ask how the line cools the powder, how long it waits, and whether the sample for oxidation testing is taken before or after that hold.',
           'Two lots with the same average fat content can still differ in the condition of the oil at packing. That is why the process description, holding record and sampling point belong with the result rather than in a separate sales document.',
@@ -951,7 +951,7 @@ export const EN_ARTICLES: Record<string, ArticleContent> = {
       },
       {
         q: 'Is peroxide value enough to judge storage condition?',
-        a: 'PV is useful but incomplete. Ask for the method and sampling point, and consider acid value and sensory checks as part of an agreed programme.',
+        a: 'PV is useful but incomplete. Ask for the method and sampling point, and consider acid value and sensory checks as part of an agreed program.',
       },
       {
         q: 'Can the article give me a safe storage time?',

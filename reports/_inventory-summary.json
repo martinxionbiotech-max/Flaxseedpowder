@@ -22,8 +22,8 @@
     "Homepage / language selector": 1
   },
   "word_count": {
-    "en_median": 888,
-    "zh_cjk_median": 1334
+    "en_median": 1126,
+    "zh_cjk_median": 1605
   },
   "h1_not_one": [],
   "missing_canonical": [],
@@ -39,54 +39,6 @@
       "/"
     ],
     [
-      3,
-      "/en/specifications/defatted-flaxseed-powder/"
-    ],
-    [
-      3,
-      "/en/specifications/flaxseed-cake-powder/"
-    ],
-    [
-      3,
-      "/en/specifications/flaxseed-hull-powder/"
-    ],
-    [
-      3,
-      "/en/specifications/flaxseed-kernel/"
-    ],
-    [
-      3,
-      "/en/specifications/flaxseed-kernel-oil/"
-    ],
-    [
-      3,
-      "/en/specifications/full-fat-flaxseed-powder/"
-    ],
-    [
-      3,
-      "/zh/specifications/defatted-flaxseed-powder/"
-    ],
-    [
-      3,
-      "/zh/specifications/flaxseed-cake-powder/"
-    ],
-    [
-      3,
-      "/zh/specifications/flaxseed-hull-powder/"
-    ],
-    [
-      3,
-      "/zh/specifications/flaxseed-kernel/"
-    ],
-    [
-      3,
-      "/zh/specifications/flaxseed-kernel-oil/"
-    ],
-    [
-      3,
-      "/zh/specifications/full-fat-flaxseed-powder/"
-    ],
-    [
       4,
       "/en/products/defatted-flaxseed-powder/"
     ],
@@ -96,23 +48,71 @@
     ],
     [
       4,
+      "/en/specifications/defatted-flaxseed-powder/"
+    ],
+    [
+      4,
+      "/en/specifications/flaxseed-cake-powder/"
+    ],
+    [
+      4,
+      "/zh/products/defatted-flaxseed-powder/"
+    ],
+    [
+      4,
+      "/zh/products/flaxseed-cake-powder/"
+    ],
+    [
+      4,
+      "/zh/specifications/defatted-flaxseed-powder/"
+    ],
+    [
+      4,
+      "/zh/specifications/flaxseed-cake-powder/"
+    ],
+    [
+      5,
+      "/en/resources/flaxseed-factory-audit-questions/"
+    ],
+    [
+      5,
+      "/en/resources/flaxseed-fiber-in-pet-food/"
+    ],
+    [
+      5,
+      "/en/resources/flaxseed-food-feed-grade-paths/"
+    ],
+    [
+      5,
+      "/en/resources/flaxseed-in-cat-food-formulation/"
+    ],
+    [
+      5,
+      "/en/resources/flaxseed-moq-packaging-lead-time/"
+    ],
+    [
+      5,
       "/en/specifications/brown-flaxseed/"
     ],
     [
-      4,
-      "/en/specifications/flaxseed-cake/"
+      5,
+      "/en/specifications/flaxseed-kernel-oil/"
     ],
     [
-      4,
-      "/en/specifications/flaxseed-gum/"
+      5,
+      "/en/specifications/golden-flaxseed/"
     ],
     [
-      4,
-      "/en/specifications/flaxseed-hulls/"
+      5,
+      "/zh/resources/flaxseed-factory-audit-questions/"
     ],
     [
-      4,
-      "/en/specifications/flaxseed-oil/"
+      5,
+      "/zh/resources/flaxseed-fiber-in-pet-food/"
+    ],
+    [
+      5,
+      "/zh/resources/flaxseed-food-feed-grade-paths/"
     ]
   ],
   "types_without_breadcrumb": [],

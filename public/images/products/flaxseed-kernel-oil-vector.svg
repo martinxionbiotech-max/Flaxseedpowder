@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-label="Kernel oil illustrative vector">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f0df"/><stop offset="1" stop-color="#e8dcc4"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3b45e"/><stop offset="0.55" stop-color="#b97832"/><stop offset="1" stop-color="#7d3f22"/></linearGradient>
+  <linearGradient id="pale" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dca8"/><stop offset="0.6" stop-color="#d2a35c"/><stop offset="1" stop-color="#9b6332"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf4" stop-opacity="0.85"/><stop offset="0.6" stop-color="#e4c887" stop-opacity="0.55"/><stop offset="1" stop-color="#8c542a" stop-opacity="0.75"/></linearGradient>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#16382d" stop-opacity="0.28"/><stop offset="1" stop-color="#16382d" stop-opacity="0"/></radialGradient>
+  <pattern id="seedPattern" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M12 23 C10 16, 20 8, 28 11 C30 20, 19 28, 12 23Z" fill="#8b5a2b" opacity="0.16"/><circle cx="34" cy="34" r="1.8" fill="#1f5a49" opacity="0.14"/></pattern>
+  <filter id="soft"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1d3b31" flood-opacity="0.18"/></filter>
+</defs>
+<rect width="1000" height="1000" fill="url(#bg)"/><rect width="1000" height="1000" fill="url(#seedPattern)"/>
+<rect x="34" y="34" width="932" height="932" rx="18" fill="none" stroke="#173f34" stroke-opacity="0.28" stroke-width="2"/>
+<path d="M70 120 H930" stroke="#173f34" stroke-opacity="0.18"/>
+<text x="70" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="6" fill="#173f34">DINWEYS · FLAXSEED INGREDIENTS</text>
+<text x="70" y="958" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4" fill="#173f34" opacity="0.72">ILLUSTRATIVE VECTOR · NOT A PRODUCT PHOTOGRAPH OR COA</text>
+<g opacity="0.85"><path d="M735 120 C760 170, 810 170, 835 120" fill="none" stroke="#a56a35" stroke-width="2"/><circle cx="786" cy="158" r="5" fill="#c69343"/></g>
+
+<g filter="url(#soft)">
+  <ellipse cx="500" cy="760" rx="240" ry="55" fill="url(#shadow)"/>
+  <path d="M430 250 C430 220, 570 220, 570 250 L590 360 L610 390 L610 720 C610 755, 390 755, 390 720 L390 390 L410 360Z" fill="url(#glass)" stroke="#6f4527" stroke-width="3"/>
+  <rect x="455" y="165" width="90" height="80" rx="18" fill="#173f34" stroke="#0c2c24" stroke-width="3"/>
+  <rect x="470" y="238" width="60" height="28" rx="8" fill="#c48b39"/>
+  <path d="M420 410 C470 390, 530 390, 580 410 L575 650 C530 670, 470 670, 425 650Z" fill="#f2dca9" opacity="0.88"/>
+  <rect x="445" y="455" width="110" height="130" rx="5" fill="#173f34"/>
+  <text x="500" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="2" fill="#f5ead2">KERNEL</text>
+  <text x="500" y="526" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="2" fill="#f5ead2">OIL</text>
+  <path d="M500 548 C488 568, 484 580, 500 594 C516 580, 512 568, 500 548Z" fill="#d7a84f"/>
+  <path d="M470 330 C500 345, 530 345, 560 330" fill="none" stroke="#fff8e8" stroke-opacity="0.65" stroke-width="8" stroke-linecap="round"/>
+  <path d="M470 700 C510 720, 550 715, 590 690" fill="none" stroke="#7b4c29" stroke-opacity="0.35" stroke-width="3"/>
+</g>
+<g stroke="#173f34" stroke-width="2" fill="none" opacity="0.9">
+  <path d="M245 640 C205 560, 190 450, 235 330"/>
+  <path d="M235 520 C205 505, 195 480, 200 455 M225 460 C200 440, 195 418, 202 395 M245 390 C220 370, 215 345, 225 325"/>
+  <path d="M755 640 C795 560, 810 450, 765 330"/>
+  <path d="M765 520 C795 505, 805 480, 800 455 M775 460 C800 440, 805 418, 798 395"/>
+</g>
+<g fill="#c18b3f"><circle cx="245" cy="650" r="8"/><circle cx="755" cy="650" r="8"/><circle cx="690" cy="720" r="5"/><circle cx="710" cy="750" r="4"/></g>
+<g fill="#a96b34"><path d="M300 760 C285 745, 300 725, 320 733 C330 748, 318 765, 300 760Z"/><path d="M340 790 C325 775, 340 755, 360 763 C370 778, 358 795, 340 790Z"/></g>
+<g transform="translate(285,815)"><rect width="430" height="58" rx="29" fill="#173f34"/><text x="215" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="3" fill="#f7efdc">KERNEL OIL</text><text x="215" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3" fill="#e8c98b">FLAXSEED OIL FRACTION</text></g>
+<g transform="translate(70,890)"><path d="M0 0 C30 -25, 55 -20, 72 2 C50 28, 22 32, 0 0Z" fill="none" stroke="#173f34" stroke-width="1.4"/><path d="M0 0 L36 8" stroke="#173f34" stroke-width="1.4"/><text x="92" y="13" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#173f34" opacity="0.75">FLAX · LINUM USITATISSIMUM</text></g>
+</svg>

@@ -4,6 +4,8 @@ import { SITE } from '../data/site';
 import { PRODUCTS, type Product } from '../data/products';
 import { PRODUCT_STANDARDS, STANDARDS } from '../data/standards';
 import { PRODUCT_READING } from '../data/productReading';
+import { PRODUCT_FAQS, PRODUCT_OIL_STATUS } from '../data/productDetails';
+import { getSpecification } from '../data/specifications';
 import { EN_ARTICLES } from '../data/articles-en';
 import { ZH_ARTICLES } from '../data/articles-zh';
 import ReferenceLinks from './ReferenceLinks.astro';
@@ -12,6 +14,10 @@ interface Props { product: Product; lang: Lang }
 const { product, lang } = Astro.props;
 const isZh = lang === 'zh';
 const productImage = product.image;
+const productSpec = getSpecification(product.slug);
+const productFaqs = PRODUCT_FAQS[product.slug] ?? [];
+const oilStatus = PRODUCT_OIL_STATUS[product.slug];
+const haccpScopeLimited = ['flaxseed-kernel', 'flaxseed-kernel-oil', 'flaxseed-hull-powder', 'full-fat-flaxseed-powder', 'flaxseed-cake-powder', 'defatted-flaxseed-powder'].includes(product.slug);
 const articleMap = isZh ? ZH_ARTICLES : EN_ARTICLES;
 const reading = (PRODUCT_READING[product.slug] ?? []).map((slug) => articleMap[slug]).filter(Boolean);
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
@@ -99,18 +105,18 @@ const documentsNote = product.status === 'extension'
         : 'The family page only routes the buyer to the 40, 80 or 120 mesh product. Documents, lot values and packaging remain controlled by the selected mesh specification.')
     : (isZh
         ? '本页展示审核规格值；它们不是 COA、认证或真实批次结果。正式使用前必须用企业批准的技术文件和批次报告替换。'
-        : 'This page shows review specification values. They are not a COA, certificate or real lot result. Replace them with an approved technical file and lot report before commercial use.');
+        : 'The linked specification is a review template; DINWEYS release values are not published until the owner approves them. It is not a COA, certificate or real lot result. Replace it with an approved technical file and lot report before commercial use.');
 const detailNotes: Record<string, { en: string; zh: string }> = {
   'brown-flaxseed': {
-    en: 'Brown flaxseed is a whole-seed identity. It is not a substitute for a powder specification, and the colour does not tell the buyer the moisture, cleaning standard or lot history. If the next step is milling, decide whether that step belongs to the supplier or to the buyer before requesting a powder price. The same seed lot may be sold for feed or food use, but the evidence is different. Confirm the intended path before approval; a feed declaration does not become a food specification because the seed looks clean.',
+    en: 'Brown flaxseed is a whole-seed identity. It is not a substitute for a powder specification, and the color does not tell the buyer the moisture, cleaning standard or lot history. If the next step is milling, decide whether that step belongs to the supplier or to the buyer before requesting a powder price. The same seed lot may be sold for feed or food use, but the evidence is different. Confirm the intended path before approval; a feed declaration does not become a food specification because the seed looks clean.',
     zh: '棕色亚麻籽是整粒身份，不能代替粉体规格；颜色也不能说明水分、清理标准或批次历史。如果下一步要研磨，先确认这一步由供应商还是买方完成，再谈粉体价格。',
   },
   'golden-flaxseed': {
-    en: 'Golden flaxseed is selected for its lighter seed coat. Colour consistency can matter in a visible food or pet food application, but it is not a nutritional specification. Ask for a real sample and a colour-control description rather than choosing from a stock photograph. Colour sorting is a process claim, not a lab result. Ask for the actual lot’s colour-control description and keep a retained sample; the buyer’s visible standard can differ from the supplier’s catalogue photo.',
+    en: 'Golden flaxseed is selected for its lighter seed coat. color consistency can matter in a visible food or pet food application, but it is not a nutritional specification. Ask for a real sample and a color-control description rather than choosing from a stock photograph. color sorting is a process claim, not a lab result. Ask for the actual lot’s color-control description and keep a retained sample; the buyer’s visible standard can differ from the supplier’s catalogue photo.',
     zh: '黄金亚麻籽因种皮颜色较浅而被选择。在可见食品或宠物食品中，颜色一致性可能重要，但它不是营养规格。应索取真实样品和颜色控制说明，不能只凭图库照片选择。',
   },
   'flaxseed-powder-40-mesh': {
-    en: 'Choose 40 mesh when the process can handle a coarser granulation and the buyer wants less dusting than a fine powder. Do not treat 40 mesh as a lower grade of 80 mesh: the screen specification, flow and hydration behaviour are different, and the analytical basis still has to be agreed. In a dry blend, the coarse fraction may separate from smaller ingredients if the mixer is not matched to it. Ask for the sieve method and the oversize fraction, then run a small trial with the actual recipe rather than choosing the number in isolation. A 40 mesh product may be the right starting point for a dry blend that cannot tolerate a very fine dust, but it is not automatically the cheapest or the best yield. Test the actual lot in the mixer before setting a purchase specification. For food use, the specification should name the applicable GB 19300 tests and the contaminant, mycotoxin and pesticide checks; for pet food, the feed route and label values apply. The mesh number alone does not choose the regulatory path.',
+    en: 'Choose 40 mesh when the process can handle a coarser granulation and the buyer wants less dusting than a fine powder. Do not treat 40 mesh as a lower grade of 80 mesh: the screen specification, flow and hydration behavior are different, and the analytical basis still has to be agreed. In a dry blend, the coarse fraction may separate from smaller ingredients if the mixer is not matched to it. Ask for the sieve method and the oversize fraction, then run a small trial with the actual recipe rather than choosing the number in isolation. A 40 mesh product may be the right starting point for a dry blend that cannot tolerate a very fine dust, but it is not automatically the cheapest or the best yield. Test the actual lot in the mixer before setting a purchase specification. For food use, the specification should name the applicable GB 19300 tests and the contaminant, mycotoxin and pesticide checks; for pet food, the feed route and label values apply. The mesh number alone does not choose the regulatory path.',
     zh: '如果工艺能处理较粗颗粒、且希望比细粉少一些扬尘，可以优先考虑 40 目。不要把 40 目当成 80 目的低等级；筛网规格、流动性和吸水行为不同，检测口径仍要单独约定。在干混体系中，如果混合机不匹配，粗颗粒还可能与其他小料分离。应索取筛分方法和筛上物比例，再用实际配方做小试，而不是孤立地选一个目数。如果干混体系不能承受很细的扬尘，40 目可能是合适起点，但它不自动等于最低成本或最高得率；在定采购规格前，应把实际批次放进混合机试验。',
   },
   'flaxseed-powder-80-mesh': {
@@ -122,7 +128,7 @@ const detailNotes: Record<string, { en: string; zh: string }> = {
     zh: '120 目粉的单位重量比表面积高于 40 目或 80 目，可能有利于分散，但也增加氧气暴露，让扬尘控制更重要。包装和暂存时间应与目数一起讨论。如果买方产线无法控制细粉扬尘，或包装不能阻隔氧气和水分，更细的粉可能制造新问题，而不是解决旧问题。',
   },
   'flaxseed-hulls': {
-    en: 'Hulls are a separated fraction, not a whole-seed powder with a different label. The buyer should ask what remains attached to the hull, how the fraction is screened and whether the fibre value is measured on the delivered material or on a different basis.',
+    en: 'Hulls are a separated fraction, not a whole-seed powder with a different label. The buyer should ask what remains attached to the hull, how the fraction is screened and whether the fiber value is measured on the delivered material or on a different basis.',
     zh: '亚麻籽皮是分离组分，不是换了一个标签的整粒粉。买方要问清皮壳上还附着什么、如何筛分，以及纤维数值是按交付物料还是按其他基准测定。',
   },
   'flaxseed-cake': {
@@ -202,6 +208,26 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
       <p>{isZh ? product.summaryZh : product.summary}</p>
     </section>
 
+    <section class="content-section">
+      <h2>{isZh ? '形态、油脂状态与规格状态' : 'Form, oil status and specification status'}</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>{isZh ? '字段' : 'Field'}</th><th>{isZh ? '当前信息' : 'Current information'}</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>{isZh ? '形态' : 'Form'}</td><td>{isZh ? product.formZh : product.form}</td></tr>
+            {product.startingFraction && <tr><td>{isZh ? '起始组分' : 'Starting fraction'}</td><td>{isZh ? product.startingFractionZh : product.startingFraction}</td></tr>}
+            {oilStatus && <tr><td>{isZh ? '油脂状态' : 'Oil status'}</td><td>{isZh ? oilStatus.zh : oilStatus.en}</td></tr>}
+            {meshLabel && <tr><td>{isZh ? '目数' : 'Mesh'}</td><td>{meshLabel}</td></tr>}
+            <tr><td>{isZh ? '放行状态' : 'Release status'}</td><td>{specificationStatusLabel}</td></tr>
+            <tr><td>{isZh ? '标准路径' : 'Standards path'}</td><td>{productStandards.map((standard) => isZh ? standard.code : (standard.codeEn || standard.code)).join(' · ') || (isZh ? '按产品确认' : 'Product-specific')}</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="micro">{isZh ? '这是身份与文件状态表，不是批次 COA；油脂状态和残油值仍需按实际产品确认。' : 'This is an identity and document-status table, not a lot COA. The oil status and residual-oil value still require product-specific confirmation.'}</p>
+    </section>
+
     {product.gallery && product.gallery.length > 0 && (
       <section class="content-section product-gallery-section">
         <h2>{isZh ? '参考样品照片' : 'Reference sample photograph'}</h2>
@@ -255,6 +281,10 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
       <h2>{isZh ? '工艺如何定义产品' : 'How the process defines it'}</h2>
       <p>{isZh ? product.processNoteZh : product.processNote}</p>
     </section>
+
+    {haccpScopeLimited && (
+      <p class="micro">{isZh ? 'HACCP 与工艺审查计划目前覆盖九项原始核心产品；这个身份属于延伸或新增粉体，需单独完成工艺验证与 HACCP 审查后才能声称覆盖。' : 'The HACCP and process review currently cover the nine original core products. This identity is an extension or a newer powder; it requires a separate process validation and HACCP review before coverage can be claimed.'}</p>
+    )}
 
     <section class="content-section">
       <h2>{isZh ? '采购笔记' : 'Buyer notes'}</h2>
@@ -344,6 +374,26 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
     )}
 
     <section class="content-section">
+      <h2>{isZh ? '包装、储存与样品' : 'Packaging, storage and sample'}</h2>
+      <p><strong>{isZh ? '包装：' : 'Packaging: '}</strong>{productSpec ? (isZh ? productSpec.packagingZh : productSpec.packaging) : (isZh ? '按产品确认。' : 'Product-specific; confirm in writing.')}</p>
+      <p><strong>{isZh ? '储存：' : 'Storage: '}</strong>{productSpec ? (isZh ? productSpec.storageZh : productSpec.storage) : (isZh ? '按产品确认。' : 'Product-specific; confirm in writing.')}</p>
+      <p>{isZh ? '生产：自产。样品可按产品状态申请；MOQ、交期、常规库存和产能不在本页作未经验证的承诺，需书面确认。' : 'Production: in-house. A sample can be requested against the product status; MOQ, lead time, regular stock and capacity are not claimed here without written confirmation.'}</p>
+      <p class="micro">{isZh ? '包装和储存文字来自规格模板，仍需与实际包装、目的国和批次文件核对。' : 'Packaging and storage text comes from the review template and must still be checked against the actual pack, destination and lot documents.'}</p>
+    </section>
+
+    {productFaqs.length > 0 && (
+      <section class="content-section faq-block">
+        <h2>{isZh ? '采购常见问题' : 'Procurement questions'}</h2>
+        {productFaqs.map((faq) => (
+          <details>
+            <summary>{isZh ? faq.qZh : faq.qEn}</summary>
+            <p>{isZh ? faq.aZh : faq.aEn}</p>
+          </details>
+        ))}
+      </section>
+    )}
+
+    <section class="content-section">
       <h2>{isZh ? '相关产品' : 'Related products'}</h2>
       <div class="related-grid">
         {related.map((item) => (
@@ -351,6 +401,19 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
             <span>{isZh ? item.formZh : item.form}</span>
             <strong>{isZh ? item.nameZh : item.name}</strong>
             <small>{isZh ? item.processZh : item.process}</small>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>{isZh ? '相关规格书' : 'Related specification sheets'}</h2>
+      <div class="related-grid">
+        {related.map((item) => (
+          <a class="related-card" href={`${specificationsPath}${item.slug}/`}>
+            <span>{isZh ? '规格书' : 'Specification'}</span>
+            <strong>{isZh ? item.nameZh : item.name}</strong>
+            <small>{isZh ? '查看该身份的规格模板与文件边界' : 'Open the identity’s review specification and document boundary'}</small>
           </a>
         ))}
       </div>

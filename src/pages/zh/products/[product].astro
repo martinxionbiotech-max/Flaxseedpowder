@@ -3,17 +3,28 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProductView from '../../../components/ProductView.astro';
 import { PRODUCTS } from '../../../data/products';
 import { SITE } from '../../../data/site';
+import { PRODUCT_FAQS } from '../../../data/productDetails';
 
 export function getStaticPaths() {
   return PRODUCTS.map((product) => ({ params: { product: product.slug }, props: { product } }));
 }
 
+const lang = 'zh';
 const { product } = Astro.props;
 const path = `/zh/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = `${product.summaryZh.replace(/\s+/g, '').slice(0, 78)}。`;
 const seoTitle = `宠物食品用${product.nameZh} | DINWEYS`;
 const productImages = [product.image, ...(product.gallery ?? [])].filter(Boolean).map((image) => `${SITE.url}${image!.src}`);
+const productFaqs = PRODUCT_FAQS[product.slug] ?? [];
+const faqSchema = productFaqs.length > 0 ? {
+  '@type': 'FAQPage',
+  mainEntity: productFaqs.map((faq) => ({
+    '@type': 'Question',
+    name: lang === 'zh' ? faq.qZh : faq.qEn,
+    acceptedAnswer: { '@type': 'Answer', text: lang === 'zh' ? faq.aZh : faq.aEn },
+  })),
+} : null;
 const productSchema = {
   '@type': 'Product',
   name: product.nameZh,
@@ -54,7 +65,7 @@ const productSchema = {
     { hreflang: 'zh-CN', href: path },
     { hreflang: 'x-default', href: '/' },
   ]}
-  jsonLd={[productSchema]}
+  jsonLd={[productSchema, ...(faqSchema ? [faqSchema] : [])]}
   breadcrumbs={[
     { name: '首页', href: '/zh/' },
     { name: '产品中心', href: '/zh/products/' },

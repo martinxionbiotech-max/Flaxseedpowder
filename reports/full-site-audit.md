@@ -20,6 +20,7 @@
 12. `12-implementation-log.md` — exact changes and before/after.
 13. `13-final-qa-report.md` — tests, remaining issues and deployment gate.
 14. `14-deep-audit-2026-12-06.md` — retrospective deep audit against the master prompt: scores, P0/P1/P2, evidence and owner decisions.
+15. `15-remediation-2026-12-06.md` — executed fixes: specification data, claims, vector images, product modules, HACCP scope, standards, language, links, security and AIO.
 
 Source masters: `content/company-facts-master.md`, `content/product-identity-master.md`.
 The former draft identities are now public at `flaxseed-cake-powder` and `defatted-flaxseed-powder`; no draft files remain.

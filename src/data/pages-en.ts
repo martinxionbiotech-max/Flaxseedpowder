@@ -14,17 +14,17 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'Start with the form and the mesh',
         body: [
           '“Flaxseed powder” can mean a 40, 80 or 120 mesh product, and the mesh number is only one part of the specification. Brown and golden flaxseed are sold as whole seed; hulls, cake, oil and gum are separate fractions with different handling and analytical questions.',
-          'For a pet food or food-grade project, the useful first question is therefore not “which flaxseed product is cheapest?” but “which form, seed colour and mesh fit the process, the label and the intended use?” That answer changes the specification you should request.',
+          'For a pet food or food-grade project, the useful first question is therefore not “which flaxseed product is cheapest?” but “which form, seed color and mesh fit the process, the label and the intended use?” That answer changes the specification you should request.',
         ],
         bullets: [
           'Brown or golden flaxseed: whole-seed identity, cleaning, purity and moisture.',
           '40, 80 or 120 mesh powder: grinding route, particle size, oil retention and oxidation control.',
-          'Flaxseed hulls: separation route, fibre, purity and foreign-material control.',
+          'Flaxseed hulls: separation route, fiber, purity and foreign-material control.',
           'Flaxseed cake: pressed solid; residual oil, moisture and downstream handling.',
           'Flaxseed oil: extraction, refining, fatty-acid profile and oxidation indicators.',
           'Flaxseed gum: extraction, purity, viscosity method and microbiology.',
           'Flaxseed kernel and kernel oil: separated kernel input, residual hull, extraction and refining status.',
-          'Flaxseed hull powder: milled hull fraction, fibre basis, mesh and foreign material.',
+          'Flaxseed hull powder: milled hull fraction, fiber basis, mesh and foreign material.',
           'Full-fat powder family: 40, 80 and 120 mesh variants, each controlled by its own release sheet.',
           'Cake-derived powder: a route and identity to specify, not a current SKU or a full-fat equivalent.',
         ],
@@ -44,18 +44,18 @@ export const EN_PAGES: Record<string, PageContent> = {
         table: {
           head: ['Product', 'Form', 'Primary buying question'],
           rows: [
-            ['Brown Flaxseed', 'Whole seed', 'Colour identity, cleaning, purity and moisture'],
-            ['Golden Flaxseed', 'Whole seed', 'Colour consistency, cleaning and moisture'],
+            ['Brown Flaxseed', 'Whole seed', 'color identity, cleaning, purity and moisture'],
+            ['Golden Flaxseed', 'Whole seed', 'color consistency, cleaning and moisture'],
             ['40 Mesh Flaxseed Powder', 'Powder', 'Mesh, grinding route, oil and moisture'],
             ['80 Mesh Flaxseed Powder', 'Powder', 'Mesh, particle distribution and oxidation'],
             ['120 Mesh Flaxseed Powder', 'Powder', 'Fineness, dispersion and oxidation control'],
-            ['Flaxseed Hulls', 'Hulls', 'Separation route, fibre and foreign material'],
+            ['Flaxseed Hulls', 'Hulls', 'Separation route, fiber and foreign material'],
             ['Flaxseed Cake', 'Cake', 'Press form, residual oil and handling'],
             ['Flaxseed Oil', 'Oil', 'Extraction, refining, PV and AV'],
             ['Flaxseed Gum', 'Gum', 'Extraction, purity and viscosity method'],
             ['Flaxseed Kernel', 'Kernel fraction', 'Dehulling, residual hull, oil and purity'],
             ['Flaxseed Kernel Oil', 'Kernel-derived oil', 'Starting kernel, extraction, refining and ALA'],
-            ['Flaxseed Hull Powder', 'Milled hull fraction', 'Hull purity, fibre basis, mesh and ash'],
+            ['Flaxseed Hull Powder', 'Milled hull fraction', 'Hull purity, fiber basis, mesh and ash'],
             ['Full-Fat Flaxseed Powder', 'Powder family', 'Select 40, 80 or 120 mesh; the mesh sheet controls release'],
             ['Cake-derived flaxseed powder', 'Route to specify', 'Cake input and milling; no current SKU or full-fat equivalence'],
           ],
@@ -108,18 +108,18 @@ export const EN_PAGES: Record<string, PageContent> = {
         table: {
           head: ['Product', 'Process route', 'Typical buying focus'],
           rows: [
-            ['Brown Flaxseed', 'Cleaning and sorting', 'Colour, purity, moisture, foreign material'],
-            ['Golden Flaxseed', 'Cleaning and sorting', 'Colour consistency, purity, moisture'],
+            ['Brown Flaxseed', 'Cleaning and sorting', 'color, purity, moisture, foreign material'],
+            ['Golden Flaxseed', 'Cleaning and sorting', 'color consistency, purity, moisture'],
             ['40 Mesh Flaxseed Powder', 'Milling route TBC; 40 mesh', 'Mesh, oil, moisture, oxidation'],
             ['80 Mesh Flaxseed Powder', 'Milling route TBC; 80 mesh', 'Mesh, distribution, oxidation'],
             ['120 Mesh Flaxseed Powder', 'Milling route TBC; 120 mesh', 'Fineness, dispersion, oxidation'],
-            ['Flaxseed Hulls', 'Hull separation', 'Fibre, purity, foreign material'],
+            ['Flaxseed Hulls', 'Hull separation', 'fiber, purity, foreign material'],
             ['Flaxseed Cake', 'Mechanical pressing', 'Cake form, residual oil, moisture'],
             ['Flaxseed Oil', 'Pressing / extraction', 'Fatty acid profile, PV, AV, refining'],
             ['Flaxseed Gum', 'Mucilage extraction', 'Purity, viscosity, microbiology'],
             ['Flaxseed Kernel', 'Dehulling / separation TBC', 'Residual hull, oil, purity, damaged kernels'],
             ['Flaxseed Kernel Oil', 'Kernel pressing / extraction TBC', 'Starting fraction, refining, ALA, PV and AV'],
-            ['Flaxseed Hull Powder', 'Hull separation / milling TBC', 'Mesh, fibre basis, purity, ash'],
+            ['Flaxseed Hull Powder', 'Hull separation / milling TBC', 'Mesh, fiber basis, purity, ash'],
             ['Full-Fat Flaxseed Powder', 'Whole-seed milling family', 'Select the 40, 80 or 120 mesh release sheet'],
             ['Cake-derived flaxseed powder', 'Route to specify', 'No current SKU; not interchangeable with full-fat powder'],
           ],
@@ -128,7 +128,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What the product name must tell you',
         body: [
-          'A product name should answer four questions: which seed colour, what physical form, which mesh (for powders), and what was removed or separated. “Flaxseed powder” alone answers none of them. “40 mesh” and “120 mesh” are different products until the specification proves otherwise.',
+          'A product name should answer four questions: which seed color, what physical form, which mesh (for powders), and what was removed or separated. “Flaxseed powder” alone answers none of them. “40 mesh” and “120 mesh” are different products until the specification proves otherwise.',
           'Where a product is made to order, partner-supplied or not yet confirmed, the page must say so. A catalogue can include a product without pretending it is a regularly stocked, own-produced line.',
         ],
       },
@@ -148,7 +148,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: 'Which flaxseed product should a pet food manufacturer start with?',
-        a: 'Start with the form and the mesh the process can handle, then confirm the seed colour and the analytical basis. A 40 mesh powder, a 120 mesh powder, a cake and an oil are different ingredients; the choice should be made with the formulation and quality teams, not from a product name alone.',
+        a: 'Start with the form and the mesh the process can handle, then confirm the seed color and the analytical basis. A 40 mesh powder, a 120 mesh powder, a cake and an oil are different ingredients; the choice should be made with the formulation and quality teams, not from a product name alone.',
       },
       {
         q: 'Are all core and chain-extension products always available?',
@@ -197,7 +197,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Why “flaxseed powder” is not a single identity',
         body: [
-          'The name can describe whole-seed full-fat powder, a powder milled from press cake, or a milled hull fraction. These differ in fat, fibre, ash and process history. Within the full-fat family, 40, 80 and 120 mesh are separate variants with separate specifications; the family page is an entry point, not a fourth mesh.',
+          'The name can describe whole-seed full-fat powder, a powder milled from press cake, or a milled hull fraction. These differ in fat, fiber, ash and process history. Within the full-fat family, 40, 80 and 120 mesh are separate variants with separate specifications; the family page is an entry point, not a fourth mesh.',
           'A buyer should never accept “flaxseed powder” as the whole identity when the offer could be full-fat, cake-derived or hull-based. The written identity must name the starting fraction, the full-fat or cake-derived route, the mesh and the intended use.',
         ],
       },
@@ -263,7 +263,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     h1: 'Flaxseed ingredients for pet food',
     eyebrow: 'Applications · China Flaxseed Ingredients',
     intro:
-      'Flaxseed can contribute oil, protein and fibre to a pet food formula, but the right ingredient form depends on the process and the role in the recipe. This page sets out the selection questions; it does not provide a universal inclusion rate.',
+      'Flaxseed can contribute oil, protein and fiber to a pet food formula, but the right ingredient form depends on the process and the role in the recipe. This page sets out the selection questions; it does not provide a universal inclusion rate.',
     sections: [
       {
         heading: 'Dry pet food',
@@ -275,12 +275,12 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Wet pet food, treats and baked snacks',
         body: [
-          'In wet systems, fibre and water-binding behaviour can matter more than the label’s protein figure. In treats and baked snacks, particle size, dough handling and fat release can change the process. These are application trials, not claims that one form is universally better.',
+          'In wet systems, fiber and water-binding behavior can matter more than the label’s protein figure. In treats and baked snacks, particle size, dough handling and fat release can change the process. These are application trials, not claims that one form is universally better.',
         ],
         bullets: [
           'Dry food: check dispersion, oil load and oxidation control.',
           'Wet food: check water binding, texture and solids handling.',
-          'Treats and baked snacks: check particle size, dough behaviour and fat release.',
+          'Treats and baked snacks: check particle size, dough behavior and fat release.',
         ],
       },
       {
@@ -294,7 +294,7 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Retain the seed’s natural oil', '40 / 80 / 120 mesh powder', 'Mesh, fat, moisture, particle distribution, oxidation'],
             ['Use a pressed solid', 'Flaxseed cake', 'Cake form, residual oil, moisture, handling'],
             ['Add a liquid oil', 'Flaxseed oil', 'Fatty acid profile, PV, AV, refining'],
-            ['Increase fibre', 'Flaxseed hulls', 'Fibre, purity, particle size, foreign material'],
+            ['Increase fiber', 'Flaxseed hulls', 'fiber, purity, particle size, foreign material'],
             ['Study gum function', 'Flaxseed gum', 'Purity, viscosity method, microbiology'],
           ],
         },
@@ -305,6 +305,13 @@ export const EN_PAGES: Record<string, PageContent> = {
           'It does not claim that flaxseed prevents or treats disease, improves skin or coat, or is suitable for every animal. It does not provide a universal percentage for dog or cat food. Those claims require product-specific evidence, a formulated ration and the appropriate regulatory review.',
         ],
       },
+      {
+        heading: 'What to bring to a trial',
+        body: [
+          'Bring the process step, the equipment, the target role and the destination. A sample without those inputs can only produce a generic opinion. The trial should record the product identity, mesh or form, addition point, mixing or extrusion conditions and the result that matters to the customer.',
+          'This is a selection framework, not a substitute for a feeding trial or a customer formulation review. Keep the sample and the trial record linked to the lot and specification used.',
+        ],
+      },
     ],
     faqs: [
       {
@@ -313,7 +320,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Does a higher protein figure make a flaxseed meal better?',
-        a: 'Not by itself. Protein, fat, fibre, moisture and the analytical basis must be compared together. A higher protein number can come with a different residual-oil level or a different process route.',
+        a: 'Not by itself. Protein, fat, fiber, moisture and the analytical basis must be compared together. A higher protein number can come with a different residual-oil level or a different process route.',
       },
     ],
     cta: {
@@ -337,7 +344,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'The factory behind the process',
         body: [
           'DINWEYS is the flaxseed brand of Zhangjiakou Dingwei Biotechnology Co., Ltd. The site covers 20,000 m², with 4,000 m² of flaxseed processing lines, 308 employees and a dedicated R&D department and laboratory.',
-          'The company has established ISO management system certification, a national food production licence and a feed production licence, and is registered with China Customs. The project is described as a local government key project.',
+          'The company reports ISO management system certification, a national food production license, a feed production license and China Customs registration. The project is described as a local government key project. Certificate scope and numbers are not published here.',
         ],
         table: {
           head: ['Factory fact', 'Value'],
@@ -346,14 +353,14 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Production line', '4,000 m²'],
             ['Employees', '308'],
             ['R&D and laboratory', 'In-house department and laboratory'],
-            ['Compliance', 'ISO management system; food production licence; feed production licence; customs registration'],
+            ['Compliance (owner-reported)', 'ISO management system; food production license; feed production license; customs registration'],
           ],
         },
       },
       {
         heading: 'Route 1 — seed preparation',
         body: [
-          'Brown and golden flaxseed are cleaned and sorted before sale or further processing. Colour is an identity, not a substitute for a cleaning standard. The buyer should confirm the seed lot, foreign-material control, moisture and whether the seed will be sold whole or milled.',
+          'Brown and golden flaxseed are cleaned and sorted before sale or further processing. color is an identity, not a substitute for a cleaning standard. The buyer should confirm the seed lot, foreign-material control, moisture and whether the seed will be sold whole or milled.',
         ],
       },
       {
@@ -365,7 +372,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Route 3 — hull separation',
         body: [
-          'Hull separation produces the seed-coat fraction. Purity, fibre, particle size and foreign material are the relevant questions. The supplier should state whether the stream is a clean hull fraction or a partly separated material, and how the separation is controlled.',
+          'Hull separation produces the seed-coat fraction. Purity, fiber, particle size and foreign material are the relevant questions. The supplier should state whether the stream is a clean hull fraction or a partly separated material, and how the separation is controlled.',
         ],
       },
       {
@@ -377,7 +384,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Route 5 — gum extraction',
         body: [
-          'Flaxseed gum is a mucilage fraction separated from the seed. Extraction and purification determine its functional behaviour. Purity, viscosity method, microbial status and the intended use are product-specific and should be documented before the gum is presented as a standard offering.',
+          'Flaxseed gum is a mucilage fraction separated from the seed. Extraction and purification determine its functional behavior. Purity, viscosity method, microbial status and the intended use are product-specific and should be documented before the gum is presented as a standard offering.',
         ],
       },
       {
@@ -467,6 +474,17 @@ export const EN_PAGES: Record<string, PageContent> = {
           'We will not state that a product is approved for every destination, that every shipment carries the same certificate package, or that a port relationship guarantees a particular transit time. Those statements require current official requirements and a real shipment record.',
         ],
       },
+      {
+        heading: 'Before a quotation can be issued',
+        body: ['A quotation becomes comparable only after the commercial and regulatory inputs are written down. The seller and buyer should confirm these together. Keep the written product identity, destination and document scope with the quotation so a later shipment is not compared against a different scope. A written scope also makes it easier to tell whether a change in price comes from the product, the packaging, the route or the document requirement.'],
+        bullets: [
+          'Product identity, process route and specification status.',
+          'Quantity, packaging and the unit being priced.',
+          'Destination, importer and intended use.',
+          'Incoterm, payment basis and required documents.',
+          'Sample, inspection and shipment timing, if applicable.',
+        ],
+      },
     ],
     faqs: [
       {
@@ -510,7 +528,7 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Technical team', '15+ technical experts, including 3 doctoral-level specialists'],
             ['R&D and laboratory', 'In-house R&D department and laboratory for product and process development'],
             ['Government status', 'Local government key project'],
-            ['Compliance', 'ISO management system certification; food production licence; feed production licence; China customs registration'],
+            ['Compliance (owner-reported)', 'ISO management system certification; food production license; feed production license; China customs registration'],
             ['Unified Social Credit Code', '91130702MADY9DX57U'],
             ['Customs registration', '1307961A3J'],
           ],
@@ -526,14 +544,14 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'R&D and the laboratory',
         body: [
-          'The R&D department and laboratory support product development and continuous process optimisation. The team works on product form, particle size, application fit and the quality questions that come back from customers.',
+          'The R&D department and laboratory support product development and continuous process optimization. The team works on product form, particle size, application fit and the quality questions that come back from customers.',
           'The laboratory is part of the company’s quality routine, not a separate marketing function. Product and process changes are reviewed against the specification and the intended food or feed use before they are scaled.',
         ],
       },
       {
         heading: 'Quality and compliance',
         body: [
-          'The company has established and obtained an ISO management system certification, a national food production licence and a feed production licence, and is registered with China Customs. The factory and documents are open to a buyer’s supplier-verification process.',
+          'The company reports an ISO management system certification, a national food production license, a feed production license and China Customs registration. The factory and documents are open to a buyer’s supplier-verification process; certificate scope and numbers are available on request.',
           'The site separates three things that are often mixed together: the company credential, the product specification and the lot COA. A certificate does not replace a specification, and a specification does not replace the actual lot result.',
         ],
       },
@@ -555,7 +573,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Which certifications does the company hold?',
-        a: 'The company reports ISO management system certification, a national food production licence, a feed production licence and China customs registration. Certificate scope and numbers are available for buyer verification.',
+        a: 'The company reports ISO management system certification, a national food production license, a feed production license and China customs registration. Certificate scope and numbers are available for buyer verification.',
       },
     ],
     cta: {
@@ -739,7 +757,7 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['TDS', 'Product identity and typical specification', 'Every future lot will match'],
             ['Specification', 'Agreed limits or range', 'The process route is correct'],
             ['COA', 'Results for a specific lot or sample', 'Market approval or product suitability'],
-            ['Quality statement', 'How the control system is organised', 'That a certificate exists'],
+            ['Quality statement', 'How the control system is organized', 'That a certificate exists'],
             ['Traceability record', 'How a lot links to raw material and dispatch', 'That every test was performed'],
           ],
         },
@@ -748,6 +766,18 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'What the document set does not prove',
         body: [
           'The site publishes the legal entity, address and customs registration. Certificate numbers beyond the customs registration, laboratory scope, capacity and “every batch tested” claims still need original documents and a defined scope. This page explains how to read the evidence, not what every certificate covers.',
+        ],
+      },
+      {
+        heading: 'Batch record fields worth requesting',
+        body: ['A COA is a summary. The batch record shows whether the result can be tied to the material that was actually shipped. Keep the record with the specification and retained sample; a result without a lot link is not release evidence. If a field is missing, ask why rather than filling it from a catalogue or a previous lot. A complete record makes the supplier’s release decision auditable without exposing a customer’s confidential formula. This is a document check, not a laboratory audit.'],
+        bullets: [
+          'Lot or batch number, production date and retained-sample link.',
+          'Raw-material identity and receiving check.',
+          'Critical process parameters for the relevant route.',
+          'Sampling point, sample size and sample custodian.',
+          'Test result, method, unit and specification limit.',
+          'Deviation, re-test, rework or release decision.',
         ],
       },
     ],
@@ -966,11 +996,11 @@ export const EN_PAGES: Record<string, PageContent> = {
         table: {
           head: ['Product', 'Food-use starting point', 'What remains product-specific'],
           rows: [
-            ['Brown / golden flaxseed', 'Whole seed for milling or blending', 'Cleaning, purity, moisture, colour consistency'],
+            ['Brown / golden flaxseed', 'Whole seed for milling or blending', 'Cleaning, purity, moisture, color consistency'],
             ['40 mesh powder', 'Coarser milled powder', 'Mesh distribution, oil, moisture, oxidation'],
             ['80 mesh powder', 'General milled powder', 'Mesh distribution, flow, oxidation'],
             ['120 mesh powder', 'Finer milled powder', 'Fineness, dispersion, dusting, oxidation'],
-            ['Flaxseed hulls', 'Fibre-focused fraction', 'Purity, fibre, particle size, foreign material'],
+            ['Flaxseed hulls', 'fiber-focused fraction', 'Purity, fiber, particle size, foreign material'],
             ['Flaxseed cake', 'Pressed solid for further processing', 'Cake form, residual oil, moisture'],
             ['Flaxseed oil', 'Liquid oil', 'Extraction, refining, fatty acids, PV, AV'],
             ['Flaxseed gum', 'Functional mucilage fraction', 'Purity, viscosity method, microbiology'],
@@ -1046,7 +1076,7 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['40 mesh powder', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'No dedicated published GB for a mesh-specific powder; the product specification must define identity, mesh, process and tests.'],
             ['80 mesh powder', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'Same caveat as 40 mesh; mesh alone is not a complete food specification.'],
             ['120 mesh powder', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'Finer powder needs a defined particle distribution, oxidation and packaging basis.'],
-            ['Flaxseed hulls', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'No dedicated published GB for the separated hull fraction; define purity and fibre basis.'],
+            ['Flaxseed hulls', 'GB 19300-2014 + product specification', 'GB 2761; GB 2762; GB 2763; GB 14881', 'No dedicated published GB for the separated hull fraction; define purity and fiber basis.'],
             ['Flaxseed cake', 'LS/T 3317-2019', 'NY/T 216-2023; GB 13078-2017', 'LS/T is a grain-industry standard, not a GB; feed use follows NY/T 216 and feed hygiene rules.'],
             ['Flaxseed oil', 'GB/T 8235-2019', 'GB 2716-2018; GB 2760-2024; GB 2761; GB 2762; GB 2763', 'Crude and finished oil have different quality and trade requirements; refining status must be stated.'],
             ['Flaxseed gum', 'GB 1886.175-2016', 'GB 2760-2024; GB 2762-2025', 'Food-additive identity; use levels and permitted categories are set by GB 2760.'],
@@ -1061,7 +1091,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         table: {
           head: ['Reference', 'Value', 'Read it as'],
           rows: [
-            ['LS/T 3317-2019 — flaxseed cake', 'Crude fat ≤7.0% (dry basis); crude protein ≥30.0% (dry basis); crude fibre ≤9.0%; total ash ≤6.0%; moisture ≤12.0%', 'Industry quality limits for cake; not a food-grade certificate'],
+            ['LS/T 3317-2019 — flaxseed cake', 'Crude fat ≤7.0% (dry basis); crude protein ≥30.0% (dry basis); crude fiber ≤9.0%; total ash ≤6.0%; moisture ≤12.0%', 'Industry quality limits for cake; not a food-grade certificate'],
             ['GB 1886.175-2016 — flaxseed gum', 'Viscosity ≥6000 mPa·s; drying loss ≤12.0%; ash ≤12.0%; arsenic ≤1.0 mg/kg; lead ≤1.0 mg/kg', 'Food-additive technical requirements; confirm test method and grade'],
             ['GB/T 8235-2019 — flaxseed oil', 'Acid value: grade 1 ≤1.0, grade 2 ≤3.0 mg KOH/g; moisture and volatile matter ≤0.20%; insoluble impurities ≤0.05%', 'Oil quality grades; check the full current table and the crude/finished status'],
             ['GB 19300-2014 — seeds', 'Acid value (fat) ≤3 mg KOH/g; peroxide value depends on the category (raw seeds / other)', 'Food-safety reference for direct-edible seeds; confirm the product category'],
@@ -1078,7 +1108,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What DINWEYS still has to document',
         body: [
-          'The site can now show the correct standard map, but it cannot claim that a plant, process or lot has passed. Still needed: release specifications for the eleven core forms and four chain-extension identities, lot COAs, the applicable food-production or feed licence, the actual process route, packaging and shelf-life basis, and the destination-specific documents.',
+          'The site can now show the correct standard map, but it cannot claim that a plant, process or lot has passed. Still needed: release specifications for the eleven core forms and four chain-extension identities, lot COAs, the applicable food-production or feed license, the actual process route, packaging and shelf-life basis, and the destination-specific documents.',
         ],
       },
     ],
@@ -1122,7 +1152,7 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Technical team', '15+ experts, including 3 doctoral-level specialists'],
             ['R&D and laboratory', 'In-house department and laboratory'],
             ['Government status', 'Local government key project'],
-            ['Compliance', 'ISO management system certification; food production licence; feed production licence; customs registration'],
+            ['Compliance', 'ISO management system certification; food production license; feed production license; customs registration'],
           ],
         },
       },
@@ -1178,11 +1208,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   certifications: {
     title: 'Certifications, Licenses and Customs Registration',
     description:
-      'DINWEYS credentials: ISO management system certification, food production licence, feed production licence, China customs registration and company details.',
-    h1: 'Certifications, licences and registrations',
+      'DINWEYS credentials: ISO management system certification, food production license, feed production license, China customs registration and company details.',
+    h1: 'Certifications, licenses and registrations',
     eyebrow: 'Compliance',
     intro:
-      'DINWEYS is the flaxseed brand of Zhangjiakou Dingwei Biotechnology Co., Ltd. The company reports ISO management system certification, a national food production licence, a feed production licence and China customs registration. This page separates the company credential from the product specification and the lot COA.',
+      'DINWEYS is the flaxseed brand of Zhangjiakou Dingwei Biotechnology Co., Ltd. The company reports ISO management system certification, a national food production license, a feed production license and China customs registration. This page separates the company credential from the product specification and the lot COA.',
     sections: [
       {
         heading: 'Company credentials',
@@ -1191,8 +1221,8 @@ export const EN_PAGES: Record<string, PageContent> = {
           head: ['Credential', 'Status', 'What it covers'],
           rows: [
             ['ISO management system certification', 'Company reports certified', 'Quality and food-safety management system; specific standard, scope and certificate number available on request'],
-            ['Food Production License (SC)', 'Company reports issued', 'Food production scope for flaxseed products; licence number and product list available on request'],
-            ['Feed Production License', 'Company reports issued', 'Feed ingredient production scope; licence number and product list available on request'],
+            ['Food Production License (SC)', 'Company reports issued', 'Food production scope for flaxseed products; license number and product list available on request'],
+            ['Feed Production License', 'Company reports issued', 'Feed ingredient production scope; license number and product list available on request'],
             ['China Customs Registration', 'Registered — No. 1307961A3J', 'Customs registration for the legal entity'],
             ['Unified Social Credit Code', '91130702MADY9DX57U', 'Legal entity registration in Zhangjiakou, Hebei'],
             ['HACCP-based food safety system', 'Implemented; certificate scope to be confirmed', 'Hazard analysis and CCP management; see the HACCP page'],
@@ -1204,19 +1234,19 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'What a certificate does and does not prove',
         body: [
           'A certificate proves that a management system or production activity has been assessed within a defined scope. It does not prove that a particular lot meets a particular specification. The lot COA, the product specification and the purchase contract remain separate documents.',
-          'Food and feed are different regulatory paths. A food production licence does not automatically cover a feed ingredient, and a feed licence does not make a product food grade. The intended use and destination decide the path.',
+          'Food and feed are different regulatory paths. A food production license does not automatically cover a feed ingredient, and a feed license does not make a product food grade. The intended use and destination decide the path.',
         ],
       },
       {
         heading: 'How to verify',
         body: [
-          'The legal entity can be checked through the Chinese enterprise credit system and public business databases. The customs registration number is listed above. Certificate copies, scope documents and licence details can be requested from the commercial contact.',
+          'The legal entity can be checked through the Chinese enterprise credit system and public business databases. The customs registration number is listed above. Certificate copies, scope documents and license details can be requested from the commercial contact.',
         ],
         bullets: [
           'Match the legal entity name exactly: Zhangjiakou Dingwei Biotechnology Co., Ltd.',
           'Check the Unified Social Credit Code and customs registration.',
           'Ask for the certificate scope, not only the certificate image.',
-          'Ask which product and process the licence covers.',
+          'Ask which product and process the license covers.',
           'Check the COA separately for each lot.',
         ],
       },
@@ -1233,8 +1263,8 @@ export const EN_PAGES: Record<string, PageContent> = {
         a: 'The company reports ISO management system certification. The specific standard, certificate number and scope are available for buyer verification; this page does not invent them.',
       },
       {
-        q: 'Does the company have food and feed licences?',
-        a: 'The company reports a national food production licence and a feed production licence. The licence numbers and product scope should be checked against the product and destination.',
+        q: 'Does the company have food and feed licenses?',
+        a: 'The company reports a national food production license and a feed production license. The license numbers and product scope should be checked against the product and destination.',
       },
       {
         q: 'Is a certificate enough to approve a supplier?',
@@ -1242,8 +1272,8 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
     ],
     cta: {
-      heading: 'Need the certificate and licence pack?',
-      body: 'Ask for the legal entity, certificate scope, food/feed licence details and the customs registration. The documents can be matched to your supplier questionnaire.',
+      heading: 'Need the certificate and license pack?',
+      body: 'Ask for the legal entity, certificate scope, food/feed license details and the customs registration. The documents can be matched to your supplier questionnaire.',
       label: 'Request compliance documents',
       href: '/en/contact/',
     },
@@ -1252,11 +1282,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   'rnd-lab': {
     title: 'Flaxseed R&D and Laboratory',
     description:
-      'DINWEYS R&D and laboratory: 15+ technical experts, 3 doctoral specialists, product development, process optimisation and application support.',
+      'DINWEYS R&D and laboratory: 15+ technical experts, 3 doctoral specialists, product development, process optimization and application support.',
     h1: 'R&D and laboratory behind the product',
     eyebrow: 'R&D and laboratory',
     intro:
-      'The R&D department and laboratory support product development and continuous process optimisation. The team works across product form, particle size, oil exposure, application fit and the quality questions that come back from customers.',
+      'The R&D department and laboratory support product development and continuous process optimization. The team works across product form, particle size, oil exposure, application fit and the quality questions that come back from customers.',
     sections: [
       {
         heading: 'The technical team',
@@ -1265,7 +1295,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
         bullets: [
           'Product form and specification development.',
-          'Milling, sieving, pressing and extraction process optimisation.',
+          'Milling, sieving, pressing and extraction process optimization.',
           'Application trials for food and pet-food ingredients.',
           'Root-cause work on customer quality questions.',
         ],
@@ -1275,7 +1305,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         body: ['The laboratory is part of the quality routine. It supports the checks that decide whether a product can be released and whether a process change is safe to scale.'],
         bullets: [
           'Raw-material identity and incoming checks.',
-          'Moisture, fat, protein, fibre and ash testing.',
+          'Moisture, fat, protein, fiber and ash testing.',
           'Acid value and peroxide value for oil-bearing products.',
           'Particle-size and sieve checks for powders.',
           'Viscosity and purity checks for gum.',
@@ -1303,7 +1333,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: 'Does DINWEYS have its own R&D and laboratory?',
-        a: 'Yes. The company has an R&D department and laboratory supporting product development and process optimisation, with 15+ technical experts including 3 doctoral-level specialists.',
+        a: 'Yes. The company has an R&D department and laboratory supporting product development and process optimization, with 15+ technical experts including 3 doctoral-level specialists.',
       },
       {
         q: 'Can the lab test a customer’s application?',
@@ -1346,7 +1376,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         bullets: [
           'Chinese standards: SAMR, NHC, LS/T and NY/T records.',
           'Food and feed rules: GB 19300, GB 2761, GB 2762, GB 2763, GB 13078 and the MOA feed catalogue.',
-          'Company facts: owner-supplied company profile, licences and registration details.',
+          'Company facts: owner-supplied company profile, licenses and registration details.',
           'Product data: controlled specification and lot COA, not a generic web page.',
         ],
       },
@@ -1584,7 +1614,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'What data is actually processed',
         body: [
           'The site is static. It does not provide accounts, forms, checkout, newsletters, user profiles or analytics. When a page is requested, the hosting and content-delivery layer may automatically process access-log data such as IP address, user agent, requested URL, referring URL, timestamp, status code, and coarse location or security signals. We use these records only to deliver the site, maintain availability, investigate abuse and understand aggregate reliability.',
-          'Personal data is also processed when someone chooses to send an email to martin@dinweys.com: email address, name, organisation, message content, attachments and technical headers. We do not ask for special-category data and prefer that it is not sent unless necessary. Information volunteered in an enquiry is used to answer that enquiry.',
+          'Personal data is also processed when someone chooses to send an email to martin@dinweys.com: email address, name, organization, message content, attachments and technical headers. We do not ask for special-category data and prefer that it is not sent unless necessary. Information volunteered in an enquiry is used to answer that enquiry.',
         ],
       },
       {
@@ -1605,13 +1635,13 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'Sharing and processors',
         body: [
           'Cloudflare provides hosting, content delivery and security for the site. Email infrastructure providers transmit and store messages sent to the address above. Professional advisers such as lawyers or accountants may receive data where necessary for a legal, tax or corporate matter. Authorities or courts may receive data where disclosure is required by law or necessary to establish, exercise or defend a legal claim.',
-          'We do not sell personal data, rent contact lists or share enquiry content for third-party advertising. Processors receive only what is needed for their task and are expected to protect it under contractual and organisational controls.',
+          'We do not sell personal data, rent contact lists or share enquiry content for third-party advertising. Processors receive only what is needed for their task and are expected to protect it under contractual and organizational controls.',
         ],
       },
       {
         heading: 'International transfers and safeguards',
         body: [
-          'Cloudflare operates a global network, and email providers may store messages in another country. As a result, data may be processed outside the country where the sender is located, including outside China or the European Economic Area. Where a transfer requires safeguards, we rely on the relevant contractual, organisational or technical measures available under applicable law. No transfer mechanism or adequacy finding is claimed for every destination merely because this page is available worldwide.',
+          'Cloudflare operates a global network, and email providers may store messages in another country. As a result, data may be processed outside the country where the sender is located, including outside China or the European Economic Area. Where a transfer requires safeguards, we rely on the relevant contractual, organizational or technical measures available under applicable law. No transfer mechanism or adequacy finding is claimed for every destination merely because this page is available worldwide.',
         ],
       },
       {
@@ -1769,7 +1799,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What a cookie is',
         body: [
-          'A cookie is a small file or value stored by a browser at the request of a website. Cookies can support essential functions such as security, remember a preference or measure behaviour. Related technologies, such as local storage or request headers, can serve similar purposes even when no cookie is set.',
+          'A cookie is a small file or value stored by a browser at the request of a website. Cookies can support essential functions such as security, remember a preference or measure behavior. Related technologies, such as local storage or request headers, can serve similar purposes even when no cookie is set.',
         ],
       },
       {
@@ -1803,7 +1833,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'Browser controls',
         body: [
           'Most browsers allow you to view, delete, block or restrict cookies, and to clear site data. The controls are usually found in privacy or security settings. You can set a browser to notify you before accepting a cookie or to reject cookies from selected sites. Blocking strictly necessary security cookies may cause a challenge page to appear repeatedly or may prevent access to some hosted features.',
-          'Because this site does not provide an account or preference centre, there is no first-party cookie dashboard to manage. Use your browser controls and your organisation’s device policy. If you use a shared device, clear cookies and site data when you finish, particularly after testing a security challenge.',
+          'Because this site does not provide an account or preference center, there is no first-party cookie dashboard to manage. Use your browser controls and your organization’s device policy. If you use a shared device, clear cookies and site data when you finish, particularly after testing a security challenge.',
           'If a page will not load after a cookie has been blocked, include the page URL, browser and security message in any report to martin@dinweys.com so that the access route can be checked without guessing.',
         ],
       },
@@ -1848,8 +1878,8 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Measures implemented',
         body: [
-          'The site uses semantic HTML for headings, lists, tables, navigation and main content. It provides a skip link, consistent landmarks and descriptive link text. The layout supports keyboard navigation and visible focus indicators. Reading order and heading hierarchy are kept meaningful without relying on colour alone. Standard HTML text is used instead of text embedded in images for core content.',
-          'Paragraphs use plain language where the subject allows, and technical terms are explained when they first appear. Content is not justified, and warnings or status information do not depend on colour alone. Link text describes its destination or purpose rather than relying on “click here”.',
+          'The site uses semantic HTML for headings, lists, tables, navigation and main content. It provides a skip link, consistent landmarks and descriptive link text. The layout supports keyboard navigation and visible focus indicators. Reading order and heading hierarchy are kept meaningful without relying on color alone. Standard HTML text is used instead of text embedded in images for core content.',
+          'Paragraphs use plain language where the subject allows, and technical terms are explained when they first appear. Content is not justified, and warnings or status information do not depend on color alone. Link text describes its destination or purpose rather than relying on “click here”.',
         ],
       },
       {
@@ -1874,7 +1904,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'Known limitations',
         body: [
           'Some standards and compliance tables are dense and may require horizontal scrolling on small screens. Complex technical diagrams may be difficult to interpret with a screen reader, and a text explanation is not available for every visual detail. Very long standards references can be tiring to scan. On mobile devices, a screen reader may announce table headers and cells in a linear order that is harder to follow, and we are reviewing table captions and summaries.',
-          'Third-party websites reached through external links are outside our control. Their accessibility, keyboard behaviour and content may differ from this site. If a third-party document is essential to an enquiry, we can discuss an alternative format where the underlying information is available.',
+          'Third-party websites reached through external links are outside our control. Their accessibility, keyboard behavior and content may differ from this site. If a third-party document is essential to an enquiry, we can discuss an alternative format where the underlying information is available.',
         ],
       },
       {
@@ -1918,7 +1948,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'General information only',
         body: [
-          'The site is a general B2B reference. It is written to help buyers ask better questions, not to provide a complete regulatory dossier, a product-specific approval or a statement of suitability for a particular formulation. Information can become outdated when a standard, supplier document, licence or market rule changes. The site is not exhaustive: the omission of a standard, permit or risk does not mean that it is irrelevant to a transaction.',
+          'The site is a general B2B reference. It is written to help buyers ask better questions, not to provide a complete regulatory dossier, a product-specific approval or a statement of suitability for a particular formulation. Information can become outdated when a standard, supplier document, license or market rule changes. The site is not exhaustive: the omission of a standard, permit or risk does not mean that it is irrelevant to a transaction.',
         ],
       },
       {
@@ -2020,9 +2050,9 @@ export const EN_PAGES: Record<string, PageContent> = {
         },
       },
       {
-        heading: 'Certificates, licences and scope',
+        heading: 'Certificates, licenses and scope',
         body: [
-          'The owner-supplied company facts state that the manufacturer holds an ISO management system certification, a food production licence, a feed production licence and a China Customs registration. Each document has a scope, site, product category and validity period. A certificate for a management system does not certify every product; a food production licence does not automatically authorise a feed product; and a customs registration does not replace an import permit in the destination country. Current documents should be requested and checked against the product and transaction.',
+          'The owner-supplied company facts state that the manufacturer holds an ISO management system certification, a food production license, a feed production license and a China Customs registration. Each document has a scope, site, product category and validity period. A certificate for a management system does not certify every product; a food production license does not automatically authorise a feed product; and a customs registration does not replace an import permit in the destination country. Current documents should be requested and checked against the product and transaction.',
           'The site does not publish invented certificate numbers or treat a general credential as a product-specific approval. Where a buyer’s qualification process requires the certificate number, issuing body, scope, expiry date and product coverage, those details should be verified directly in the supplied document.',
         ],
       },
@@ -2066,11 +2096,11 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Questions and current documents',
         body: [
-          'Send the product form, intended use, destination, buyer entity and document needed to martin@dinweys.com. A clear scope allows the right specification, licence, COA or statement to be identified rather than sending a generic package. Questions about a standard should include the standard number, edition and the specific limitation, so that the answer can be checked against the source.',
+          'Send the product form, intended use, destination, buyer entity and document needed to martin@dinweys.com. A clear scope allows the right specification, license, COA or statement to be identified rather than sending a generic package. Questions about a standard should include the standard number, edition and the specific limitation, so that the answer can be checked against the source.',
         ],
         links: [
           { label: 'Standards matrix', href: '/en/standards/' },
-          { label: 'Certifications and licences', href: '/en/certifications/' },
+          { label: 'Certifications and licenses', href: '/en/certifications/' },
           { label: 'Product specifications', href: '/en/specifications/' },
         ],
       },

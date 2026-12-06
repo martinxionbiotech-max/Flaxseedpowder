@@ -150,7 +150,7 @@ H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
 Noindex pages: 0 (production build)
-Article / FAQPage schema: 64 / 64
+Article / FAQPage schema: 64 / 94
 Markdown sidecars: 183
 llms.txt: 366 URL links (183 HTML + 183 markdown)
 Pages with external links: 80/87 EN, 80/87 ZH
@@ -168,7 +168,7 @@ Product schema offers: 30 (AggregateOffer; schema only, not visible)
 - 包装、MOQ、交期、月供应量
 - 证书编号、机构、范围、有效期
 - 籽仁油、壳粉、全脂粉三张产品实拍（籽仁已补）
-- 价格单位与按 SKU 的区间；当前 Product schema 不含 offers
+- 价格单位与按 SKU 的区间；当前 Product schema 有 30 个 schema-only `AggregateOffer`，页面不显示价格
 - 法定主体、地址、签约/开票主体的最终书面确认
 - 工厂/产品/包装实拍
 - 官方邮箱、电话、WhatsApp、工作时间

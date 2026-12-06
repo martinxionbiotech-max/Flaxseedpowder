@@ -3,6 +3,7 @@ import type { Lang } from '../data/types';
 import type { Specification } from '../data/specifications';
 import { SPEC_NOTES } from '../data/specNotes';
 import { SPEC_RELEASE } from '../data/specRelease';
+import { SPEC_DIFFERENTIATION } from '../data/specDifferentiation';
 import ReferenceLinks from './ReferenceLinks.astro';
 interface Props { spec: Specification; lang: Lang }
 const { spec, lang } = Astro.props;
@@ -16,6 +17,7 @@ const product = isZh ? `/zh/products/${spec.slug}/` : `/en/products/${spec.slug}
 const contact = isZh ? '/zh/contact/' : '/en/contact/';
 const note = SPEC_NOTES[spec.slug];
 const releaseChecks = SPEC_RELEASE[spec.slug];
+const reviewNotes = SPEC_DIFFERENTIATION[spec.slug];
 const standardCodes = spec.standard.match(/(?:GB(?:\/T)?|LS\/T|NY\/T)\s*\d+(?:\.\d+)?(?:-\d{4})?/g) || [spec.standard];
 const versionLabel = isZh ? '1.0-审核' : spec.version;
 ---
@@ -39,7 +41,7 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件边界' : 'Document boundary'}</span>
-      <p>{isZh ? '本页数值为规格数据，不是 DINWEYS 批次结果，也不能替代 COA、合同规格或食品/饲料生产许可。' : 'The values on this page are specification data, not DINWEYS lot results. They cannot replace a COA, a contract specification or a food/feed production licence.'}</p>
+      <p>{isZh ? '本页数值为规格数据，不是 DINWEYS 批次结果，也不能替代 COA、合同规格或食品/饲料生产许可。' : 'The values on this page are specification data, not DINWEYS lot results. They cannot replace a COA, a contract specification or a food/feed production license.'}</p>
       <span class="status-dot">{isZh ? '规格版本 1.0' : 'Specification version 1.0'}</span>
     </aside>
   </div>
@@ -54,6 +56,16 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
       <p class="micro"><a class="text-link" href={standards}>{isZh ? '查看完整标准矩阵与适用范围' : 'See the full standards matrix and scope'} →</a></p>
     </section>
 
+    <section class="content-section">
+      <h2>{isZh ? '中文行业资料的使用边界' : 'How Chinese industry references are used'}</h2>
+      <p>{isZh ? '本页参考中文公开标准、饲料原料目录和行业工艺资料来核对术语、工艺顺序与文件边界；不把同行产品数值写成 DINWEYS 放行值，也不把标准号当成产品批准。' : 'This page uses Chinese public standards, the feed-ingredient catalogue and industry process references to check terminology, process order and document boundaries. It does not turn a peer product value into a DINWEYS release value, and a standard number is not a product approval.'}</p>
+      <ul class="check-list">
+        <li><a href="https://www.moa.gov.cn/ztzl/sqxzjcgs/xzjcbz/202506/t20250630_6475262.htm" target="_blank" rel="noopener noreferrer">{isZh ? '农业农村部《饲料原料目录》' : 'MOA feed-ingredient catalogue'}</a> — {isZh ? '亚麻籽、饼、粕、油、粉的原料身份和强制标识项目。' : 'Ingredient identities and mandatory label values for flaxseed, cake, meal, oil and powder.'}</li>
+        <li><a href="https://www.lswz.gov.cn/html/ywpd/bzzl/2024-01/26/275402/files/99f07d773fd7401daab891f0de437ead.pdf" target="_blank" rel="noopener noreferrer">LS/T 3317-2019</a> — {isZh ? '亚麻籽饼粕的行业质量指标；不是粉体产品标准或食品批准。' : 'Grain-industry quality indices for flaxseed cake and meal; not a powder product standard or food approval.'}</li>
+        <li><a href="https://www.nhc.gov.cn/sps/c100088/201712/c3ed1ffd4b8f4ae5a72e450487e41f58.shtml" target="_blank" rel="noopener noreferrer">{isZh ? '国家卫健委 2017 年函件' : 'NHC 2017 letter'}</a> — {isZh ? '直接食用亚麻籽适用 GB 19300-2014，并宜标示“熟制后食用”。' : 'Direct-edible flaxseed applies GB 19300-2014, with a “consume after cooking” label recommendation.'}</li>
+      </ul>
+    </section>
+
     {note && (
       <section class="content-section">
         <h2>{isZh ? '这个产品的规格判断' : 'Product-specific evaluation'}</h2>
@@ -61,15 +73,23 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
       </section>
     )}
 
+    {reviewNotes && (
+      <section class="content-section">
+        <h2>{isZh ? '本身份的复核问题' : 'Review checks specific to this identity'}</h2>
+        {(isZh ? reviewNotes.zh : reviewNotes.en).map((item) => <p>{item}</p>)}
+      </section>
+    )}
+
     <section class="content-section">
       <h2>{isZh ? '规格表' : 'Specification table'}</h2>
+      <p class="micro">{isZh ? '标准依据列来自公开标准；DINWEYS 放行列不把行业参考值或示范值写成已放行承诺。' : 'The standard-reference column comes from the published standard. The DINWEYS release column does not turn an industry reference or a demo value into a released commitment.'}</p>
       <div class="table-wrap">
         <table class="spec-table">
           <thead>
             <tr>
               <th>{isZh ? '项目' : 'Parameter'}</th>
               <th>{isZh ? '标准依据/参考' : 'Standard reference'}</th>
-              <th>{isZh ? 'DINWEYS 值' : 'DINWEYS value'}</th>
+              <th>{isZh ? 'DINWEYS 放行状态' : 'DINWEYS release status'}</th>
               <th>{isZh ? '方法' : 'Method'}</th>
             </tr>
           </thead>
@@ -78,14 +98,14 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
               <tr>
                 <td><strong>{isZh ? row.parameterZh : row.parameter}</strong></td>
                 <td>{isZh ? row.referenceZh : row.reference}</td>
-                <td class="pending-cell">{isZh ? row.valueZh : row.value}</td>
+                <td class="pending-cell">{isZh ? '待约定（需业主批准）' : 'To be agreed (owner approval required)'}</td>
                 <td>{isZh ? row.methodZh : row.method}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p class="micro">{isZh ? '表内数值是规格数据；正式签发时必须用实际产品、批次和检测报告替换。' : 'The values are specification data. For an issued document they must be replaced by the actual product, lot and test report.'}</p>
+      <p class="micro">{isZh ? '本表只公开标准参考与方法字段；DINWEYS 放行值尚未由业主批准，因此以“待约定”显示。正式签发时必须用实际产品、批次和检测报告替换。' : 'This table publishes the standard reference and method fields only. DINWEYS release values have not been approved by the owner and are shown as “To be agreed”. An issued document requires the actual product, lot and test report.'}</p>
     </section>
 
     {releaseChecks && (
@@ -121,7 +141,7 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
     <section class="cta-band">
       <p class="eyebrow">{isZh ? '下一步' : 'Next step'}</p>
       <h2>{isZh ? '这份文件还缺什么？' : 'What is still missing from this document?'}</h2>
-      <p>{isZh ? '批次实测值、COA、生产许可、包装规格和目的国文件。补齐后才是可签发的规格书。' : 'Lot results, COA, production licence, packaging and destination documents. Only then does it become an issuable specification.'}</p>
+      <p>{isZh ? '批次实测值、COA、生产许可、包装规格和目的国文件。补齐后才是可签发的规格书。' : 'Lot results, COA, production license, packaging and destination documents. Only then does it become an issuable specification.'}</p>
       <a class="btn btn-light" href={contact}>{isZh ? '提出文件问题' : 'Ask about the documents'}</a>
     </section>
   </div>
@@ -133,7 +153,7 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
         <dt>{isZh ? '文件号' : 'Document'}</dt><dd>{spec.docNo}</dd>
         <dt>{isZh ? '版本' : 'Version'}</dt><dd>{versionLabel}</dd>
         <dt>{isZh ? '标准' : 'Standard'}</dt><dd>{isZh ? standardCodes[0] : spec.standard.split(';')[0]}</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格数据' : 'Specification data'}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格模板 · 数值待约定' : 'Review template · values to be agreed'}</dd>
       </dl>
     </div>
     <div class="rail-card">

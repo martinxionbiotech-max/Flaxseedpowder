@@ -86,10 +86,10 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Identity', 'What it normally means', 'What the name does not establish'],
           rows: [
-            ['Flaxseed hulls', 'Hull-rich fraction from a declared dehulling, screening or aspiration route', 'Not a pure fibre isolate, kernel-free guarantee or finished powder'],
+            ['Flaxseed hulls', 'Hull-rich fraction from a declared dehulling, screening or aspiration route', 'Not a pure fiber isolate, kernel-free guarantee or finished powder'],
             ['Flaxseed hull powder', 'Milled and usually screened product from the hull stream', 'Not identical to hulls, whole-seed powder or a purity grade'],
             ['Flaxseed gum', 'Extracted, purified fraction from a declared seed or hull source', 'Not any viscous extract, a universal viscosity grade or automatically permitted in every use'],
-            ['Flaxseed kernel', 'Kernel-rich fraction with a declared residual-hull allowance', 'Not necessarily hull-free or a standardised purity grade'],
+            ['Flaxseed kernel', 'Kernel-rich fraction with a declared residual-hull allowance', 'Not necessarily hull-free or a standardized purity grade'],
             ['Flaxseed kernel oil', 'Oil from a declared kernel stream with declared finishing steps', 'Not interchangeable with whole-seed oil by name alone']
           ],
         },
@@ -110,16 +110,16 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Specification fields: make the method part of the number',
         body: [
-          'A fraction specification should show how each result was generated. Fibre needs a basis and method; particle size needs a sieve or instrument method; viscosity needs full measurement conditions; oil needs an extraction method and moisture basis. Separate typical values, agreed ranges, guarantees and lot results, and state which one governs release.'
+          'A fraction specification should show how each result was generated. fiber needs a basis and method; particle size needs a sieve or instrument method; viscosity needs full measurement conditions; oil needs an extraction method and moisture basis. Separate typical values, agreed ranges, guarantees and lot results, and state which one governs release.'
         ],
         table: {
           head: ['Field', 'What to define', 'Why it matters'],
           rows: [
-            ['Fibre', 'Named measure, as-is or dry basis, method and result type', 'Different measures are not equivalents'],
+            ['fiber', 'Named measure, as-is or dry basis, method and result type', 'Different measures are not equivalents'],
             ['Purity', 'Hull or kernel content, foreign material and fines; sampling method', 'The name does not define separation quality'],
             ['Particle size', 'Aperture standard, sieve stack, sample size, action and residue reporting', 'A mesh word does not describe the distribution'],
             ['Viscosity', 'Concentration, temperature, hydration, shear, instrument and time', 'Different conditions give incomparable values'],
-            ['Oil or residual fat', 'Extraction method, basis, process target and result type', 'Separation changes the solid analysed'],
+            ['Oil or residual fat', 'Extraction method, basis, process target and result type', 'Separation changes the solid analyzed'],
             ['Moisture', 'Method, preparation, packing condition and acceptance limit', 'Moisture affects balance and stability'],
             ['Contaminants and hygiene', 'Route, destination, standard or customer limit, method and sampling plan', 'A generic panel is not a route-specific plan']
           ],
@@ -151,7 +151,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'What this page does not claim',
         body: [
-          'This guide does not certify a supplier, product, site or destination, or establish food grade, feed grade or additive approval. It sets no universal viscosity, fibre, oil, moisture or contaminant limit and does not rank physical forms. Those conclusions need the current standard, agreed specification, lot evidence, intended use and destination review. A source link is not a batch result or a supplier certificate.'
+          'This guide does not certify a supplier, product, site or destination, or establish food grade, feed grade or additive approval. It sets no universal viscosity, fiber, oil, moisture or contaminant limit and does not rank physical forms. Those conclusions need the current standard, agreed specification, lot evidence, intended use and destination review. A source link is not a batch result or a supplier certificate.'
         ],
       },
     ],
@@ -191,17 +191,17 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
     slug: 'flaxseed-hulls-fiber-specification',
     title: 'Flaxseed Hulls: Fiber and Specification',
     description:
-      'Flaxseed hulls, hull powder and whole-seed powder are different identities. Confirm separation, fibre basis, particle size and foreign-material controls.',
+      'Flaxseed hulls, hull powder and whole-seed powder are different identities. Confirm separation, fiber basis, particle size and foreign-material controls.',
     h1: 'Flaxseed Hulls: Fiber and Specification',
     eyebrow: 'Fraction specification',
     intro:
-      'Flaxseed hulls can be a useful fibre-rich stream, but the name does not define the fibre result, the purity of the separation or the physical form. This guide turns those questions into specification fields.',
+      'Flaxseed hulls can be a useful fiber-rich stream, but the name does not define the fiber result, the purity of the separation or the physical form. This guide turns those questions into specification fields.',
     sections: [
       {
-        heading: 'Quick answer: hulls are a fraction, not a fibre claim',
+        heading: 'Quick answer: hulls are a fraction, not a fiber claim',
         body: [
           'Flaxseed hulls are the hull-rich material left after a declared separation. Hull powder is a milled, usually screened form of that stream. Whole-seed powder is milled whole flaxseed and includes kernel material and natural oil. These are different products even when all are described as brown or golden flaxseed ingredients.',
-          'The specification should name the starting seed, separation route, physical form, fibre measure and method, basis, particle-size method, purity and foreign-material controls, moisture, packaging and intended route. Fibre also depends on residual kernel, separation efficiency and method, not on the word “hull”.'
+          'The specification should name the starting seed, separation route, physical form, fiber measure and method, basis, particle-size method, purity and foreign-material controls, moisture, packaging and intended route. fiber also depends on residual kernel, separation efficiency and method, not on the word “hull”.'
         ],
       },
       {
@@ -212,25 +212,25 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Product identity', 'Starting stream and form', 'What it is not'],
           rows: [
-            ['Flaxseed hulls', 'Hull-rich fraction from dehulling, screening or aspiration; form must be specified', 'Not a pure fibre isolate, kernel-free guarantee or automatically a powder'],
-            ['Flaxseed hull powder', 'Hull stream milled and usually screened to an agreed particle form', 'Not unmilled hulls, whole-seed powder or a guarantee of higher fibre or purity'],
+            ['Flaxseed hulls', 'Hull-rich fraction from dehulling, screening or aspiration; form must be specified', 'Not a pure fiber isolate, kernel-free guarantee or automatically a powder'],
+            ['Flaxseed hull powder', 'Hull stream milled and usually screened to an agreed particle form', 'Not unmilled hulls, whole-seed powder or a guarantee of higher fiber or purity'],
             ['Whole-seed flaxseed powder', 'Whole cleaned seed milled without separating hull and kernel', 'Not a hull fraction; it includes kernel material and natural oil']
           ],
         },
       },
       {
-        heading: 'Fibre and particle size: define both sides',
+        heading: 'fiber and particle size: define both sides',
         body: [
-          'Total dietary fibre, crude fibre and detergent-fibre measures are not interchangeable. Even with the same name, results change with preparation, moisture basis, method and calculation. State the measure and whether the limit is as-is or dry basis.',
+          'Total dietary fiber, crude fiber and detergent-fiber measures are not interchangeable. Even with the same name, results change with preparation, moisture basis, method and calculation. State the measure and whether the limit is as-is or dry basis.',
           'A sieve result depends on aperture standard, screen stack, sample size, action, time and how residue is reported. A mesh name does not describe the distribution. Where dust, flow or mixing matter, request a range or distribution rather than one passing figure.'
         ],
         table: {
           head: ['Field to confirm', 'Why it changes the comparison', 'What to ask for'],
           rows: [
-            ['Fibre measure', 'Different measures describe different fractions', 'Exact method, unit and whether the result is total, soluble or insoluble'],
+            ['fiber measure', 'Different measures describe different fractions', 'Exact method, unit and whether the result is total, soluble or insoluble'],
             ['Analytical basis', 'As-is and dry-matter results are not directly comparable', 'Moisture basis, preparation and calculation'],
             ['Result type', 'Typical, range, guarantee and lot result have different roles', 'Which value governs release and which appears on the COA'],
-            ['Purity and residual kernel', 'Kernel changes composition and may affect oil, fibre and flow', 'Separation method, purity test and residual-kernel report'],
+            ['Purity and residual kernel', 'Kernel changes composition and may affect oil, fiber and flow', 'Separation method, purity test and residual-kernel report'],
             ['Particle size', 'A mesh name hides distribution and fines', 'Aperture standard, sieve sequence, sample size, action, time and residue report']
           ],
         },
@@ -252,25 +252,25 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Application checks without health claims',
         body: [
-          'Hulls may be considered for fibre handling, bulk, water uptake or visible particles, but those outcomes need testing. Absorption, mixing, dust, segregation and colour vary with particle size, residual kernel, moisture and formula. A bench sample may behave differently in a mixer, extruder or transfer line.',
-          'A fibre figure is not a health benefit, digestive effect or permitted claim. Claims depend on product, use, destination and labelling rules. Confirm the food or feed route and customer specification; the same sample can require different evidence in different markets.'
+          'Hulls may be considered for fiber handling, bulk, water uptake or visible particles, but those outcomes need testing. Absorption, mixing, dust, segregation and color vary with particle size, residual kernel, moisture and formula. A bench sample may behave differently in a mixer, extruder or transfer line.',
+          'A fiber figure is not a health benefit, digestive effect or permitted claim. Claims depend on product, use, destination and labelling rules. Confirm the food or feed route and customer specification; the same sample can require different evidence in different markets.'
         ],
       },
       {
         heading: 'A specification sequence for hulls',
         body: [
-          'Write identity, form, methods and limits in that order: seed and lot, separation, hull or hull powder, fibre and basis, particle-size method, purity and foreign matter, moisture, route-specific microbiology and contaminants, packaging and sampling. Then compare price and quantity.',
+          'Write identity, form, methods and limits in that order: seed and lot, separation, hull or hull powder, fiber and basis, particle-size method, purity and foreign matter, moisture, route-specific microbiology and contaminants, packaging and sampling. Then compare price and quantity.',
           'Request a production-style sample and a specification version the supplier will repeat on a COA. A hand-picked sample or conversation-only method leaves the comparison provisional.'
         ],
       },
     ],
     faqs: [
       {
-        q: 'Are flaxseed hulls a pure fibre product?',
-        a: 'No. Hulls may contain residual kernel, fines and other material within the agreed specification. Fibre and purity criteria are separate fields.',
+        q: 'Are flaxseed hulls a pure fiber product?',
+        a: 'No. Hulls may contain residual kernel, fines and other material within the agreed specification. fiber and purity criteria are separate fields.',
       },
       {
-        q: 'Is a higher fibre number always better?',
+        q: 'Is a higher fiber number always better?',
         a: 'Not necessarily. Tie the number to a method and basis, then check flow, labelling and destination requirements.',
       },
       {
@@ -341,7 +341,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
         heading: 'Food-additive route versus generic ingredient route',
         body: [
           'In China, GB 1886.175-2016 is the national food safety standard for food-additive flaxseed gum. GB 2760-2024 sets permitted categories and use conditions; check the current version and exact category. A product standard does not allow every gum in every food at any level.',
-          'A generic food-ingredient extract can have a different identity, labelling and destination route. Ask which route the supplier claims and which documents support it. An FDA portal is not FDA approval, and a Chinese standard, licence or COA does not establish entry elsewhere.'
+          'A generic food-ingredient extract can have a different identity, labelling and destination route. Ask which route the supplier claims and which documents support it. An FDA portal is not FDA approval, and a Chinese standard, license or COA does not establish entry elsewhere.'
         ],
         bullets: [
           'Is the material a food additive, a generic food ingredient or another route?',
@@ -447,13 +447,13 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Oil content and basis change with separation',
         body: [
-          'Oil content belongs to the material analysed, not the word “kernel”. Removing hull can change concentration, but the result depends on seed lot, separation, residual hull, moisture and method. Ask whether oil is as-is or dry basis, which method was used and whether the result is typical, ranged, guaranteed or lot-specific. Do not treat an estimate from whole seed as a kernel lot result.',
+          'Oil content belongs to the material analyzed, not the word “kernel”. Removing hull can change concentration, but the result depends on seed lot, separation, residual hull, moisture and method. Ask whether oil is as-is or dry basis, which method was used and whether the result is typical, ranged, guaranteed or lot-specific. Do not treat an estimate from whole seed as a kernel lot result.',
           'When kernel is pressed or extracted, the solid and oil outputs need their own identities. The split belongs to the process description, not the name.'
         ],
         table: {
           head: ['Oil-related field', 'What to establish', 'Why it matters'],
           rows: [
-            ['Starting identity', 'Whole seed or kernel, residual hull and treatment', 'The fraction changes the material analysed'],
+            ['Starting identity', 'Whole seed or kernel, residual hull and treatment', 'The fraction changes the material analyzed'],
             ['Analytical basis', 'As-is or dry matter, preparation and calculation', 'Different bases are not comparable'],
             ['Method', 'Extraction or instrumental method, laboratory and unit', 'Methods can produce different results'],
             ['Result type', 'Typical, range, guarantee or lot COA', 'Release needs an agreed limit type'],
@@ -465,7 +465,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Questions to settle before switching from whole seed to kernel',
         body: [
-          'Confirm identity, residual hull, broken kernel, fines, oil basis and method, process route and intended use, then test in the real operation. Kernel can reduce some handling problems while creating others through smaller particles, oil exposure or bulk behaviour. Record “premium” or “pure” claims; adjectives are not specifications.'
+          'Confirm identity, residual hull, broken kernel, fines, oil basis and method, process route and intended use, then test in the real operation. Kernel can reduce some handling problems while creating others through smaller particles, oil exposure or bulk behavior. Record “premium” or “pure” claims; adjectives are not specifications.'
         ],
       },
     ],
@@ -543,7 +543,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Why the two product names are not interchangeable',
         body: [
-          'The starting materials differ, the process history can differ, and a standard written for flaxseed oil may not cover every kernel-derived presentation or destination. Analytical limits copied from one may not fit the other, and the name can affect labels, customer specifications and traceability. Storage or application behaviour may also differ with minor components and particulate history.',
+          'The starting materials differ, the process history can differ, and a standard written for flaxseed oil may not cover every kernel-derived presentation or destination. Analytical limits copied from one may not fit the other, and the name can affect labels, customer specifications and traceability. Storage or application behavior may also differ with minor components and particulate history.',
           'The conclusion is not that one is always superior. Specify the starting fraction and process, then compare results on the same basis. A premium-sounding name is not a substitute for a method.'
         ],
       },
@@ -586,17 +586,17 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
     slug: 'flaxseed-hull-powder-vs-hulls',
     title: 'Flaxseed Hull Powder vs. Hulls',
     description:
-      'Flaxseed hulls and hull powder differ in particle form, dust, flow, fibre basis and sampling. Compare sieve method, purity, packaging and lot evidence.',
+      'Flaxseed hulls and hull powder differ in particle form, dust, flow, fiber basis and sampling. Compare sieve method, purity, packaging and lot evidence.',
     h1: 'Flaxseed Hull Powder vs. Hulls',
     eyebrow: 'Physical form',
     intro:
-      'Hull powder is not simply a finer name for hulls. Milling changes particle distribution, dust, flow, bulk behaviour and the way the material must be sampled and packed. The specification has to capture that change.',
+      'Hull powder is not simply a finer name for hulls. Milling changes particle distribution, dust, flow, bulk behavior and the way the material must be sampled and packed. The specification has to capture that change.',
     sections: [
       {
         heading: 'Quick answer: the physical form is part of the identity',
         body: [
           'Hulls are a separated hull-rich stream whose form may be coarse, flaky or variable. Hull powder is that stream milled and usually screened to an agreed form. Whole-seed powder is a third identity: whole seed milled with kernel and natural oil included.',
-          'Milling can improve dispersion but increase dust, surface exposure and flow problems. A mesh number is not the whole specification. Particle method, fines, bulk behaviour and packaging belong in the description. Finer also does not automatically mean higher fibre or a pure fibre isolate; fibre needs a named method and basis.'
+          'Milling can improve dispersion but increase dust, surface exposure and flow problems. A mesh number is not the whole specification. Particle method, fines, bulk behavior and packaging belong in the description. Finer also does not automatically mean higher fiber or a pure fiber isolate; fiber needs a named method and basis.'
         ],
       },
       {
@@ -607,7 +607,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Form', 'How it is made', 'Typical handling question', 'What it is not'],
           rows: [
-            ['Flaxseed hulls', 'Hull-rich fraction; may be coarse or flaky', 'How uniform is the stream and what residual kernel or fines remain?', 'Not milled powder, a pure fibre isolate or a kernel-free guarantee'],
+            ['Flaxseed hulls', 'Hull-rich fraction; may be coarse or flaky', 'How uniform is the stream and what residual kernel or fines remain?', 'Not milled powder, a pure fiber isolate or a kernel-free guarantee'],
             ['Flaxseed hull powder', 'Hull stream milled and usually screened to a declared form', 'Does the sieve method fit the line, and what dust or segregation occurs?', 'Not automatically finer, purer or more functional'],
             ['Whole-seed flaxseed powder', 'Whole seed milled with hull and kernel together', 'Which mesh and oil-retention identity applies, and how is oxidation controlled?', 'Not a hull product; it includes kernel and natural oil']
           ],
@@ -625,15 +625,15 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
             ['Sieve method', 'The same label can come from different standards and procedures', 'Method, screen stack, sample size and residue or distribution'],
             ['Fines and distribution', 'One passing figure hides dust and coarse fractions', 'Distribution data or limits for fines and oversize'],
             ['Dust and flow', 'Mesh alone does not determine handling', 'Bulk density, flow or dust observations from a production trial'],
-            ['Fibre basis', 'Milling does not define fibre', 'Measure, method, basis and result type'],
+            ['fiber basis', 'Milling does not define fiber', 'Measure, method, basis and result type'],
             ['Moisture and purity', 'Fines can pick up moisture, segregate or concentrate foreign matter', 'Method, limits and sampling point']
           ],
         },
       },
       {
-        heading: 'Fibre basis and specification questions',
+        heading: 'fiber basis and specification questions',
         body: [
-          'State whether fibre is total dietary, crude or another named measure, with basis, method, units and result type. Define what purity limits: residual kernel, foreign material or fines. Confirm intended use and destination, because food labels, feed labels and internal targets can need different evidence. This page sets no universal fibre limit, serving size or health claim.'
+          'State whether fiber is total dietary, crude or another named measure, with basis, method, units and result type. Define what purity limits: residual kernel, foreign material or fines. Confirm intended use and destination, because food labels, feed labels and internal targets can need different evidence. This page sets no universal fiber limit, serving size or health claim.'
         ],
       },
       {
@@ -652,7 +652,7 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Questions to settle before switching forms',
         body: [
-          'Confirm hull stream, particle method, fibre basis, dust and flow trial, pack and sampling plan, then test a production sample. A lab-friendly powder may be too dusty or cohesive on the line; coarse hull may convey more easily but hydrate slowly. If the supplier cannot say whether it is hull powder or whole-seed powder, stop before comparing fibre, flow or price.'
+          'Confirm hull stream, particle method, fiber basis, dust and flow trial, pack and sampling plan, then test a production sample. A lab-friendly powder may be too dusty or cohesive on the line; coarse hull may convey more easily but hydrate slowly. If the supplier cannot say whether it is hull powder or whole-seed powder, stop before comparing fiber, flow or price.'
         ],
       },
     ],
@@ -662,8 +662,8 @@ export const FRACTIONS_ARTICLES_EN: Record<string, ArticleContent> = {
         a: 'It is usually milled and screened, but distribution depends on mill, screen and method. Request a measured distribution.',
       },
       {
-        q: 'Does milling increase the fibre content?',
-        a: 'Not by definition. Fibre depends on hull stream, residual kernel, method and basis; measure it rather than infer from particle size.',
+        q: 'Does milling increase the fiber content?',
+        a: 'Not by definition. fiber depends on hull stream, residual kernel, method and basis; measure it rather than infer from particle size.',
       },
       {
         q: 'Can hull powder be substituted for whole-seed powder by adding oil?',

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-label="Full-fat flaxseed powder illustrative vector">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f0df"/><stop offset="1" stop-color="#e8dcc4"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3b45e"/><stop offset="0.55" stop-color="#b97832"/><stop offset="1" stop-color="#7d3f22"/></linearGradient>
+  <linearGradient id="pale" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dca8"/><stop offset="0.6" stop-color="#d2a35c"/><stop offset="1" stop-color="#9b6332"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf4" stop-opacity="0.85"/><stop offset="0.6" stop-color="#e4c887" stop-opacity="0.55"/><stop offset="1" stop-color="#8c542a" stop-opacity="0.75"/></linearGradient>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#16382d" stop-opacity="0.28"/><stop offset="1" stop-color="#16382d" stop-opacity="0"/></radialGradient>
+  <pattern id="seedPattern" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M12 23 C10 16, 20 8, 28 11 C30 20, 19 28, 12 23Z" fill="#8b5a2b" opacity="0.16"/><circle cx="34" cy="34" r="1.8" fill="#1f5a49" opacity="0.14"/></pattern>
+  <filter id="soft"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1d3b31" flood-opacity="0.18"/></filter>
+</defs>
+<rect width="1000" height="1000" fill="url(#bg)"/><rect width="1000" height="1000" fill="url(#seedPattern)"/>
+<rect x="34" y="34" width="932" height="932" rx="18" fill="none" stroke="#173f34" stroke-opacity="0.28" stroke-width="2"/>
+<path d="M70 120 H930" stroke="#173f34" stroke-opacity="0.18"/>
+<text x="70" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="6" fill="#173f34">DINWEYS · FLAXSEED INGREDIENTS</text>
+<text x="70" y="958" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4" fill="#173f34" opacity="0.72">ILLUSTRATIVE VECTOR · NOT A PRODUCT PHOTOGRAPH OR COA</text>
+<g opacity="0.85"><path d="M735 120 C760 170, 810 170, 835 120" fill="none" stroke="#a56a35" stroke-width="2"/><circle cx="786" cy="158" r="5" fill="#c69343"/></g>
+
+<g filter="url(#soft)">
+  <ellipse cx="500" cy="780" rx="290" ry="58" fill="url(#shadow)"/>
+  <path d="M285 570 C310 735, 405 790, 500 790 C595 790, 690 735, 715 570Z" fill="#efe2c7" stroke="#173f34" stroke-width="4"/>
+  <ellipse cx="500" cy="570" rx="215" ry="62" fill="#c99643" stroke="#173f34" stroke-width="4"/>
+  <path d="M320 558 C380 515, 450 502, 500 502 C550 502, 620 515, 680 558 C615 612, 555 630, 500 630 C445 630, 385 612, 320 558Z" fill="url(#gold)"/>
+  <path d="M350 550 C420 525, 470 540, 500 565 C460 590, 405 590, 350 550Z" fill="#f8dda0" opacity="0.55"/>
+  <g stroke="#173f34" stroke-width="2" fill="none"><circle cx="500" cy="445" r="155"/><circle cx="500" cy="445" r="132" stroke-dasharray="5 12"/><circle cx="500" cy="445" r="108" stroke-dasharray="2 10"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3" fill="#173f34"><text x="440" y="292">40</text><text x="490" y="292">80</text><text x="540" y="292">120</text></g>
+  <g fill="#7a4524" opacity="0.42"><circle cx="430" cy="580" r="3"/><circle cx="470" cy="560" r="2.5"/><circle cx="520" cy="585" r="3"/><circle cx="565" cy="560" r="2"/><circle cx="600" cy="600" r="2.5"/><circle cx="390" cy="610" r="2"/></g><path d="M420 540 C455 525, 540 525, 575 548" fill="none" stroke="#f9e1a8" stroke-width="7" opacity="0.55" stroke-linecap="round"/><g fill="#7f4b28"><path d="M330 690 C312 670, 330 645, 356 658 C368 678, 350 700, 330 690Z"/><path d="M650 700 C635 682, 653 658, 676 670 C686 690, 668 710, 650 700Z"/><path d="M400 740 C385 722, 403 700, 426 712 C436 732, 418 750, 400 740Z"/></g>
+  <path d="M695 500 C735 470, 785 470, 815 500 C795 540, 735 555, 700 530Z" fill="#e3b45e" stroke="#173f34" stroke-width="3"/>
+</g>
+<g stroke="#a56a35" stroke-width="2" fill="none" opacity="0.8"><path d="M220 650 C190 560, 195 450, 235 350"/><path d="M780 650 C810 560, 805 450, 765 350"/></g>
+<g transform="translate(285,815)"><rect width="430" height="58" rx="29" fill="#173f34"/><text x="215" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="3" fill="#f7efdc">FULL-FAT POWDER</text><text x="215" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3" fill="#e8c98b">WHOLE-SEED MILLING</text></g>
+<g transform="translate(70,890)"><path d="M0 0 C30 -25, 55 -20, 72 2 C50 28, 22 32, 0 0Z" fill="none" stroke="#173f34" stroke-width="1.4"/><path d="M0 0 L36 8" stroke="#173f34" stroke-width="1.4"/><text x="92" y="13" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#173f34" opacity="0.75">FLAX · LINUM USITATISSIMUM</text></g>
+</svg>

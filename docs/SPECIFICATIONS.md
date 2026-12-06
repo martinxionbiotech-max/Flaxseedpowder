@@ -1,11 +1,11 @@
 # DINWEYS — Product Specification Sheets
 
-- Version: 0.2-demo
-- Status: complete demo/test sheets; values are illustrative, not a COA
+- Version: 0.3-review
+- Status: review templates; source demo values are not published; public pages show “To be agreed” until owner approval
 - Web index: `/en/specifications/` and `/zh/specifications/`
 - Individual HTML sheets: `/en/specifications/<slug>/` and `/zh/specifications/<slug>/`
 
-> These are **complete demo specification sheets** for the test project, not COAs and not signed contract annexes. Standard references come from the named public standards; DINWEYS values are illustrative test data.
+> These are **review specification templates**, not COAs and not signed contract annexes. Standard references come from the named public standards. Unsupported DINWEYS values have been removed from the public data template and are displayed as “To be agreed (owner approval required)” until the owner approves a released specification. Standard reference limits and methods remain visible.
 
 ## Sheet index
 

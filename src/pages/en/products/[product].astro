@@ -3,17 +3,28 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProductView from '../../../components/ProductView.astro';
 import { PRODUCTS } from '../../../data/products';
 import { SITE } from '../../../data/site';
+import { PRODUCT_FAQS } from '../../../data/productDetails';
 
 export function getStaticPaths() {
   return PRODUCTS.map((product) => ({ params: { product: product.slug }, props: { product } }));
 }
 
+const lang = 'en';
 const { product } = Astro.props;
 const path = `/en/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const description = product.description;
 const seoTitle = `${product.name} for Pet Food | DINWEYS`;
 const productImages = [product.image, ...(product.gallery ?? [])].filter(Boolean).map((image) => `${SITE.url}${image!.src}`);
+const productFaqs = PRODUCT_FAQS[product.slug] ?? [];
+const faqSchema = productFaqs.length > 0 ? {
+  '@type': 'FAQPage',
+  mainEntity: productFaqs.map((faq) => ({
+    '@type': 'Question',
+    name: lang === 'zh' ? faq.qZh : faq.qEn,
+    acceptedAnswer: { '@type': 'Answer', text: lang === 'zh' ? faq.aZh : faq.aEn },
+  })),
+} : null;
 const productSchema = {
   '@type': 'Product',
   name: product.name,
@@ -53,7 +64,7 @@ const productSchema = {
     { hreflang: 'zh-CN', href: `/zh/products/${product.slug}/` },
     { hreflang: 'x-default', href: '/' },
   ]}
-  jsonLd={[productSchema]}
+  jsonLd={[productSchema, ...(faqSchema ? [faqSchema] : [])]}
   breadcrumbs={[
     { name: 'Home', href: '/en/' },
     { name: 'Products', href: '/en/products/' },

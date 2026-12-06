@@ -2,7 +2,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
   'brown-flaxseed': {
     en: [
       'Record the supplier, crop year or lot, vehicle condition and receiving date.',
-      'Check colour, odour, visible mould, stones, glass and other foreign material.',
+      'Check color, odour, visible mold, stones, glass and other foreign material.',
       'Test moisture and impurity on a representative sample; retain the sample.',
       'Verify the oil-content grade against the purchased grade before release.',
       'Check lead, mycotoxin and pesticide documents against the destination requirement.',
@@ -19,10 +19,10 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
   },
   'golden-flaxseed': {
     en: [
-      'Keep the colour-sorting record and a retained sample for the buyer’s visual standard.',
+      'Keep the color-sorting record and a retained sample for the buyer’s visual standard.',
       'Check for dark seeds, extraneous seeds, stones and dust.',
       'Test moisture and impurity on the same basis as the buyer’s specification.',
-      'Confirm the oil-content grade; colour is not a substitute for the grade.',
+      'Confirm the oil-content grade; color is not a substitute for the grade.',
       'Review contaminant and pesticide documents before release.',
       'If direct-edible, confirm the GB 19300 path and the label recommendation.',
     ],
@@ -38,7 +38,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
   'flaxseed-powder-40-mesh': {
     en: [
       'Verify the screen and record the sieve method and oversize fraction.',
-      'Test moisture, fat, protein and fibre on the agreed basis.',
+      'Test moisture, fat, protein and fiber on the agreed basis.',
       'Check acid value and peroxide value for the actual lot category.',
       'Inspect for metal, screen wire, stones and visible foreign material.',
       'Confirm whether the lot is full-fat or partially defatted in writing.',
@@ -57,7 +57,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
     en: [
       'Check the sieve stack and the fine/coarse ends of the particle distribution.',
       'Test flow, dispersion and dusting in the actual mixing or baking trial.',
-      'Test moisture, fat, protein and fibre on the agreed basis.',
+      'Test moisture, fat, protein and fiber on the agreed basis.',
       'Check acid value and peroxide value on the actual lot.',
       'Confirm full-fat or partially defatted status and the milling route.',
       'For direct-edible use, add the GB 19300 path and the NHC label point.',
@@ -73,9 +73,9 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
   },
   'flaxseed-powder-120-mesh': {
     en: [
-      'Check the fine fraction, dusting and static behaviour on the actual line.',
+      'Check the fine fraction, dusting and static behavior on the actual line.',
       'Verify the sieve stack; do not accept a hand-sieved sample as a lot sample.',
-      'Test moisture, fat, protein and fibre on the agreed basis.',
+      'Test moisture, fat, protein and fiber on the agreed basis.',
       'Check acid value and peroxide value, with a defined holding time.',
       'Confirm the packaging oxygen/moisture barrier for the finer powder.',
       'Confirm full-fat or partially defatted status before selecting the standard path.',
@@ -93,7 +93,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
     en: [
       'Record the separation route and the hull fraction yield.',
       'Check purity, attached kernel and visible foreign material.',
-      'Test fibre, moisture and ash on the declared basis.',
+      'Test fiber, moisture and ash on the declared basis.',
       'Check particle size against the customer’s handling requirement.',
       'Review contaminant and mycotoxin documents for the intended use.',
       'Keep the hull lot linked to the seed lot and the separation record.',
@@ -110,7 +110,7 @@ export const SPEC_RELEASE: Record<string, { en: string[]; zh: string[] }> = {
   'flaxseed-cake': {
     en: [
       'Record pressing date, cake size and the oil stream lot.',
-      'Test residual oil, protein, fibre, ash and moisture on the dry basis.',
+      'Test residual oil, protein, fiber, ash and moisture on the dry basis.',
       'Check the cake for metal, stones and foreign material.',
       'Confirm whether the buyer will mill the cake before use.',
       'Review the GB 13078 feed hygiene documents for feed use.',

@@ -36,7 +36,7 @@
 - 15 product detail routes × 2 languages:
   - eleven core forms: brown / golden flaxseed; 40 / 80 / 120 mesh powder; hulls; cake; oil; gum; cake powder; defatted powder
   - chain extensions: kernel, kernel oil, hull powder and full-fat powder family
-- 5 resource articles × 2 languages (10 pages), each with Article + FAQPage JSON-LD
+- 32 resource articles × 2 languages (64 pages), each with Article + FAQPage JSON-LD
 - 3 support pages × 2 languages: Quality Assurance, Packaging & Logistics, Technical Data
 - 1 food-grade applications page × 2 languages (`/en/applications/food/`, `/zh/applications/food/`)
 - 1 standards matrix page × 2 languages (`/en/standards/`, `/zh/standards/`) with product-level standard links
@@ -53,7 +53,7 @@
 - Visible author and reviewer byline on resource articles
 - Footer company-site and registry verification links
 - Production index/follow by default; `PUBLIC_REVIEW=true` for noindex staging
-- `public/robots.txt`, `public/_headers`, `favicon.svg`, `logo.svg`, `og-dinweys.svg`
+- `public/robots.txt`, `public/_headers`, `favicon.svg`, `logo.svg`, `og-dinweys.png`
 - 404 page
 
 ## Verified
@@ -63,7 +63,7 @@ HTTP routes: /, /en/, /zh/, all core pages, all product, specification, process 
 Unknown route = 404
 HTML pages (site audit): 183
 Article pages: 64
-FAQPage pages: 64
+FAQPage pages: 94
 Broken internal links: 0
 Unreachable pages: 0
 Orphan pages: 0
@@ -73,12 +73,12 @@ Duplicate titles: 0
 Duplicate descriptions: 0
 English descriptions: 0 outliers; all interior English descriptions are 140–155; homepage meta is 149.
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
-True external citations: 80/87 English pages, 80/87 Chinese pages; legal/contact pages intentionally have none
+External links: 168/183 pages have at least one external reference; the 15 legal/contact/root pages intentionally have none. Article pages carry 4–8 distinct external hosts.
 Markdown sidecars: 183; HTML pages with rel=alternate markdown: 183
-Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; all WebP, no AI substitutes
-Product schema image URLs: 10 English + 10 Chinese (brown-seed gallery moved to hulls; kernel image added from owner library); offers: AggregateOffer CNY 4,000–7,500 on all 30 Product nodes, schema-only; no visible price. All 15 identities owner-confirmed self-produced.
+Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; plus five labelled vector illustrations for the remaining identities; all WebP/SVG, no AI photographs
+Product schema image URLs: 30/30 (real photographs where available; illustrative vectors for the five identities without an owner photo); offers: AggregateOffer CNY 4,000–7,500 on all 30 Product nodes, schema-only; no visible price. All 15 identities owner-confirmed self-produced.
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
-Near-duplicate pairs: 157 (max 0.485); product, article and specification families share templates, but each has product- or topic-specific notes
+Near-duplicate pairs: 211 (max 0.499); product, article and specification families share templates, but each has product- or topic-specific notes
 ```
 
 ## Deliberately not done

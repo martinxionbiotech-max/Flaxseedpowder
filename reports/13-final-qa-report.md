@@ -31,7 +31,7 @@
 | Product offers | **30 (schema-only; no visible price)** |
 | BreadcrumbLists | 180 |
 | Duplicate Home nodes | **0** |
-| Article / FAQPage | 64 / 64 |
+| Article / FAQPage | 64 / 94 |
 | `llms.txt` sitemap coverage | 183/183; 366 absolute URLs total |
 | Near-duplicate 5-gram max | **0.483** (< 0.50) |
 | Responsive check | 390 / 768 / 1280; no page-level overflow on sampled pages |

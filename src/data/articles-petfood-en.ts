@@ -30,7 +30,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
     slug: 'flaxseed-for-pet-food-guide',
     title: 'Flaxseed for Pet Food: A Formulation Guide',
     description:
-      'Choose ground, defatted, oil or fibre-rich flaxseed for pet food by nutritional role, process stage, stability, label and measured trial response.',
+      'Choose ground, defatted, oil or fiber-rich flaxseed for pet food by nutritional role, process stage, stability, label and measured trial response.',
     h1: 'Flaxseed for pet food: a formulation guide',
     eyebrow: 'Pillar guide',
     intro:
@@ -39,23 +39,23 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Quick answer: choose the form by function',
         body: [
-          'Ground full-fat flaxseed brings oil, protein, fibre and bulk in one ingredient. Defatted meal concentrates the non-oil fraction and reduces the oil load. Flaxseed oil is a concentrated oil carrier with little fibre or protein, while hulls or fibre-rich fractions provide a different physical and analytical contribution.',
-          'The same word “flaxseed” on two formulas can therefore mean different nutrient inputs, different dust and flow behaviour, and different label consequences. Define the form, process route and specification before the nutrition team fixes a target.',
+          'Ground full-fat flaxseed brings oil, protein, fiber and bulk in one ingredient. Defatted meal concentrates the non-oil fraction and reduces the oil load. Flaxseed oil is a concentrated oil carrier with little fiber or protein, while hulls or fiber-rich fractions provide a different physical and analytical contribution.',
+          'The same word “flaxseed” on two formulas can therefore mean different nutrient inputs, different dust and flow behavior, and different label consequences. Define the form, process route and specification before the nutrition team fixes a target.',
           'The final choice belongs inside the complete diet. No single ingredient decision proves nutritional adequacy, palatability or animal response.',
         ],
       },
       {
         heading: 'Forms and what they contribute to a formula',
         body: [
-          'The following table is a formulation map, not a ranking. Actual protein, fat, fibre and moisture values depend on the seed, process and analytical basis, and must come from the supplier specification and lot data.',
+          'The following table is a formulation map, not a ranking. Actual protein, fat, fiber and moisture values depend on the seed, process and analytical basis, and must come from the supplier specification and lot data.',
         ],
         table: {
           head: ['Form', 'Potential formulation role', 'Process and handling questions', 'Label and specification questions'],
           rows: [
-            ['Ground full-fat flaxseed', 'Combines seed oil, protein, fibre and bulk in a single ingredient', 'Particle size, dust, flow, mixing, oxidation exposure and heat history', 'Is the ingredient name consistent with the ground whole seed and its treatment?'],
-            ['Defatted flaxseed meal', 'Adds a more concentrated protein and fibre fraction with less residual oil', 'Dust, water absorption, segregation, residual-oil target and extraction route', 'Does the declared identity distinguish mechanical pressing from additional defatting?'],
+            ['Ground full-fat flaxseed', 'Combines seed oil, protein, fiber and bulk in a single ingredient', 'Particle size, dust, flow, mixing, oxidation exposure and heat history', 'Is the ingredient name consistent with the ground whole seed and its treatment?'],
+            ['Defatted flaxseed meal', 'Adds a more concentrated protein and fiber fraction with less residual oil', 'Dust, water absorption, segregation, residual-oil target and extraction route', 'Does the declared identity distinguish mechanical pressing from additional defatting?'],
             ['Flaxseed oil', 'Adds an oil stream with a defined fatty-acid profile, including ALA', 'Dosing, coating uniformity, oxygen and light exposure, package and storage', 'Is the oil grade and treatment described consistently in the formula and label?'],
-            ['Hulls or fibre-rich fractions', 'Adds a fibre-rich physical fraction with a different particle profile', 'Water holding, bulk density, texture, colour and effect on extrusion', 'Is the fraction separated, milled or blended, and what fibre basis is declared?'],
+            ['Hulls or fiber-rich fractions', 'Adds a fiber-rich physical fraction with a different particle profile', 'Water holding, bulk density, texture, color and effect on extrusion', 'Is the fraction separated, milled or blended, and what fiber basis is declared?'],
             ['Blends or premixes', 'Combines forms for dosing or handling convenience', 'Segregation, homogeneity, carrier identity and storage of the blend', 'Does the label declare each flaxseed-derived ingredient correctly?'],
           ],
         },
@@ -77,10 +77,10 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
           head: ['Process route', 'Form considerations', 'What to record'],
           rows: [
             ['Dry blending', 'Dust, flow, segregation, mixing time and uniform distribution', 'Addition point, mixing time, sample locations and blend uniformity'],
-            ['Extrusion', 'Moisture uptake, bulk, colour, texture, heat and residence time', 'Feed rate, moisture, temperature, screw or throughput settings and finished-product response'],
+            ['Extrusion', 'Moisture uptake, bulk, color, texture, heat and residence time', 'Feed rate, moisture, temperature, screw or throughput settings and finished-product response'],
             ['Coating', 'Oil distribution, coverage, stickiness, oxidation exposure and package contact', 'Oil or ingredient rate, coating stage, temperature, mixing and sampling point'],
-            ['Baking', 'Heat distribution, surface colour, moisture loss and possible loss of volatile material', 'Recipe order, temperature, time, cooling and finished-product measurements'],
-            ['Wet systems', 'Dispersion, emulsion or suspension, water activity, retort heat and texture', 'Mixing sequence, particle behaviour, thermal process and measured finished texture'],
+            ['Baking', 'Heat distribution, surface color, moisture loss and possible loss of volatile material', 'Recipe order, temperature, time, cooling and finished-product measurements'],
+            ['Wet systems', 'Dispersion, emulsion or suspension, water activity, retort heat and texture', 'Mixing sequence, particle behavior, thermal process and measured finished texture'],
           ],
         },
       },
@@ -95,7 +95,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
           rows: [
             ['Form and specification', 'Ingredient identity, supplier lot, analytical values and method basis', 'Makes the test traceable to a purchasable material'],
             ['Planned addition', 'Target rate, actual weighed rate and formula stage', 'Separates formulation intent from what the line actually ran'],
-            ['Process setting', 'Line, temperature, moisture, mixing, pressure and residence time', 'Links ingredient behaviour to the process history'],
+            ['Process setting', 'Line, temperature, moisture, mixing, pressure and residence time', 'Links ingredient behavior to the process history'],
             ['Palatability', 'Protocol, consumption or preference measure, duration and sample group', 'Records what was observed without implying a guaranteed response'],
             ['Stool observations', 'Defined consistency or quality scale, timing, group and handling of missing data', 'Produces a comparable observation rather than an anecdote'],
             ['Finished-product checks', 'Appearance, texture, moisture, oxidation indicators and package condition as applicable', 'Shows whether the trial material met the product specification'],
@@ -110,7 +110,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
           'A source reference is not an agency endorsement or product approval. The formulator and brand owner still need to confirm the allowed ingredient identity (including any required processing statement), the label declaration and the destination requirements before launch.',
         ],
         bullets: [
-          'Does the destination recognise the specific flaxseed form and any required treatment or naming convention?',
+          'Does the destination recognize the specific flaxseed form and any required treatment or naming convention?',
           'Does the label name match the actual ingredient and its process route?',
           'Are species and life-stage claims supported by the complete diet and applicable rules?',
           'Have translation, ingredient order and any front-of-pack statement been reviewed together?',
@@ -122,7 +122,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         bullets: [
           'What is the exact form and process route: ground full-fat, expeller-pressed meal, defatted meal, oil, hulls or a blend?',
           'Which analytical values are typical, which are specified and which belong to the lot COA?',
-          'What methods and as-is or dry-matter bases are used for fat, protein, fibre and moisture?',
+          'What methods and as-is or dry-matter bases are used for fat, protein, fiber and moisture?',
           'What particle-size, bulk-density or flow data are available for the proposed process?',
           'How are oxygen, light, heat and moisture controlled from processing to packing?',
           'Which allergens, contaminants, process residues and destination rules apply to the intended use?',
@@ -141,7 +141,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
     faqs: [
       {
         q: 'Which flaxseed form is best for pet food?',
-        a: 'The form should follow the nutritional role and process. Ground full-fat, defatted meal, oil and fibre-rich fractions contribute differently and need separate specifications.',
+        a: 'The form should follow the nutritional role and process. Ground full-fat, defatted meal, oil and fiber-rich fractions contribute differently and need separate specifications.',
       },
       {
         q: 'Can ALA replace EPA or DHA?',
@@ -167,12 +167,12 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
     h1: 'Flaxseed in dog food formulation',
     eyebrow: 'Dog food',
     intro:
-      'Dog food formulas may use flaxseed for oil, protein, fibre or handling reasons, but those are not the same purchase. The useful choice starts with the role in the complete diet and ends with a trial record from the actual process.',
+      'Dog food formulas may use flaxseed for oil, protein, fiber or handling reasons, but those are not the same purchase. The useful choice starts with the role in the complete diet and ends with a trial record from the actual process.',
     sections: [
       {
         heading: 'Start with the role in the formula',
         body: [
-          'Ground full-fat flaxseed can supply oil, protein, fibre and bulk together. Defatted meal increases the non-oil fraction, oil supplies a concentrated lipid stream, and hulls or fibre-rich fractions change the physical fibre contribution. None is a drop-in substitute for another at the same rate.',
+          'Ground full-fat flaxseed can supply oil, protein, fiber and bulk together. Defatted meal increases the non-oil fraction, oil supplies a concentrated lipid stream, and hulls or fiber-rich fractions change the physical fiber contribution. None is a drop-in substitute for another at the same rate.',
           'The nutrition team should set the target before procurement. The supplier then needs to describe the form, analytical basis, process history and lot evidence for that target.',
         ],
       },
@@ -182,10 +182,10 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Form', 'Role in the formula', 'Process considerations', 'Label questions'],
           rows: [
-            ['Ground full-fat flaxseed', 'Oil, protein, fibre and bulk from one ingredient', 'Dust, flow, segregation, oxidation exposure and heat history', 'Does the declared ingredient name reflect ground whole seed and its treatment?'],
-            ['Defatted meal', 'More concentrated protein and fibre with less residual oil', 'Dust, water absorption, mixing and extraction route', 'Is the difference between pressing and additional defatting clear?'],
+            ['Ground full-fat flaxseed', 'Oil, protein, fiber and bulk from one ingredient', 'Dust, flow, segregation, oxidation exposure and heat history', 'Does the declared ingredient name reflect ground whole seed and its treatment?'],
+            ['Defatted meal', 'More concentrated protein and fiber with less residual oil', 'Dust, water absorption, mixing and extraction route', 'Is the difference between pressing and additional defatting clear?'],
             ['Flaxseed oil', 'Concentrated oil stream for a formula fat target', 'Dosing accuracy, coating coverage, oxygen and light protection', 'Is the oil grade, treatment and declaration consistent with use?'],
-            ['Hulls or fibre-rich fraction', 'Fibre-rich bulk and texture contribution', 'Water holding, colour, bulk density and extrusion behaviour', 'Is the separated fraction clearly named and specified?'],
+            ['Hulls or fiber-rich fraction', 'fiber-rich bulk and texture contribution', 'Water holding, color, bulk density and extrusion behavior', 'Is the separated fraction clearly named and specified?'],
           ],
         },
       },
@@ -200,7 +200,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Extrusion, dry blending and coating',
         body: [
-          'In dry blending, the main concerns are dust, flow, segregation and obtaining a representative sample. In extrusion, moisture uptake, bulk, colour, texture and residence time may change the finished product. In coating, oil distribution and oxygen exposure become central, especially for oil-bearing forms.',
+          'In dry blending, the main concerns are dust, flow, segregation and obtaining a representative sample. In extrusion, moisture uptake, bulk, color, texture and residence time may change the finished product. In coating, oil distribution and oxygen exposure become central, especially for oil-bearing forms.',
           'Run the chosen form at the intended addition point and record the settings. A bench mix cannot answer whether the powder bridges in a feeder or whether the oil coats evenly in the actual drum. Compare a control and test formula made from the same base where possible.',
           'If the ingredient is added before extrusion, check how feeder variability and water addition affect the final dose. If it is coated after extrusion, measure coating uniformity across the batch rather than assuming that a calculated oil addition reached every kibble.',
         ],
@@ -238,7 +238,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
       },
       {
         q: 'Is flaxseed oil the same as whole ground flaxseed?',
-        a: 'No. Oil contributes a concentrated lipid stream, while ground seed also brings protein, fibre, bulk and different handling exposure. Their label declarations and specifications differ.',
+        a: 'No. Oil contributes a concentrated lipid stream, while ground seed also brings protein, fiber, bulk and different handling exposure. Their label declarations and specifications differ.',
       },
       {
         q: 'Does extrusion remove every concern about oxidation?',
@@ -275,10 +275,10 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Form', 'Potential role', 'Cat-food process considerations', 'Label questions'],
           rows: [
-            ['Ground full-fat flaxseed', 'Combined oil, protein, fibre and bulk', 'Fine dust, dispersion, aroma, texture and oxidation exposure', 'Does the ingredient name and treatment match the declared form?'],
+            ['Ground full-fat flaxseed', 'Combined oil, protein, fiber and bulk', 'Fine dust, dispersion, aroma, texture and oxidation exposure', 'Does the ingredient name and treatment match the declared form?'],
             ['Defatted meal', 'Less residual oil with a more concentrated non-oil fraction', 'Powderiness, water uptake, mouthfeel and mixing uniformity', 'Is the route clear enough to distinguish pressed from additionally defatted meal?'],
             ['Flaxseed oil', 'Concentrated oil stream for a formula fat target', 'Dosing, emulsion or coating, aroma, oxygen and light control', 'Is the oil grade and processing stated consistently?'],
-            ['Hulls or fibre-rich fraction', 'Fibre-rich bulk and texture modification', 'Water holding, grittiness, colour and effect on loaf or kibble structure', 'Is the fraction separated and named distinctly from whole powder?'],
+            ['Hulls or fiber-rich fraction', 'fiber-rich bulk and texture modification', 'Water holding, grittiness, color and effect on loaf or kibble structure', 'Is the fraction separated and named distinctly from whole powder?'],
           ],
         },
       },
@@ -286,7 +286,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         heading: 'Palatability, texture and dry or wet processes',
         body: [
           'In dry food, powder dust and uneven coating can change appearance and aroma before the cat eats. In wet food, water absorption, particle size, mixing order and retort exposure can change texture, syneresis or visible specks. Oil may disperse differently in a pate than in a gravy or a coated kibble.',
-          'Assess the actual system. A small bench mix can screen compatibility, but it cannot predict filling, retort or pouch behaviour. Use the planned process and compare the test with a control made from the same base formula.',
+          'Assess the actual system. A small bench mix can screen compatibility, but it cannot predict filling, retort or pouch behavior. Use the planned process and compare the test with a control made from the same base formula.',
           'For a wet product, check whether the chosen form remains evenly dispersed through filling and heat treatment, and whether it changes the intended loaf, pate or shred structure. For dry food, inspect several positions in the batch for dust and coating variation before relying on a single grab sample.',
         ],
       },
@@ -320,7 +320,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         body: ['A cat-food trial needs a material that can be repeated, not only a sample that looked acceptable once.'],
         bullets: [
           'Which form and process route is actually supplied, and where is it made?',
-          'Which analytical values, methods and bases are controlled for fat, protein, fibre and moisture?',
+          'Which analytical values, methods and bases are controlled for fat, protein, fiber and moisture?',
           'What particle size, bulk density and water-holding information are available?',
           'How are oxygen, light, heat and moisture controlled before packing?',
           'Which destination ingredient name and treatment statement apply to cat food?',
@@ -339,7 +339,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
       },
       {
         q: 'Which form works best in wet cat food?',
-        a: 'It depends on the intended role and process. Oil, ground powder and fibre-rich fractions disperse and hold water differently; test in the actual pate, gravy or retort system.',
+        a: 'It depends on the intended role and process. Oil, ground powder and fiber-rich fractions disperse and hold water differently; test in the actual pate, gravy or retort system.',
       },
     ],
     related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-dog-food-formulation', 'flaxseed-oil-vs-ground-flaxseed-in-pet-food', 'flaxseed-fiber-in-pet-food'],
@@ -353,16 +353,16 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
     slug: 'flaxseed-oil-vs-ground-flaxseed-in-pet-food',
     title: 'Flaxseed Oil vs. Ground Flaxseed in Pet Food',
     description:
-      'Compare flaxseed oil and ground flaxseed in pet food by ALA form, fibre, bulk, oxidation exposure, handling, label declaration and process stage.',
+      'Compare flaxseed oil and ground flaxseed in pet food by ALA form, fiber, bulk, oxidation exposure, handling, label declaration and process stage.',
     h1: 'Flaxseed oil vs. ground flaxseed in pet food',
     eyebrow: 'Form comparison',
     intro:
-      'Oil and ground flaxseed come from the same seed, but they are not equivalent ingredients. One is a concentrated liquid; the other is a particle blend of oil, protein, fibre and other seed material. The right choice follows the formula role and the process.',
+      'Oil and ground flaxseed come from the same seed, but they are not equivalent ingredients. One is a concentrated liquid; the other is a particle blend of oil, protein, fiber and other seed material. The right choice follows the formula role and the process.',
     sections: [
       {
         heading: 'Quick answer: compare the whole ingredient',
         body: [
-          'Flaxseed oil can deliver ALA and other fatty acids in a concentrated stream without the fibre and bulk of ground seed. Ground flaxseed can contribute oil, protein, fibre and physical structure together, but it also carries a different dust, mixing and oxidation profile.',
+          'Flaxseed oil can deliver ALA and other fatty acids in a concentrated stream without the fiber and bulk of ground seed. Ground flaxseed can contribute oil, protein, fiber and physical structure together, but it also carries a different dust, mixing and oxidation profile.',
           'Neither form is universally stronger or more natural in a useful specification sense. “Stronger” depends on the target and dose; “natural” does not define a controlled analytical identity.',
         ],
       },
@@ -373,7 +373,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
           head: ['Dimension', 'Flaxseed oil', 'Ground flaxseed'],
           rows: [
             ['ALA form', 'Concentrated oil with a stated fatty-acid profile', 'Oil distributed through seed particles; profile depends on fat content and basis'],
-            ['Fibre', 'Little or none from the seed solids', 'Contributions fibre and other non-oil seed material'],
+            ['fiber', 'Little or none from the seed solids', 'Contributions fiber and other non-oil seed material'],
             ['Bulk', 'Low bulk for a given oil contribution; requires dosing control', 'Adds mass and can change formula density and texture'],
             ['Oxidation exposure', 'Oxygen contact through headspace, transfer and coating', 'Oxygen exposure at particle surfaces plus any oil released during milling'],
             ['Handling', 'Pumping, weighing, spraying and coating can be efficient if equipment exists', 'Dust, bridging, segregation and mixer clean-down require attention'],
@@ -386,8 +386,8 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         heading: 'Why the slogans are incomplete',
         body: [
           '“Oil is stronger” may be true only if the target is an oil contribution and the oil is dosed correctly. An oil-rich formula still needs a complete nutrient review, and over- or under-dosing changes the outcome. Oil also requires controls for oxygen, light, package and transfer.',
-          '“Ground is natural” does not tell the buyer the particle size, fat basis, fibre content, process route or oxidation history. A ground product can be full-fat or partially defatted, coarse or fine, fresh or held warm before packing. A natural-sounding description is not a specification.',
-          'The same distinction appears in the cost calculation. Oil may reduce the mass needed for a fat target but require dosing and coating equipment; ground seed may add fibre and bulk that the formula did not need. Compare the delivered formula contribution and handling burden, not only the ingredient price per kilogram.',
+          '“Ground is natural” does not tell the buyer the particle size, fat basis, fiber content, process route or oxidation history. A ground product can be full-fat or partially defatted, coarse or fine, fresh or held warm before packing. A natural-sounding description is not a specification.',
+          'The same distinction appears in the cost calculation. Oil may reduce the mass needed for a fat target but require dosing and coating equipment; ground seed may add fiber and bulk that the formula did not need. Compare the delivered formula contribution and handling burden, not only the ingredient price per kilogram.',
           'Oxidation control also differs by route. Oil has a single liquid phase and a package headspace to manage. Ground seed has particle surfaces, interstitial air and oil that may be exposed during milling. Neither route is automatically safer; each needs a sampling point and a storage plan that match its physical form.',
         ],
       },
@@ -395,7 +395,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         heading: 'Trial and specification questions',
         body: [
           'Define the formula role first, then compare samples at the intended addition stage. Record what was measured and keep the control formula aligned. A trial that switches both the flaxseed form and another major ingredient cannot attribute the result to flaxseed.',
-          'Before running the trial, agree the comparison rule. Will success be a direction of change, a difference from the control, or simply acceptable operation at the planned rate? Writing that rule in advance prevents a favourable anecdote from replacing a measured result.',
+          'Before running the trial, agree the comparison rule. Will success be a direction of change, a difference from the control, or simply acceptable operation at the planned rate? Writing that rule in advance prevents a favorable anecdote from replacing a measured result.',
         ],
         bullets: [
           'What nutritional or physical role is the ingredient meant to fill in the complete diet?',
@@ -409,7 +409,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'A specification that makes the choice repeatable',
         body: [
-          'For oil, define the grade, fatty-acid profile, quality parameters, package and storage condition. For ground seed, define the seed form, fat status, particle size, moisture, fibre and process route. Both need lot coding, sampling and a COA with methods and bases.',
+          'For oil, define the grade, fatty-acid profile, quality parameters, package and storage condition. For ground seed, define the seed form, fat status, particle size, moisture, fiber and process route. Both need lot coding, sampling and a COA with methods and bases.',
           'The point is not to make the two products look alike in a table. It is to make the chosen product repeatable from lot to lot so the formula and label remain under control.',
         ],
       },
@@ -417,15 +417,15 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
     faqs: [
       {
         q: 'Is flaxseed oil more concentrated than ground flaxseed?',
-        a: 'Oil is a concentrated fat stream, while ground seed also contains protein, fibre and other solids. The practical contribution depends on the dose, analytical values and formula.',
+        a: 'Oil is a concentrated fat stream, while ground seed also contains protein, fiber and other solids. The practical contribution depends on the dose, analytical values and formula.',
       },
       {
-        q: 'Is ground flaxseed better because it has fibre?',
-        a: 'Fibre may be useful for some formulas, but it also changes bulk, water absorption and process behaviour. The complete diet and process decide whether that contribution fits.',
+        q: 'Is ground flaxseed better because it has fiber?',
+        a: 'fiber may be useful for some formulas, but it also changes bulk, water absorption and process behavior. The complete diet and process decide whether that contribution fits.',
       },
       {
         q: 'Can I swap one for the other at the same weight?',
-        a: 'No. Their oil, fibre, bulk and handling contributions differ. A direct swap can change the formula, process and label without an equivalent analytical result.',
+        a: 'No. Their oil, fiber, bulk and handling contributions differ. A direct swap can change the formula, process and label without an equivalent analytical result.',
       },
     ],
     related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-dog-food-formulation', 'flaxseed-fiber-in-pet-food', 'flaxseed-in-cat-food-formulation'],
@@ -439,50 +439,50 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
     slug: 'flaxseed-fiber-in-pet-food',
     title: 'Flaxseed Fiber in Pet Food',
     description:
-      'Compare flaxseed hulls, whole powder and other fibres by fiber basis, purity, particle size, water holding and process effects, without therapeutic claims.',
+      'Compare flaxseed hulls, whole powder and other fibers by fiber basis, purity, particle size, water holding and process effects, without therapeutic claims.',
     h1: 'Flaxseed fiber in pet food',
-    eyebrow: 'Fibre guide',
+    eyebrow: 'fiber guide',
     intro:
-      'Flaxseed fibre can come from hulls, whole ground seed or a blended fraction. Those materials also bring different amounts of oil, protein, colour and particle structure, so “flaxseed fibre” is not one interchangeable ingredient.',
+      'Flaxseed fiber can come from hulls, whole ground seed or a blended fraction. Those materials also bring different amounts of oil, protein, color and particle structure, so “flaxseed fiber” is not one interchangeable ingredient.',
     sections: [
       {
         heading: 'Fiber sources and what differs',
         body: [
-          'Flaxseed hulls are a separated seed-coat fraction with a fibre-rich composition. Whole ground flaxseed contains fibre together with oil, protein and other seed solids. Other commercial fibres may be based on different raw materials, or a blend may combine flaxseed with another carrier.',
-          'The differences matter beyond a single fibre percentage: water holding, particle size, colour, taste, oil content and the analytical method used all affect how the material behaves in pet food.',
+          'Flaxseed hulls are a separated seed-coat fraction with a fiber-rich composition. Whole ground flaxseed contains fiber together with oil, protein and other seed solids. Other commercial fibers may be based on different raw materials, or a blend may combine flaxseed with another carrier.',
+          'The differences matter beyond a single fiber percentage: water holding, particle size, color, taste, oil content and the analytical method used all affect how the material behaves in pet food.',
         ],
       },
       {
         heading: 'Fiber basis, purity, particle size and water holding',
         body: [
-          'Ask which fibre measure is reported: crude fibre, total dietary fibre or another defined method. These are not interchangeable, and a value on an as-is basis cannot be compared directly with a dry-matter value. Purity also needs a definition—what the fraction contains besides fibre, and how that is measured.',
-          'A supplier should also state whether the fraction is milled after separation, because that step can change the particle distribution without changing the declared fibre method.',
-          'Particle size affects dust, mouthfeel, water uptake and mixing. Water-holding information is useful only with the test method, concentration, time, temperature and preparation described. A larger number is not automatically better; it predicts a different behaviour, not a universal benefit.',
-          'This page does not set an inclusion rate. The planned level must come from the complete diet, the fibre target and the process trial.',
+          'Ask which fiber measure is reported: crude fiber, total dietary fiber or another defined method. These are not interchangeable, and a value on an as-is basis cannot be compared directly with a dry-matter value. Purity also needs a definition—what the fraction contains besides fiber, and how that is measured.',
+          'A supplier should also state whether the fraction is milled after separation, because that step can change the particle distribution without changing the declared fiber method.',
+          'Particle size affects dust, mouthfeel, water uptake and mixing. Water-holding information is useful only with the test method, concentration, time, temperature and preparation described. A larger number is not automatically better; it predicts a different behavior, not a universal benefit.',
+          'This page does not set an inclusion rate. The planned level must come from the complete diet, the fiber target and the process trial.',
         ],
       },
       {
         heading: 'Process effects: water, texture, extrusion and shelf life',
         body: [
-          'Fibre-rich fractions can absorb water, change dough or meat-batter consistency, alter kibble expansion, and affect the visual appearance of a wet product. In dry blends, fine particles may dust or segregate; in extrusion, they can change barrel load, water demand and texture.',
+          'fiber-rich fractions can absorb water, change dough or meat-batter consistency, alter kibble expansion, and affect the visual appearance of a wet product. In dry blends, fine particles may dust or segregate; in extrusion, they can change barrel load, water demand and texture.',
           'Higher water holding is not always desirable. It may affect drying energy, package weight or product firmness. Assess the actual process and finished product, and do not treat a storage or shelf-life effect as established without product-specific evidence.',
-          'The fibre source also changes what else enters the formula. A hull fraction brings its own oil, protein and colour, while a whole powder contributes more oil and bulk. A blend may be useful for dosing, but its carrier and homogeneity become part of the specification.',
+          'The fiber source also changes what else enters the formula. A hull fraction brings its own oil, protein and color, while a whole powder contributes more oil and bulk. A blend may be useful for dosing, but its carrier and homogeneity become part of the specification.',
           'Check the material at the real addition point: feeder flow, dust, mixing time, water addition and the appearance of the finished surface. Those observations may be more useful than a single water-holding number when two suppliers offer different particle distributions.',
         ],
       },
       {
         heading: 'Formulation trial record',
         body: [
-          'A fibre trial should compare the planned fraction at the planned addition point against a control made from the same base. Record both measured and missing data; do not fill gaps with an expected result.',
+          'A fiber trial should compare the planned fraction at the planned addition point against a control made from the same base. Record both measured and missing data; do not fill gaps with an expected result.',
         ],
         table: {
           head: ['Trial record', 'Entry'],
           rows: [
-            ['Fibre identity', 'Hulls, whole powder, blend or other source; lot and specification version'],
+            ['fiber identity', 'Hulls, whole powder, blend or other source; lot and specification version'],
             ['Fiber basis', 'Method, value, as-is or dry-matter basis and any purity definition'],
             ['Particle and water holding', 'Particle-size method, water-holding method and test conditions'],
             ['Addition', 'Planned rate, actual rate and formula stage'],
-            ['Process response', 'Mixing, water demand, extrusion settings, texture, colour and drying as applicable'],
+            ['Process response', 'Mixing, water demand, extrusion settings, texture, color and drying as applicable'],
             ['Finished observations', 'Appearance, texture, moisture and package checks under a defined protocol'],
           ],
         },
@@ -491,17 +491,17 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         heading: 'Claims this page does not make',
         body: [
           'This page does not claim to prevent, treat or manage digestive disease, constipation, obesity or any other condition. It does not provide veterinary advice and does not promise a stool, satiety or health outcome.',
-          'A fibre contribution is not automatically a benefit. The nutrition team must review the complete diet, species, life stage and destination rules, and any health statement belongs to an appropriate professional and regulatory review.',
+          'A fiber contribution is not automatically a benefit. The nutrition team must review the complete diet, species, life stage and destination rules, and any health statement belongs to an appropriate professional and regulatory review.',
         ],
       },
       {
-        heading: 'Buyer questions for a fibre specification',
-        body: ['Use these questions to keep fibre claims measurable and comparable across suppliers.'],
+        heading: 'Buyer questions for a fiber specification',
+        body: ['Use these questions to keep fiber claims measurable and comparable across suppliers.'],
         bullets: [
-          'Which seed fraction is supplied: hulls, whole powder, a blend or a different fibre source?',
-          'Which fibre method, value and basis are declared, and how is purity defined?',
+          'Which seed fraction is supplied: hulls, whole powder, a blend or a different fiber source?',
+          'Which fiber method, value and basis are declared, and how is purity defined?',
           'What particle-size distribution and water-holding test conditions are available?',
-          'What oil, protein, moisture and colour values accompany the fibre fraction?',
+          'What oil, protein, moisture and color values accompany the fiber fraction?',
           'How is the material milled, blended, stored and protected from moisture?',
           'Which destination ingredient name and claims are permitted for the intended pet food?',
         ],
@@ -509,15 +509,15 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
     ],
     faqs: [
       {
-        q: 'Are flaxseed hulls the same as flaxseed fibre?',
-        a: 'Hulls are a separated seed fraction that contributes fibre, but they also contain other material. “Flaxseed fibre” could describe hulls, whole powder or a blend, so the identity must be specified.',
+        q: 'Are flaxseed hulls the same as flaxseed fiber?',
+        a: 'Hulls are a separated seed fraction that contributes fiber, but they also contain other material. “Flaxseed fiber” could describe hulls, whole powder or a blend, so the identity must be specified.',
       },
       {
-        q: 'Does higher water holding make a fibre better?',
-        a: 'Not by itself. It describes process behaviour, which may help or hurt depending on the product. The target and actual process must be evaluated.',
+        q: 'Does higher water holding make a fiber better?',
+        a: 'Not by itself. It describes process behavior, which may help or hurt depending on the product. The target and actual process must be evaluated.',
       },
       {
-        q: 'Can flaxseed fibre treat constipation?',
+        q: 'Can flaxseed fiber treat constipation?',
         a: 'This page makes no digestive-disease claim and does not provide veterinary advice. Any health issue needs professional assessment and appropriate diet management.',
       },
     ],

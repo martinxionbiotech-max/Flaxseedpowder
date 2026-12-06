@@ -50,13 +50,13 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'The five-stage qualification path',
         body: [
-          'Use five gates. A supplier can be strong at one stage and weak at another; the weakest link should control the decision. The output of each stage is a written record, not a favourable impression.',
+          'Use five gates. A supplier can be strong at one stage and weak at another; the weakest link should control the decision. The output of each stage is a written record, not a favorable impression.',
         ],
         table: {
           head: ['Stage', 'Decision to close', 'Minimum evidence', 'Output'],
           rows: [
             ['1. Need definition', 'Which identity, form, use and destination are being bought?', 'Buyer brief, application, importer question and draft acceptance criteria', 'Product and route brief'],
-            ['2. Document pre-check', 'Does the seller describe one product across its documents?', 'Legal entity, TDS, specification, sample COA, packing proposal and claimed licence scope', 'Dated issue list'],
+            ['2. Document pre-check', 'Does the seller describe one product across its documents?', 'Legal entity, TDS, specification, sample COA, packing proposal and claimed license scope', 'Dated issue list'],
             ['3. Sample and specification alignment', 'Can a production-style sample meet a controlled specification?', 'Sample, methods and basis, packaging, trial plan and approval rule', 'Written sample decision'],
             ['4. Factory and process evidence', 'Do process control and traceability support repeat supply?', 'Records, observations, lot reconciliation and corrective actions', 'Findings and closure dates'],
             ['5. Commercial and shipment terms', 'Can both parties execute one set of obligations?', 'MOQ, pack, lead-time basis, Incoterms, payment, inspection and change control', 'Purchase terms and document list'],
@@ -66,7 +66,7 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'What “supplier” can mean',
         body: [
-          'The seller in the quotation may not be the organisation that processes the flaxseed. That does not make a trader unsuitable, but it changes who can answer which question. Name the actual role in the purchase file before discussing manufacturing evidence.',
+          'The seller in the quotation may not be the organization that processes the flaxseed. That does not make a trader unsuitable, but it changes who can answer which question. Name the actual role in the purchase file before discussing manufacturing evidence.',
         ],
         bullets: [
           'A manufacturer operates the site and explains its line controls, lot coding and records.',
@@ -84,12 +84,12 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Document', 'Issuer', 'Question it can answer', 'What it does not prove'],
           rows: [
-            ['Business licence and legal-entity record', 'Registration authority; verify the public record', 'Registered seller and stated business scope', 'Product, lot or export-route approval'],
+            ['Business license and legal-entity record', 'Registration authority; verify the public record', 'Registered seller and stated business scope', 'Product, lot or export-route approval'],
             ['Product identity', 'Seller or producer', 'Product name and intended process form', 'Conformity of a delivered lot'],
             ['TDS', 'Seller or producer', 'Typical description and technical properties', 'A controlled limit or lot result'],
             ['Controlled specification', 'Buyer and seller, or supplier draft', 'Agreed values, methods, units, basis, limits and version', 'That a delivered lot conformed'],
             ['Lot COA', 'Laboratory or supplier named on the report', 'Results for a named lot or sample under stated methods', 'Whole-lot uniformity, future lots or market access'],
-            ['Licence or registration scope', 'Authority named on the document', 'Site, activity or product scope, subject to verification', 'Coverage of every product or destination, or that every route needs it'],
+            ['license or registration scope', 'Authority named on the document', 'Site, activity or product scope, subject to verification', 'Coverage of every product or destination, or that every route needs it'],
             ['Origin certificate and packing list', 'Certificate issuer; seller or forwarder', 'Origin, package count, quantity, marks and shipment identity', 'Quality, process control or destination approval'],
             ['Destination documents', 'Competent authority, importer or inspector', 'Condition, declaration or clearance status within scope', 'Automatic entry because of a Chinese-side document'],
           ],
@@ -161,7 +161,7 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
         heading: 'What this page does not claim',
         body: [
           'This page does not certify or endorse a supplier, replace legal or customs advice, or provide a universal MOQ, lead time, price, HS code or document requirement.',
-          'A Chinese export licence, customs registration or certificate is not claimed as universally required. Confirm the requirement for this product, route and destination. A published standard does not prove lot conformity or market access.',
+          'A Chinese export license, customs registration or certificate is not claimed as universally required. Confirm the requirement for this product, route and destination. A published standard does not prove lot conformity or market access.',
         ],
         bullets: [
           'No supplier approval and no DINWEYS customer reference.',
@@ -178,7 +178,7 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
     ],
     faqs: [
       {
-        q: 'Is a Chinese business licence enough to approve a flaxseed supplier?',
+        q: 'Is a Chinese business license enough to approve a flaxseed supplier?',
         a: 'No. It identifies the legal seller but does not prove product, process, lot or route conformity. Match it to the specification, sample, COA and commercial documents.',
       },
       {
@@ -206,7 +206,7 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
     slug: 'flaxseed-supplier-document-pack',
     title: 'Flaxseed Supplier Document Pack',
     description:
-      'Build a flaxseed supplier document pack: business licence, TDS, specification, lot COA, licence scope, origin, packing list and destination documents.',
+      'Build a flaxseed supplier document pack: business license, TDS, specification, lot COA, license scope, origin, packing list and destination documents.',
     h1: 'Flaxseed supplier document pack',
     eyebrow: 'Sourcing chapter',
     intro:
@@ -227,11 +227,11 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
         table: {
           head: ['Document', 'Issuer', 'What it proves', 'What it does not prove', 'When to ask'],
           rows: [
-            ['Business licence and legal-entity record', 'Registration authority; verify the public record', 'Registered seller identity, status and business scope', 'Product conformity, export eligibility or destination approval', 'Before quotation becomes an offer'],
+            ['Business license and legal-entity record', 'Registration authority; verify the public record', 'Registered seller identity, status and business scope', 'Product conformity, export eligibility or destination approval', 'Before quotation becomes an offer'],
             ['TDS', 'Seller or producer', 'Intended product description and typical properties', 'A controlled limit, lot result or future performance', 'Before sample selection'],
             ['Specification', 'Buyer and seller, or supplier draft', 'Identity, values, methods, units, basis, limits and version', 'That a delivered lot conformed', 'Before sample approval and order'],
             ['Lot COA', 'Laboratory or supplier', 'Results for a named lot or sample under stated methods', 'Whole-lot uniformity or market approval', 'For the sample and each release lot'],
-            ['Licence or registration scope', 'Authority named on the document', 'Site, activity or product scope, subject to verification', 'Coverage of every product or destination, or that every route requires it', 'When claimed for this product and route'],
+            ['license or registration scope', 'Authority named on the document', 'Site, activity or product scope, subject to verification', 'Coverage of every product or destination, or that every route requires it', 'When claimed for this product and route'],
             ['Origin certificate', 'Certificate issuer', 'Origin declaration within the certificate’s scope', 'Quality, safety, ownership or importer acceptance', 'When the buyer or destination asks'],
             ['Packing list', 'Seller or forwarder', 'Package count, net and gross quantity, marks and shipment identity', 'Specification conformity or arrival condition', 'Before shipment and on arrival'],
             ['Destination documents', 'Competent authority, importer or inspector', 'Condition, declaration or clearance status within scope', 'Automatic entry from a Chinese-side document', 'After use and destination are known'],
@@ -264,7 +264,7 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
         bullets: [
           'Subject: product identity, intended use, destination and “document pack request”.',
           'Opening: state the material, process route, application and any known quantity range. Do not ask for a price before the identity is clear.',
-          'Numbered request: legal entity and business-licence record; TDS; controlled specification or draft with version; sample or lot COA; licence or registration scope if claimed; packing proposal; and destination documents required by the buyer’s route.',
+          'Numbered request: legal entity and business-license record; TDS; controlled specification or draft with version; sample or lot COA; license or registration scope if claimed; packing proposal; and destination documents required by the buyer’s route.',
           'For each file: ask for issuer, date, version, product, lot and validity, and whether it is final, draft or unavailable.',
           'Ask for a single document index and a named contact who can explain technical differences. Request the source of any product name used in more than one form.',
           'Close with the decision the documents support: sample selection, supplier approval, purchase order or shipment release. Ask which points remain open.',
@@ -429,7 +429,7 @@ export const SOURCING_ARTICLES_EN: Record<string, ArticleContent> = {
           rows: [
             ['MOQ', 'Is the minimum for a trial, a production batch, a pallet, a container or a recurring order? What increments are allowed?', 'Pack count, test cost, inventory and the buyer’s ability to trial the product'],
             ['Pack format', 'What net weight, material, liner, closure, label and pallet pattern are offered?', 'Handling, barrier, rework, packaging waste and who can safely lift a unit'],
-            ['Pallet and container', 'How many packs per pallet, what dimensions and weight apply, and what is assumed about container fill?', 'Freight utilisation, loading time, damage risk and destination unloading'],
+            ['Pallet and container', 'How many packs per pallet, what dimensions and weight apply, and what is assumed about container fill?', 'Freight utilization, loading time, damage risk and destination unloading'],
             ['Production lead time', 'When does the clock start: order, deposit, artwork approval, material release or another trigger?', 'Production scheduling, raw-material availability and the approvals that pause the clock'],
             ['Sample lead time', 'Is the sample from stock or produced? Does it include testing and document preparation?', 'Technical evaluation, approval sequence and the start of the production order'],
             ['Incoterms', 'Which rule, version and named place apply, and how are costs, tasks and risk transferred?', 'Freight, insurance, export tasks, import clearance and the point of delivery'],

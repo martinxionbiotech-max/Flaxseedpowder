@@ -58,7 +58,7 @@ The site has a strong technical and trust base but not yet a content engine.
 - The HACCP, process and specification pages provide evidence that most competitor content does not.
 - The five existing articles are not thin: 608–700 words each, each with a table, FAQ, references and an editorial position.
 - AIO infrastructure is complete: 121 sidecars, `rel=alternate`, `llms.txt`, Product/Article/FAQ/TechArticle schema, canonical and hreflang.
-- Photographic evidence now covers 8 of 13 product identities and four factory views; missing photos are not filled with stock or AI images.
+- Real photographic evidence covers 10 of 15 product identities and four factory views; five identities use labelled vector illustrations, not stock or AI photographs.
 
 ### 3.2 The main gaps
 

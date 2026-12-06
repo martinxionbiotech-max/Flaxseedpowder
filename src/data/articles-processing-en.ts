@@ -192,7 +192,7 @@ export const PROCESSING_ARTICLES_EN: Record<string, ArticleContent> = {
             ['Solid history', 'Press cake is cooled, broken or milled, then sieved or otherwise classified', 'Depends on the extraction route, desolventising or drying if used, and subsequent milling'],
             ['Residual oil', 'Depends on pressing conditions and should be specified', 'Depends on extraction method, target, basis and process control'],
             ['Heat and moisture exposure', 'Depends on press temperature, cooling and drying practice', 'Depends on the extraction, solvent-recovery, drying and cooling sequence'],
-            ['Typical buying focus', 'Residual oil, moisture, particle size, flow and oxidation indicators', 'Residual oil target, protein and fibre basis, moisture, particle size and process residue controls'],
+            ['Typical buying focus', 'Residual oil, moisture, particle size, flow and oxidation indicators', 'Residual oil target, protein and fiber basis, moisture, particle size and process residue controls'],
             ['Documents to align', 'Route description, controlled specification, sample COA and packing proposal', 'Same, plus the exact defatting route and any solvent or process-residue controls applicable to the destination'],
           ],
         },
@@ -200,7 +200,7 @@ export const PROCESSING_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Residual oil, protein, moisture and basis',
         body: [
-          'Removing more oil concentrates the non-oil fraction, so a protein or fibre percentage can rise without any change to the starting seed. That arithmetic does not make one meal intrinsically better. It changes the formula contribution, the bulk needed for a target nutrient level and the way the material behaves in handling.',
+          'Removing more oil concentrates the non-oil fraction, so a protein or fiber percentage can rise without any change to the starting seed. That arithmetic does not make one meal intrinsically better. It changes the formula contribution, the bulk needed for a target nutrient level and the way the material behaves in handling.',
           'Ask whether fat or residual oil is reported as crude fat, extractable oil or another named outcome. Ask how moisture and protein are measured, and whether results are as-is or dry matter. A result without a method and basis cannot be checked against a specification written under a different convention.',
           'This page does not invent a residual-oil ceiling. A practical specification should state a target or range, the method, the basis, the sampling point and the decision rule. The lot COA should reproduce the result under the same method and basis, or explain any permitted deviation.',
         ],
@@ -222,7 +222,7 @@ export const PROCESSING_ARTICLES_EN: Record<string, ArticleContent> = {
       {
         heading: 'Handling, oxidation and packaging',
         body: [
-          'A defatted meal has less oil to oxidise, but it still contains protein, fibre, moisture and particles with active surfaces. It can pick up moisture and odours, and fine particles can generate dust or segregate in a blend. Expeller-pressed meal carries more residual oil, so oxidation exposure and caking risk may deserve greater attention.',
+          'A defatted meal has less oil to oxidise, but it still contains protein, fiber, moisture and particles with active surfaces. It can pick up moisture and odours, and fine particles can generate dust or segregate in a blend. Expeller-pressed meal carries more residual oil, so oxidation exposure and caking risk may deserve greater attention.',
           'For both, ask how the solid is cooled before packing, what liner and closure are used, how headspace is controlled and how the package is handled during storage. A more protective pack does not by itself create a shelf life; it supports a storage and release plan that must be demonstrated for the product.',
         ],
       },
@@ -245,7 +245,7 @@ export const PROCESSING_ARTICLES_EN: Record<string, ArticleContent> = {
       },
       {
         q: 'Which meal is better for oxidation control?',
-        a: 'Lower oil may reduce one oxidation pathway, but protein, fibre, moisture, particle history and packaging still matter. Compare the actual product and storage plan rather than assuming the label settles the question.',
+        a: 'Lower oil may reduce one oxidation pathway, but protein, fiber, moisture, particle history and packaging still matter. Compare the actual product and storage plan rather than assuming the label settles the question.',
       },
     ],
     related: ['flaxseed-cake-meal-oil-guide', 'flaxseed-oil-av-pv-ala', 'flaxseed-oil-storage-packaging', 'press-cake-vs-meal'],

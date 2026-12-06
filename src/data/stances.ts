@@ -67,7 +67,7 @@ export const EN_STANCES: Record<string, Stance> = {
   'flaxseed-food-feed-grade-paths': {
     heading: 'In our view',
     paragraphs: [
-      'We would ask which use the seller is actually offering, then request the documents that support that route. A feed declaration does not become a food specification because the same seed can be eaten. A gum additive identity does not make flaxseed powder an additive. Price comparisons should stop until the route, standard, licence and customer documents align. The exception is a dual-use supplier with separate, verified lines and lot records for each route.',
+      'We would ask which use the seller is actually offering, then request the documents that support that route. A feed declaration does not become a food specification because the same seed can be eaten. A gum additive identity does not make flaxseed powder an additive. Price comparisons should stop until the route, standard, license and customer documents align. The exception is a dual-use supplier with separate, verified lines and lot records for each route.',
     ],
   },
   'press-cake-vs-meal': {
@@ -133,7 +133,7 @@ export const EN_STANCES: Record<string, Stance> = {
   'flaxseed-for-pet-food-guide': {
     heading: 'In our view',
     paragraphs: [
-      'We would let the formula role choose the flaxseed form, then let the process and label check that choice. Ground seed, defatted meal, oil and fibre fractions are not interchangeable inputs, and an ALA value is not a complete nutrition claim. Ask for a production-style sample and a measured trial record. The exception is an early concept screen; it can narrow the forms, but it cannot replace nutrition-team review or destination clearance.',
+      'We would let the formula role choose the flaxseed form, then let the process and label check that choice. Ground seed, defatted meal, oil and fiber fractions are not interchangeable inputs, and an ALA value is not a complete nutrition claim. Ask for a production-style sample and a measured trial record. The exception is an early concept screen; it can narrow the forms, but it cannot replace nutrition-team review or destination clearance.',
     ],
   },
   'flaxseed-in-dog-food-formulation': {
@@ -151,13 +151,13 @@ export const EN_STANCES: Record<string, Stance> = {
   'flaxseed-oil-vs-ground-flaxseed-in-pet-food': {
     heading: 'In our view',
     paragraphs: [
-      'We would compare oil and ground flaxseed by the whole contribution, not by a slogan about concentration or naturalness. Oil brings a concentrated fat stream; ground seed brings fibre, bulk and particle handling as well. Match the form to the dosing stage, package and label, then trial it at the planned rate. The exception is a formula with no meaningful fibre or bulk constraint; even there, oxidation and label identity still need review.',
+      'We would compare oil and ground flaxseed by the whole contribution, not by a slogan about concentration or naturalness. Oil brings a concentrated fat stream; ground seed brings fiber, bulk and particle handling as well. Match the form to the dosing stage, package and label, then trial it at the planned rate. The exception is a formula with no meaningful fiber or bulk constraint; even there, oxidation and label identity still need review.',
     ],
   },
   'flaxseed-fiber-in-pet-food': {
     heading: 'In our view',
     paragraphs: [
-      'We would make the fibre source explicit before comparing a single number. Hulls, whole powder and blends differ in oil, protein, particle size and water behaviour, and crude fibre is not total dietary fibre. Test water holding and texture in the real process, with a defined addition rate. The exception is a supplier screen using one agreed fibre method; it can narrow options, but it cannot promise a digestive outcome or set a universal inclusion level.',
+      'We would make the fiber source explicit before comparing a single number. Hulls, whole powder and blends differ in oil, protein, particle size and water behavior, and crude fiber is not total dietary fiber. Test water holding and texture in the real process, with a defined addition rate. The exception is a supplier screen using one agreed fiber method; it can narrow options, but it cannot promise a digestive outcome or set a universal inclusion level.',
     ],
   },
   'flaxseed-fractions-guide': {
@@ -169,7 +169,7 @@ export const EN_STANCES: Record<string, Stance> = {
   'flaxseed-hulls-fiber-specification': {
     heading: 'In our view',
     paragraphs: [
-      'We would not approve hulls from a fibre headline. Require the hull stream, residual-kernel basis, fibre method, particle-size method and foreign-material controls in the same specification. If the supplier sends only a typical fibre number, the sample is still unidentified. The exception is a non-critical screening sample; it can guide exploration, but it cannot release a production lot.',
+      'We would not approve hulls from a fiber headline. Require the hull stream, residual-kernel basis, fiber method, particle-size method and foreign-material controls in the same specification. If the supplier sends only a typical fiber number, the sample is still unidentified. The exception is a non-critical screening sample; it can guide exploration, but it cannot release a production lot.',
     ],
   },
   'flaxseed-gum-viscosity-grade': {

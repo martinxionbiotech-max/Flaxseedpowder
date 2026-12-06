@@ -50,7 +50,7 @@ export const PRODUCTS: Product[] = [
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
-      'Whole brown flaxseed supplied as a seed ingredient for milling, blending or further processing. The buying questions are cleanliness, purity, moisture and the actual seed lot, not colour alone.',
+      'Whole brown flaxseed supplied as a seed ingredient for milling, blending or further processing. The buying questions are cleanliness, purity, moisture and the actual seed lot, not color alone.',
     summaryZh:
       '以整粒形式供应的棕色亚麻籽，可用于研磨、复配或进一步加工。采购时要确认清理、纯度、水分和实际批次，颜色本身不能代替规格。',
     description:
@@ -60,12 +60,16 @@ export const PRODUCTS: Product[] = [
     processNoteZh:
       '当前列出的工艺是清理和分选。这批原料是否还要研磨、热处理或采用气调包装，要按实际供应路线确认。',
     buyerNotes: [
-      'Brown and golden flaxseed are colour identities, not complete specifications. Ask for the seed lot, cleaning standard, moisture and foreign-material control before comparing price.',
+      'Brown and golden flaxseed are color identities, not complete specifications. Ask for the seed lot, cleaning standard, moisture and foreign-material control before comparing price.',
       'If the product will be milled, confirm whether the buyer or the supplier performs that step; whole-seed and powder specifications are not interchangeable.',
+      'Do not treat color sorting as a contaminant or microbiology control. It addresses appearance only; request the analytical and lot records separately.',
     ],
     buyerNotesZh: [
       '棕色和黄金色是颜色身份，不是完整规格。比价前应确认批次、清理标准、水分和杂质控制。',
       '如果后续要研磨，要确认这一步由买方还是供应商完成；整粒和粉体的规格不能互换。',
+      '不要把色选当成污染物或微生物控制；它只处理外观。分析项目和批次记录要单独索取。',
+      '棕色籽的清理、去石和磁选记录应与批次绑定；颜色深不等于水分、杂质或霉菌风险可以被忽略。',
+      '如果买方用棕色籽做可见颗粒产品，颜色均匀性和留样标准要写入验收，不要只用目数或含油量代替。',
     ],
     applications: ['Milling', 'Ingredient blending', 'Further processing'],
     applicationsZh: ['研磨', '原料复配', '进一步加工'],
@@ -76,7 +80,7 @@ export const PRODUCTS: Product[] = [
       altZh: '棕色亚麻籽微距参考样品',
       width: 1000,
       height: 1000,
-      caption: 'Reference photograph of brown flaxseed supplied by DINWEYS. Colour varies by lot; this image is not a specification or COA.',
+      caption: 'Reference photograph of brown flaxseed supplied by DINWEYS. color varies by lot; this image is not a specification or COA.',
       captionZh: 'DINWEYS 提供的棕色亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
     },
     status: 'core',
@@ -93,24 +97,28 @@ export const PRODUCTS: Product[] = [
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
-      'Whole golden flaxseed with a lighter seed coat, supplied for milling, blending or further processing. Colour is a visual identity; the specification still depends on the lot and the process.',
+      'Whole golden flaxseed with a lighter seed coat, supplied for milling, blending or further processing. color is a visual identity; the specification still depends on the lot and the process.',
     summaryZh:
       '以整粒形式供应的黄金亚麻籽，种皮颜色较浅，可用于研磨、复配或进一步加工。颜色是外观身份，规格仍取决于批次和工艺。',
     description:
-      'Golden flaxseed for milling, blending and ingredient evaluation. Confirm cleaning, purity, moisture, colour consistency and whole-seed or milled use.',
+      'Golden flaxseed for milling, blending and ingredient evaluation. Confirm cleaning, purity, moisture, color consistency and whole-seed or milled use.',
     processNote:
-      'The listed process is cleaning and sorting. Colour sorting, milling, heat treatment and packaging are separate steps that should be stated in the actual product specification.',
+      'The listed process is cleaning and sorting. color sorting, milling, heat treatment and packaging are separate steps that should be stated in the actual product specification.',
     processNoteZh:
       '当前列出的工艺是清理和分选。色选、研磨、热处理和包装是另外的步骤，应在实际产品规格中分别说明。',
     buyerNotes: [
-      'Golden flaxseed is often chosen for visual reasons, but appearance does not replace the analytical specification. Ask how colour consistency is controlled and whether the lot is colour-sorted.',
-      'If the product is intended for a light-coloured food or pet food application, confirm the colour and particle appearance on a real sample, not from a stock photograph.',
+      'Golden flaxseed is often chosen for visual reasons, but appearance does not replace the analytical specification. Ask how color consistency is controlled and whether the lot is color-sorted.',
+      'If the product is intended for a light-colored food or pet food application, confirm the color and particle appearance on a real sample, not from a stock photograph.',
+      'Record the color-sorting reject stream and retained sample. A lighter appearance does not establish lower pesticide, mycotoxin or microbial risk.',
     ],
     buyerNotesZh: [
       '黄金亚麻籽常因外观被选择，但外观不能替代检测规格。要确认颜色一致性如何控制、批次是否经过色选。',
       '如果用于浅色食品或宠物食品，应在真实样品上确认颜色和颗粒外观，不能只看图库照片。',
+      '记录色选剔除流和留样。颜色较浅不等于农药、真菌毒素或微生物风险更低。',
+      '黄金籽的浅色外观可能影响可见产品，但不能替代含油量、水分和污染物检测；比价时要用同一分析基准。',
+      '如果买方要求浅色成品，应同时确认色选剔除流、批次留样和成品颜色验收，不要只凭目录图片下单。',
     ],
-    applications: ['Milling', 'Light-coloured formulations', 'Further processing'],
+    applications: ['Milling', 'Light-colored formulations', 'Further processing'],
     applicationsZh: ['研磨', '浅色配方', '进一步加工'],
     relatedSlugs: ['brown-flaxseed', 'flaxseed-kernel', 'full-fat-flaxseed-powder'],
     image: {
@@ -119,7 +127,7 @@ export const PRODUCTS: Product[] = [
       altZh: '黄金亚麻籽微距参考样品',
       width: 800,
       height: 800,
-      caption: 'Reference photograph of golden flaxseed supplied by DINWEYS. Colour varies by lot; this image is not a specification or COA.',
+      caption: 'Reference photograph of golden flaxseed supplied by DINWEYS. color varies by lot; this image is not a specification or COA.',
       captionZh: 'DINWEYS 提供的黄金亚麻籽参考照片。颜色随批次变化；本图不是规格书或 COA。',
     },
     status: 'core',
@@ -153,6 +161,9 @@ export const PRODUCTS: Product[] = [
     buyerNotesZh: [
       '目数是一个筛网口径，不等同于完整粒度分布。应索取筛分方法和通过/保留比例。',
       '较粗粉在混合和吸水上的表现可能与 80 目或 120 目不同，要按实际工艺比较，不能只看目数。',
+      '40 目粗颗粒可能在混合机死角、溜槽和袋底富集；取样和清线计划要覆盖这些位置。',
+      '如果下游还要继续研磨，40 目不是最终粉体身份；应把研磨步骤和最终目数写进同一份规格。',
+      '40 目粉的报价应说明是否含筛上物回磨；回磨比例会改变成率和批次一致性。',
     ],
     applications: ['Dry pet food', 'Food-grade dry blends', 'Applications needing a coarser powder'],
     applicationsZh: ['干性宠物食品', '食品级干混', '需要较粗粉体的应用'],
@@ -197,6 +208,9 @@ export const PRODUCTS: Product[] = [
     buyerNotesZh: [
       '不要因为 80 目“在中间”就直接选择。应结合实际混合或烘焙步骤比较分散性、扬尘和油脂暴露。',
       '要确认研磨后是否筛分、筛上物如何处理；这会影响到成率和批次一致性。',
+      '80 目筛分报告应与生产批样绑定；手筛样只能说明实验室条件，不能代替交付批次。',
+      '如果配方含液体或高剪切步骤，先确认细粉的润湿和分散行为，再决定是否改用 120 目。',
+      '80 目粉的报价应说明筛上物是回磨、降级还是另售；不同处理会改变交付粒度。',
     ],
     applications: ['Dry pet food', 'Food-grade dry blends', 'General powder applications'],
     applicationsZh: ['干性宠物食品', '食品级干混', '通用粉体应用'],
@@ -235,12 +249,15 @@ export const PRODUCTS: Product[] = [
     processNoteZh:
       '业主提供的产品身份是 120 目。是否全脂、如何研磨仍要确认；更细的研磨增加比表面积，冷却、暂存时间和氧化指标取样点也应说明。',
     buyerNotes: [
-      'Finer is not automatically better. Check whether the process can handle the dusting, flow and hydration behaviour of a 120 mesh powder before choosing it over 80 mesh.',
+      'Finer is not automatically better. Check whether the process can handle the dusting, flow and hydration behavior of a 120 mesh powder before choosing it over 80 mesh.',
       'Because the surface area is higher, the packaging and storage proposal matter as much as the mesh number. Ask how the powder is protected after milling.',
     ],
     buyerNotesZh: [
       '更细不一定更好。选择 120 目前，要确认工艺能否处理它的扬尘、流动和吸水行为。',
       '比表面积更高，包装和储存方案与目数同样重要。要问清研磨后如何保护粉体。',
+      '120 目粉的包装阻隔、顶空和暂存时间应与细粉比例一起确认；不能只看筛分通过率。',
+      '如果产线没有细粉除尘和清线程序，先比较 80 目可能比直接选 120 目更稳妥。',
+      '120 目粉的报价应区分筛分样与生产批样；用实验室手筛样报出的通过率不能直接作为交付承诺。',
     ],
     applications: ['Fine dry blends', 'Food-grade powder applications', 'Coatings or suspensions where dispersion matters'],
     applicationsZh: ['精细干混', '食品级粉体应用', '重视分散性的包覆或悬浮体系'],
@@ -268,24 +285,24 @@ export const PRODUCTS: Product[] = [
     grades: ['Pet food ingredient', 'Food grade'],
     gradesZh: ['宠物食品配料', '食品级'],
     summary:
-      'The hull or seed-coat fraction separated from flaxseed. Fibre, purity, particle size and foreign-material control are the relevant questions; the separation route and exact fraction must be confirmed.',
+      'The hull or seed-coat fraction separated from flaxseed. fiber, purity, particle size and foreign-material control are the relevant questions; the separation route and exact fraction must be confirmed.',
     summaryZh:
       '从亚麻籽中分离出的皮壳部分。纤维、纯度、粒度和杂质控制是关键问题；分离方式和最终交付的准确部位必须确认。',
     description:
-      'Flaxseed hulls for fibre-focused pet food and food-grade use. Confirm the separation route, fibre, purity, particle size and foreign material.',
+      'Flaxseed hulls for fiber-focused pet food and food-grade use. Confirm the separation route, fiber, purity, particle size and foreign material.',
     processNote:
       'Hulls are a separated fraction, not whole seed. The supplier should state whether the material is a pure hull fraction or a partly separated stream and how the separation is controlled.',
     processNoteZh:
       '亚麻籽皮是分离组分，不是整粒种子。供应商应说明是纯皮壳还是部分分离物料，以及分离过程如何控制。',
     buyerNotes: [
       'Ask what remains attached to the hull. A fraction that still carries kernel is not the same ingredient as a clean seed coat, even if both are called flaxseed hulls.',
-      'Fibre is the headline value, but particle size and foreign material decide whether the material can be handled in the buyer’s line.',
+      'fiber is the headline value, but particle size and foreign material decide whether the material can be handled in the buyer’s line.',
     ],
     buyerNotesZh: [
       '要问清皮壳上还附着什么。夹带籽仁的组分与干净种皮不是同一种原料，即使都叫亚麻籽皮。',
       '纤维是最显眼的指标，但粒度和杂质决定它能否进入买方的生产线。',
     ],
-    applications: ['Fibre-focused pet food', 'Food-grade fibre blends', 'Further processing'],
+    applications: ['fiber-focused pet food', 'Food-grade fiber blends', 'Further processing'],
     applicationsZh: ['纤维型宠物食品', '食品级纤维复配', '进一步加工'],
     relatedSlugs: ['flaxseed-hull-powder', 'flaxseed-gum', 'flaxseed-kernel'],
     image: {
@@ -403,7 +420,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Flaxseed gum for pet food and food-grade use. Confirm the extraction route, purity, viscosity method, microbiology and intended functional use.',
     processNote:
-      'Extraction and purification determine functional behaviour. The supplier should document the route, the specification and the intended use before the product is presented as a standard offering.',
+      'Extraction and purification determine functional behavior. The supplier should document the route, the specification and the intended use before the product is presented as a standard offering.',
     processNoteZh:
       '提取和纯化决定胶质的功能表现。供应商应先说明路线、规格和预期用途，再把产品作为标准供应项介绍。',
     buyerNotes: [
@@ -453,7 +470,7 @@ export const PRODUCTS: Product[] = [
       '籽仁身份由脱壳和分离定义。供应商应说明交付物是洁净籽仁、部分脱壳物料还是筛分组分，残留皮壳如何控制，以及籽仁是直接作为组分销售还是进入压榨取油。',
     buyerNotes: [
       'Ask for the dehulling and separation route before comparing price. A kernel fraction with residual seed coat is not the same material as a clean kernel stream, even when both are called flaxseed kernel.',
-      'Oil content, damaged or imperfect kernels and moisture determine both storage behaviour and the value of the fraction. Define these on the actual lot and keep the fraction linked to its seed input.',
+      'Oil content, damaged or imperfect kernels and moisture determine both storage behavior and the value of the fraction. Define these on the actual lot and keep the fraction linked to its seed input.',
     ],
     buyerNotesZh: [
       '比价前先确认脱壳和分离路线。夹带种皮的籽仁与洁净籽仁不是同一种物料，即使都叫亚麻籽仁。',
@@ -476,7 +493,7 @@ export const PRODUCTS: Product[] = [
       altZh: '玻璃盘中的脱壳黄金亚麻籽仁参考样品',
       width: 1000,
       height: 1000,
-      caption: 'Reference photograph of dehulled flaxseed kernel from the DINWEYS product library. Colour and kernel size vary by lot; this image is not a specification or COA.',
+      caption: 'Reference photograph of dehulled flaxseed kernel from the DINWEYS product library. color and kernel size vary by lot; this image is not a specification or COA.',
       captionZh: 'DINWEYS 产品库中的脱壳亚麻籽仁参考照片。颜色和籽仁大小随批次变化；本图不是规格书或 COA。',
     },
     specificationStatus: 'to-be-agreed',
@@ -541,17 +558,17 @@ export const PRODUCTS: Product[] = [
     grades: ['Pet food ingredient evaluation', 'Food-grade path subject to specification'],
     gradesZh: ['宠物食品配料评估', '食品级路径按规格确认'],
     summary:
-      'A powder milled from the separated flaxseed hull fraction. It is neither whole-seed powder nor bulk hulls, and its fibre basis, hull purity, mesh, ash and foreign matter must be specified.',
+      'A powder milled from the separated flaxseed hull fraction. It is neither whole-seed powder nor bulk hulls, and its fiber basis, hull purity, mesh, ash and foreign matter must be specified.',
     summaryZh:
       '以分离亚麻籽皮壳组分为原料研磨而成的粉体，既不是整粒粉，也不是散装皮壳。纤维基准、皮壳纯度、目数、灰分和杂质都必须写入规格。',
     description:
-      'Milled powder from the separated flaxseed hull fraction. Confirm hull purity, fibre basis, mesh, ash and foreign matter before the actual release.',
+      'Milled powder from the separated flaxseed hull fraction. Confirm hull purity, fiber basis, mesh, ash and foreign matter before the actual release.',
     processNote:
       'Hull powder is defined by a separated hull input followed by drying and milling. The supplier should state the separation route, residual kernel material, target mesh and sieve method, because a milled hull stream is not the same product as the hull fraction it came from.',
     processNoteZh:
       '壳粉身份由“分离皮壳 + 干燥研磨”共同定义。供应商应说明分离方式、残留籽仁、目标目数和筛分方法；研磨后的皮壳粉与其原料皮壳不是同一交付产品。',
     buyerNotes: [
-      'Ask whether the input is a clean hull stream or a partly separated fraction. Residual kernel changes fibre, oil and ash values, so the purity basis belongs in the specification.',
+      'Ask whether the input is a clean hull stream or a partly separated fraction. Residual kernel changes fiber, oil and ash values, so the purity basis belongs in the specification.',
       'Mesh is a screen reference, not a complete particle-size distribution. Ask for the sieve method, oversize fraction and foreign-matter control on the actual powder.',
     ],
     buyerNotesZh: [
@@ -559,9 +576,9 @@ export const PRODUCTS: Product[] = [
       '目数是筛网口径，不等同于完整粒度分布。应索取实际粉体的筛分方法、筛上物比例和外来物控制。',
     ],
     applications: [
-      'Fibre-focused pet food trials',
+      'fiber-focused pet food trials',
       'Milled-fraction ingredient development',
-      'Food-grade fibre evaluation subject to specification',
+      'Food-grade fiber evaluation subject to specification',
     ],
     applicationsZh: ['纤维型宠物食品试验', '研磨组分原料开发', '按规格评估的食品级纤维用途'],
     identityCaution:
@@ -649,7 +666,7 @@ export const PRODUCTS: Product[] = [
     buyerNotes: [
       'Ask whether the input is press cake from a single pressing step and whether any defatting occurred before milling. The answer determines whether this is cake powder or defatted powder.',
       'Residual oil is the main commercial difference from defatted powder. Ask for the value, method and basis, then compare the powder on the same analytical basis rather than on the name alone.',
-      'A cake-derived powder can have a different flow, oil exposure and dispersion behaviour from whole-seed powder. Run a trial with the actual powder and packaging, not only a sieve certificate.',
+      'A cake-derived powder can have a different flow, oil exposure and dispersion behavior from whole-seed powder. Run a trial with the actual powder and packaging, not only a sieve certificate.',
     ],
     buyerNotesZh: [
       '先确认原料是否来自单次压榨的亚麻籽饼，以及研磨前是否又脱脂；这决定它是饼粉还是脱脂粉。',
@@ -711,3 +728,60 @@ export const PRODUCTS: Product[] = [
     supplyStatus: 'in-house',
   },
 ];
+
+// Vector illustrations for identities without an owner photograph.
+// They are deliberately labelled as illustrative; they are not presented as
+// evidence of a real lot, a specification or a COA.
+const VECTOR_PRODUCT_IMAGES: Record<string, ProductImage> = {
+  'flaxseed-kernel-oil': {
+    src: '/images/products/flaxseed-kernel-oil-vector.webp',
+    alt: 'Illustrative vector of flaxseed kernel oil in an amber bottle',
+    altZh: '亚麻籽仁油琥珀色瓶的说明性矢量图',
+    width: 1000,
+    height: 1000,
+    caption: 'Illustrative vector, not a product photograph or COA. The bottle and color are conceptual; confirm the actual oil, refining status and packaging.',
+    captionZh: '说明性矢量图，不是产品照片或 COA。瓶型和颜色为概念表达；实际油脂、精炼状态和包装需确认。',
+  },
+  'flaxseed-hull-powder': {
+    src: '/images/products/flaxseed-hull-powder-vector.webp',
+    alt: 'Illustrative vector of milled flaxseed hull powder with hull fragments',
+    altZh: '带皮壳碎片的亚麻籽壳粉说明性矢量图',
+    width: 1000,
+    height: 1000,
+    caption: 'Illustrative vector, not a product photograph or COA. Hull color, fiber basis and particle size vary; confirm the delivered specification.',
+    captionZh: '说明性矢量图，不是产品照片或 COA。皮壳颜色、纤维基准和粒度会变化；以实际交付规格为准。',
+  },
+  'full-fat-flaxseed-powder': {
+    src: '/images/products/full-fat-flaxseed-powder-vector.webp',
+    alt: 'Illustrative vector of full-fat flaxseed powder with whole seeds and mesh marks',
+    altZh: '带整粒籽和目数标记的亚麻籽全脂粉说明性矢量图',
+    width: 1000,
+    height: 1000,
+    caption: 'Illustrative vector, not a product photograph or COA. The selected 40, 80 or 120 mesh specification controls the delivered product.',
+    captionZh: '说明性矢量图，不是产品照片或 COA。实际交付由选定的 40、80 或 120 目规格控制。',
+  },
+  'flaxseed-cake-powder': {
+    src: '/images/products/flaxseed-cake-powder-vector.webp',
+    alt: 'Illustrative vector of press cake and milled flaxseed cake powder',
+    altZh: '压榨饼和亚麻籽饼粉的说明性矢量图',
+    width: 1000,
+    height: 1000,
+    caption: 'Illustrative vector, not a product photograph or COA. Press-cake form and residual oil vary; confirm the actual route and specification.',
+    captionZh: '说明性矢量图，不是产品照片或 COA。饼体形态和残油会变化；实际路线和规格需确认。',
+  },
+  'defatted-flaxseed-powder': {
+    src: '/images/products/defatted-flaxseed-powder-vector.webp',
+    alt: 'Illustrative vector of defatted flaxseed powder in a labelled jar with press cake',
+    altZh: '带压榨饼的脱脂亚麻籽粉罐装说明性矢量图',
+    width: 1000,
+    height: 1000,
+    caption: 'Illustrative vector, not a product photograph or COA. The defatting route and residual oil must be declared for the actual product.',
+    captionZh: '说明性矢量图，不是产品照片或 COA。实际产品的脱脂路线和残油必须声明。',
+  },
+};
+
+for (const product of PRODUCTS) {
+  if (!product.image && VECTOR_PRODUCT_IMAGES[product.slug]) {
+    product.image = VECTOR_PRODUCT_IMAGES[product.slug];
+  }
+}
