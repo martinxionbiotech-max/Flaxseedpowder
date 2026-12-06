@@ -13,7 +13,7 @@
 - **Wave 1, Pillar 3 is live:** `/en/resources/china-flaxseed-sourcing-guide/` and its Chinese counterpart, with document-pack, factory-audit and MOQ/packaging/lead-time chapters.
 - **P1 is live:** Cake/Meal/Oil and Pet Food pillars, with processing, oil-quality, dog, cat, oil-vs-ground and fiber chapters.
 - **P2 is live:** Fractions pillar with hulls, gum, kernel, kernel-oil and hull-powder chapters.
-- Current build after P0 + P1 + P2: **175 HTML pages + 404**; 175 sitemap URLs; 175 Markdown sidecars.
+- Current build after owner additions: **183 HTML pages + 404**; 183 sitemap URLs; 183 Markdown sidecars.
 - All six planned pillars are live. The next work is evidence maintenance: product-level reading links, legacy article depth, remaining photos, certificate scope and named review.
 
 ## 1. Executive verdict
@@ -21,7 +21,7 @@
 The site has a strong technical and trust base but not yet a content engine.
 
 - 121 pages, 121 sitemap URLs, 121 Markdown sidecars, 0 broken links, 0 orphan pages, 0 forms.
-- 13 product identities and 13 specification sheets per language; 5 resource articles per language; 2 application pages; 3 technical hubs; 7 company/editorial pages; 6 legal pages.
+- 15 product identities and 15 specification sheets per language; 32 resource articles per language; 2 application pages; 3 technical hubs; 7 company/editorial pages; 6 legal pages.
 - **Pillar pages: 0.**
 - **Resource articles: 5 per language**, all at 608–700 English words, presented as a flat list.
 - **Contextual product → article links: effectively absent.** Product pages link to the resources hub through the shared footer, not to the two or three articles that answer the buyer’s next question.
@@ -93,7 +93,7 @@ SERP checks were run on 2026-12-05 with generic web search. They are evidence of
 |---|---|---|
 | `flaxseed powder for pet food` | Consumer/vet articles and branded ingredient pages (Glanbia PetFlax); little B2B selection material | Build a B2B powder selection pillar, not another consumer “benefits” article |
 | `flaxseed meal for pet food` | Scoular product pages and a Petfood Industry technical article | Explain process identity and residual oil; do not compete on generic “meal” definitions |
-| `full fat flaxseed powder` | The owner’s existing flaxseedspro.com page plus retail/consumer pages | Keep the product page commercial; use a pillar for mesh, oxidation and specification choices |
+| `full fat flaxseed powder` | Owner product range and retail/consumer reference pages | Keep the product page commercial; use a pillar for mesh, oxidation and specification choices |
 | `flaxseed gum supplier` | Supplier pages (Waycoochem, Anruibio) with little grade/viscosity guidance | A technical gum grade and viscosity cluster can differentiate |
 | `flaxseed COA specification` | Standards, PDFs and generic COAs | The existing COA article is useful; expand into sampling and release evidence |
 | `China flaxseed supplier` | Marketplaces and the owner’s own site | Do not write a broad “China supplier” article to fight marketplaces; the home/product/trust pages own that commercial query |
@@ -105,7 +105,7 @@ SERP checks were run on 2026-12-05 with generic web search. They are evidence of
 - **Direct B2B ingredient suppliers:** Glanbia (PetFlax), Scoular (milled brown flax), Waycoochem and Anruibio (flaxseed gum).
 - **Technical authorities:** Petfood Industry, Feedipedia, AAFCO, FEDIAF, FDA animal food, NHC/SAMR standards.
 - **Marketplaces/directories:** Alibaba, Made-in-China — demand signals, not content competitors to copy.
-- **Existing company reference:** `flaxseedspro.com` has 15 English consumer-facing posts (gel, oil safety, storage, hull processing, brown vs golden, etc.). These are useful topic signals but should not be copied; the new site is a B2B ingredient site, not a consumer wellness blog.
+- **External topic signals:** consumer-facing flaxseed content can inform topic selection, but it is not an authority source for this B2B ingredient site and is not linked or copied.
 
 ## 5. Pillar and cluster architecture
 

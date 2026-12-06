@@ -39,13 +39,13 @@ export const HACCP_EN: HaccpText = {
   h1: 'HACCP management for flaxseed ingredients',
   eyebrow: 'HACCP · management plan',
   intro:
-    'This page is a complete review HACCP management plan for the nine flaxseed products. It follows the GB/T 27341-2009 structure and the relevant food or feed hygiene standards. The plant name and monitoring records are review data for layout checking, not a real certification.',
+    'This page is a complete review HACCP management plan for the nine original core flaxseed products. It follows the GB/T 27341-2009 structure and the relevant food or feed hygiene standards. The plant name and monitoring records are review data for layout checking, not a real certification.',
   status: 'HACCP plan · review data',
   sections: [
     {
       heading: 'Scope and status',
       body: [
-        'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine product identities. Different product forms do not share the same hazard profile.',
+        'The scope covers receiving, storage, cleaning, destoning, magnetic separation, milling, sieving, pressing or extraction, optional thermal treatment, metal detection, packing, storage and dispatch for the nine original core product identities. Different product forms do not share the same hazard profile.',
         'This document is a test dataset. The plant name, limits and records are illustrative; a real site still needs its own signed HACCP plan and validation evidence.',
       ],
       bullets: [
@@ -86,7 +86,7 @@ export const HACCP_EN: HaccpText = {
     {
       heading: 'CCP logic — review plan',
       body: [
-        'The vertical flow below combines the review plan’s CCP schedule with the hazard, control, limit, monitoring, corrective-action and verification fields. The values are review limits for the nine products; a real plant must validate its own line, equipment and customer requirements.',
+        'The vertical flow below combines the review plan’s CCP schedule with the hazard, control, limit, monitoring, corrective-action and verification fields. The values are review limits for the nine original core products; a real plant must validate its own line, equipment and customer requirements.',
         'Metal detection, thermal treatment and sealing are common CCP candidates, but the final decision depends on the product, process, equipment and customer requirement.',
       ],
     },
@@ -125,13 +125,13 @@ export const HACCP_ZH: HaccpText = {
   h1: '亚麻籽原料的 HACCP 管理',
   eyebrow: 'HACCP · 管理计划',
   intro:
-    '本页是九项亚麻籽产品的完整审核版 HACCP 管理计划，按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂名称和监控记录为审核数据，不是真实认证。',
+    '本页是九项原有核心亚麻籽产品的完整审核版 HACCP 管理计划，按 GB/T 27341-2009 及适用的食品/饲料卫生标准组织。工厂名称和监控记录为审核数据，不是真实认证。',
   status: 'HACCP 计划 · 审核数据',
   sections: [
     {
       heading: '范围与状态',
       body: [
-        '范围覆盖九项产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。',
+        '范围覆盖九项原有核心产品身份的接收、储存、清理、去石、磁选、研磨、筛分、压榨或提取、可选热处理、金属检测、包装、储存和发运。不同产品形态不共享同一套危害画像。',
         '本文件为审核数据集。限值和记录为审核用；真实工厂仍需自己的 HACCP 计划、验证记录和监控证据。',
       ],
       bullets: [
@@ -172,7 +172,7 @@ export const HACCP_ZH: HaccpText = {
     {
       heading: 'CCP 判定逻辑 — 审核计划',
       body: [
-        '下方纵向流程图把审核计划的 CCP 安排与危害、控制、限值、监控、纠偏和验证字段合在一起。数值是九项产品的审核限值；真实工厂必须按自己的产线、设备和客户要求验证。',
+        '下方纵向流程图把审核计划的 CCP 安排与危害、控制、限值、监控、纠偏和验证字段合在一起。数值是九项原有核心产品的审核限值；真实工厂必须按自己的产线、设备和客户要求验证。',
         '金属检测、热处理和封口是常见的 CCP 候选，但最终判定取决于产品、工艺、设备和客户要求。',
       ],
     },

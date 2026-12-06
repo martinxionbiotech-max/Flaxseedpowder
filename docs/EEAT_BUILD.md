@@ -1,9 +1,9 @@
 # E-E-A-T build — DINWEYS Flaxseedpowder
 
 - Date: 2026-12-05
-- Build: production build, domain `https://chinaflaxseed.com`, 175 HTML pages + 404
+- Build: production build, domain `https://chinaflaxseed.com`, 183 HTML pages + 404
 - Status: `index,follow`, canonical/hreflang and 175-URL sitemap enabled
-- Company source: owner-supplied facts plus `dinweys.com` / `flaxseedspro.com`
+- Company source: owner-supplied facts in `src/data/site.ts`; this site is independent of other domains
 
 ## Company identity used on the site
 
@@ -24,10 +24,10 @@
 | Feed licence | Feed production licence |
 | Customs | China customs registration No. 1307961A3J |
 | USCC | 91130702MADY9DX57U |
-| Contact | martin@dinweys.com / +86 13323237275 |
-| `sameAs` | dinweys.com, flaxseedspro.com, data.flaxseedspro.com |
+| Contact | sales@chinaflaxseed.com / +86 13323237275 |
+| `sameAs` | none; independent site |
 
-The 20,000 m² site figure is owner-supplied; the 4,000 m² production-line figure is also published on the existing `flaxseedspro.com` site. The two are labelled separately.
+The 20,000 m² site figure and 4,000 m² production-line figure are owner-supplied and labelled separately; no other website is used as a source.
 
 ## Pages added or rebuilt
 
@@ -42,7 +42,7 @@ The 20,000 m² site figure is owner-supplied; the 4,000 m² production-line figu
 
 ## Schema and visible trust signals
 
-- `Organization`: legal name, postal address, email, telephone, 308 employees, USCC, customs registration, `sameAs`, `hasCredential`, factory facts.
+- `Organization`: legal name, postal address, email, telephone, 308 employees, USCC, customs registration, no external `sameAs`, `hasCredential` owner-reported, factory facts.
 - `AboutPage`, `ContactPage`, `Product` (18 product pages), `Article` (10 article pages), `TechArticle` (2 methodology pages), `WebPage` with author/reviewer for company pages.
 - Visible byline: “By DINWEYS Technical Editorial Team · Reviewed by Quality & R&D · Updated 5 Dec 2026” on articles and company pages.
 - `reviewedBy` appears on 26 built pages.
@@ -62,7 +62,7 @@ JSON-LD parse errors: 0
 Forms in dist: 0
 ```
 
-Production build generated 175 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
+Production build generated 183 sitemap URLs and canonical/hreflang. `PUBLIC_REVIEW=true` remains available for a noindex staging build.
 
 ## Owner inputs still required
 

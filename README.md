@@ -49,7 +49,7 @@ npm run build
 PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
 ```
 
-联系方式：`martin@dinweys.com` / `+86 13323237275`。本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
+联系方式：`sales@chinaflaxseed.com` / `+86 13323237275`。本站按业主决定**不做表单**，详见 `docs/EXECUTION_PLAN.md`。
 
 ## Routes
 
@@ -89,17 +89,18 @@ PUBLIC_REVIEW=true PUBLIC_SITE_URL=https://chinaflaxseed.com npm run build
 /en/resources/<slug>/  /zh/resources/<slug>/
 ```
 
-5 篇资源文章（英中独立写作）：
+32 篇资源文章/语言（6 个 pillar，英中独立写作）：
 
 ```text
-flaxseed-powder-vs-meal
-read-flaxseed-coa
-full-fat-flaxseed-specifications
-press-cake-vs-meal
-china-flaxseed-supplier-checklist
+Powder & Mesh (6)
+Quality, Safety & COA (5)
+China Sourcing & Supplier Qualification (5)
+Cake, Meal & Oil (5)
+Flaxseed for Pet Food (5)
+Flaxseed Fractions: Hulls, Gum & Kernel (6)
 ```
 
-13 项产品身份（9 项核心 + 4 项产业链延伸）：
+15 项产品身份（11 项核心 + 4 项产业链延伸）：
 
 ```text
 brown-flaxseed
@@ -111,13 +112,15 @@ flaxseed-hulls
 flaxseed-cake
 flaxseed-oil
 flaxseed-gum
+flaxseed-cake-powder
+defatted-flaxseed-powder
 flaxseed-kernel
 flaxseed-kernel-oil
 flaxseed-hull-powder
 full-fat-flaxseed-powder
 ```
 
-九项核心产品均已列入业主提供的产品范围；四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页，规格待约定。测试版已填入演示规格值、包装、储存和 MOQ。数值仅用于网站测试，不是真实 COA。产品页与 `/standards/` 标准页已接入中国标准路径；新增 13 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
+十五项产品身份均由业主确认为自产；十一项核心产品包括原有九项加亚麻籽饼粉、脱脂亚麻籽粉，四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页。饼粉和脱脂粉的规格数值仍待约定。测试版已填入演示规格值、包装、储存和 MOQ；数值仅用于网站测试，不是真实 COA。产品页与 `/standards/` 标准页已接入中国标准路径；新增 15 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
 
 ## Content rules
 
@@ -132,32 +135,41 @@ full-fat-flaxseed-powder
 
 ## Current checks
 
+Audit object: local production build, current branch. These are build facts, not a promise that a particular deploy is live.
+
 ```text
-HTML pages: 79 (+ 404 = 80 files)
-Articles: 10 (5 EN + 5 ZH)
-Languages: en / zh-CN
+HTML pages: 183 (+ 404 = 184 files)
+Languages: en 91 / zh 91 / root selector 1
+Articles: 64 (32 EN + 32 ZH)
+Product detail pages: 30 (15 identities x 2)
+Specification pages: 30 (15 x 2)
+Resource pillars: 6 per language
 Broken internal links: 0
 Unreachable pages: 0
 H1 != 1: 0
 Duplicate titles: 0
 Duplicate descriptions: 0
-Review noindex: 79
+Noindex pages: 0 (production build)
 Article / FAQPage schema: 64 / 64
-Pages with external links: 45/79
-Near-duplicate pairs: 82 (max 0.496)
+Markdown sidecars: 183
+llms.txt: 366 URL links (183 HTML + 183 markdown)
+Pages with external links: 80/87 EN, 80/87 ZH
+Near-duplicate pairs: 211 (max 0.483)
+Product schema offers: 30 (AggregateOffer; schema only, not visible)
 ```
 
-生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 175 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
+生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 183 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
 
 中文页面的搜索引擎描述按中文字符写作，不使用英文 140–155 字符的阈值；英文页面的 description 已按 140–155 字符校验。
 
 ## Pending owner inputs
 
-- 正式域名与 www 策略
-- 法定主体、地址、签约/开票主体
-- 真实 9 项产品 COA、食品/饲料生产资质与目的国准入（当前为演示值）
+- 15 项产品中尚未提供的真实 COA、食品/饲料生产资质与目的国准入（当前为审核值）
 - 包装、MOQ、交期、月供应量
-- 认证、出口备案、目的国准入
+- 证书编号、机构、范围、有效期
+- 籽仁油、壳粉、全脂粉三张产品实拍（籽仁已补）
+- 价格单位与按 SKU 的区间；当前 Product schema 不含 offers
+- 法定主体、地址、签约/开票主体的最终书面确认
 - 工厂/产品/包装实拍
 - 官方邮箱、电话、WhatsApp、工作时间
 - 可公开邮箱/电话（不做网站表单）
@@ -183,3 +195,8 @@ Flaxseedpowder/
 ├── source/                  # original document pack + unpacked Markdown
 └── docs/                    # inventory, execution plan, audit notes
 ```
+
+
+## Branch note
+
+The 2026-12 full-site audit and staged fixes are on local branch `audit/master-2026-12`. Nothing on this branch has been pushed to production; deployment requires explicit owner approval.

@@ -201,4 +201,6 @@ export const PRODUCT_STANDARDS: Record<string, string[]> = {
   'flaxseed-kernel-oil': ['GB/T 8235-2019', 'GB 2716-2018', 'GB 2761-2017', 'GB 2762-2025', 'GB 2763-2026', 'GB 14881-2013'],
   'flaxseed-hull-powder': ['GB 19300-2014', 'GB 2761-2017', 'GB 2762-2025', 'GB 2763-2026', 'GB 14881-2013'],
   'full-fat-flaxseed-powder': ['GB 19300-2014', 'GB 2761-2017', 'GB 2762-2025', 'GB 2763-2026', 'GB 14881-2013', 'MOA feed catalogue'],
+  'flaxseed-cake-powder': ['LS/T 3317-2019', 'GB 19300-2014', 'GB 2761-2017', 'GB 2762-2025', 'GB 2763-2026', 'GB 13078-2017'],
+  'defatted-flaxseed-powder': ['LS/T 3317-2019', 'GB 19300-2014', 'GB 2761-2017', 'GB 2762-2025', 'GB 2763-2026', 'GB 13078-2017'],
 };

@@ -9,6 +9,15 @@ export function getStaticPaths() {
 
 const { article } = Astro.props;
 const path = `/zh/resources/${article.slug}/`;
+const legacyArticle = new Set([
+  'flaxseed-powder-vs-meal',
+  'read-flaxseed-coa',
+  'full-fat-flaxseed-specifications',
+  'press-cake-vs-meal',
+  'china-flaxseed-supplier-checklist',
+]).has(article.slug);
+const datePublished = legacyArticle ? '2026-12-04' : '2026-12-05';
+const dateModified = '2026-12-05';
 const faqSchema = article.faqs?.length ? {
   '@type': 'FAQPage',
   mainEntity: article.faqs.map((faq) => ({
@@ -21,8 +30,8 @@ const articleSchema = {
   '@type': 'Article',
   headline: article.title,
   description: article.description,
-  datePublished: '2026-12-04',
-  dateModified: '2026-12-04',
+  datePublished,
+  dateModified,
   author: { '@type': 'Organization', name: 'DINWEYS 技术编辑团队', parentOrganization: { '@type': 'Organization', name: 'DINWEYS' } },
   reviewedBy: { '@type': 'Organization', name: 'DINWEYS Tech Team' },
   publisher: { '@type': 'Organization', name: 'DINWEYS', legalName: '张家口鼎维生物科技有限公司' },

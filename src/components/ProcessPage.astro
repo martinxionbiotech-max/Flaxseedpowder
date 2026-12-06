@@ -12,7 +12,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
   <div class="container hero-grid">
     <div>
       <p class="eyebrow">{isZh ? '工艺路线' : 'Process routes'}</p>
-      <h1>{isZh ? '9 项产品的工艺路线' : 'Process routes for nine products'}</h1>
+      <h1>{isZh ? '9 条核心工艺路线' : 'Core process routes for nine products'}</h1>
       <p class="lede">{isZh ? '以下矢量图把清理、研磨、皮壳分离、压榨、油脂和胶质提取分开表达。本页使用工艺数据：设备、顺序和参数用于展示工厂结构，不构成对真实工厂的审核声明。' : 'These vector diagrams separate cleaning, milling, hull separation, pressing, oil and gum extraction. This page uses a process dataset: the equipment, sequence and parameters show the plant structure and are not an audit statement about a real facility.'}</p>
       <div class="hero-actions">
         <a class="btn" href={specs}>{isZh ? '查看产品规格书' : 'See product specifications'}</a>
@@ -32,7 +32,7 @@ const haccp = isZh ? '/zh/haccp/' : '/en/haccp/';
   <div class="content-column">
     <section class="content-section">
       <h2>{isZh ? '先区分三类路线' : 'Three route families, not one generic line'}</h2>
-      <p>{isZh ? '整粒路线以清理、去石、磁选、分级和包装为主；粉体路线增加研磨和筛分；皮壳、饼、油和胶则各自有分离或提取步骤。把九项产品画成一条线，会掩盖真正的质量风险。' : 'Whole-seed routes focus on cleaning, destoning, magnetic separation, grading and packing; powder routes add milling and sieving; hulls, cake, oil and gum each have their own separation or extraction steps. Drawing all nine as one line would hide the real quality risks.'}</p>
+      <p>{isZh ? '整粒路线以清理、去石、磁选、分级和包装为主；粉体路线增加研磨和筛分；皮壳、饼、油和胶则各自有分离或提取步骤。把九条核心路线画成一条线，会掩盖真正的质量风险。' : 'Whole-seed routes focus on cleaning, destoning, magnetic separation, grading and packing; powder routes add milling and sieving; hulls, cake, oil and gum each have their own separation or extraction steps. Drawing all nine as one line would hide the real quality risks.'}</p>
     </section>
 
     {PROCESS_ROUTES.map((route, index) => (
