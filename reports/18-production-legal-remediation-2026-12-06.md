@@ -4,7 +4,7 @@
 **Date:** 2026-12-06  
 **Baseline audit:** `reports/17-content-config-deep-audit-2026-12-06.md` (historical, pre-remediation)  
 **Current build:** 185 HTML pages + 404; 92 EN / 92 ZH / 1 root; 185 sitemap URLs; 185 Markdown sidecars.  
-**Commit:** `5b8bc2c` (`feat: launch production content and legal library`), deployed to `main`.
+**Commit:** `5b8bc2c` (production content and legal library), followed by `770126a` (llms shipment-evidence wording); both deployed to `main`.
 
 ## Result
 
