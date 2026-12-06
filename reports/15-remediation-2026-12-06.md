@@ -3,7 +3,7 @@
 **Date:** 2026-12-06  
 **Scope:** execute the fixes identified in `reports/14-deep-audit-2026-12-06.md`  
 **Build:** 184 files / 183 content pages + 404  
-**Status:** content and technical fixes are in the working tree; deployment verification is the final step.
+**Status:** deployed to `https://chinaflaxseed.com` on 2026-12-06 (commit `69ebd2b`); live spot checks pass. The remaining items are owner evidence, not code.
 
 ---
 
@@ -83,10 +83,10 @@ The 30 product pages now include:
 - Qualified `LS/T 3317-2019` as a cake/meal reference, not a powder product approval.
 - Added a Chinese-source note block to every specification page: MOA catalogue, LS/T 3317, and the NHC 2017 letter.
 - Ran an American-English pass; public English pages now have **0** occurrences of the tracked British spellings (`colour`, `fibre`, `licence`, `behaviour`, `optimisation`, `organisation`, `programme`, `analyse`, `mould`, etc.).
-- Added related-specification links from every product page; new product inbound links rose from 4 to a related-specification path, with 0 orphan pages.
+- Added related-specification links from every product page; the four new product/spec URLs each have 4 inbound links and 0 orphan pages.
 - Expanded applications, export-supply and quality-assurance pages to the support-page target; current English lengths: applications **720**, export **713**, quality **705**.
 - Added CSP and HSTS headers; retained XFO, nosniff, referrer and permissions headers.
-- Added Cloudflare Pages `functions/_middleware.js` for `Accept: text/markdown` negotiation; direct `.md` remains available.
+- Added Cloudflare Pages `functions/_middleware.js` and `_routes.json` for `Accept: text/markdown` negotiation; direct `.md` remains available on the current deployment, while edge negotiation awaits a Functions-capable deployment.
 - Kept `llms.txt` at 183 HTML + 183 Markdown links; all 183 pages have `llms.txt` coverage and sidecars.
 
 ---
@@ -119,11 +119,11 @@ The 30 product pages now include:
 | Tracked British spellings in English HTML | **0** |
 | Body similarity maxima (EN/ZH) | **0.496 / 0.495 spec; 0.484 / 0.488 product** |
 | Whole-page similarity max | **0.499** |
-| Support pages | applications 720; export 713; quality 705 |
+| Support pages | applications 720; export 713; quality 706 |
 | Security headers | CSP + HSTS + XFO + nosniff + referrer + permissions |
-| Markdown negotiation | `Accept: text/markdown` returns `text/markdown` in local Pages test |
+| Markdown negotiation | direct `.md` returns `text/markdown`; `Accept` negotiation is implemented in `functions/_middleware.js` but the current Cloudflare deployment mode does not execute Pages Functions |
 | Direct `.md` content type | `text/markdown; charset=utf-8` |
-| Live domain | still previous production build until this commit is deployed |
+| Live domain | deployed; new product page, vector image, PNG OG, specification placeholder and CSP header verified |
 
 ---
 
@@ -150,7 +150,7 @@ These are not writing problems and should not be invented:
 | P2 | New product/spec inbound links are still 4 | Related specification links added; further contextual links can be added if desired. |
 | P2 | Some English support pages are 641–705 words | Above the 700 target for the three decision pages; factory/certifications are within their trust-page ranges. |
 | P3 | `llms-full.txt` absent | Optional; `llms.txt` + sidecars cover every page. |
-| P3 | `Vary: Accept` on HTML | Middleware sets it for the negotiated path; verify after deployment. |
+| P2 | `Accept: text/markdown` negotiation | Direct sidecars work and are advertised in every page; edge negotiation requires a Pages Functions-capable deployment (Git integration or Wrangler), not the current direct-upload setup. |
 
 ---
 
