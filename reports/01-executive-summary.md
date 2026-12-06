@@ -3,7 +3,7 @@
 **Audit date:** 2026-12-06  
 **Audit object:** local production build of `chinaflaxseed.com` at `/home/ubuntu/work/Flaxseedpowder`  
 **Branch:** `main` (deployed 2026-12-06)  
-**Independence:** this site is treated as an independent website. All `sameAs`, manufacturer URL, source links and public references to `dinweys.com`, `flaxseedspro.com` and `data.flaxseedspro.com` have been removed. No public page or entity field contains `dinweys.com` or `flaxseedspro.com`. The contact address is now `sales@chinaflaxseed.com`; the owner must provision that mailbox.
+**Independence:** this site is treated as an independent website. All `sameAs`, manufacturer URL and source links to `dinweys.com`, `flaxseedspro.com` and `data.flaxseedspro.com` have been removed. `dinweys.com` appears only in the owner-operated brand contact email `martin@dinweys.com`; it is not a `sameAs`, manufacturer or source link, and `flaxseedspro.com` does not appear at all.
 
 ## Scope
 
@@ -80,7 +80,7 @@ They are **not** whole-seed full-fat powder and not the same as each other. Both
 - Specification values for the two new powders and the four extensions remain “to be agreed”.
 - No CSP header.
 - Some images are 145–285 KB.
-- The contact address is `sales@chinaflaxseed.com`; the alias is not yet verified active. The owner must provision the mailbox or forwarding before relying on email as a live channel.
+- The contact address is `martin@dinweys.com`, the owner-operated DINWEYS brand mailbox. It is treated as a contact channel, not as an external site association.
 
 ## Deployment
 

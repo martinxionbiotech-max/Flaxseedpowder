@@ -76,7 +76,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Can I request a specification or COA?',
-        a: 'Send the product form, application, destination and the document you need to sales@chinaflaxseed.com. A specification or lot COA is issued for a defined product and lot; this page is not a COA.',
+        a: 'Send the product form, application, destination and the document you need to martin@dinweys.com. A specification or lot COA is issued for a defined product and lot; this page is not a COA.',
       },
       {
         q: 'Does DINWEYS guarantee that a product fits every pet food formula?',
@@ -678,7 +678,7 @@ export const EN_PAGES: Record<string, PageContent> = {
           rows: [
             ['Legal entity', 'Zhangjiakou Dingwei Biotechnology Co., Ltd.'],
             ['Address', '3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China'],
-            ['Email', 'sales@chinaflaxseed.com'],
+            ['Email', 'martin@dinweys.com'],
             ['Phone / WhatsApp / WeChat', '+86 13323237275'],
             ['Unified Social Credit Code', '91130702MADY9DX57U'],
             ['Customs registration', '1307961A3J'],
@@ -698,7 +698,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     ],
     cta: {
       heading: 'Ready to frame the enquiry?',
-      body: 'Use the checklist above and send the product form, application and destination to sales@chinaflaxseed.com.',
+      body: 'Use the checklist above and send the product form, application and destination to martin@dinweys.com.',
       label: 'Review the product range',
       href: '/en/products/',
     },
@@ -758,7 +758,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Can I request a quality questionnaire?',
-        a: 'The site does not use a form. Send the product form, destination and the specific questionnaire or document list to sales@chinaflaxseed.com.',
+        a: 'The site does not use a form. Send the product form, destination and the specific questionnaire or document list to martin@dinweys.com.',
       },
     ],
     cta: {
@@ -874,7 +874,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What to put in a request',
         body: [
-          'The site does not use a form. Send the product form, the application, the destination and the document you need to sales@chinaflaxseed.com. A request that names the product identity and the decision is easier to answer than “send me your specification”.',
+          'The site does not use a form. Send the product form, the application, the destination and the document you need to martin@dinweys.com. A request that names the product identity and the decision is easier to answer than “send me your specification”.',
         ],
         bullets: [
           'Product form: powder, cake, meal, oil, hulls or gum.',
@@ -1360,7 +1360,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Corrections and contact',
         body: [
-          'If you find an error in a standard reference, a product claim or a company fact, contact sales@chinaflaxseed.com with the page URL and the source you are relying on. Corrections are reviewed by the technical team and, where appropriate, the page and its date are updated.',
+          'If you find an error in a standard reference, a product claim or a company fact, contact martin@dinweys.com with the page URL and the source you are relying on. Corrections are reviewed by the technical team and, where appropriate, the page and its date are updated.',
           'The site does not accept paid placement in technical articles or standards pages. Commercial relationships do not change the technical conclusion of a buying note.',
         ],
       },
@@ -1372,7 +1372,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'How do I report an error?',
-        a: 'Send the page URL, the sentence and the source that supports the correction to sales@chinaflaxseed.com. The technical team will review it and update the page if needed.',
+        a: 'Send the page URL, the sentence and the source that supports the correction to martin@dinweys.com. The technical team will review it and update the page if needed.',
       },
       {
         q: 'Are the articles independent?',
@@ -1543,7 +1543,7 @@ export const EN_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: 'How do I report an error?',
-        a: 'Send the page URL, the sentence, the source and the impact to sales@chinaflaxseed.com. The technical team will triage it under the correction policy.',
+        a: 'Send the page URL, the sentence, the source and the impact to martin@dinweys.com. The technical team will triage it under the correction policy.',
       },
       {
         q: 'Do you publish a correction log?',
@@ -1576,7 +1576,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Controller and contact',
         body: [
-          'Zhangjiakou Dingwei Biotechnology Co., Ltd. is the legal entity responsible for the processing described in this policy. DINWEYS is the flaxseed ingredient brand used on this website. The company is registered in Zhangjiakou City, Hebei Province, China. The contact point for privacy questions is sales@chinaflaxseed.com. Please include “Privacy request” in the subject line so that the message can be routed correctly.',
+          'Zhangjiakou Dingwei Biotechnology Co., Ltd. is the legal entity responsible for the processing described in this policy. DINWEYS is the flaxseed ingredient brand used on this website. The company is registered in Zhangjiakou City, Hebei Province, China. The contact point for privacy questions is martin@dinweys.com. Please include “Privacy request” in the subject line so that the message can be routed correctly.',
           'This policy applies to this website and to direct email correspondence about it. It does not govern third-party websites that may be reached through links from this site, each of which has its own privacy practices.',
         ],
       },
@@ -1584,7 +1584,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         heading: 'What data is actually processed',
         body: [
           'The site is static. It does not provide accounts, forms, checkout, newsletters, user profiles or analytics. When a page is requested, the hosting and content-delivery layer may automatically process access-log data such as IP address, user agent, requested URL, referring URL, timestamp, status code, and coarse location or security signals. We use these records only to deliver the site, maintain availability, investigate abuse and understand aggregate reliability.',
-          'Personal data is also processed when someone chooses to send an email to sales@chinaflaxseed.com: email address, name, organisation, message content, attachments and technical headers. We do not ask for special-category data and prefer that it is not sent unless necessary. Information volunteered in an enquiry is used to answer that enquiry.',
+          'Personal data is also processed when someone chooses to send an email to martin@dinweys.com: email address, name, organisation, message content, attachments and technical headers. We do not ask for special-category data and prefer that it is not sent unless necessary. Information volunteered in an enquiry is used to answer that enquiry.',
         ],
       },
       {
@@ -1629,7 +1629,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Your rights and response target',
         body: [
-          'Subject to applicable law, a person may request access to personal data, correction of inaccurate data, deletion, restriction, objection to processing, portability where it applies, or withdrawal of consent where consent was the basis. A request should be sent to sales@chinaflaxseed.com with enough information to identify the relevant correspondence. We may ask for evidence of identity so that data is not disclosed to the wrong person.',
+          'Subject to applicable law, a person may request access to personal data, correction of inaccurate data, deletion, restriction, objection to processing, portability where it applies, or withdrawal of consent where consent was the basis. A request should be sent to martin@dinweys.com with enough information to identify the relevant correspondence. We may ask for evidence of identity so that data is not disclosed to the wrong person.',
           'We aim to respond within 30 days. The 30-day target is an operational target, not a waiver of longer periods that law may allow. Rights are not absolute, and we may need to retain information for legal or evidentiary reasons. A person may also complain to a competent data-protection authority. This policy does not create rights that applicable law does not provide.',
         ],
       },
@@ -1654,7 +1654,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Contact',
         body: [
-          'Questions, requests or concerns about this policy can be sent to sales@chinaflaxseed.com. The postal address is Zhangjiakou Dingwei Biotechnology Co., Ltd., 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China. The site has no contact form; email is the intended channel for privacy correspondence.',
+          'Questions, requests or concerns about this policy can be sent to martin@dinweys.com. The postal address is Zhangjiakou Dingwei Biotechnology Co., Ltd., 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China. The site has no contact form; email is the intended channel for privacy correspondence.',
         ],
       },
     ],
@@ -1749,7 +1749,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Contact',
         body: [
-          'Questions about these terms can be sent to sales@chinaflaxseed.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China. The site does not use a form for legal notices; a direct email with a clear subject line is preferred.',
+          'Questions about these terms can be sent to martin@dinweys.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China. The site does not use a form for legal notices; a direct email with a clear subject line is preferred.',
         ],
       },
     ],
@@ -1804,7 +1804,7 @@ export const EN_PAGES: Record<string, PageContent> = {
         body: [
           'Most browsers allow you to view, delete, block or restrict cookies, and to clear site data. The controls are usually found in privacy or security settings. You can set a browser to notify you before accepting a cookie or to reject cookies from selected sites. Blocking strictly necessary security cookies may cause a challenge page to appear repeatedly or may prevent access to some hosted features.',
           'Because this site does not provide an account or preference centre, there is no first-party cookie dashboard to manage. Use your browser controls and your organisation’s device policy. If you use a shared device, clear cookies and site data when you finish, particularly after testing a security challenge.',
-          'If a page will not load after a cookie has been blocked, include the page URL, browser and security message in any report to sales@chinaflaxseed.com so that the access route can be checked without guessing.',
+          'If a page will not load after a cookie has been blocked, include the page URL, browser and security message in any report to martin@dinweys.com so that the access route can be checked without guessing.',
         ],
       },
       {
@@ -1822,7 +1822,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Contact',
         body: [
-          'Questions about cookies or this policy can be sent to sales@chinaflaxseed.com. Please identify the browser, the page and the cookie name if you are reporting a specific issue. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China.',
+          'Questions about cookies or this policy can be sent to martin@dinweys.com. Please identify the browser, the page and the cookie name if you are reporting a specific issue. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China.',
         ],
       },
     ],
@@ -1886,7 +1886,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Feedback and response target',
         body: [
-          'If you encounter a barrier, send a description to sales@chinaflaxseed.com. Useful details include the page URL, the task you were trying to complete, your browser and assistive technology, and what happened. We aim to acknowledge accessibility feedback within five business days and to provide a substantive response or a remediation plan within 30 days. We will confirm the issue, identify an interim route to the information where possible, and record the fix. Complex fixes may take longer, but we will explain the status.',
+          'If you encounter a barrier, send a description to martin@dinweys.com. Useful details include the page URL, the task you were trying to complete, your browser and assistive technology, and what happened. We aim to acknowledge accessibility feedback within five business days and to provide a substantive response or a remediation plan within 30 days. We will confirm the issue, identify an interim route to the information where possible, and record the fix. Complex fixes may take longer, but we will explain the status.',
         ],
       },
       {
@@ -1898,7 +1898,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Contact',
         body: [
-          'Accessibility enquiries can be sent to sales@chinaflaxseed.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China. Please use “Accessibility” in the subject line so that the report can be routed to the person responsible for the site.',
+          'Accessibility enquiries can be sent to martin@dinweys.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China. Please use “Accessibility” in the subject line so that the report can be routed to the person responsible for the site.',
         ],
       },
     ],
@@ -1966,14 +1966,14 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Limitation and corrections',
         body: [
-          'To the extent permitted by law, the site is provided without warranties and DINWEYS is not liable for indirect or consequential loss arising from reliance on it. This Disclaimer does not exclude liability that cannot lawfully be excluded. Keep a copy of the current specification and the document versions used in a decision. If you find an error, send the page URL, the sentence and a source to sales@chinaflaxseed.com so that it can be reviewed under the corrections process.',
+          'To the extent permitted by law, the site is provided without warranties and DINWEYS is not liable for indirect or consequential loss arising from reliance on it. This Disclaimer does not exclude liability that cannot lawfully be excluded. Keep a copy of the current specification and the document versions used in a decision. If you find an error, send the page URL, the sentence and a source to martin@dinweys.com so that it can be reviewed under the corrections process.',
         ],
         links: [{ label: 'Terms of Use', href: '/en/terms/' }, { label: 'Corrections policy', href: '/en/corrections/' }],
       },
       {
         heading: 'Contact',
         body: [
-          'Questions about this Disclaimer can be sent to sales@chinaflaxseed.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China. Product-specific questions should identify the product form, intended use and destination market so that the reply can be framed correctly.',
+          'Questions about this Disclaimer can be sent to martin@dinweys.com. The operator is Zhangjiakou Dingwei Biotechnology Co., Ltd., registered in Zhangjiakou City, Hebei Province, China. Product-specific questions should identify the product form, intended use and destination market so that the reply can be framed correctly.',
         ],
       },
     ],
@@ -2066,7 +2066,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Questions and current documents',
         body: [
-          'Send the product form, intended use, destination, buyer entity and document needed to sales@chinaflaxseed.com. A clear scope allows the right specification, licence, COA or statement to be identified rather than sending a generic package. Questions about a standard should include the standard number, edition and the specific limitation, so that the answer can be checked against the source.',
+          'Send the product form, intended use, destination, buyer entity and document needed to martin@dinweys.com. A clear scope allows the right specification, licence, COA or statement to be identified rather than sending a generic package. Questions about a standard should include the standard number, edition and the specific limitation, so that the answer can be checked against the source.',
         ],
         links: [
           { label: 'Standards matrix', href: '/en/standards/' },

@@ -14,7 +14,7 @@ This file separates what the owner supplied, what was observed in the repository
 | Customs registration | 1307961A3J | `src/data/site.ts`; footer | Owner-supplied; scope/status not supplied |
 | Registered / operating address | 3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China | `src/data/site.ts`; footer | Owner-supplied, not site-visited |
 | Chinese address | 河北省张家口市桥东区北方硅谷 3 号楼 | `src/data/site.ts` | Owner-supplied |
-| Contact email | sales@chinaflaxseed.com | `src/data/site.ts`; Contact page | Owner-supplied; mailbox control not tested |
+| Contact email | martin@dinweys.com | `src/data/site.ts`; Contact page | Owner-operated DINWEYS brand mailbox |
 | Contact phone | +86 13323237275 | `src/data/site.ts`; Contact page | Owner-supplied; not independently tested |
 
 ## 2. Facility and organisation
@@ -49,9 +49,9 @@ Rules:
 
 ## 4. Independence and external-site policy
 
-This website is an independent site. It does not use `dinweys.com`, `flaxseedspro.com`, `data.flaxseedspro.com` or any other external site as a `sameAs`, manufacturer URL, source link or authority reference. Those domains are not part of this site's entity graph or public navigation.
+This website is an independent site. It does not use `dinweys.com`, `flaxseedspro.com`, `data.flaxseedspro.com` or any other external site as a `sameAs`, manufacturer URL, source link or authority reference. The only public `dinweys.com` string is the owner-operated brand contact email `martin@dinweys.com`; `flaxseedspro.com` does not appear.
 
-The company legal entity, address, USCC, customs number and contact details are owner-supplied facts from `src/data/site.ts`; they are not derived from another website. The public contact address is `sales@chinaflaxseed.com` on the independent domain. Its MX/forwarding state has not been verified; the owner must provision it. Do not invent a different alias.
+The company legal entity, address, USCC, customs number and contact details are owner-supplied facts from `src/data/site.ts`; they are not derived from another website. The public contact address is `martin@dinweys.com`, the owner-operated DINWEYS brand mailbox. It is a contact channel, not a `sameAs`, manufacturer or source link. `flaxseedspro.com` is not used at all.
 
 ## 5. What the public site may state now
 

@@ -24,7 +24,7 @@
 | Feed licence | Feed production licence |
 | Customs | China customs registration No. 1307961A3J |
 | USCC | 91130702MADY9DX57U |
-| Contact | sales@chinaflaxseed.com / +86 13323237275 |
+| Contact | martin@dinweys.com / +86 13323237275 |
 | `sameAs` | none; independent site |
 
 The 20,000 m² site figure and 4,000 m² production-line figure are owner-supplied and labelled separately; no other website is used as a source.

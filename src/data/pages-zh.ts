@@ -76,7 +76,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       },
       {
         q: '可以先要规格书或 COA 吗？',
-        a: '本站不使用表单。请把产品形态、应用和目的国整理好，发到 sales@chinaflaxseed.com，便于直接对应到正确的资料。',
+        a: '本站不使用表单。请把产品形态、应用和目的国整理好，发到 martin@dinweys.com，便于直接对应到正确的资料。',
       },
       {
         q: '能保证某个产品适合所有宠物食品配方吗？',
@@ -679,7 +679,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
           rows: [
             ['法定主体', '张家口鼎维生物科技有限公司'],
             ['地址', '河北省张家口市桥东区北方硅谷 3 号楼'],
-            ['邮箱', 'sales@chinaflaxseed.com'],
+            ['邮箱', 'martin@dinweys.com'],
             ['电话 / WhatsApp / 微信', '+86 13323237275'],
             ['统一社会信用代码', '91130702MADY9DX57U'],
             ['海关备案号', '1307961A3J'],
@@ -699,7 +699,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
     ],
     cta: {
       heading: '已经可以整理询盘？',
-      body: '按上面的清单把信息放在一起，发到 sales@chinaflaxseed.com，直接进入产品与单证核对。',
+      body: '按上面的清单把信息放在一起，发到 martin@dinweys.com，直接进入产品与单证核对。',
       label: '查看产品中心',
       href: '/zh/products/',
     },
@@ -759,7 +759,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       },
       {
         q: '可以索取质量问卷吗？',
-        a: '本站不使用表单。请把产品形态、目的国和具体问卷或文件清单发到 sales@chinaflaxseed.com。',
+        a: '本站不使用表单。请把产品形态、目的国和具体问卷或文件清单发到 martin@dinweys.com。',
       },
     ],
     cta: {
@@ -875,7 +875,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '申请时写什么',
         body: [
-          '本站不使用表单。请在邮件中写清产品形态、应用、目的国和需要的文件，发到 sales@chinaflaxseed.com。直接说“发我规格书”很难得到可用回复；说清产品身份和要做的判断，才容易对应到正确文件。',
+          '本站不使用表单。请在邮件中写清产品形态、应用、目的国和需要的文件，发到 martin@dinweys.com。直接说“发我规格书”很难得到可用回复；说清产品身份和要做的判断，才容易对应到正确文件。',
         ],
         bullets: [
           '产品形态：粉、饼、粕、油、皮壳或胶质。',
@@ -932,7 +932,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
     ],
     cta: {
       heading: '需要技术文件？',
-      body: '准备产品形态、应用、目的国和具体文件名称，发到 sales@chinaflaxseed.com；不需要表单。',
+      body: '准备产品形态、应用、目的国和具体文件名称，发到 martin@dinweys.com；不需要表单。',
       label: '联系 DINWEYS',
       href: '/zh/contact/',
     },
@@ -1361,7 +1361,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '更正与联系',
         body: [
-          '如果发现标准引用、产品声称或公司事实有误，请把页面 URL 和依据来源发到 sales@chinaflaxseed.com。技术团队审核后，必要时更新页面和日期。',
+          '如果发现标准引用、产品声称或公司事实有误，请把页面 URL 和依据来源发到 martin@dinweys.com。技术团队审核后，必要时更新页面和日期。',
           '技术文章和标准页不接受付费排名；商业关系不改变采购笔记的技术结论。',
         ],
       },
@@ -1373,7 +1373,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       },
       {
         q: '如何报告错误？',
-        a: '把页面 URL、具体句子和支持更正的来源发到 sales@chinaflaxseed.com；技术团队审核后更新。',
+        a: '把页面 URL、具体句子和支持更正的来源发到 martin@dinweys.com；技术团队审核后更新。',
       },
       {
         q: '文章是独立的吗？',
@@ -1542,7 +1542,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
     faqs: [
       {
         q: '如何报告错误？',
-        a: '把页面 URL、句子、来源和影响发到 sales@chinaflaxseed.com；技术团队会按更正政策分类处理。',
+        a: '把页面 URL、句子、来源和影响发到 martin@dinweys.com；技术团队会按更正政策分类处理。',
       },
       {
         q: '会公布更正日志吗？',
@@ -1575,7 +1575,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '信息处理者与联系方式',
         body: [
-          '本政策所述个人信息处理活动由张家口鼎维生物科技有限公司负责。DINWEYS 是本公司用于亚麻籽原料业务的品牌名称。公司注册地为河北省张家口市，联系邮箱为 sales@chinaflaxseed.com。涉及隐私的邮件请在主题中注明“隐私请求”，以便及时转交处理。',
+          '本政策所述个人信息处理活动由张家口鼎维生物科技有限公司负责。DINWEYS 是本公司用于亚麻籽原料业务的品牌名称。公司注册地为河北省张家口市，联系邮箱为 martin@dinweys.com。涉及隐私的邮件请在主题中注明“隐私请求”，以便及时转交处理。',
           '本政策适用于本网站及围绕本网站进行的直接邮件沟通，不适用于通过本站链接访问的第三方网站。第三方的信息处理规则应由该网站自行说明，本政策不对其作出承诺。',
         ],
       },
@@ -1583,7 +1583,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
         heading: '网站实际处理哪些信息',
         body: [
           '本网站为静态站点，不设会员账户、在线表单、购物结算、订阅通讯、用户画像或网站分析工具。访问页面时，托管与内容分发服务可能自动记录 IP 地址、浏览器类型与版本、访问网址、来源页面、访问时间、HTTP 状态码，以及粗略地区或安全风控信息。这些日志仅用于提供页面、维持可用性、排查故障、识别滥用和了解整体运行情况。',
-          '当用户主动向 sales@chinaflaxseed.com 发送邮件时，我们会处理邮件地址、姓名、公司名称、正文、附件及邮件头等技术信息。我们不会主动索要敏感个人信息，也不建议在非必要情况下发送此类内容。询盘中自愿提供的信息用于答复询盘，并形成必要的业务记录。',
+          '当用户主动向 martin@dinweys.com 发送邮件时，我们会处理邮件地址、姓名、公司名称、正文、附件及邮件头等技术信息。我们不会主动索要敏感个人信息，也不建议在非必要情况下发送此类内容。询盘中自愿提供的信息用于答复询盘，并形成必要的业务记录。',
         ],
       },
       {
@@ -1628,7 +1628,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '个人权利与响应时限',
         body: [
-          '在适用法律规定的范围内，相关个人可以请求查阅、复制、更正、补充或删除个人信息，也可以对处理提出限制、反对或撤回同意。请求请发送至 sales@chinaflaxseed.com，并提供足以定位相关邮件的必要信息。为防止信息被错误披露，我们可能要求核验身份。',
+          '在适用法律规定的范围内，相关个人可以请求查阅、复制、更正、补充或删除个人信息，也可以对处理提出限制、反对或撤回同意。请求请发送至 martin@dinweys.com，并提供足以定位相关邮件的必要信息。为防止信息被错误披露，我们可能要求核验身份。',
           '我们以 30 日为内部响应目标。该目标不排除法律允许的延长期间，也不意味着所有请求都必然得到支持。法律义务、交易记录、争议处理或证据保全可能需要我们保留部分信息。相关个人也有权向有管辖权的个人信息保护机构投诉。本政策不创设适用法律之外的权利。',
         ],
       },
@@ -1653,7 +1653,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '联系我们',
         body: [
-          '如对本政策有疑问、请求或投诉，请发送邮件至 sales@chinaflaxseed.com。通信地址为：中国河北省张家口市桥东区北方硅谷 3 号楼，张家口鼎维生物科技有限公司。本站不设置联系表单，电子邮件是处理隐私事务的指定渠道。',
+          '如对本政策有疑问、请求或投诉，请发送邮件至 martin@dinweys.com。通信地址为：中国河北省张家口市桥东区北方硅谷 3 号楼，张家口鼎维生物科技有限公司。本站不设置联系表单，电子邮件是处理隐私事务的指定渠道。',
         ],
       },
     ],
@@ -1748,7 +1748,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '联系我们',
         body: [
-          '如对本条款有疑问，请发送邮件至 sales@chinaflaxseed.com。运营主体为张家口鼎维生物科技有限公司，地址为中国河北省张家口市桥东区北方硅谷 3 号楼。本站不使用表单接收法律通知，建议以主题明确的电子邮件发送。',
+          '如对本条款有疑问，请发送邮件至 martin@dinweys.com。运营主体为张家口鼎维生物科技有限公司，地址为中国河北省张家口市桥东区北方硅谷 3 号楼。本站不使用表单接收法律通知，建议以主题明确的电子邮件发送。',
         ],
       },
     ],
@@ -1819,7 +1819,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '联系我们',
         body: [
-          '如对 Cookie 或本政策有疑问，请发送邮件至 sales@chinaflaxseed.com。若报告具体问题，请同时说明浏览器、访问页面和 Cookie 名称。运营主体为张家口鼎维生物科技有限公司，注册地为河北省张家口市。',
+          '如对 Cookie 或本政策有疑问，请发送邮件至 martin@dinweys.com。若报告具体问题，请同时说明浏览器、访问页面和 Cookie 名称。运营主体为张家口鼎维生物科技有限公司，注册地为河北省张家口市。',
         ],
       },
     ],
@@ -1882,7 +1882,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '反馈方式与响应目标',
         body: [
-          '如遇到无障碍障碍，请将页面网址、您尝试完成的操作、浏览器和辅助技术、以及实际发生的情况发送至 sales@chinaflaxseed.com。我们争取在 5 个工作日内确认收到反馈，并在 30 日内给出实质性答复或修复计划。复杂问题可能需要更长时间，我们会说明进展。',
+          '如遇到无障碍障碍，请将页面网址、您尝试完成的操作、浏览器和辅助技术、以及实际发生的情况发送至 martin@dinweys.com。我们争取在 5 个工作日内确认收到反馈，并在 30 日内给出实质性答复或修复计划。复杂问题可能需要更长时间，我们会说明进展。',
         ],
       },
       {
@@ -1894,7 +1894,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '联系我们',
         body: [
-          '无障碍问题请发送至 sales@chinaflaxseed.com。运营主体为张家口鼎维生物科技有限公司，注册地为河北省张家口市。建议在邮件主题中注明“无障碍”，以便转交给网站维护负责人。',
+          '无障碍问题请发送至 martin@dinweys.com。运营主体为张家口鼎维生物科技有限公司，注册地为河北省张家口市。建议在邮件主题中注明“无障碍”，以便转交给网站维护负责人。',
         ],
       },
     ],
@@ -1962,14 +1962,14 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '责任限制与更正',
         body: [
-          '在适用法律允许的范围内，本网站按现状提供且不作保证，DINWEYS 不对因依赖本站而产生的间接或后果性损失负责。本声明不排除依法不得排除的责任。如发现错误，请将页面网址、原句和依据来源发送至 sales@chinaflaxseed.com，以便按更正流程复核。',
+          '在适用法律允许的范围内，本网站按现状提供且不作保证，DINWEYS 不对因依赖本站而产生的间接或后果性损失负责。本声明不排除依法不得排除的责任。如发现错误，请将页面网址、原句和依据来源发送至 martin@dinweys.com，以便按更正流程复核。',
         ],
         links: [{ label: '使用条款', href: '/zh/terms/' }, { label: '更正政策', href: '/zh/corrections/' }],
       },
       {
         heading: '联系我们',
         body: [
-          '如对本免责声明有疑问，请发送邮件至 sales@chinaflaxseed.com。运营主体为张家口鼎维生物科技有限公司，注册地为河北省张家口市。产品问题请说明形态、预期用途和目的地市场，以便在正确的法规框架内答复。',
+          '如对本免责声明有疑问，请发送邮件至 martin@dinweys.com。运营主体为张家口鼎维生物科技有限公司，注册地为河北省张家口市。产品问题请说明形态、预期用途和目的地市场，以便在正确的法规框架内答复。',
         ],
       },
     ],
@@ -2062,7 +2062,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
       {
         heading: '问题与现行文件',
         body: [
-          '请将产品形态、预期用途、目的地、买方主体和所需文件发送至 sales@chinaflaxseed.com。说明清楚范围后，才能对应到正确的规格书、许可证、COA 或声明，而不是发送一套泛化资料。标准问题请写明标准编号、版本和具体疑点，以便对照原文核实。',
+          '请将产品形态、预期用途、目的地、买方主体和所需文件发送至 martin@dinweys.com。说明清楚范围后，才能对应到正确的规格书、许可证、COA 或声明，而不是发送一套泛化资料。标准问题请写明标准编号、版本和具体疑点，以便对照原文核实。',
         ],
         links: [
           { label: '标准矩阵', href: '/zh/standards/' },

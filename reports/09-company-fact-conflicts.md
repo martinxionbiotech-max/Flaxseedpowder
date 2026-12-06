@@ -27,7 +27,7 @@
 - Product `manufacturer.url` points to `chinaflaxseed.com`.
 - Reference blocks no longer link to other company sites.
 - No other website is used as a verification source or authority for this site.
-- The public contact address is `sales@chinaflaxseed.com`, on the independent domain. Its MX/forwarding state has not been verified; the owner must provision the mailbox before relying on email. Do not invent a different alias.
+- The public contact address is `martin@dinweys.com`, the owner-operated DINWEYS brand mailbox. It is a contact channel, not a `sameAs`, manufacturer or source link. `flaxseedspro.com` is not used at all.
 
 ## 3. Certificate evidence required
 
@@ -57,4 +57,4 @@ Without those, keep the public phrasing as **owner-reported** and do not add `ha
 2. Supply certificate evidence or approve “documents available on request” as the final public claim.
 3. Supply capacity only if it should be public; otherwise keep it out.
 4. Supply release values for the four extension specifications and the two new powder specifications.
-5. Provision and test `sales@chinaflaxseed.com` (or provide an alternate address on the independent domain).
+5. Confirm that the DINWEYS brand mailbox remains the approved contact channel for this site.

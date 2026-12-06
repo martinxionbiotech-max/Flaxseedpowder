@@ -16,7 +16,7 @@ export const SITE = {
   indexable: Boolean(siteUrl) && !reviewMode,
   legalName: 'Zhangjiakou Dingwei Biotechnology Co., Ltd.',
   legalNameZh: '张家口鼎维生物科技有限公司',
-  contactEmail: import.meta.env.PUBLIC_CONTACT_EMAIL || 'sales@chinaflaxseed.com',
+  contactEmail: import.meta.env.PUBLIC_CONTACT_EMAIL || 'martin@dinweys.com',
   contactPhone: import.meta.env.PUBLIC_CONTACT_PHONE || '+86 13323237275',
   address: '3# Building, North Silicon Valley, Qiaodong District, Zhangjiakou City, Hebei, China',
   addressZh: '河北省张家口市桥东区北方硅谷 3 号楼',
@@ -62,11 +62,11 @@ export const CONTACT_COPY = {
   en: {
     title: 'Contact DINWEYS',
     pending:
-      'Use sales@chinaflaxseed.com or +86 13323237275 for commercial and document enquiries. The site does not use a form.',
+      'Use martin@dinweys.com or +86 13323237275 for commercial and document enquiries. The site does not use a form.',
   },
   zh: {
     title: '联系 DINWEYS',
     pending:
-      '商务与文件咨询请使用 sales@chinaflaxseed.com 或 +86 13323237275。本站不使用表单。',
+      '商务与文件咨询请使用 martin@dinweys.com 或 +86 13323237275。本站不使用表单。',
   },
 } as const;

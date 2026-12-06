@@ -39,7 +39,7 @@
 
 ## 2. Owner corrections verified
 
-- Independent site: external `sameAs`, manufacturer URL, references and source links removed; no public `dinweys.com` / `flaxseedspro.com` link remains.
+- Independent site: external `sameAs`, manufacturer URL, references and source links removed. The only `dinweys.com` string is the owner-operated brand contact email `martin@dinweys.com`; `flaxseedspro.com` does not appear.
 - Product schema offers restored on 30 nodes: CNY 4,000–7,500; product pages still show no price.
 - All 15 identities carry `supplyStatus: 'in-house'`; product pages show `Production: In-house`.
 - `flaxseed-cake-powder` and `defatted-flaxseed-powder` are public, with SPEC-014/SPEC-015 review sheets; no `meal` naming remains for the new products.
@@ -61,7 +61,7 @@
 | P2 | Some specification pages have 3–4 inbound links | Add contextual links if desired; not orphaned |
 | P3 | `llms.txt` descriptions contain HTML entities | Generator polish |
 | P3 | No `Accept: text/markdown` negotiation | Optional edge implementation; `.md` URLs already work |
-| P2 | `sales@chinaflaxseed.com` is not verified active | Owner must provision the mailbox or forwarding |
+
 
 ## 4. Acceptance status
 
