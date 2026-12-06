@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-06  
 **Audit object:** local production build of `chinaflaxseed.com` at `/home/ubuntu/work/Flaxseedpowder`  
-**Branch:** `audit/master-2026-12` (staged; not pushed)  
+**Branch:** `main` (deployed 2026-12-06)  
 **Independence:** this site is treated as an independent website. All `sameAs`, manufacturer URL, source links and public references to `dinweys.com`, `flaxseedspro.com` and `data.flaxseedspro.com` have been removed. No public page or entity field contains `dinweys.com` or `flaxseedspro.com`. The contact address is now `sales@chinaflaxseed.com`; the owner must provision that mailbox.
 
 ## Scope
@@ -70,7 +70,7 @@ They are **not** whole-seed full-fat powder and not the same as each other. Both
 - Forms: 0.
 - English-page CJK: 0.
 - Near-duplicate max: **0.483**.
-- Live production URLs (previous build) all 200; staged branch not deployed.
+- Live production sitemap 183 URLs; all 183 returned 200 after deployment.
 
 ## Remaining issues
 

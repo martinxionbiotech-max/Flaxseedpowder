@@ -199,4 +199,4 @@ Flaxseedpowder/
 
 ## Branch note
 
-The 2026-12 full-site audit and staged fixes are on local branch `audit/master-2026-12`. Nothing on this branch has been pushed to production; deployment requires explicit owner approval.
+The 2026-12 full-site audit is on branch `audit/master-2026-12`; its corrected build was merged to `main` and deployed on 2026-12-06. The production sitemap has 183 URLs, all returning 200.
