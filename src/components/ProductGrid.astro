@@ -10,25 +10,25 @@ const statusClass = (status: string) => status === 'pending' ? 'pending' : statu
 const statusLabel = (status: string) => status === 'pending'
   ? (isZh ? '资料待确认' : 'Data pending')
   : status === 'extension'
-    ? (isZh ? '产业链延伸 · 规格待约定' : 'Chain extension · spec to be agreed')
+    ? (isZh ? '产业链延伸 · 内控规格' : 'Chain extension · internal control spec')
     : status === 'family'
-      ? (isZh ? '家族页 · 目数规格控制放行' : 'Family page · mesh sheet controls release')
-      : (isZh ? '核心产品形态 · 规格审核中' : 'Core product form · spec review');
+      ? (isZh ? '家族页 · 选定目数规格控制' : 'Family page · selected mesh controls')
+      : (isZh ? '核心产品形态 · 内控规格' : 'Core product form · internal control spec');
 const groups = [
   {
     key: 'core',
     title: isZh ? '十一项核心产品形态' : 'Eleven core product forms',
     note: isZh
-      ? '现有核心产品页仍按独立身份保留；规格值处于审核状态，不是批次 COA。'
-      : 'The existing core product pages remain distinct identities. Specification values are in review and are not a lot COA.',
+      ? '现有核心产品页仍按独立身份保留；规格值为 DINWEYS 内控值，不是批次 COA。'
+      : 'The existing core product pages remain distinct identities. Specification values are DINWEYS internal control values, not a lot COA.',
     products: PRODUCTS.filter((product) => product.status === 'core' || product.status === 'pending'),
   },
   {
     key: 'extension',
     title: isZh ? '四项产业链延伸身份' : 'Four chain-extension identities',
     note: isZh
-      ? '籽仁、籽仁油和壳粉是新增加的延伸身份，规格待约定；全脂粉页只是 40/80/120 目家族的入口。'
-      : 'Kernel, kernel oil and hull powder are added extension identities with specifications to be agreed; the full-fat page is only the 40/80/120 mesh family entry.',
+      ? '籽仁、籽仁油和壳粉是新增加的延伸身份，均已有内控规格；全脂粉页是 40/80/120 目家族的入口。'
+      : 'Kernel, kernel oil and hull powder are added extension identities, each with an internal control specification; the full-fat page is the 40/80/120 mesh family entry.',
     products: PRODUCTS.filter((product) => product.status === 'extension' || product.status === 'family'),
   },
 ];

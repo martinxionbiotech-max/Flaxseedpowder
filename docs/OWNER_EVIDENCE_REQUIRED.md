@@ -63,7 +63,8 @@ The owner has approved a schema-only AggregateOffer of CNY 4,000–7,500 with no
 
 - Standards references and official links
 - Process descriptions already supported by the current site
-- Specification-review values clearly labelled as review data
+- Specification internal control values authorized by the owner (version 1.0), clearly labelled as internal control rather than lot results
+- Standard 25 kg packaging, OEM packaging, 500 kg MOQ and 24-month unopened shelf life, as owner-authorized commercial terms
 - General quality-control logic
 - Product identity definitions and buyer questions
 - The company legal name, USCC and customs registration already approved

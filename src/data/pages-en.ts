@@ -56,8 +56,8 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Flaxseed Kernel', 'Kernel fraction', 'Dehulling, residual hull, oil and purity'],
             ['Flaxseed Kernel Oil', 'Kernel-derived oil', 'Starting kernel, extraction, refining and ALA'],
             ['Flaxseed Hull Powder', 'Milled hull fraction', 'Hull purity, fiber basis, mesh and ash'],
-            ['Full-Fat Flaxseed Powder', 'Powder family', 'Select 40, 80 or 120 mesh; the mesh sheet controls release'],
-            ['Cake-derived flaxseed powder', 'Route to specify', 'Cake input and milling; no current SKU or full-fat equivalence'],
+            ['Full-Fat Flaxseed Powder', 'Powder family', 'Select 40, 80 or 120 mesh; the mesh sheet controls internal values'],
+            ['Flaxseed cake powder and defatted powder', 'Powder', 'Milled press-cake identities; separate internal control sheets'],
           ],
         },
       },
@@ -103,7 +103,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'Eleven core product forms plus four chain-extension identities',
         body: [
-          'The eleven core forms are brown and golden seed, the 40/80/120 mesh powders, hulls, cake, oil, gum, cake powder and defatted powder. The chain extensions are kernel, kernel oil, hull powder and the full-fat powder family page. Kernel, kernel oil and hull powder have product pages but their release values are still marked “specification to be agreed”; the full-fat page is not a fourth mesh identity.',
+          'The eleven core forms are brown and golden seed, the 40/80/120 mesh powders, hulls, cake, oil, gum, cake powder and defatted powder. The chain extensions are kernel, kernel oil, hull powder and the full-fat powder family page. Kernel, kernel oil and hull powder have product pages and internal control specifications; the lot COA controls shipment. The full-fat page is not a fourth mesh identity.',
         ],
         table: {
           head: ['Product', 'Process route', 'Typical buying focus'],
@@ -120,8 +120,8 @@ export const EN_PAGES: Record<string, PageContent> = {
             ['Flaxseed Kernel', 'Dehulling / separation TBC', 'Residual hull, oil, purity, damaged kernels'],
             ['Flaxseed Kernel Oil', 'Kernel pressing / extraction TBC', 'Starting fraction, refining, ALA, PV and AV'],
             ['Flaxseed Hull Powder', 'Hull separation / milling TBC', 'Mesh, fiber basis, purity, ash'],
-            ['Full-Fat Flaxseed Powder', 'Whole-seed milling family', 'Select the 40, 80 or 120 mesh release sheet'],
-            ['Cake-derived flaxseed powder', 'Route to specify', 'No current SKU; not interchangeable with full-fat powder'],
+            ['Full-Fat Flaxseed Powder', 'Whole-seed milling family', 'Select the 40, 80 or 120 mesh internal control sheet'],
+            ['Flaxseed cake powder and defatted powder', 'Powder', 'Milled press-cake identities; separate internal control sheets'],
           ],
         },
       },
@@ -152,7 +152,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       },
       {
         q: 'Are all core and chain-extension products always available?',
-        a: 'No assumption is made. Supply status, stock and lead time must be confirmed product by product; chain-extension identities also need their release specifications agreed before commercial use.',
+        a: 'No assumption is made. Supply status, stock and lead time must be confirmed product by product; chain-extension identities have internal control specifications, while the lot COA and contract control the actual shipment.',
       },
       {
         q: 'Can you send a sample?',
@@ -170,11 +170,11 @@ export const EN_PAGES: Record<string, PageContent> = {
   'product-chain': {
     title: 'Flaxseed Product Chain | DINWEYS',
     description:
-      'Follow DINWEYS flaxseed chains from whole seed to oil, cake, kernel, hull, gum and milled powders, with clear release and identity boundaries.',
+      'Follow DINWEYS flaxseed chains from whole seed to oil, cake, kernel, hull, gum and milled powders, with clear internal control and identity boundaries.',
     h1: 'The full flaxseed product chain, identity by identity',
     eyebrow: 'Product chain · China Flaxseed Ingredients',
     intro:
-      'The chain is a map of starting fractions and process routes, not a claim that every branch is a released SKU. This page separates current product pages, the full-fat powder family and identities whose specifications still have to be agreed.',
+      'The chain is a map of starting fractions and process routes, not a claim that every branch is a released SKU. This page separates current product pages, the full-fat powder family and identities with internal control specifications.',
     sections: [
       {
         heading: 'Three chain families from the owner’s map',
@@ -202,18 +202,18 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
-        heading: 'Current pages, family pages and specifications to be agreed',
+        heading: 'Current pages, family pages and internal control specifications',
         body: [
-          'The site has eleven core product forms and four chain-extension identities. The eleven core forms remain the existing product pages. Kernel, kernel oil and hull powder have addition pages, but their release values are marked “specification to be agreed”. The full-fat family links to the three existing mesh pages and states that the selected mesh sheet controls release.',
-          'Cake-derived flaxseed powder is shown on the map as a route and identity that must be specified. It is not presented as a current SKU or as equivalent to full-fat powder.',
+          'The site has eleven core product forms and four chain-extension identities. The eleven core forms remain the existing product pages. Kernel, kernel oil and hull powder have addition pages and internal control specifications; the lot COA controls shipment. The full-fat family links to the three existing mesh pages and states that the selected mesh sheet controls the internal values.',
+          'Cake powder and defatted powder are current product pages with internal control specifications. They are not presented as equivalent to full-fat powder; their starting fractions and process routes remain distinct.',
         ],
         table: {
           head: ['Status', 'Identity', 'What the page represents'],
           rows: [
             ['Current product page', 'Eleven core forms', 'Seed, 40/80/120 mesh, hulls, cake, oil, gum, cake powder and defatted powder'],
-            ['Family entry page', 'Full-fat flaxseed powder', 'Routes buyers to the 40, 80 or 120 mesh release sheet'],
-            ['Chain-extension page', 'Kernel, kernel oil, hull powder', 'Product identity established; specification still to be agreed'],
-            ['Route to specify', 'Cake-derived flaxseed powder', 'No current SKU or product page; starting fraction and milling would need definition'],
+            ['Family entry page', 'Full-fat flaxseed powder', 'Routes buyers to the 40, 80 or 120 mesh internal control sheet'],
+            ['Chain-extension page', 'Kernel, kernel oil, hull powder', 'Product identity and internal control specification'],
+            ['Current product page', 'Cake powder and defatted powder', 'Milled press-cake identities with separate internal control specifications'],
           ],
         },
       },
@@ -1108,7 +1108,7 @@ export const EN_PAGES: Record<string, PageContent> = {
       {
         heading: 'What DINWEYS still has to document',
         body: [
-          'The site can now show the correct standard map, but it cannot claim that a plant, process or lot has passed. Still needed: release specifications for the eleven core forms and four chain-extension identities, lot COAs, the applicable food-production or feed license, the actual process route, packaging and shelf-life basis, and the destination-specific documents.',
+          'The site can now show the correct standard map, but it cannot claim that a plant, process or lot has passed. Still needed: lot COAs, the applicable food-production or feed license, the actual process route, packaging confirmation and the destination-specific documents; the version 1.0 internal control sheets are already published.',
         ],
       },
     ],

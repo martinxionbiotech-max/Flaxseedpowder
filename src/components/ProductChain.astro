@@ -35,9 +35,9 @@ type ChainFamily = {
 
 const statusLabels: Record<NodeState, string> = {
   current: isZh ? '现有产品页' : 'Current product page',
-  extension: isZh ? '产业链延伸 · 规格待约定' : 'Chain extension · spec to be agreed',
+  extension: isZh ? '产业链延伸 · 内控规格' : 'Chain extension · internal control spec',
   family: isZh ? '产品家族页' : 'Family page',
-  route: isZh ? '待明确路线 · 暂无现有产品页' : 'Route to specify · no current SKU',
+  route: isZh ? '参考路线 · 非现有产品页' : 'Reference route · no current product page',
 };
 
 const legend: { state: NodeState; detail: string }[] = [
@@ -47,15 +47,11 @@ const legend: { state: NodeState; detail: string }[] = [
   },
   {
     state: 'extension',
-    detail: isZh ? '新增的产业链延伸产品页；实测值和放行条件仍待约定。' : 'A new chain-extension product page; release values remain to be agreed.',
+    detail: isZh ? '新增的产业链延伸产品页；已有内控规格，实际发货以批次 COA 为准。' : 'A new chain-extension product page with an internal control specification; the lot COA controls the actual shipment.',
   },
   {
     state: 'family',
-    detail: isZh ? '只作为入口，实际放行由选定的 40、80 或 120 目规格书控制。' : 'An entry page only; the selected 40, 80 or 120 mesh sheet controls release.',
-  },
-  {
-    state: 'route',
-    detail: isZh ? '身份和路线需要另行定义，目前不作为现有产品或库存。' : 'The identity and route still need definition; it is not a current product or stock item.',
+    detail: isZh ? '只作为入口，实际内控值由选定的 40、80 或 120 目规格书控制。' : 'An entry page only; the selected 40, 80 or 120 mesh sheet controls the internal values.',
   },
 ];
 
@@ -94,11 +90,20 @@ const families: ChainFamily[] = [
           : 'Current product page. The pressed solid co-product, not a milled powder.',
       },
       {
-        title: isZh ? '饼研磨粉' : 'Cake-derived flaxseed powder',
-        state: 'route',
+        title: isZh ? '亚麻籽饼粉' : 'Flaxseed cake powder',
+        state: 'current',
+        href: product('flaxseed-cake-powder'),
         note: isZh
-          ? '需明确饼原料、研磨路线和独立规格；目前没有现有产品页，也不是全脂粉。'
-          : 'Requires a declared cake input, milling route and separate specification. No current product page; not full-fat powder.',
+          ? '现有产品页和内控规格。压榨饼研磨粉，不是全脂粉；实际发货以批次 COA 为准。'
+          : 'Current product page and internal specification. Milled press cake, not full-fat powder; the lot COA controls shipment.',
+      },
+      {
+        title: isZh ? '脱脂亚麻籽粉' : 'Defatted flaxseed powder',
+        state: 'current',
+        href: product('defatted-flaxseed-powder'),
+        note: isZh
+          ? '现有产品页和内控规格。脱脂饼研磨粉；脱脂路线和残油按规格书控制。'
+          : 'Current product page and internal specification. Milled defatted cake; the defatting route and residual oil are controlled by the sheet.',
       },
     ],
   },
@@ -124,16 +129,16 @@ const families: ChainFamily[] = [
         state: 'extension',
         href: product('flaxseed-kernel'),
         note: isZh
-          ? '产业链延伸页。脱壳籽仁组分；油含量、残留皮壳和放行值待约定。'
-          : 'Chain-extension page. Dehulled kernel fraction; oil content, residual hull and release values to be agreed.',
+          ? '产业链延伸页。脱壳籽仁组分；已有内控规格，实际发货以批次 COA 为准。'
+          : 'Chain-extension page. Dehulled kernel fraction with an internal control specification; the lot COA controls shipment.',
         children: [
           {
             title: isZh ? '亚麻籽仁油' : 'Flaxseed kernel oil',
             state: 'extension',
             href: product('flaxseed-kernel-oil'),
             note: isZh
-              ? '以籽仁为起点；提取、精炼和放行数值待约定。'
-              : 'Starts from kernel; extraction, refining and release values remain to be agreed.',
+              ? '以籽仁为起点；已有内控规格，实际发货以批次 COA 为准。'
+              : 'Starts from kernel with an internal control specification; the lot COA controls shipment.',
           },
         ],
       },
@@ -158,8 +163,8 @@ const families: ChainFamily[] = [
             state: 'extension',
             href: product('flaxseed-hull-powder'),
             note: isZh
-              ? '产业链延伸页。研磨后的皮壳组分；目数和纤维基准待约定。'
-              : 'Chain-extension page. Milled hull fraction; mesh and fiber basis remain to be agreed.',
+              ? '产业链延伸页。研磨后的皮壳组分；80 目和纤维内控值已列。'
+              : 'Chain-extension page. Milled hull fraction; 80 mesh and fiber internal control values are listed.',
           },
         ],
       },
@@ -187,8 +192,8 @@ const families: ChainFamily[] = [
         state: 'family',
         href: product('full-fat-flaxseed-powder'),
         note: isZh
-          ? '家族入口页。不是第四种粉体；选定的目数产品身份及其规格书控制实际放行。'
-          : 'Family entry page. Not a fourth powder; the selected mesh identity and its specification control release.',
+          ? '家族入口页。不是第四种粉体；选定的目数产品身份及其规格书控制内控值。'
+          : 'Family entry page. Not a fourth powder; the selected mesh identity and its specification control the internal values.',
         children: [
           {
             title: isZh ? '40 目亚麻籽粉' : '40 mesh flaxseed powder',
@@ -233,8 +238,8 @@ const families: ChainFamily[] = [
         width="1000"
         height="960"
         alt={isZh
-          ? '亚麻籽全产品全产业链图：整粒亚麻籽分为压榨、分离和整粒研磨三条路线，标出现有产品、规格待约定的延伸身份，以及全脂粉家族。'
-          : 'Diagram of the full flaxseed product chain: whole seed branches into press, fraction and whole-seed milling routes, with current products, extensions awaiting specification, and the full-fat powder family.'}
+          ? '亚麻籽全产品全产业链图：整粒亚麻籽分为压榨、分离和整粒研磨三条路线，标出现有产品、已有内控规格的延伸身份，以及全脂粉家族。'
+          : 'Diagram of the full flaxseed product chain: whole seed branches into press, fraction and whole-seed milling routes, with current products, extensions with internal specifications, and the full-fat powder family.'}
         decoding="async"
       />
     </div>
@@ -243,8 +248,8 @@ const families: ChainFamily[] = [
   <figcaption>
     <p>
       {isZh
-        ? '实线边框和箭头表示现有产品身份；虚线边框和箭头表示产业链延伸或规格仍待约定的身份。全脂粉家族是入口，不是第四种粉体；饼研磨粉仍需独立规格，不是现有产品。'
-        : 'Solid outlines and arrows mark current product identities; dashed outlines and arrows mark chain extensions or identities whose specification is to be agreed. The full-fat powder family is an entry point, not a fourth powder; cake-derived powder remains a route requiring its own specification, not an existing product.'}
+        ? '实线边框和箭头表示现有产品身份；虚线边框和箭头表示产业链延伸身份，均有内控规格。全脂粉家族是入口，不是第四种粉体；饼粉和脱脂粉是现有独立产品。'
+        : 'Solid outlines and arrows mark current product identities; dashed outlines and arrows mark chain extensions, each with an internal control specification. The full-fat powder family is an entry point, not a fourth powder; cake powder and defatted powder are current separate products.'}
     </p>
     <a class="text-link chain-figure-link" href={overviewSrc} target="_blank" rel="noopener">
       {isZh ? '打开完整尺寸 SVG' : 'Open full-size SVG'} <span aria-hidden="true">↗</span>
@@ -255,11 +260,11 @@ const families: ChainFamily[] = [
 <section class="chain-map" aria-labelledby="chain-map-title">
   <div class="chain-map-head">
     <p class="eyebrow">{isZh ? '制造链地图' : 'Manufacturing chain map'}</p>
-    <h2 id="chain-map-title">{isZh ? '三条路线，四种发布状态' : 'Three routes, four release states'}</h2>
+    <h2 id="chain-map-title">{isZh ? '三条路线，三种发布状态' : 'Three routes, three release states'}</h2>
     <p>
       {isZh
-        ? '每张节点卡先写产品身份，再写发布状态。颜色只是辅助，状态文字本身说明它是不是现有产品、家族入口、延伸身份或待明确路线。'
-        : 'Each node names the product identity first, then its release state. color supports the label; the visible status text says whether it is a current product, family entry, extension identity or an undefined route.'}
+        ? '每张节点卡先写产品身份，再写发布状态。颜色只是辅助，状态文字本身说明它是不是现有产品、家族入口或延伸身份。'
+        : 'Each node names the product identity first, then its release state. color supports the label; the visible status text says whether it is a current product, family entry or extension identity.'}
     </p>
   </div>
 
@@ -336,8 +341,8 @@ const families: ChainFamily[] = [
 
   <p class="chain-footnote">
     {isZh
-      ? '图中的标准参考和产品页不构成产品批准、批次结果或证书。未列出的技术值应标为“规格待约定”，不能从另一分支借用。'
-      : 'Standards and product pages in this map are not product approval, lot results or certificates. Technical values not established for a branch are marked “specification to be agreed” and are not borrowed from another branch.'}
+      ? '图中的标准参考和产品页不构成产品批准、批次结果或证书。技术值按对应身份的内控规格执行，不能从另一分支借用。'
+      : 'Standards and product pages in this map are not product approval, lot results or certificates. Technical values follow the internal specification for that identity and are not borrowed from another branch.'}
   </p>
 </section>
 

@@ -126,7 +126,7 @@ Why this order:
 
 - P0 closes decisions that block a quote: which powder, what evidence, and whether the supplier can provide documents.
 - P1 covers the two commercial stories that need the most explanation: cake/meal/oil and pet-food formulation.
-- P2 waits for the extension identities to have confirmed release values; writing a large fraction library before the specs are agreed would create content that must be rewritten.
+- P2 can now build on the version 1.0 internal control sheets for the extension identities; lot COA values remain the commercial evidence and must not be rewritten as if they were released results.
 
 ### P0 — Flaxseed Powder & Mesh
 

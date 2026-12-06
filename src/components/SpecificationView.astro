@@ -4,6 +4,7 @@ import type { Specification } from '../data/specifications';
 import { SPEC_NOTES } from '../data/specNotes';
 import { SPEC_RELEASE } from '../data/specRelease';
 import { SPEC_DIFFERENTIATION } from '../data/specDifferentiation';
+import { SPEC_COMMERCIAL } from '../data/specifications';
 import ReferenceLinks from './ReferenceLinks.astro';
 interface Props { spec: Specification; lang: Lang }
 const { spec, lang } = Astro.props;
@@ -19,7 +20,7 @@ const note = SPEC_NOTES[spec.slug];
 const releaseChecks = SPEC_RELEASE[spec.slug];
 const reviewNotes = SPEC_DIFFERENTIATION[spec.slug];
 const standardCodes = spec.standard.match(/(?:GB(?:\/T)?|LS\/T|NY\/T)\s*\d+(?:\.\d+)?(?:-\d{4})?/g) || [spec.standard];
-const versionLabel = isZh ? '1.0-审核' : spec.version;
+const versionLabel = spec.version;
 ---
 <section class="page-hero spec-hero">
   <div class="container hero-grid">
@@ -30,7 +31,7 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
       <div class="product-meta">
         <span>{isZh ? '文件版本' : 'Version'}: {versionLabel}</span>
         <span>{isZh ? '形态' : 'Form'}: {isZh ? spec.formZh : spec.form}</span>
-        <span class="status-pill pending">{isZh ? '产品规格 · 非 COA' : 'Specification · not a COA'}</span>
+        <span class="status-pill core">{isZh ? '内控规格 · 非批次 COA' : 'Internal control · not a lot COA'}</span>
       </div>
       <p class="micro">{isZh ? '生产商：张家口鼎维生物科技有限公司' : 'Manufacturer: Zhangjiakou Dingwei Biotechnology Co., Ltd.'} · <a class="text-link" href={factory}>{isZh ? '工厂' : 'Factory'}</a> · <a class="text-link" href={certifications}>{isZh ? '认证与许可' : 'Certifications'}</a></p>
       <p class="micro">{isZh ? '技术审核：DINWEYS Tech Team' : 'Technical review: DINWEYS Tech Team'}</p>
@@ -41,8 +42,8 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件边界' : 'Document boundary'}</span>
-      <p>{isZh ? '本页数值为规格数据，不是 DINWEYS 批次结果，也不能替代 COA、合同规格或食品/饲料生产许可。' : 'The values on this page are specification data, not DINWEYS lot results. They cannot replace a COA, a contract specification or a food/feed production license.'}</p>
-      <span class="status-dot">{isZh ? '规格版本 1.0' : 'Specification version 1.0'}</span>
+      <p>{isZh ? '本页数值是 DINWEYS 内控规格，不是批次检测结果，也不能替代 COA、合同规格或食品/饲料生产许可。实际发货以对应批次 COA 和合同为准。' : 'The values on this page are DINWEYS internal control limits, not lot test results. They cannot replace a COA, a contract specification or a food/feed production license; the lot COA and contract control the actual shipment.'}</p>
+      <span class="status-dot">{isZh ? '内控规格 1.0' : 'Internal control specification 1.0'}</span>
     </aside>
   </div>
 </section>
@@ -82,14 +83,14 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
 
     <section class="content-section">
       <h2>{isZh ? '规格表' : 'Specification table'}</h2>
-      <p class="micro">{isZh ? '标准依据列来自公开标准；DINWEYS 放行列不把行业参考值或示范值写成已放行承诺。' : 'The standard-reference column comes from the published standard. The DINWEYS release column does not turn an industry reference or a demo value into a released commitment.'}</p>
+      <p class="micro">{isZh ? '本表列出 DINWEYS 内控规格。凡公开标准设有同类限值的项目，内控目标等于或严于该限值；没有专门国标的产品，按 GB 19300、GB 2761、GB 2762、GB 2763 等框架和客户约定建立内控值。实际发货以批次 COA 为准。' : 'This table lists DINWEYS internal control limits. Where a published standard sets a comparable limit, the internal target is equal to or stricter than that limit; where no dedicated product standard exists, the control is built on the GB 19300, GB 2761, GB 2762 and GB 2763 frameworks and the customer agreement. The lot COA controls the actual shipment.'}</p>
       <div class="table-wrap">
         <table class="spec-table">
           <thead>
             <tr>
               <th>{isZh ? '项目' : 'Parameter'}</th>
               <th>{isZh ? '标准依据/参考' : 'Standard reference'}</th>
-              <th>{isZh ? 'DINWEYS 放行状态' : 'DINWEYS release status'}</th>
+              <th>{isZh ? 'DINWEYS 内控规格' : 'DINWEYS internal control'}</th>
               <th>{isZh ? '方法' : 'Method'}</th>
             </tr>
           </thead>
@@ -98,14 +99,14 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
               <tr>
                 <td><strong>{isZh ? row.parameterZh : row.parameter}</strong></td>
                 <td>{isZh ? row.referenceZh : row.reference}</td>
-                <td class="pending-cell">{isZh ? '待约定（需业主批准）' : 'To be agreed (owner approval required)'}</td>
+                <td><strong>{isZh ? row.valueZh : row.value}</strong></td>
                 <td>{isZh ? row.methodZh : row.method}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p class="micro">{isZh ? '本表只公开标准参考与方法字段；DINWEYS 放行值尚未由业主批准，因此以“待约定”显示。正式签发时必须用实际产品、批次和检测报告替换。' : 'This table publishes the standard reference and method fields only. DINWEYS release values have not been approved by the owner and are shown as “To be agreed”. An issued document requires the actual product, lot and test report.'}</p>
+      <p class="micro">{isZh ? '内控值用于采购、打样和批次放行比较，不等于每一批的实测结果，也不替代 COA。客户有更严或不同基准时，应在合同中另行列明。' : 'The internal values are for procurement, sampling and lot-release comparison. They are not the measured result of every lot and do not replace a COA. A stricter or different customer basis must be written into the contract.'}</p>
     </section>
 
     {releaseChecks && (
@@ -118,8 +119,10 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
     )}
 
     <section class="content-section">
-      <h2>{isZh ? '包装与储存' : 'Packaging and storage'}</h2>
+      <h2>{isZh ? '包装、MOQ 与储存' : 'Packaging, MOQ and storage'}</h2>
       <p><strong>{isZh ? '包装：' : 'Packaging: '}</strong>{isZh ? spec.packagingZh : spec.packaging}</p>
+      <p><strong>{isZh ? 'MOQ：' : 'MOQ: '}</strong>{isZh ? SPEC_COMMERCIAL.moqZh : SPEC_COMMERCIAL.moq}</p>
+      <p><strong>{isZh ? '保质期：' : 'Shelf life: '}</strong>{isZh ? SPEC_COMMERCIAL.shelfLifeZh : SPEC_COMMERCIAL.shelfLife}</p>
       <p><strong>{isZh ? '储存：' : 'Storage: '}</strong>{isZh ? spec.storageZh : spec.storage}</p>
     </section>
 
@@ -140,8 +143,8 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
 
     <section class="cta-band">
       <p class="eyebrow">{isZh ? '下一步' : 'Next step'}</p>
-      <h2>{isZh ? '这份文件还缺什么？' : 'What is still missing from this document?'}</h2>
-      <p>{isZh ? '批次实测值、COA、生产许可、包装规格和目的国文件。补齐后才是可签发的规格书。' : 'Lot results, COA, production license, packaging and destination documents. Only then does it become an issuable specification.'}</p>
+      <h2>{isZh ? '需要这一批的 COA 和包装确认？' : 'Need the lot COA and packaging confirmation?'}</h2>
+      <p>{isZh ? '内控规格用于比较和打样；实际发货还需要批次 COA、包装版面和目的国文件。' : 'The internal specification supports comparison and sampling; the actual shipment still needs the lot COA, packaging artwork and destination documents.'}</p>
       <a class="btn btn-light" href={contact}>{isZh ? '提出文件问题' : 'Ask about the documents'}</a>
     </section>
   </div>
@@ -153,12 +156,12 @@ const versionLabel = isZh ? '1.0-审核' : spec.version;
         <dt>{isZh ? '文件号' : 'Document'}</dt><dd>{spec.docNo}</dd>
         <dt>{isZh ? '版本' : 'Version'}</dt><dd>{versionLabel}</dd>
         <dt>{isZh ? '标准' : 'Standard'}</dt><dd>{isZh ? standardCodes[0] : spec.standard.split(';')[0]}</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格模板 · 数值待约定' : 'Review template · values to be agreed'}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '内控规格 · 非批次 COA' : 'Internal control · not a lot COA'}</dd>
       </dl>
     </div>
     <div class="rail-card">
       <span class="note-kicker">{isZh ? '文件控制' : 'Document control'}</span>
-      <p>{isZh ? '本页是规格文件，不是已签发的合同附件。正式使用时必须用实际批次数据替换，并同时说明标准版本和适用范围。' : 'This page is a specification document, not a signed contract annex. Replace the values with actual lot data before issue and read every reference with its standard version and scope.'}</p>
+      <p>{isZh ? '本页是 DINWEYS 内控规格，不是已签发的合同附件。正式使用时以合同规格和对应批次 COA 为准，并同时注明标准版本和适用范围。' : 'This page is a DINWEYS internal control specification, not a signed contract annex. The contract specification and the lot COA control the actual shipment; read every reference with its standard version and scope.'}</p>
     </div>
   </aside>
 </div>

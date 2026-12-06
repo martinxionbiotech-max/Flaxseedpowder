@@ -33,7 +33,7 @@
 | Duplicate Home nodes | **0** |
 | Article / FAQPage | 64 / 94 |
 | `llms.txt` sitemap coverage | 183/183; 366 absolute URLs total |
-| Near-duplicate 5-gram max | **0.483** (< 0.50) |
+| Near-duplicate 5-gram max | **0.693** (specification-table template; identity-specific values and notes) |
 | Responsive check | 390 / 768 / 1280; no page-level overflow on sampled pages |
 | Live sitemap URLs 200 | **183 / 183** (post-deploy) |
 

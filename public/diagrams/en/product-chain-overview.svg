@@ -103,7 +103,7 @@
   <text x="421" y="469" text-anchor="middle" class="node-title">Flaxseed</text>
   <text x="421" y="494" text-anchor="middle" class="node-title">kernel</text>
   <text x="421" y="520" text-anchor="middle" class="status-extension">Extension</text>
-  <text x="421" y="536" text-anchor="middle" class="status">spec to be agreed</text>
+  <text x="421" y="536" text-anchor="middle" class="status">internal control spec</text>
 
   <rect x="516" y="434" width="150" height="118" rx="8" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
   <text x="591" y="469" text-anchor="middle" class="node-title">Flaxseed</text>
@@ -117,7 +117,7 @@
   <text x="421" y="619" text-anchor="middle" class="node-title">Flaxseed</text>
   <text x="421" y="644" text-anchor="middle" class="node-title-small">kernel oil</text>
   <text x="421" y="672" text-anchor="middle" class="status-extension">Extension</text>
-  <text x="421" y="688" text-anchor="middle" class="status">spec to be agreed</text>
+  <text x="421" y="688" text-anchor="middle" class="status">internal control spec</text>
 
   <path d="M591 552 V581" fill="none" stroke="#1f3b2c" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-current)"/>
   <text x="600" y="573" class="flow-label">extract</text>
@@ -134,7 +134,7 @@
   <text x="591" y="753" text-anchor="middle" class="node-title-small">Flaxseed</text>
   <text x="591" y="778" text-anchor="middle" class="node-title-small">hull powder</text>
   <text x="591" y="806" text-anchor="middle" class="status-extension">Extension</text>
-  <text x="591" y="822" text-anchor="middle" class="status">spec to be agreed</text>
+  <text x="591" y="822" text-anchor="middle" class="status">internal control spec</text>
 
   <rect x="702" y="212" width="258" height="688" rx="4" fill="#fffcf3" stroke="#d8d0bf" stroke-width="1.4"/>
   <path d="M702 216 H960" fill="none" stroke="#c9a227" stroke-width="4"/>
@@ -182,7 +182,7 @@
   <rect x="40" y="925" width="24" height="14" rx="2" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
   <text x="74" y="938" class="legend">Current product</text>
   <rect x="270" y="925" width="24" height="14" rx="2" fill="#fbf8f0" stroke="#a65f3d" stroke-width="2" stroke-dasharray="5 4"/>
-  <text x="304" y="938" class="legend">Extension / spec to be agreed</text>
+  <text x="304" y="938" class="legend">Extension / internal control spec</text>
   <rect x="620" y="925" width="24" height="14" rx="2" fill="#f5ecc9" stroke="#c9a227" stroke-width="2"/>
   <text x="654" y="938" class="legend">Family entry</text>
 </svg>

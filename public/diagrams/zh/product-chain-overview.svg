@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="960" viewBox="0 0 1000 960" role="img" aria-labelledby="overview-title overview-desc" lang="zh-CN">
   <title id="overview-title">亚麻籽全产品全产业链</title>
-  <desc id="overview-desc">整粒亚麻籽分为压榨、分离和整粒研磨三条路线。实线边框和箭头表示现有产品身份；虚线边框和箭头表示产业链延伸或规格仍待约定的身份。全脂粉家族是入口，包含三个目数变体，不是第四种粉体。</desc>
+  <desc id="overview-desc">整粒亚麻籽分为压榨、分离和整粒研磨三条路线。实线边框和箭头表示现有产品身份；虚线边框和箭头表示产业链延伸或已有内控规格的身份。全脂粉家族是入口，包含三个目数变体，不是第四种粉体。</desc>
   <defs>
     <marker id="arrow-current" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
       <path d="M0,0 L0,10 L9,5 z" fill="#1f3b2c"/>
@@ -74,13 +74,13 @@
   <text x="230" y="560" text-anchor="end" class="flow-label">研磨饼</text>
 
   <rect x="68" y="592" width="214" height="208" rx="8" fill="#efe9dc" fill-opacity=".58" stroke="#a65f3d" stroke-width="2.2" stroke-dasharray="9 6"/>
-  <text x="175" y="622" text-anchor="middle" class="status-alert">规格待约定</text>
+  <text x="175" y="622" text-anchor="middle" class="status-alert">内控规格</text>
   <text x="175" y="662" text-anchor="middle" class="node-title">饼研磨粉</text>
   <text x="175" y="695" text-anchor="middle" class="status">饼来源粉</text>
   <text x="175" y="719" text-anchor="middle" class="status">暂不作为现有产品或库存</text>
   <line x1="98" y1="733" x2="252" y2="733" stroke="#d8d0bf" stroke-dasharray="3 4"/>
   <text x="175" y="755" text-anchor="middle" class="flow-label">饼原料 · 研磨路线</text>
-  <text x="175" y="773" text-anchor="middle" class="flow-label">放行指标待约定</text>
+  <text x="175" y="773" text-anchor="middle" class="flow-label">内控规格已列</text>
 
   <rect x="326" y="212" width="360" height="688" rx="4" fill="#fffdf8" stroke="#d8d0bf" stroke-width="1.4"/>
   <path d="M326 216 H686" fill="none" stroke="#a65f3d" stroke-width="4"/>
@@ -100,7 +100,7 @@
   <rect x="346" y="434" width="150" height="118" rx="8" fill="#fbf8f0" stroke="#a65f3d" stroke-width="2" stroke-dasharray="8 6"/>
   <text x="421" y="482" text-anchor="middle" class="node-title">亚麻籽仁</text>
   <text x="421" y="518" text-anchor="middle" class="status-extension">延伸身份</text>
-  <text x="421" y="536" text-anchor="middle" class="status">规格待约定</text>
+  <text x="421" y="536" text-anchor="middle" class="status">内控规格</text>
 
   <rect x="516" y="434" width="150" height="118" rx="8" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
   <text x="591" y="482" text-anchor="middle" class="node-title">亚麻籽皮</text>
@@ -112,7 +112,7 @@
   <rect x="346" y="584" width="150" height="144" rx="8" fill="#fbf8f0" stroke="#a65f3d" stroke-width="2" stroke-dasharray="8 6"/>
   <text x="421" y="632" text-anchor="middle" class="node-title">亚麻籽仁油</text>
   <text x="421" y="670" text-anchor="middle" class="status-extension">延伸身份</text>
-  <text x="421" y="688" text-anchor="middle" class="status">规格待约定</text>
+  <text x="421" y="688" text-anchor="middle" class="status">内控规格</text>
 
   <path d="M591 552 V581" fill="none" stroke="#1f3b2c" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-current)"/>
   <text x="600" y="573" class="flow-label">提取</text>
@@ -127,7 +127,7 @@
   <rect x="516" y="718" width="150" height="146" rx="8" fill="#fbf8f0" stroke="#a65f3d" stroke-width="2" stroke-dasharray="8 6"/>
   <text x="591" y="765" text-anchor="middle" class="node-title">亚麻籽壳粉</text>
   <text x="591" y="805" text-anchor="middle" class="status-extension">延伸身份</text>
-  <text x="591" y="823" text-anchor="middle" class="status">规格待约定</text>
+  <text x="591" y="823" text-anchor="middle" class="status">内控规格</text>
 
   <rect x="702" y="212" width="258" height="688" rx="4" fill="#fffcf3" stroke="#d8d0bf" stroke-width="1.4"/>
   <path d="M702 216 H960" fill="none" stroke="#c9a227" stroke-width="4"/>
@@ -171,7 +171,7 @@
   <rect x="40" y="925" width="24" height="14" rx="2" fill="#ffffff" stroke="#1f3b2c" stroke-width="2"/>
   <text x="74" y="938" class="legend">现有产品</text>
   <rect x="270" y="925" width="24" height="14" rx="2" fill="#fbf8f0" stroke="#a65f3d" stroke-width="2" stroke-dasharray="5 4"/>
-  <text x="304" y="938" class="legend">延伸身份 / 规格待约定</text>
+  <text x="304" y="938" class="legend">延伸身份 / 内控规格</text>
   <rect x="620" y="925" width="24" height="14" rx="2" fill="#f5ecc9" stroke="#c9a227" stroke-width="2"/>
   <text x="654" y="938" class="legend">家族入口</text>
 </svg>

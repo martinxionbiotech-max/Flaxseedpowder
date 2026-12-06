@@ -4,6 +4,7 @@ import ProductView from '../../../components/ProductView.astro';
 import { PRODUCTS } from '../../../data/products';
 import { SITE } from '../../../data/site';
 import { PRODUCT_FAQS } from '../../../data/productDetails';
+import { SPEC_COMMERCIAL } from '../../../data/specifications';
 
 export function getStaticPaths() {
   return PRODUCTS.map((product) => ({ params: { product: product.slug }, props: { product } }));
@@ -42,6 +43,9 @@ const productSchema = {
     { '@type': 'PropertyValue', name: '形态', value: product.formZh },
     ...(product.mesh ? [{ '@type': 'PropertyValue', name: '目数', value: product.mesh }] : []),
     { '@type': 'PropertyValue', name: '等级场景', value: product.gradesZh.join('；') },
+    { '@type': 'PropertyValue', name: '包装', value: '标准 25 公斤；可提供 OEM 包装' },
+    { '@type': 'PropertyValue', name: 'MOQ', value: SPEC_COMMERCIAL.moqZh },
+    { '@type': 'PropertyValue', name: '保质期', value: SPEC_COMMERCIAL.shelfLifeZh },
   ],
   audience: { '@type': 'BusinessAudience', audienceType: '食品与宠物食品制造商' },
   offers: {

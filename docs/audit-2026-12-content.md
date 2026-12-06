@@ -97,7 +97,7 @@ The thin English pages are support/index pages, not the core product or knowledg
 - Legal pages are detailed and clearly state “not legal advice”; they still need review by PRC/qualified counsel for governing law, liability, retention and transfer mechanisms.
 - Certificate numbers, issuing bodies, scopes and expiry dates for ISO/food/feed licences are not published; the site correctly says they are available on request.
 - No named technical reviewer, factory photo or certificate scan has been supplied.
-- New chain-extension products (kernel, kernel oil, hull powder) carry “specification to be agreed” on the product page and in the spec. Their review values must not be treated as released product data.
+- New chain-extension products (kernel, kernel oil, hull powder) now carry a visible DINWEYS internal control specification (version 1.0); the lot COA and contract control the actual shipment. This historical audit predates that owner-authorized update.
 
 ## Priority fix list
 

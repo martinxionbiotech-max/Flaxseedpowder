@@ -4,6 +4,7 @@ import ProductView from '../../../components/ProductView.astro';
 import { PRODUCTS } from '../../../data/products';
 import { SITE } from '../../../data/site';
 import { PRODUCT_FAQS } from '../../../data/productDetails';
+import { SPEC_COMMERCIAL } from '../../../data/specifications';
 
 export function getStaticPaths() {
   return PRODUCTS.map((product) => ({ params: { product: product.slug }, props: { product } }));
@@ -41,6 +42,9 @@ const productSchema = {
     { '@type': 'PropertyValue', name: 'Form', value: product.form },
     ...(product.mesh ? [{ '@type': 'PropertyValue', name: 'Mesh', value: product.mesh }] : []),
     { '@type': 'PropertyValue', name: 'Grade context', value: product.grades.join('; ') },
+    { '@type': 'PropertyValue', name: 'Packaging', value: 'Standard 25 kg net; OEM packaging available' },
+    { '@type': 'PropertyValue', name: 'MOQ', value: SPEC_COMMERCIAL.moq },
+    { '@type': 'PropertyValue', name: 'Shelf life', value: SPEC_COMMERCIAL.shelfLife },
   ],
   audience: { '@type': 'BusinessAudience', audienceType: 'Food and pet food manufacturers' },
   offers: {

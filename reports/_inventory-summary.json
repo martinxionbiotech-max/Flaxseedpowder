@@ -22,8 +22,8 @@
     "Homepage / language selector": 1
   },
   "word_count": {
-    "en_median": 1126,
-    "zh_cjk_median": 1605
+    "en_median": 1207,
+    "zh_cjk_median": 1641
   },
   "h1_not_one": [],
   "missing_canonical": [],
@@ -39,36 +39,12 @@
       "/"
     ],
     [
-      4,
+      5,
       "/en/products/defatted-flaxseed-powder/"
     ],
     [
-      4,
+      5,
       "/en/products/flaxseed-cake-powder/"
-    ],
-    [
-      4,
-      "/en/specifications/defatted-flaxseed-powder/"
-    ],
-    [
-      4,
-      "/en/specifications/flaxseed-cake-powder/"
-    ],
-    [
-      4,
-      "/zh/products/defatted-flaxseed-powder/"
-    ],
-    [
-      4,
-      "/zh/products/flaxseed-cake-powder/"
-    ],
-    [
-      4,
-      "/zh/specifications/defatted-flaxseed-powder/"
-    ],
-    [
-      4,
-      "/zh/specifications/flaxseed-cake-powder/"
     ],
     [
       5,
@@ -92,15 +68,19 @@
     ],
     [
       5,
-      "/en/specifications/brown-flaxseed/"
+      "/en/specifications/defatted-flaxseed-powder/"
     ],
     [
       5,
-      "/en/specifications/flaxseed-kernel-oil/"
+      "/en/specifications/flaxseed-cake-powder/"
     ],
     [
       5,
-      "/en/specifications/golden-flaxseed/"
+      "/zh/products/defatted-flaxseed-powder/"
+    ],
+    [
+      5,
+      "/zh/products/flaxseed-cake-powder/"
     ],
     [
       5,
@@ -113,6 +93,26 @@
     [
       5,
       "/zh/resources/flaxseed-food-feed-grade-paths/"
+    ],
+    [
+      5,
+      "/zh/resources/flaxseed-in-cat-food-formulation/"
+    ],
+    [
+      5,
+      "/zh/resources/flaxseed-moq-packaging-lead-time/"
+    ],
+    [
+      5,
+      "/zh/specifications/defatted-flaxseed-powder/"
+    ],
+    [
+      5,
+      "/zh/specifications/flaxseed-cake-powder/"
+    ],
+    [
+      6,
+      "/en/resources/china-flaxseed-sourcing-guide/"
     ]
   ],
   "types_without_breadcrumb": [],

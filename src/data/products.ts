@@ -27,7 +27,7 @@ export type Product = {
   identityCaution?: string;
   identityCautionZh?: string;
   relatedSlugs?: string[];
-  specificationStatus?: 'review' | 'to-be-agreed' | 'mesh-controlled';
+  specificationStatus?: 'internal' | 'mesh-controlled';
   image?: ProductImage;
   status: ProductStatus;
   supplyStatus: 'in-house' | 'not-verified';
@@ -452,8 +452,8 @@ export const PRODUCTS: Product[] = [
     nameZh: '亚麻籽仁',
     form: 'Dehulled kernel fraction',
     formZh: '脱壳籽仁组分',
-    process: 'Dehulling and kernel separation; route to be agreed',
-    processZh: '脱壳与籽仁分离；具体路线待约定',
+    process: 'Dehulling and kernel separation; route declared in the specification',
+    processZh: '脱壳与籽仁分离；路线在规格书中声明',
     startingFraction: 'Flaxseed kernel separated from the seed coat',
     startingFractionZh: '从种皮中分离出的亚麻籽仁',
     grades: ['Pet food ingredient evaluation', 'Food-grade path subject to specification'],
@@ -496,7 +496,7 @@ export const PRODUCTS: Product[] = [
       caption: 'Reference photograph of dehulled flaxseed kernel from the DINWEYS product library. color and kernel size vary by lot; this image is not a specification or COA.',
       captionZh: 'DINWEYS 产品库中的脱壳亚麻籽仁参考照片。颜色和籽仁大小随批次变化；本图不是规格书或 COA。',
     },
-    specificationStatus: 'to-be-agreed',
+    specificationStatus: 'internal',
     status: 'extension',
     supplyStatus: 'in-house',
   },
@@ -541,7 +541,7 @@ export const PRODUCTS: Product[] = [
     identityCautionZh:
       '这不是整粒亚麻籽油，不能用笼统的油品名称掩盖籽仁起始组分。它不能与整粒、饼或粉互换，精炼状态也不能由路线名称自动推定。',
     relatedSlugs: ['flaxseed-kernel', 'flaxseed-oil', 'flaxseed-cake'],
-    specificationStatus: 'to-be-agreed',
+    specificationStatus: 'internal',
     status: 'extension',
     supplyStatus: 'in-house',
   },
@@ -551,8 +551,8 @@ export const PRODUCTS: Product[] = [
     nameZh: '亚麻籽壳粉',
     form: 'Milled hull fraction',
     formZh: '皮壳研磨粉体',
-    process: 'Hull separation, drying and milling; mesh to be agreed',
-    processZh: '皮壳分离、干燥与研磨；目数待约定',
+    process: 'Hull separation, drying and milling; 80 mesh internal control',
+    processZh: '皮壳分离、干燥与研磨；80 目内控',
     startingFraction: 'Separated flaxseed hull fraction, then milled',
     startingFractionZh: '分离出的亚麻籽皮壳组分，再经研磨',
     grades: ['Pet food ingredient evaluation', 'Food-grade path subject to specification'],
@@ -586,7 +586,7 @@ export const PRODUCTS: Product[] = [
     identityCautionZh:
       '这不是整粒亚麻籽粉、饼研磨粉，也不是未研磨的皮壳物料。夹带籽仁的皮壳组分组成不同，不能用洁净壳粉规格放行。',
     relatedSlugs: ['flaxseed-hulls', 'flaxseed-gum', 'flaxseed-kernel'],
-    specificationStatus: 'to-be-agreed',
+    specificationStatus: 'internal',
     status: 'extension',
     supplyStatus: 'in-house',
   },
@@ -680,7 +680,7 @@ export const PRODUCTS: Product[] = [
     identityCautionZh:
       '这不是整粒全脂亚麻籽粉；除非明确声明进一步脱脂，也不是脱脂亚麻籽粉。起始原料是压榨饼，残油属于产品身份的一部分。',
     relatedSlugs: ['defatted-flaxseed-powder', 'flaxseed-cake', 'full-fat-flaxseed-powder'],
-    specificationStatus: 'to-be-agreed',
+    specificationStatus: 'internal',
     status: 'core',
     supplyStatus: 'in-house',
   },
@@ -723,7 +723,7 @@ export const PRODUCTS: Product[] = [
     identityCautionZh:
       '这不是整粒全脂粉，也不是普通饼粉。它由明确的脱脂路线和残油规格定义，不能只靠“脱脂”两个字。',
     relatedSlugs: ['flaxseed-cake-powder', 'flaxseed-cake', 'full-fat-flaxseed-powder'],
-    specificationStatus: 'to-be-agreed',
+    specificationStatus: 'internal',
     status: 'core',
     supplyStatus: 'in-house',
   },

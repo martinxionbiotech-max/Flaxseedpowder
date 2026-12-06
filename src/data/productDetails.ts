@@ -35,16 +35,16 @@ export const PRODUCT_OIL_STATUS: Record<string, { en: string; zh: string }> = {
     zh: '分离的皮壳组分；残留籽仁和油脂必须定义。',
   },
   'flaxseed-cake': {
-    en: 'Press cake; residual oil remains and must be agreed.',
-    zh: '压榨饼；残油保留，具体数值待约定。',
+    en: 'Press cake; residual oil is controlled at ≤6.0% in the internal specification.',
+    zh: '压榨饼；内控规格残油 ≤6.0%。',
   },
   'flaxseed-oil': {
-    en: 'Liquid oil; crude, filtered or refined status must be declared.',
-    zh: '液态油；原油、过滤油或精炼油状态必须声明。',
+    en: 'Refined and filtered oil; crude status available on request. The internal specification controls acid value, peroxide value and moisture.',
+    zh: '精炼过滤油；原油状态可按需确认。内控规格控制酸价、过氧化值和水分。',
   },
   'flaxseed-gum': {
-    en: 'Extracted gum fraction; viscosity grade and test conditions must be agreed.',
-    zh: '提取的胶体组分；黏度等级和测试条件待约定。',
+    en: 'Extracted gum fraction; internal control viscosity ≥8,000 mPa·s (1% solution, 25°C).',
+    zh: '提取的胶体组分；内控黏度 ≥8,000 mPa·s（1% 溶液，25°C）。',
   },
   'flaxseed-kernel': {
     en: 'Dehulled kernel; natural oil remains; residual hull must be defined.',
@@ -55,20 +55,20 @@ export const PRODUCT_OIL_STATUS: Record<string, { en: string; zh: string }> = {
     zh: '籽仁组分来源的油；精炼状态必须声明。',
   },
   'flaxseed-hull-powder': {
-    en: 'Milled hull fraction; fiber basis and residual oil must be agreed.',
-    zh: '皮壳研磨粉；纤维基准和残油待约定。',
+    en: 'Milled hull fraction; internal control fiber ≥35.0% and residual oil ≤8.0%.',
+    zh: '皮壳研磨粉；内控纤维 ≥35.0%，残油 ≤8.0%。',
   },
   'full-fat-flaxseed-powder': {
-    en: 'Whole-seed milling; natural oil remains; the selected mesh sheet controls release.',
-    zh: '整粒研磨；天然油脂保留；由选定的目数规格控制放行。',
+    en: 'Whole-seed milling; natural oil remains; the selected mesh sheet controls the internal values.',
+    zh: '整粒研磨；天然油脂保留；由选定的目数规格书控制内控值。',
   },
   'flaxseed-cake-powder': {
-    en: 'Milled press cake; residual oil remains and is part of the identity.',
-    zh: '压榨饼研磨；残油保留，属于产品身份的一部分。',
+    en: 'Milled press cake; residual oil remains and is controlled at ≤6.5% in the internal specification.',
+    zh: '压榨饼研磨；残油保留，内控规格 ≤6.5%。',
   },
   'defatted-flaxseed-powder': {
-    en: 'Milled defatted cake; the defatting route and residual oil must be declared.',
-    zh: '脱脂饼研磨；脱脂路线和残油必须声明。',
+    en: 'Milled defatted cake; internal control residual oil ≤1.5%; the defatting route is declared on the specification.',
+    zh: '脱脂饼研磨；内控残油 ≤1.5%，脱脂路线在规格书中声明。',
   },
 };
 
@@ -90,7 +90,7 @@ export const PRODUCT_FAQS: Record<string, ProductFaq[]> = {
   'golden-flaxseed': [
     {
       qEn: 'Is golden flaxseed nutritionally different?',
-      aEn: 'color is a visual identity, not a nutritional specification. A lighter seed coat may matter in a visible application, but the analytical values and food or feed path still have to be agreed for the actual lot.',
+      aEn: 'color is a visual identity, not a nutritional specification. A lighter seed coat may matter in a visible application; the analytical values are DINWEYS internal control values, while the food or feed path still depends on the actual lot and destination.',
       qZh: '黄金亚麻籽的营养不同吗？',
       aZh: '颜色是外观身份，不是营养规格。浅色种皮可能影响可见产品的外观，但分析数值和食品或饲料路径仍要按实际批次约定。',
     },

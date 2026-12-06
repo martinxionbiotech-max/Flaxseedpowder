@@ -11,7 +11,7 @@ const isZh = lang === 'zh';
     <div>
       <p class="eyebrow">{isZh ? '产品规格书' : 'Product specifications'}</p>
       <h1>{isZh ? '15 项产品的标准依据规格书' : 'Fifteen standard-based specification sheets'}</h1>
-      <p class="lede">{isZh ? '每份文件把产品身份、标准依据、检测方法、DINWEYS 规格值和包装要求分开列示。它们是产品规格，不是 COA，也不是已签发的合同规格。' : 'Each sheet separates product identity, standard basis, test methods, DINWEYS specification values and packaging requirements. These are specification sheets, not COAs or signed contract specifications.'}</p>
+      <p class="lede">{isZh ? '每份文件把产品身份、标准依据、检测方法、DINWEYS 内控规格值、25 公斤包装、500 kg MOQ 和 24 个月保质期分开列示。它们是内控规格，不是批次 COA，也不是已签发的合同规格。' : 'Each sheet separates product identity, standard basis, test methods, DINWEYS internal control values, 25 kg packaging, 500 kg MOQ and 24-month shelf life. These are internal control specifications, not lot COAs or signed contract specifications.'}</p>
       <div class="hero-actions">
         <a class="btn" href={isZh ? '/zh/standards/' : '/en/standards/'}>{isZh ? '查看标准矩阵' : 'See the standards matrix'}</a>
         <a class="text-link" href={isZh ? '/zh/process/' : '/en/process/'}>{isZh ? '查看工艺路线' : 'See process routes'} →</a>
@@ -19,8 +19,8 @@ const isZh = lang === 'zh';
     </div>
     <aside class="hero-note">
       <span class="note-kicker">{isZh ? '文件状态' : 'Document status'}</span>
-      <p>{isZh ? '标准限值来自公开标准；DINWEYS 放行值尚未发布，页面以“待约定”标注，不用于真实贸易。' : 'Reference limits come from public standards; DINWEYS release values are not published and are marked “to be agreed”; they are not for real trade.'}</p>
-      <span class="status-dot">{isZh ? '产品规格 · 非 COA' : 'Specification · not a COA'}</span>
+      <p>{isZh ? '标准限值来自公开标准；DINWEYS 内控值等于或严于同类标准限值。内控值用于采购和打样，实际发货以批次 COA 为准。' : 'Reference limits come from public standards; DINWEYS internal values are equal to or stricter than comparable limits. The internal values support procurement and sampling; the lot COA controls the actual shipment.'}</p>
+      <span class="status-dot">{isZh ? '内控规格 · 非批次 COA' : 'Internal control · not a lot COA'}</span>
       <p class="micro">{isZh ? '技术审核：DINWEYS Tech Team' : 'Technical review: DINWEYS Tech Team'}</p>
     </aside>
   </div>
@@ -60,11 +60,11 @@ const isZh = lang === 'zh';
     <section class="content-section">
       <h2>{isZh ? '横向比较时先统一口径' : 'Make the basis comparable before comparing'}</h2>
       <p>{isZh ? '同一字段在不同规格书里可能使用不同基准。比较脂肪、蛋白、纤维或灰分时，先确认是原样还是干基；比较粒径时，先确认筛分方法；比较黏度时，先确认浓度、温度、水合时间和测量方法。数字只有连同条件一起看，才有采购意义。' : 'The same field can use a different basis across sheets. Before comparing fat, protein, fiber or ash, confirm as-is versus dry matter. Before comparing particle size, confirm the sieve method. Before comparing viscosity, confirm concentration, temperature, hydration time and measurement method. A number becomes procurement evidence only when its conditions travel with it.'}</p>
-      <p>{isZh ? '规格书是审核起点，不是批次放行结论。最终文件应把产品身份、规格版本、抽样方法、检测方法、批次结果和包装要求连到同一份记录。' : 'A specification sheet is the start of a review, not a batch-release conclusion. The final file should connect product identity, specification version, sampling method, test method, lot result and packaging requirement in one record.'}</p>
+      <p>{isZh ? '内控规格书是采购起点，不是批次放行结论。最终文件应把产品身份、规格版本、抽样方法、检测方法、批次结果和包装要求连到同一份记录。' : 'An internal specification is the start of procurement, not a batch-release conclusion. The final file should connect product identity, specification version, sampling method, test method, lot result and packaging requirement in one record.'}</p>
     </section>
     <section class="content-section">
       <h2>{isZh ? '这些文件能做什么，不能做什么' : 'What these documents can and cannot do'}</h2>
-      <p>{isZh ? '能做：展示产品身份、标准路径、检测方法和审核模板；不能做：替代真实批次 COA、食品生产许可、合同规格或目的国准入判断。' : 'They can show product identity, standard path, test methods and review templates. They cannot replace a real lot COA, food-production license, contract specification or destination approval.'}</p>
+      <p>{isZh ? '能做：展示产品身份、标准路径、检测方法和 DINWEYS 内控值；不能做：替代真实批次 COA、食品生产许可、合同规格或目的国准入判断。' : 'They can show product identity, standard path, test methods and DINWEYS internal control values. They cannot replace a real lot COA, food-production license, contract specification or destination approval.'}</p>
     </section>
     <ReferenceLinks lang={lang} pageKey="standards" />
   </div>
@@ -74,7 +74,7 @@ const isZh = lang === 'zh';
       <dl class="mini-spec">
         <dt>{isZh ? '版本' : 'Version'}</dt><dd>{isZh ? '1.0' : '1.0'}</dd>
         <dt>{isZh ? '数量' : 'Sheets'}</dt><dd>15</dd>
-        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '规格模板 · 数值待约定' : 'Review template · values to be agreed'}</dd>
+        <dt>{isZh ? '状态' : 'Status'}</dt><dd>{isZh ? '内控规格 · 非批次 COA' : 'Internal control · not a lot COA'}</dd>
       </dl>
     </div>
     <div class="rail-card">

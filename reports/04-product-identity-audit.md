@@ -19,8 +19,8 @@
 | Flaxseed Kernel Oil | `/en/products/flaxseed-kernel-oil/` + ZH | SPEC-011 (to be agreed) | In-house |
 | Flaxseed Hull Powder | `/en/products/flaxseed-hull-powder/` + ZH | SPEC-012 (to be agreed) | In-house |
 | Full-Fat Flaxseed Powder (family) | `/en/products/full-fat-flaxseed-powder/` + ZH | Family page; 40/80/120 sheets control release | In-house |
-| **Flaxseed Cake Powder** | `/en/products/flaxseed-cake-powder/` + ZH | SPEC-014 (values to be agreed) | In-house |
-| **Defatted Flaxseed Powder** | `/en/products/defatted-flaxseed-powder/` + ZH | SPEC-015 (values to be agreed) | In-house |
+| **Flaxseed Cake Powder** | `/en/products/flaxseed-cake-powder/` + ZH | SPEC-014 (internal control 1.0) | In-house |
+| **Defatted Flaxseed Powder** | `/en/products/defatted-flaxseed-powder/` + ZH | SPEC-015 (internal control 1.0) | In-house |
 
 ## 2. The two new powder identities
 
@@ -29,7 +29,7 @@ The owner corrected the former `meal` names:
 - **Flaxseed Cake Powder / 亚麻籽饼粉**: the press cake left after flaxseed oil extraction is milled and screened into powder. Residual oil remains part of the identity. It is not whole-seed full-fat powder.
 - **Defatted Flaxseed Powder / 脱脂亚麻籽粉**: a declared defatting route produces the cake, which is then milled. It is not ordinary cake powder and not whole-seed full-fat powder.
 
-The pages are live in the local build. Their specifications are public review templates, not released values; residual oil, protein, moisture, particle size and processing route remain “to be agreed” where data is missing. No numeric values were invented.
+The pages are live in the local build. Their specifications are public DINWEYS internal control sheets, version 1.0. Values are visible and are not lot results; the lot COA and contract control the actual shipment. The internal values were authored from the national/industry standard framework under explicit owner instruction, not presented as measured batch results.
 
 ## 3. Identity rules checked
 
@@ -43,8 +43,8 @@ The pages are live in the local build. Their specifications are public review te
 
 ## 4. Remaining product-page gaps
 
-1. **Specification values**: the four extensions and two new powders still have “to be agreed” fields; release values need owner data.
-2. **Packaging / MOQ / lead time**: not published because no verified values exist.
+1. **Specification values**: all 15 identities now have visible DINWEYS internal control values (version 1.0); the lot COA and contract still control the actual shipment.
+2. **Packaging / MOQ / shelf life**: published as standard 25 kg/OEM, 500 kg per SKU and 24 months unopened; lead time remains enquiry-specific.
 3. **Product FAQ**: product pages use a procurement table, not a structured FAQ. Add only when real answers exist.
 4. **Photos**: 10 of 15 identities have images. Missing: kernel oil, hull powder, full-fat powder, cake powder, defatted powder.
 5. **Capacity/stock**: no verified production capacity, inventory or lead time; self-produced is confirmed, but capacity is not.

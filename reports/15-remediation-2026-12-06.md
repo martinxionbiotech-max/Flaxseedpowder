@@ -2,6 +2,7 @@
 
 **Date:** 2026-12-06  
 **Scope:** execute the fixes identified in `reports/14-deep-audit-2026-12-06.md`  
+**Update:** after this remediation, the owner authorized DINWEYS-authored internal control values, standard 25 kg/OEM packaging, 500 kg MOQ and 24-month shelf life. See `reports/16-internal-specifications-2026-12-06.md`; the “To be agreed” statements below describe the earlier remediation state, not the current build.
 **Build:** 184 files / 183 content pages + 404  
 **Status:** deployed to `https://chinaflaxseed.com` on 2026-12-06 (commit `69ebd2b`); live spot checks pass. The remaining items are owner evidence, not code.
 

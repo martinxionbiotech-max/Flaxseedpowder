@@ -6,6 +6,7 @@ import { PRODUCT_STANDARDS, STANDARDS } from '../data/standards';
 import { PRODUCT_READING } from '../data/productReading';
 import { PRODUCT_FAQS, PRODUCT_OIL_STATUS } from '../data/productDetails';
 import { getSpecification } from '../data/specifications';
+import { SPEC_COMMERCIAL } from '../data/specifications';
 import { EN_ARTICLES } from '../data/articles-en';
 import { ZH_ARTICLES } from '../data/articles-zh';
 import ReferenceLinks from './ReferenceLinks.astro';
@@ -70,15 +71,13 @@ const statusClass = product.status === 'pending'
 const statusLabel = product.status === 'pending'
   ? (isZh ? '资料待确认' : 'Data pending')
   : product.status === 'extension'
-    ? (isZh ? '产业链延伸 · 规格待约定' : 'Chain extension · spec to be agreed')
+    ? (isZh ? '产业链延伸 · 内控规格' : 'Chain extension · internal control spec')
     : product.status === 'family'
-      ? (isZh ? '家族页 · 目数规格控制放行' : 'Family page · mesh sheet controls release')
-      : (isZh ? '核心产品形态 · 规格审核中' : 'Core product form · spec review');
-const specificationStatusLabel = product.specificationStatus === 'to-be-agreed'
-  ? (isZh ? '规格待约定 · 不构成放行值' : 'Specification to be agreed · not a release value')
-  : product.specificationStatus === 'mesh-controlled'
-    ? (isZh ? '40 / 80 / 120 目规格书分别控制放行' : '40 / 80 / 120 mesh sheets control release')
-    : (isZh ? '审核规格 · 非批次 COA' : 'Review specification · not a lot COA');
+      ? (isZh ? '家族页 · 选定目数规格控制' : 'Family page · selected mesh controls')
+      : (isZh ? '核心产品形态 · 内控规格' : 'Core product form · internal control spec');
+const specificationStatusLabel = product.specificationStatus === 'mesh-controlled'
+  ? (isZh ? '40 / 80 / 120 目规格书分别控制内控值' : '40 / 80 / 120 mesh sheets control internal values')
+  : (isZh ? '内控规格 · 非批次 COA' : 'Internal control spec · not a lot COA');
 const meshLabel = product.mesh
   ? (isZh
       ? (product.status === 'family' ? '40 / 80 / 120 目变体' : product.mesh.replace(' mesh', ' 目'))
@@ -86,26 +85,26 @@ const meshLabel = product.mesh
   : undefined;
 const evidenceNote = product.status === 'extension'
   ? (isZh
-      ? '这个产业链延伸身份已建立产品页，但规格中的实测值和放行条件仍待约定。本页不声称常规库存、已发布 SKU、COA 或证书。'
-      : 'This chain-extension identity has a product page, but release values and conditions remain to be agreed. The page does not claim regular stock, a released SKU, a COA or a certificate.')
+      ? '这个产业链延伸身份已建立产品页和 DINWEYS 内控规格。内控值用于比较和打样，实际发货仍以批次 COA 为准；本页不声称常规库存或证书。'
+      : 'This chain-extension identity has a product page and a DINWEYS internal control specification. The values support comparison and sampling; the lot COA controls the actual shipment. The page does not claim regular stock or a certificate.')
   : product.status === 'family'
     ? (isZh
-        ? '本页只定义全脂粉家族。实际交付由选定的 40、80 或 120 目产品及其规格书控制；家族页本身不是第四种粉体身份。'
-        : 'This page defines the full-fat powder family only. The selected 40, 80 or 120 mesh product and specification control delivery; the family page is not a fourth powder identity.')
+        ? '本页定义全脂粉家族。实际交付由选定的 40、80 或 120 目产品及其规格书控制；家族页本身不是第四种粉体身份。'
+        : 'This page defines the full-fat powder family. The selected 40, 80 or 120 mesh product and specification control delivery; the family page is not a fourth powder identity.')
     : (isZh
-        ? '产品名称和目数来自业主提供的产品清单；页面规格为审核数据，不是批次 COA。未提供证书时不写认证。'
-        : 'Product names and mesh values come from the owner-supplied range. Page specifications are review data, not a lot COA. No certificate claim without a certificate.');
+        ? '产品名称和目数来自业主提供的产品清单；页面规格为 DINWEYS 内控值，不是批次 COA。未提供证书时不写认证。'
+        : 'Product names and mesh values come from the owner-supplied range. Page specifications are DINWEYS internal control values, not a lot COA. No certificate claim without a certificate.');
 const documentsNote = product.status === 'extension'
   ? (isZh
-      ? '这个延伸身份的规格书把未建立的数值标为“规格待约定”；产品页和规格书都不是 COA、证书或可签发的放行文件。'
-      : 'The specification for this extension marks unsupported values as “specification to be agreed”; neither the product page nor the specification is a COA, certificate or issuable release.')
+      ? '这个延伸身份已有内控规格；规格、包装和 MOQ 可用于询盘，实际发货仍需要批次 COA 和目的国文件。'
+      : 'This extension has an internal control specification. The specification, packaging and MOQ can be used for an enquiry; the actual shipment still needs the lot COA and destination documents.')
   : product.status === 'family'
     ? (isZh
-        ? '家族页只负责把买方引到 40、80 或 120 目产品。文件、批次数值和包装仍由选定的目数规格书控制。'
+        ? '家族页只负责把买方引到 40、80 或 120 目产品。文件、批次数值和包装由选定的目数规格书控制。'
         : 'The family page only routes the buyer to the 40, 80 or 120 mesh product. Documents, lot values and packaging remain controlled by the selected mesh specification.')
     : (isZh
-        ? '本页展示审核规格值；它们不是 COA、认证或真实批次结果。正式使用前必须用企业批准的技术文件和批次报告替换。'
-        : 'The linked specification is a review template; DINWEYS release values are not published until the owner approves them. It is not a COA, certificate or real lot result. Replace it with an approved technical file and lot report before commercial use.');
+        ? '本页展示 DINWEYS 内控规格值；它们不是 COA、认证或真实批次结果。实际发货以批次 COA 和合同规格为准。'
+        : 'This page shows DINWEYS internal control values; they are not a COA, certificate or real lot result. The lot COA and contract specification control the actual shipment.');
 const detailNotes: Record<string, { en: string; zh: string }> = {
   'brown-flaxseed': {
     en: 'Brown flaxseed is a whole-seed identity. It is not a substitute for a powder specification, and the color does not tell the buyer the moisture, cleaning standard or lot history. If the next step is milling, decide whether that step belongs to the supplier or to the buyer before requesting a powder price. The same seed lot may be sold for feed or food use, but the evidence is different. Confirm the intended path before approval; a feed declaration does not become a food specification because the seed looks clean.',
@@ -162,7 +161,7 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
         <span>{isZh ? '生产：自产' : 'Production: In-house'}</span>
       </div>
 
-      <p class="micro">{isZh ? '规格审核：DINWEYS Tech Team' : 'Specification review: DINWEYS Tech Team'}</p>
+      <p class="micro">{isZh ? '内控规格：DINWEYS Tech Team' : 'Specification: DINWEYS Tech Team'}</p>
       <ul class="grade-list" aria-label={isZh ? '适用等级' : 'Available grades'}>
         {(isZh ? product.gradesZh : product.grades).map((grade) => <li>{grade}</li>)}
       </ul>
@@ -194,8 +193,8 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
       )}
       <div class="hero-note-copy">
         <span class="note-kicker">{isZh ? '产品身份' : 'Product identity'}</span>
-        <p>{isZh ? '产品名称只说明形态和工艺方向，不等于规格保证。采购前请核对实际加工路线、检测口径和包装。' : 'The product name identifies a form and process direction; it is not a specification guarantee. Confirm the actual route, analytical basis and packaging before buying.'}</p>
-        <span class="status-dot">{isZh ? '规格以确认文件为准' : 'Specification subject to documents'}</span>
+        <p>{isZh ? '产品名称只说明形态和工艺方向；本页内控规格用于比较和打样，实际发货以批次 COA 和合同为准。' : 'The product name identifies a form and process direction; the internal specification supports comparison and sampling, while the lot COA and contract control the actual shipment.'}</p>
+        <span class="status-dot">{isZh ? '内控规格 · 批次 COA 控制发货' : 'Internal control · lot COA controls shipment'}</span>
       </div>
     </aside>
   </div>
@@ -225,8 +224,36 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
           </tbody>
         </table>
       </div>
-      <p class="micro">{isZh ? '这是身份与文件状态表，不是批次 COA；油脂状态和残油值仍需按实际产品确认。' : 'This is an identity and document-status table, not a lot COA. The oil status and residual-oil value still require product-specific confirmation.'}</p>
+      <p class="micro">{isZh ? '这是身份与内控规格状态表，不是批次 COA；实际油脂和残油结果以批次 COA 为准。' : 'This is an identity and internal-specification status table, not a lot COA; the actual oil and residual-oil results are controlled by the lot COA.'}</p>
     </section>
+
+    {productSpec && (
+      <section class="content-section product-spec-section">
+        <h2>{isZh ? '产品规格（DINWEYS 内控）' : 'Product specification (DINWEYS internal control)'}</h2>
+        <p class="micro">{isZh ? '下列内控值用于采购、打样和批次比较。凡公开标准设有同类限值的项目，内控目标等于或严于该限值；实际发货以批次 COA 和合同为准。' : 'These internal control values support procurement, sampling and lot comparison. Where a published standard sets a comparable limit, the internal target is equal to or stricter than that limit; the lot COA and contract control the actual shipment.'}</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>{isZh ? '项目' : 'Parameter'}</th>
+                <th>{isZh ? 'DINWEYS 内控规格' : 'DINWEYS internal control'}</th>
+                <th>{isZh ? '方法' : 'Method'}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {productSpec.rows.map((row) => (
+                <tr>
+                  <td>{isZh ? row.parameterZh : row.parameter}</td>
+                  <td><strong>{isZh ? row.valueZh : row.value}</strong></td>
+                  <td>{isZh ? row.methodZh : row.method}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="micro"><a class="text-link" href={`${specificationsPath}${product.slug}/`}>{isZh ? '查看完整规格书、标准依据和包装条款' : 'Open the full specification, standard references and packaging terms'} →</a></p>
+      </section>
+    )}
 
     {product.gallery && product.gallery.length > 0 && (
       <section class="content-section product-gallery-section">
@@ -376,9 +403,11 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
     <section class="content-section">
       <h2>{isZh ? '包装、储存与样品' : 'Packaging, storage and sample'}</h2>
       <p><strong>{isZh ? '包装：' : 'Packaging: '}</strong>{productSpec ? (isZh ? productSpec.packagingZh : productSpec.packaging) : (isZh ? '按产品确认。' : 'Product-specific; confirm in writing.')}</p>
+      <p><strong>{isZh ? 'MOQ：' : 'MOQ: '}</strong>{isZh ? SPEC_COMMERCIAL.moqZh : SPEC_COMMERCIAL.moq}</p>
+      <p><strong>{isZh ? '保质期：' : 'Shelf life: '}</strong>{isZh ? SPEC_COMMERCIAL.shelfLifeZh : SPEC_COMMERCIAL.shelfLife}</p>
       <p><strong>{isZh ? '储存：' : 'Storage: '}</strong>{productSpec ? (isZh ? productSpec.storageZh : productSpec.storage) : (isZh ? '按产品确认。' : 'Product-specific; confirm in writing.')}</p>
-      <p>{isZh ? '生产：自产。样品可按产品状态申请；MOQ、交期、常规库存和产能不在本页作未经验证的承诺，需书面确认。' : 'Production: in-house. A sample can be requested against the product status; MOQ, lead time, regular stock and capacity are not claimed here without written confirmation.'}</p>
-      <p class="micro">{isZh ? '包装和储存文字来自规格模板，仍需与实际包装、目的国和批次文件核对。' : 'Packaging and storage text comes from the review template and must still be checked against the actual pack, destination and lot documents.'}</p>
+      <p>{isZh ? '生产：自产。样品可按产品状态申请；MOQ 为 500 kg/单品，交期和常规库存需书面确认。' : 'Production: in-house. Samples can be requested against the product status; MOQ is 500 kg per SKU, while lead time and regular stock require written confirmation.'}</p>
+      <p class="micro">{isZh ? '包装、MOQ 和储存来自 DINWEYS 内控规格；实际包装版面、目的国标签和批次文件仍需核对。' : 'Packaging, MOQ and storage come from the DINWEYS internal control specification; the actual pack artwork, destination label and lot documents still require confirmation.'}</p>
     </section>
 
     {productFaqs.length > 0 && (
@@ -413,7 +442,7 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
           <a class="related-card" href={`${specificationsPath}${item.slug}/`}>
             <span>{isZh ? '规格书' : 'Specification'}</span>
             <strong>{isZh ? item.nameZh : item.name}</strong>
-            <small>{isZh ? '查看该身份的规格模板与文件边界' : 'Open the identity’s review specification and document boundary'}</small>
+            <small>{isZh ? '查看该身份的内控规格与文件边界' : 'Open the identity’s internal control specification and document boundary'}</small>
           </a>
         ))}
       </div>
@@ -454,6 +483,8 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
         <dt>{isZh ? '状态' : 'Status'}</dt><dd>{statusLabel}</dd>
         <dt>{isZh ? '规格状态' : 'Specification'}</dt><dd>{specificationStatusLabel}</dd>
         {meshLabel && <><dt>{isZh ? '目数' : 'Mesh'}</dt><dd>{meshLabel}</dd></>}
+        <dt>{isZh ? 'MOQ' : 'MOQ'}</dt><dd>{isZh ? SPEC_COMMERCIAL.moqZh : SPEC_COMMERCIAL.moq}</dd>
+        <dt>{isZh ? '保质期' : 'Shelf life'}</dt><dd>{isZh ? SPEC_COMMERCIAL.shelfLifeZh : SPEC_COMMERCIAL.shelfLife}</dd>
         <dt>{isZh ? '等级' : 'Grades'}</dt><dd>{(isZh ? product.gradesZh : product.grades).join(' · ')}</dd>
       </dl>
     </div>

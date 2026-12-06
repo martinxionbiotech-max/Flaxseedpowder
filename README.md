@@ -120,18 +120,18 @@ flaxseed-hull-powder
 full-fat-flaxseed-powder
 ```
 
-十五项产品身份均由业主确认为自产；十一项核心产品包括原有九项加亚麻籽饼粉、脱脂亚麻籽粉，四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页。饼粉和脱脂粉的规格数值仍待约定。测试版已填入演示规格值、包装、储存和 MOQ；数值仅用于网站测试，不是真实 COA。产品页与 `/standards/` 标准页已接入中国标准路径；新增 15 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
+十五项产品身份均由业主确认为自产；十一项核心产品包括原有九项加亚麻籽饼粉、脱脂亚麻籽粉，四项延伸身份为籽仁、籽仁油、壳粉和全脂粉家族页。十五项均已有版本 1.0 的 DINWEYS 内控规格：参数参照国家标准/行业标准制定，凡标准设有同类限值的项目，内控目标等于或严于该限值；内控值用于采购和打样，不是批次 COA。统一商业条款：标准 25 公斤包装、可提供 OEM 包装、MOQ 500 kg/单品、未开封保质期 24 个月。产品页与 `/standards/` 标准页已接入中国标准路径；新增 15 份规格书、9 张核心工艺矢量图、HACCP 管理框架和全产业链页。产品页同时标注 `Pet food ingredient` 与 `Food grade`，但食品级合规文件仍须按产品、批次和目的国核对。
 
 ## Content rules
 
 - 中文和英文分别写作，不做逐句直译。
-- 不写没有来源的工厂地址、产能、设备、认证、检测值、客户、价格、库存、交期或保质期。
+- 不写没有来源的工厂地址、产能、设备、认证、检测值、客户、价格、库存、交期或保质期；业主明确授权的内控规格、25 公斤包装、500 kg MOQ 和 24 个月保质期除外，但必须标明“内控值/非批次 COA”。
 - `Brown/Golden Flaxseed`、`40/80/120 Mesh Powder`、`Flaxseed Hulls`、`Flaxseed Cake`、`Flaxseed Oil`、`Flaxseed Gum` 分开命名。
 - 不把 `Food grade` 写成认证；食品级声称必须匹配产品、批次、用途和目的国文件。
 - `FDA`、`AAFCO`、`FEDIAF`、`CFIA` 只作为公开参考机构，不写成 DINWEYS 的认证。
 - 中国标准要区分 GB、GB/T、LS/T、NY/T；不把行业标准写成国标，不把标准限值写成批次结果。
-- 测试版使用演示规格值；正式发布时必须替换为真实批次数据和 COA。
-- 不把演示数据写成真实认证、真实 COA 或可交易报价。
+- 内控规格值按国家标准/行业标准框架编写，凡标准设有同类限值的项目应等于或严于该限值；实际发货以批次 COA 为准。
+- 不把内控值写成真实认证、真实 COA 或可交易报价。
 
 ## Current checks
 
@@ -153,8 +153,8 @@ Noindex pages: 0 (production build)
 Article / FAQPage schema: 64 / 94
 Markdown sidecars: 183
 llms.txt: 366 URL links (183 HTML + 183 markdown)
-Pages with external links: 80/87 EN, 80/87 ZH
-Near-duplicate pairs: 211 (max 0.483)
+Pages with external links: 168/183 (legal/contact/root intentionally none)
+Near-duplicate pairs: 352 (max 0.693; shared specification-table template, identity-specific values)
 Product schema offers: 30 (AggregateOffer; schema only, not visible)
 ```
 
@@ -164,10 +164,10 @@ Product schema offers: 30 (AggregateOffer; schema only, not visible)
 
 ## Pending owner inputs
 
-- 15 项产品中尚未提供的真实 COA、食品/饲料生产资质与目的国准入（当前为审核值）
-- 包装、MOQ、交期、月供应量
+- 15 项产品尚未提供的批次 COA、食品/饲料生产资质与目的国准入；页面版本 1.0 为内控规格，不是批次结果
+- 交期、月供应量（包装 25 kg/OEM、MOQ 500 kg、保质期 24 个月已按业主指令发布）
 - 证书编号、机构、范围、有效期
-- 籽仁油、壳粉、全脂粉三张产品实拍（籽仁已补）
+- 籽仁油、壳粉、全脂粉、饼粉、脱脂粉五张真实产品实拍（当前为标注清楚的矢量说明图）
 - 价格单位与按 SKU 的区间；当前 Product schema 有 30 个 schema-only `AggregateOffer`，页面不显示价格
 - 法定主体、地址、签约/开票主体的最终书面确认
 - 工厂/产品/包装实拍
@@ -176,7 +176,7 @@ Product schema offers: 30 (AggregateOffer; schema only, not visible)
 - 隐私/Cookie/数据保存流程
 - 标准版本更新记录（GB 2762、GB 2763、GB 7718/28050 等）
 - 工厂实际工艺、设备清单、HACCP 验证记录与 CCP 限值
-- 9 份规格书的 DINWEYS 实测值、COA 与生产许可
+- 15 份内控规格对应的批次 COA、实测值与生产许可
 
 ## Project structure
 

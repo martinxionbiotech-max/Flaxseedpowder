@@ -78,7 +78,7 @@ Markdown sidecars: 183; HTML pages with rel=alternate markdown: 183
 Product photographs: 10 primary (40/80/120 mesh, cake, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; plus five labelled vector illustrations for the remaining identities; all WebP/SVG, no AI photographs
 Product schema image URLs: 30/30 (real photographs where available; illustrative vectors for the five identities without an owner photo); offers: AggregateOffer CNY 4,000–7,500 on all 30 Product nodes, schema-only; no visible price. All 15 identities owner-confirmed self-produced.
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
-Near-duplicate pairs: 211 (max 0.499); product, article and specification families share templates, but each has product- or topic-specific notes
+Near-duplicate pairs: 352 (max 0.693); specification pages share a standard parameter table, while values and review notes are identity-specific. The article and company-page pairs remain substantially lower.
 ```
 
 ## Deliberately not done
@@ -86,7 +86,7 @@ Near-duplicate pairs: 211 (max 0.499); product, article and specification famili
 - Production domain / canonical / hreflang: `https://chinaflaxseed.com`.
 - Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 183 URLs, `llms.txt` and 183 Markdown sidecars on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
-- Specification values, packaging, MOQ and HACCP limits are included; real COA and certificate numbers still need verification.
+- Specification internal control values, standard 25 kg/OEM packaging, 500 kg MOQ and 24-month shelf life are included; lot COA, certificate numbers and HACCP plant validation still need verification.
 - Product photos: 10 real product photographs and 4 factory photographs integrated; kernel oil, hull powder and full-fat powder still need owner-supplied photos. No stock or AI substitutes.
 - All six planned pillars are live; further work is evidence maintenance, not another pillar batch.
 - Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
@@ -95,7 +95,7 @@ Near-duplicate pairs: 211 (max 0.499); product, article and specification famili
 
 1. Owner fills `docs/EXECUTION_PLAN.md` Phase 0 inputs.
 2. Deploy the production build to `chinaflaxseed.com` and connect Cloudflare Pages or the chosen host.
-3. Replace review specification and HACCP values with real plant data; add certificate numbers and scopes after owner approval.
+3. Attach lot COA and HACCP plant validation; add certificate numbers and scopes after owner approval. The version 1.0 internal control sheets are owner-authorized, not lot results.
 4. Add named reviewer(s), factory/laboratory photos and privacy/terms pages if the owner wants them.
 5. Rebuild and run full link/meta/schema/translation checks.
 

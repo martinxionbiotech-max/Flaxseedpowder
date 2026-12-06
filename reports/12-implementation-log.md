@@ -12,7 +12,7 @@ Deployment: **completed** 2026-12-06 from `main` (`87f79a3`); live sitemap 183 U
 | 2 | Product price restored schema-only | `src/pages/en/products/[product].astro`, `src/pages/zh/products/[product].astro` | Owner directed CNY 4,000–7,500 in Product schema while keeping the page price invisible. |
 | 3 | Independent site | `src/data/site.ts`, BaseLayout, references, page/product schema | Removed external `sameAs`, manufacturer URL and source links to `dinweys.com` / `flaxseedspro.com`. |
 | 4 | In-house status | `src/data/products.ts`, `ProductView` | All 15 identities now carry `supplyStatus: 'in-house'`; product pages show `Production: In-house`. |
-| 5 | Two powder products | `products.ts`, `specifications.ts`, standards/reading maps | Added `flaxseed-cake-powder` and `defatted-flaxseed-powder`; both public, self-produced, release values to be agreed. |
+| 5 | Two powder products | `products.ts`, `specifications.ts`, standards/reading maps | Added `flaxseed-cake-powder` and `defatted-flaxseed-powder`; both public, self-produced, with internal control specifications 1.0. |
 | 6 | Product-specific RFQ | `src/components/ProductView.astro` | Replaced generic contact CTA with a prefilled mailto containing product identity, slug, specification URL and enquiry fields. No form. |
 | 7 | Contact-page self-link fix | `src/components/PageView.astro` | Primary CTA on `/contact/` now opens the direct email instead of linking to itself. |
 | 8 | Article dates | `src/pages/en/resources/[slug].astro`, `src/pages/zh/resources/[slug].astro` | Legacy five articles 2026-12-04; newer pillar/cluster articles 2026-12-05; dateModified 2026-12-05. |

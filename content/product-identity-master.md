@@ -16,12 +16,12 @@ No row authorizes a public specification, stock claim, certificate, price or hea
 | 7 | Flaxseed Cake (Press Cake) | Mechanical pressing | Pressed solid; residual oil to define | Cake, not milled meal | Further milling or feed/food ingredient evaluation | Review values in `SPEC-007`; residual oil and form needed | Owner-confirmed identity; **owner-confirmed in-house** | Owner product list |
 | 8 | Flaxseed Oil | Pressing/extraction; refining status to declare | Oil | Liquid | Food/pet-food ingredient evaluation; oxidation data needed | Review values in `SPEC-008`; AV/PV/ALA needed | Owner-confirmed identity; **owner-confirmed in-house** | Owner product list |
 | 9 | Flaxseed Gum | Extraction/purification; food-additive route to confirm | Extract; viscosity depends on test conditions | Powder/gum form to confirm | Food-additive/functional evaluation | Review values in `SPEC-009`; GB 1886.175 route to confirm | Owner-confirmed identity; **owner-confirmed in-house** | Owner product list |
-| 10 | Flaxseed Kernel | Dehulling and kernel separation | Separated kernel; natural oil | Kernel fraction | Kernel pressing, fraction development, pet-food evaluation | `SPEC-010` fields to be agreed | Owner-confirmed extension; **owner-confirmed in-house** | `products.ts`; owner library photo |
-| 11 | Flaxseed Kernel Oil | Kernel pressing/extraction; refining to declare | Oil from kernel, not whole-seed oil | Liquid | Kernel-oil evaluation | `SPEC-011` fields to be agreed | Owner-confirmed extension; **owner-confirmed in-house** | `products.ts` |
-| 12 | Flaxseed Hull Powder | Milling of separated hulls | Hull-derived powder; fibre basis to define | Powder, mesh to agree | Fibre/handling evaluation | `SPEC-012` fields to be agreed | Owner-confirmed extension; **owner-confirmed in-house** | `products.ts` |
+| 10 | Flaxseed Kernel | Dehulling and kernel separation | Separated kernel; natural oil | Kernel fraction | Kernel pressing, fraction development, pet-food evaluation | `SPEC-010` internal control 1.0 | Owner-confirmed extension; **owner-confirmed in-house** | `products.ts`; owner library photo |
+| 11 | Flaxseed Kernel Oil | Kernel pressing/extraction; refining to declare | Oil from kernel, not whole-seed oil | Liquid | Kernel-oil evaluation | `SPEC-011` internal control 1.0 | Owner-confirmed extension; **owner-confirmed in-house** | `products.ts` |
+| 12 | Flaxseed Hull Powder | Milling of separated hulls | Hull-derived powder; fibre basis to define | Powder, mesh to agree | Fibre/handling evaluation | `SPEC-012` internal control 1.0 | Owner-confirmed extension; **owner-confirmed in-house** | `products.ts` |
 | 13 | Full-Fat Flaxseed Powder (family) | Whole-seed milling without prior oil removal; actual route to confirm | Powder; natural oil remains | 40/80/120 mesh family | Food/pet-food ingredient evaluation | Family page; selected mesh sheet controls release | Owner-confirmed family; **owner-confirmed in-house** | `products.ts`; three mesh pages |
-| 14 | Flaxseed Cake Powder | Mechanical pressing; press cake; milling and sieving | Powder from press cake; residual oil to define | Powder; particle size to agree | Pet food/food powder evaluation; species/destination to confirm | Public `SPEC-014`; release values to be agreed | Owner-confirmed in-house (2026-12-06) | Owner confirmation; product page |
-| 15 | Defatted Flaxseed Powder | Defined defatting; defatted cake; milling and sieving | Powder; low residual oil only after analysis | Powder; particle size to agree | Pet food/food powder evaluation; species/destination to confirm | Public `SPEC-015`; release values to be agreed | Owner-confirmed in-house (2026-12-06) | Owner confirmation; product page |
+| 14 | Flaxseed Cake Powder | Mechanical pressing; press cake; milling and sieving | Powder from press cake; residual oil to define | Powder; particle size to agree | Pet food/food powder evaluation; species/destination to confirm | Public `SPEC-014`; internal control 1.0 | Owner-confirmed in-house (2026-12-06) | Owner confirmation; product page |
+| 15 | Defatted Flaxseed Powder | Defined defatting; defatted cake; milling and sieving | Powder; low residual oil only after analysis | Powder; particle size to agree | Pet food/food powder evaluation; species/destination to confirm | Public `SPEC-015`; internal control 1.0 | Owner-confirmed in-house (2026-12-06) | Owner confirmation; product page |
 
 ## 2. Identity rules that must not be broken
 
@@ -42,7 +42,7 @@ For every identity:
 - whether the product is made in-house, contract-manufactured, sourced or traded;
 - specification values with unit, basis, method and type (typical/range/guarantee);
 - lot COA and sampling plan;
-- packaging, MOQ, lead time and shelf-life basis;
+- packaging, MOQ, lead time and shelf-life basis (public standard: 25 kg, OEM available, MOQ 500 kg/SKU, 24 months unopened);
 - food/feed licence scope and destination requirements;
 - for oil/gum: AV, PV, ALA, moisture, impurities or viscosity conditions, as applicable;
 - for hulls/hull powder: fibre method/basis, purity and particle size;
@@ -51,6 +51,6 @@ For every identity:
 ## 4. Public-page status
 
 - 15 identities have public product pages. The two former drafts are now public as `flaxseed-cake-powder` and `defatted-flaxseed-powder`; their specifications are still review/`to-be-agreed`.
-- 15 specification sheets are public as **review templates**, not released contract specifications or COAs.
-- All 15 identities are owner-confirmed names and owner-confirmed in-house. The 4 extensions and the two new powders still have release values marked “to be agreed” where no approved data exists.
+- 15 specification sheets are public as **DINWEYS internal control specifications (version 1.0)**, not released contract specifications or COAs. Values are visible; the lot COA and contract control the actual shipment.
+- All 15 identities are owner-confirmed names and owner-confirmed in-house. All 15 identities carry a version 1.0 internal control specification. The values are not lot results; the lot COA and contract control the actual shipment.
 - The owner confirmed all 15 identities are self-produced (2026-12-06). This confirms the manufacturing relationship, not capacity, stock, yield or lot release.
