@@ -60,5 +60,5 @@ Food-grade application page: `/en/applications/food/` / `/zh/applications/food/`
 - Lot-specific COA and the test methods behind it.
 - Certificate numbers, scopes and validity for ISO/food/feed/customs claims.
 - Food-grade compliance documents applicable to the intended use and destination.
-- Real owner photographs for the five identities currently illustrated with labelled vectors.
+- Real owner photographs for the four identities currently illustrated with labelled vectors.
 - Signed contract specification and destination-specific labelling/packaging confirmation.

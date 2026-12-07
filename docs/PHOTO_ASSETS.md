@@ -1,6 +1,6 @@
 # Photograph assets
 
-The photographs in `public/images/products/` and `public/images/factory/` are DINWEYS product and factory images, optimized for the website. Five additional product identities use vector product visuals. All images are reference material, not certificates, specification sheets, lot reports, audit results or capacity claims.
+The photographs in `public/images/products/` and `public/images/factory/` are DINWEYS product and factory images, optimized for the website. Four additional product identities use vector product visuals. All images are reference material, not certificates, specification sheets, lot reports, audit results or capacity claims.
 
 ## Product photographs
 
@@ -9,7 +9,8 @@ The photographs in `public/images/products/` and `public/images/factory/` are DI
 | `flaxseed-powder-40-mesh` | `products/flaxseed-powder-40-mesh.webp` | 1200 × 1200 | Flaxseed powder, 40 mesh reference sample | 40 目亚麻籽粉参考样品 |
 | `flaxseed-powder-80-mesh` | `products/flaxseed-powder-80-mesh.webp` | 622 × 705 | Flaxseed powder, 80 mesh reference sample in a black bowl | 黑色碗中的 80 目亚麻籽粉参考样品 |
 | `flaxseed-powder-120-mesh` | `products/flaxseed-powder-120-mesh.webp` | 1200 × 1200 | Hand holding a 120 mesh flaxseed powder sample | 手持 120 目亚麻籽粉参考样品 |
-| `flaxseed-cake` | `products/flaxseed-cake.webp` | 1100 × 1100 | Flaxseed press cake after oil extraction | 压榨后的亚麻籽饼 |
+| `flaxseed-cake` | `products/flaxseed-cake-updated.webp` | 1000 × 1000 | Flaxseed press cake after mechanical oil extraction | 机械压榨后的亚麻籽饼 |
+| `flaxseed-cake-powder` | `products/flaxseed-cake-powder.webp` | 1000 × 1000 | Milled flaxseed cake powder from press cake | 压榨饼研磨后的亚麻籽饼粉 |
 | `flaxseed-gum` | `products/flaxseed-gum.webp` | 1200 × 1200 | Flaxseed gum reference sample, Grade A | A 级亚麻籽胶参考样品 |
 | `brown-flaxseed` | `products/brown-flaxseed.webp` | 1000 × 1000 | Brown flaxseed macro reference sample | 棕色亚麻籽微距参考样品 |
 | `flaxseed-hulls` | `products/flaxseed-hulls-dish.webp` | 1200 × 933 | Flaxseed hulls reference sample in a clear dish | 透明浅盘中的亚麻籽壳参考样品 |
@@ -43,4 +44,11 @@ The oil-pour image is used only with an explicit serving-reference caption; it i
 - Content: dehulled golden flaxseed kernel in a clear glass dish; no text, packaging or unrelated product.
 - Processing: square crop and WebP conversion only; no generative fill.
 - Limitation: image represents the kernel fraction generally; colour, size and residual hull must be specified per lot. It is not a COA or grade claim.
-- Real-photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `flaxseed-cake-powder`, `defatted-flaxseed-powder`. These now have vector product visuals (`*-vector.svg` / `*-vector.webp`); real photos should replace them when available.
+- Real-photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `defatted-flaxseed-powder`. These now have vector product visuals (`*-vector.svg` / `*-vector.webp`); real photos should replace them when available.
+
+## 2026 photo update: cake and cake powder
+
+- `flaxseed-cake-updated.webp` replaces the earlier dark cake image. It shows the porous press cake after mechanical oil extraction, with no card, label or watermark.
+- `flaxseed-cake-powder.webp` is the milled press-cake powder. It shows the beige, granular powder with packaging edges; no brand text is visible.
+- Both were cropped to a 1000 × 1000 square and converted to WebP at quality 84. No generative fill or colour replacement.
+- The photographs are reference material only. Residual oil, particle size, moisture and the actual press route remain specification and lot-COA matters.
