@@ -1,6 +1,6 @@
 # Photograph assets
 
-The photographs in `public/images/products/` and `public/images/factory/` are DINWEYS product and factory images, optimized for the website. Four additional product identities use vector product visuals. All images are reference material, not certificates, specification sheets, lot reports, audit results or capacity claims.
+The photographs in `public/images/products/` and `public/images/factory/` are DINWEYS product and factory images, optimized for the website. Three additional product identities use vector product visuals. All images are reference material, not certificates, specification sheets, lot reports, audit results or capacity claims.
 
 ## Product photographs
 
@@ -16,6 +16,7 @@ The photographs in `public/images/products/` and `public/images/factory/` are DI
 | `golden-flaxseed` | `products/golden-flaxseed.webp` | 800 × 800 | Golden flaxseed macro reference sample | 黄金亚麻籽微距参考样品 |
 | `flaxseed-oil` | `products/flaxseed-oil.webp` | 800 × 748 | Flaxseed oil being poured, serving reference photograph | 亚麻籽油倾倒参考照片 |
 | `flaxseed-kernel` | `products/flaxseed-kernel.webp` | 1000 × 1000 | Dehulled golden flaxseed kernel reference sample in a glass dish | 玻璃盘中的脱壳黄金亚麻籽仁参考样品 |
+| `flaxseed-cake-powder` | `products/flaxseed-cake-powder.webp` | 1000 × 1000 | Milled flaxseed cake powder from press cake | 压榨饼研磨后的亚麻籽饼粉 |
 | `defatted-flaxseed-powder` | `products/defatted-flaxseed-powder.webp` | 1000 × 1000 | Milled defatted flaxseed powder | 研磨后的脱脂亚麻籽粉 |
 
 Product captions state that appearance varies by lot and that the photograph is not a specification or COA. The Grade A caption for flaxseed gum identifies the sample shown only; it does not verify a certificate. The oil-pour image is a serving-reference photograph, not a lot photograph or evidence of extraction/refining.
@@ -44,11 +45,12 @@ The oil-pour image is used only with an explicit serving-reference caption; it i
 - Content: dehulled golden flaxseed kernel in a clear glass dish; no text, packaging or unrelated product.
 - Processing: square crop and WebP conversion only; no generative fill.
 - Limitation: image represents the kernel fraction generally; colour, size and residual hull must be specified per lot. It is not a COA or grade claim.
-- Real-photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`, `flaxseed-cake-powder`. These now have vector product visuals (`*-vector.svg` / `*-vector.webp`); real photos should replace them when available.
+- Real-photo gaps: `flaxseed-kernel-oil`, `flaxseed-hull-powder`, `full-fat-flaxseed-powder`. These now have vector product visuals (`*-vector.svg` / `*-vector.webp`); real photos should replace them when available.
 
-## 2026 photo update: defatted powder
+## 2026 photo update: cake powder and defatted powder
 
-- `defatted-flaxseed-powder.webp` is the new real-photo asset. It shows the beige, granular powder with packaging edges; no brand text is visible.
-- It was cropped to a 1000 × 1000 square and converted to WebP at quality 84. No generative fill or colour replacement.
+- `flaxseed-cake-powder.webp` is the milled press-cake powder. It shows the brown, porous, crumbly material; no brand text is visible.
+- `defatted-flaxseed-powder.webp` is the beige, granular defatted powder with packaging edges; no brand text is visible.
+- Both were cropped to a 1000 × 1000 square and converted to WebP at quality 84. No generative fill or colour replacement.
 - The original `flaxseed-cake.webp` remains in place; the earlier attempted cake replacement was withdrawn because the original cake photograph is the correct reference.
-- The photograph is reference material only. Residual oil, particle size, moisture and the actual defatting route remain specification and lot-COA matters.
+- The photographs are reference material only. Residual oil, particle size, moisture and the actual press/defatting route remain specification and lot-COA matters.

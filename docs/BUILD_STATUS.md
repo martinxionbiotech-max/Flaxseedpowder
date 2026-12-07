@@ -84,8 +84,8 @@ Forms: 0 `<form>` elements; enquiry uses `mailto:` and `tel:` only.
 Public provenance labels: 0 hits for `owner-reported`, `illustrative` or `design target` in the built site.
 External links: 168/185 pages have at least one external reference; the legal/contact/root pages intentionally have none. Article pages carry 4–8 distinct external hosts.
 Markdown sidecars: 185; HTML pages with rel=alternate markdown: 185
-Product photographs: 11 primary (40/80/120 mesh, cake, defatted powder, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; plus four labelled vector illustrations for the remaining identities; all WebP/SVG, no AI photographs
-Product schema image URLs: 30/30 (real photographs where available; vector product visuals for the four identities without a product photo); offers: none; the site is quotation-only and does not publish a schema-only price. All 15 identities are produced in-house.
+Product photographs: 12 primary (40/80/120 mesh, cake, cake powder, defatted powder, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; plus three labelled vector illustrations for the remaining identities; all WebP/SVG, no AI photographs
+Product schema image URLs: 30/30 (real photographs where available; vector product visuals for the three identities without a product photo); offers: none; the site is quotation-only and does not publish a schema-only price. All 15 identities are produced in-house.
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
 Near-duplicate pairs: 426 (max 0.758); specification pages share a standard parameter table and basis columns, while values, product identity notes and applicability text are product-specific. The article and company-page pairs remain substantially lower.
 ```
@@ -96,7 +96,7 @@ Near-duplicate pairs: 426 (max 0.758); specification pages share a standard para
 - Sitemap / llms.txt: `scripts/generate-seo.mjs` writes 185 URLs, `llms.txt` and 185 Markdown sidecars on the production build.
 - Contact: email/phone links only; **no website form**, no form endpoint, no Turnstile/D1/mail API.
 - Specification internal control values, standard 25 kg/OEM packaging, 500 kg MOQ and 24-month shelf life are included; lot COA, certificate numbers and HACCP plant validation still need verification.
-- Product photos: 11 real product photographs and 4 factory photographs integrated; kernel oil, hull powder, full-fat powder and cake powder still use labelled vector product visuals rather than real photographs. No stock or AI substitutes.
+- Product photos: 12 real product photographs and 4 factory photographs integrated; kernel oil, hull powder and full-fat powder still use labelled vector product visuals rather than real photographs. No stock or AI substitutes.
 - All six planned pillars are live; further work is evidence maintenance, not another pillar batch.
 - Chinese pages are independently written, not a sentence-by-sentence translation. Technical abbreviations (COA, TDS, PV, AV) remain in Latin form by convention.
 

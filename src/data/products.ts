@@ -680,6 +680,15 @@ export const PRODUCTS: Product[] = [
     identityCautionZh:
       '这不是整粒全脂亚麻籽粉；除非明确声明进一步脱脂，也不是脱脂亚麻籽粉。起始原料是压榨饼，残油属于产品身份的一部分。',
     relatedSlugs: ['defatted-flaxseed-powder', 'flaxseed-cake', 'full-fat-flaxseed-powder'],
+    image: {
+      src: '/images/products/flaxseed-cake-powder.webp',
+      alt: 'Milled flaxseed cake powder from press cake',
+      altZh: '压榨饼研磨后的亚麻籽饼粉',
+      width: 1000,
+      height: 1000,
+      caption: PRODUCT_IMAGE_CAPTION,
+      captionZh: PRODUCT_IMAGE_CAPTION_ZH,
+    },
     specificationStatus: 'internal',
     status: 'core',
     supplyStatus: 'in-house',
