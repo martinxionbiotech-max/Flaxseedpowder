@@ -1,5 +1,7 @@
 # 08 — Schema validation
 
+> **Historical snapshot:** this report was written at the 183-page stage and records the then-current CNY schema-only offer. The current Product offer state is in `21-product-offers-2026-12-08.md`: 30 AggregateOffer nodes, USD 2–20/kg, visible on the product pages.
+
 **Method:** parse every `<script type="application/ld+json">` in the 183-page local build with `json.loads`, flatten nested nodes, and count by `@type` and route family. No “JSON-LD exists” shortcut.
 
 ## 1. Validation summary
