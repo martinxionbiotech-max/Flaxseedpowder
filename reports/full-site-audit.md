@@ -34,7 +34,7 @@ The former draft identities are now public at `flaxseed-cake-powder` and `defatt
 The site is structurally strong and live. The current build includes:
 
 - duplicate breadcrumbs removed;
-- independent-site links removed; schema-only price restored;
+- independent-site links removed; 30 Product AggregateOffer nodes now carry a visible USD 2–20/kg indicative range;
 - product-specific direct RFQ links added;
 - article dates corrected;
 - stale README claims corrected;

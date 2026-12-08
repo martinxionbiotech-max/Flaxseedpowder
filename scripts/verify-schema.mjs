@@ -61,11 +61,22 @@ for (const { node, path } of products) {
   check(Boolean(node.image), `${path}: Product missing image`);
   check(Boolean(node.brand && node.brand.name), `${path}: Product missing brand`);
   check(Boolean(node.manufacturer && node.manufacturer['@id']), `${path}: Product manufacturer missing @id`);
+  check(Boolean(node.offers), `${path}: Product missing offers`);
   if (node.offers) {
-    check(Boolean(node.offers.price || node.offers.priceSpecification || node.offers.lowPrice), `${path}: Product offers lacks price fields`);
-  } else {
-    check(!node.availability, `${path}: Product has availability without offers`);
+    check(node.offers['@type'] === 'AggregateOffer', `${path}: Product offers is not an AggregateOffer`);
+    check(node.offers.priceCurrency === 'USD', `${path}: Product offers currency is not USD`);
+    check(Number(node.offers.lowPrice) === 2, `${path}: Product offers lowPrice is not 2`);
+    check(Number(node.offers.highPrice) === 20, `${path}: Product offers highPrice is not 20`);
+    check(Number(node.offers.offerCount) === 1, `${path}: Product offers offerCount is not 1`);
+    const priceSpec = node.offers.priceSpecification;
+    check(Boolean(priceSpec && priceSpec['@type'] === 'UnitPriceSpecification'), `${path}: Product offers priceSpecification is not a UnitPriceSpecification`);
+    check(Boolean(priceSpec && priceSpec.unitText === 'kg'), `${path}: Product offers unit is not kg`);
+    check(Boolean(priceSpec && priceSpec.priceCurrency === 'USD'), `${path}: Product offers priceSpecification currency is not USD`);
+    check(Number(priceSpec && priceSpec.price) === 2, `${path}: Product offers unit price is not 2`);
+    check(Number(priceSpec && priceSpec.minPrice) === 2, `${path}: Product offers min unit price is not 2`);
+    check(Number(priceSpec && priceSpec.maxPrice) === 20, `${path}: Product offers max unit price is not 20`);
   }
+  check(!node.availability, `${path}: Product has availability without an explicit availability policy`);
 }
 
 for (const { node, path } of breadcrumbs) {
@@ -97,6 +108,7 @@ for (const { node, path } of organizations) {
 check(orgNames.size <= 2, `unexpected Organization name variants: ${[...orgNames].join(' | ')}`);
 check(orgLegalNames.size <= 2, `unexpected legalName variants: ${[...orgLegalNames].join(' | ')}`);
 
-console.log(`[schema] pages=${files.length} Product=${products.length} BreadcrumbList=${breadcrumbs.length} Organization=${organizations.length} WebSite=${websites.length} FAQPage=${faqPages.length} errors=${errors.length}`);
+const offerCount = products.filter(({ node }) => node.offers).length;
+console.log(`[schema] pages=${files.length} Product=${products.length} offers=${offerCount} BreadcrumbList=${breadcrumbs.length} Organization=${organizations.length} WebSite=${websites.length} FAQPage=${faqPages.length} errors=${errors.length}`);
 for (const error of errors) console.error(' - ' + error);
 process.exit(errors.length ? 1 : 0);

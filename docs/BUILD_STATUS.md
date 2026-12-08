@@ -77,7 +77,7 @@ Duplicate descriptions: 0
 English descriptions: 0 outliers; all interior English descriptions are 140–155; root meta 143, English home 147.
 Chinese descriptions: written in Chinese; character length is not compared with the English 140–155 rule
 Hreflang: 92 English / 92 Chinese / 92 pairs; bidirectional hreflang, canonical and x-default verified; 0 errors.
-Schema: 30 Product, 182 BreadcrumbList, 185 Organization, 185 WebSite, 94 FAQPage; 0 JSON-LD parse errors (validator: `npm run verify:schema`).
+Schema: 30 Product with 30 AggregateOffer nodes (USD 2–20/kg), 182 BreadcrumbList, 185 Organization, 185 WebSite, 94 FAQPage; 0 JSON-LD parse errors (validator: `npm run verify:schema`).
 Sitemap: 185 URLs, each with `<lastmod>2026-12-06</lastmod>`; sitemap index carries the same date.
 Mobile: 390 px viewport has no horizontal page overflow on root, product centre, product, specification and contact pages; the fixed enquiry bar is 59 px high and body padding is 68 px.
 Forms: 0 `<form>` elements; enquiry uses `mailto:` and `tel:` only.
@@ -85,7 +85,7 @@ Public provenance labels: 0 hits for `owner-reported`, `illustrative` or `design
 External links: 168/185 pages have at least one external reference; the legal/contact/root pages intentionally have none. Article pages carry 4–8 distinct external hosts.
 Markdown sidecars: 185; HTML pages with rel=alternate markdown: 185
 Product photographs: 12 primary (40/80/120 mesh, cake, cake powder, defatted powder, gum, brown seed, golden seed, oil serving reference, hulls dish, dehulled kernel); factory photographs: 4; plus three labelled vector illustrations for the remaining identities; all WebP/SVG, no AI photographs
-Product schema image URLs: 30/30 (real photographs where available; vector product visuals for the three identities without a product photo); offers: none; the site is quotation-only and does not publish a schema-only price. All 15 identities are produced in-house.
+Product schema image URLs: 30/30 (real photographs where available; vector product visuals for the three identities without a product photo); offers: 30/30 AggregateOffer with USD 2–20/kg and UnitPriceSpecification (unitText: kg; referenceQuantity: 1 kg). The same indicative range is visible on each product page and explicitly stated not to be a binding offer. All 15 identities are produced in-house.
 Explicit English stance pages: 33 (32 resource articles + methodology); localized Chinese stance pages: 33
 Near-duplicate pairs: 426 (max 0.758); specification pages share a standard parameter table and basis columns, while values, product identity notes and applicability text are product-specific. The article and company-page pairs remain substantially lower.
 ```

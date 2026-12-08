@@ -7,7 +7,7 @@ import { PRODUCT_READING } from '../data/productReading';
 import { PRODUCT_FAQS, PRODUCT_OIL_STATUS } from '../data/productDetails';
 import { productStatusLabel } from '../data/productMaster';
 import { getSpecification } from '../data/specifications';
-import { SPEC_COMMERCIAL } from '../data/specifications';
+import { PRICE_RANGE, SPEC_COMMERCIAL } from '../data/specifications';
 import { EN_ARTICLES } from '../data/articles-en';
 import { ZH_ARTICLES } from '../data/articles-zh';
 import ReferenceLinks from './ReferenceLinks.astro';
@@ -155,6 +155,18 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
         <span class:list={['status-pill', statusClass]}>{statusLabel}</span>
         <span>{isZh ? '生产：自产' : 'Production: In-house'}</span>
       </div>
+
+      <p class="product-price-note">
+        <strong>{isZh ? '参考价格区间' : 'Indicative range'}:</strong>{' '}
+        {isZh
+          ? `${PRICE_RANGE.low}–${PRICE_RANGE.high} ${PRICE_RANGE.currency}/${PRICE_RANGE.unit}`
+          : `${PRICE_RANGE.currency} ${PRICE_RANGE.low}–${PRICE_RANGE.high}/${PRICE_RANGE.unit}`}
+        <span>
+          {isZh
+            ? '最终报价取决于产品身份、规格、包装、数量和目的国；该区间不构成有约束力的要约。'
+            : 'Final quotation depends on product identity, specification, packaging, quantity and destination; this range is not a binding offer.'}
+        </span>
+      </p>
 
       <p class="micro">{isZh ? '内控规格：DINWEYS Tech Team' : 'Specification: DINWEYS Tech Team'}</p>
       <ul class="grade-list" aria-label={isZh ? '适用等级' : 'Available grades'}>

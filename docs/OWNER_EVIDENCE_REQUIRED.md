@@ -48,16 +48,17 @@ No stock images, AI images or unrelated product photos. Packaging labels may con
 
 ## 4. Price policy
 
-The current `AggregateOffer` is an indicative site-wide range (CNY 4,000–7,500) with no unit. To make it a real offer, supply:
+The owner has authorised a public indicative range of **USD 2–20 per kg**. It is shown on each product page and emitted as an `AggregateOffer` with a `UnitPriceSpecification` (`unitText: kg`; `referenceQuantity: 1 kg`). The page states that it is a broad indicative range, not a binding offer.
 
-- Unit (per tonne, per kg, per order or per batch)
-- Whether the range applies to all 15 identities or only selected SKUs
+For a binding quotation, the owner still supplies:
+
+- The applicable price within the range for each SKU or quantity break
 - Incoterm / ex-works basis
 - Validity period
 - Whether tax is included
-- Whether the price is public or only a schema signal
+- Whether the range applies to all 15 identities or only selected SKUs
 
-The owner has approved a schema-only AggregateOffer of CNY 4,000–7,500 with no visible price. It is not a per-SKU quote; if a visible price is later approved, it must match the schema and carry the same unit and basis. Do not add availability or delivery promises.
+Do not add availability or delivery promises. The visible range must remain identical to the schema range.
 
 ## 5. What can be published without owner input
 

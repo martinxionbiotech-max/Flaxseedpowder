@@ -153,13 +153,13 @@ Duplicate descriptions: 0
 Noindex pages: 0 (production build)
 Hreflang: 92 pairs, 0 errors (bidirectional + canonical + x-default)
 Article / FAQPage schema: 64 / 94
-Schema validation: 30 Product / 182 BreadcrumbList / 185 Organization / 185 WebSite; 0 parse errors
+Schema validation: 30 Product / 30 offers (USD 2–20/kg) / 182 BreadcrumbList / 185 Organization / 185 WebSite; 0 parse errors
 Sitemap: 185 URLs, each with lastmod 2026-12-06
 Markdown sidecars: 185
 llms.txt: 370 URL links (185 HTML + 185 markdown)
 Pages with external links: 168/185 (legal/contact/root intentionally none)
 Near-duplicate pairs: 426 (max 0.758; shared specification-table template, identity-specific values and basis)
-Product schema offers: 0 (quotation-only; no schema-only price)
+Product schema offers: 30 (USD 2–20/kg indicative range with unit price specification)
 ```
 
 生产构建会运行 `scripts/generate-seo.mjs` 生成 sitemap-index.xml、sitemap-0.xml、robots.txt、llms.txt 和 185 份 `index.md` Markdown 侧车；每页 HTML 通过 `rel="alternate" type="text/markdown"` 指向侧车。没有 `PUBLIC_SITE_URL` 时自动跳过。
@@ -172,7 +172,7 @@ Product schema offers: 0 (quotation-only; no schema-only price)
 - 交期、月供应量（包装 25 kg/OEM、MOQ 500 kg、保质期 24 个月已按业主指令发布）
 - 证书编号、机构、范围、有效期
 - 籽仁油、壳粉、全脂粉三张真实产品实拍（当前为标注清楚的矢量说明图）
-- 价格单位与按 SKU 的区间；当前 Product schema 不放 schema-only 价格，报价通过邮件/合同确认
+- 按 SKU 的精准报价、Incoterm、有效期与税率；当前公开的是 USD 2–20/kg 参考区间，不构成有约束力的要约
 - 法定主体、地址、签约/开票主体的最终书面确认
 - 工厂/产品/包装实拍
 - 官方邮箱、电话、WhatsApp、工作时间

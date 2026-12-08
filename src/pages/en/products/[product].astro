@@ -4,7 +4,7 @@ import ProductView from '../../../components/ProductView.astro';
 import { PRODUCTS } from '../../../data/products';
 import { SITE } from '../../../data/site';
 import { PRODUCT_FAQS } from '../../../data/productDetails';
-import { SPEC_COMMERCIAL } from '../../../data/specifications';
+import { PRICE_RANGE, SPEC_COMMERCIAL } from '../../../data/specifications';
 
 export function getStaticPaths() {
   return PRODUCTS.map((product) => ({ params: { product: product.slug }, props: { product } }));
@@ -43,6 +43,23 @@ const productSchema = {
   },
   category: 'Flaxseed ingredient',
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE.url}${path}` },
+  offers: {
+    '@type': 'AggregateOffer',
+    url: `${SITE.url}${path}`,
+    priceCurrency: PRICE_RANGE.currency,
+    lowPrice: PRICE_RANGE.low,
+    highPrice: PRICE_RANGE.high,
+    offerCount: 1,
+    priceSpecification: {
+      '@type': 'UnitPriceSpecification',
+      price: PRICE_RANGE.low,
+      priceCurrency: PRICE_RANGE.currency,
+      minPrice: PRICE_RANGE.low,
+      maxPrice: PRICE_RANGE.high,
+      unitText: PRICE_RANGE.unit,
+      referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'KGM' },
+    },
+  },
   additionalProperty: [
     { '@type': 'PropertyValue', name: 'Form', value: product.form },
     ...(product.mesh ? [{ '@type': 'PropertyValue', name: 'Mesh', value: product.mesh }] : []),

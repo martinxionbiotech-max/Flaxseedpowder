@@ -66,6 +66,13 @@ const row = (
   };
 };
 
+export const PRICE_RANGE = {
+  low: 2,
+  high: 20,
+  currency: 'USD',
+  unit: 'kg',
+} as const;
+
 export const SPEC_COMMERCIAL = {
   moq: '500 kg per SKU',
   moqZh: '500 kg/单品',
