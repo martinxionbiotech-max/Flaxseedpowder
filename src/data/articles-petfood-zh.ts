@@ -177,6 +177,12 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
             ['皮壳或富纤维组分', '提供纤维、体积和质构贡献', '持水、颜色、堆积密度和挤压表现', '分离组分是否有清晰名称和规格？'],
           ],
         },
+        links: [
+          { label: '同时提供油、蛋白和纤维的全脂亚麻籽粉', href: '/zh/products/full-fat-flaxseed-powder/' },
+          { label: '适合干混的 80 目全脂亚麻籽粉', href: '/zh/products/flaxseed-powder-80-mesh/' },
+          { label: '适合包衣和液体添加的亚麻籽油', href: '/zh/products/flaxseed-oil/' },
+          { label: '适合更低残油任务的脱脂亚麻籽粉', href: '/zh/products/defatted-flaxseed-powder/' },
+        ],
       },
       {
         heading: 'ALA 与营养背景',
@@ -216,6 +222,30 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
           '实际原料形态、物种、生命阶段声明、翻译和完整日粮审查必须保持一致。从研磨种子改为油，或从全脂改为脱脂粕，即使简短名称相似，也属于标签和规格变更。',
         ],
       },
+      {
+        heading: '发生情景：两份狗粮报价，两个不同的亚麻籽身份',
+        body: [
+          '示例推演，非真实客户案例。一家干狗粮团队开发新的成犬颗粒，收到两份都叫“亚麻籽”的报价：一家只说是研磨籽，没有目数、工艺路线和批次资料；另一家提供全脂 80 目粉，附工艺路线、内控规格和批次记录。还有供应商提出用亚麻籽油做包衣。',
+          '团队还没有定下亚麻籽在配方里的角色：生产喜欢粉体，因为现有线有干料投料点；销售想用“omega-3”做卖点；采购只比较每公斤价格。三种样品同时试，采食、粪便或质构的变化就分不清来自形态、供应商还是工艺环节。',
+          '更合理的顺序是先把身份和性能分开。营养团队先明确配方要的是油、蛋白、纤维和体积的组合，还是集中油脂流、较低残油粉体，或富纤维组分；采购再要求供应商书面写清形态、工艺、分析基准并附批次记录。只有符合角色的形态才进入试验，不用“先试了再说”代替定义。',
+          '可执行的试验应保持基础配方和工艺设定不变，用当前原料做对照，只换一种已声明的试验形态；记录计划比例、实际称量、添加点以及适用时的温度、水分和时间。适口性、粪便和成品质构要用事先写好的方法观察，一张好看的成品照片或一句“看起来不错”不能当结果。',
+          '在这个情景里，我们的建议是：如果配方需要种子整体的油、蛋白、纤维和体积，而且产线能控制粉尘和流动，先从全脂 80 目粉开始试；如果只需要集中脂肪流，且液体计量或包衣可控，再试油；只有在任务书明确要求降低残油时才选脱脂粉。供应商连形态、工艺路线、分析基准和批次都说不清时，我们宁愿暂停，也不把这种情况包装成“先试一下”。',
+        ],
+        table: {
+          head: ['决策点', '我们会怎么做', '它不能证明什么'],
+          rows: [
+            ['配方角色', '先让营养团队明确油、油/蛋白/纤维/体积组合、低残油或纤维质构中的哪一种角色', '明确的角色只是试验目标，不等于完整日粮营养充足'],
+            ['供应身份', '要求书面给出形态、工艺路线、目数或组分、分析基准和批次号', '“亚麻籽粕”这样的名称不能区分全脂、饼来源粉或脱脂粉'],
+            ['试验设计', '基础配方和工艺保持不变，按营养团队计划比例做对照加一种试验形态', '一次试验不能代表所有批次、产线或犬群'],
+            ['观察记录', '用明确的采食/适口性方案和粪便评分；保留拒食、缺失数据和工艺问题', '适口性或粪便观察不是健康结论，也不能直接变成标签声称'],
+            ['放大前', '确认可重复规格、包装保护、批次 COA 和目的国标签措辞后再安排下一单', '小试成功不等于获得证书、市场批准或未来批次保证'],
+          ],
+        },
+        links: [
+          { label: '阅读宠物食品配方支柱指南', href: '/zh/resources/flaxseed-for-pet-food-guide/' },
+          { label: '继续阅读宠物食品中的亚麻籽纤维', href: '/zh/resources/flaxseed-fiber-in-pet-food/' },
+        ],
+      },
     ],
     faqs: [
       {
@@ -231,8 +261,8 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
         a: '不是。挤压过程中的热、水分和氧气，以及后续包衣和储存，仍需要控制和测量。',
       },
     ],
-    related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-cat-food-formulation', 'flaxseed-oil-vs-ground-flaxseed-in-pet-food'],
-    relatedProducts: ['full-fat-flaxseed-powder', 'flaxseed-oil'],
+    related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-cat-food-formulation', 'flaxseed-oil-vs-ground-flaxseed-in-pet-food', 'flaxseed-fiber-in-pet-food'],
+    relatedProducts: ['full-fat-flaxseed-powder', 'flaxseed-powder-80-mesh', 'flaxseed-oil', 'defatted-flaxseed-powder'],
     pillar: 'flaxseed-pet-food',
     order: 1,
     sources: [SOURCE_AAFCO, SOURCE_FDA, SOURCE_FEDIAF, SOURCE_MOA],
@@ -267,6 +297,13 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
             ['皮壳或富纤维组分', '提供纤维、体积和质构调整', '持水、颗粒感、颜色和对肉泥/颗粒结构的影响', '是否与整粉清楚区分并单独命名？'],
           ],
         },
+        links: [
+          { label: '提供油、蛋白、纤维和体积的全脂亚麻籽粉', href: '/zh/products/full-fat-flaxseed-powder/' },
+          { label: '适合干猫粮混合的 80 目全脂亚麻籽粉', href: '/zh/products/flaxseed-powder-80-mesh/' },
+          { label: '适合肉汁、乳化或包衣路线的亚麻籽油', href: '/zh/products/flaxseed-oil/' },
+          { label: '用于纤维与质构评估的研磨壳粉', href: '/zh/products/flaxseed-hull-powder/' },
+          { label: '适合更低残油任务的脱脂亚麻籽粉', href: '/zh/products/defatted-flaxseed-powder/' },
+        ],
       },
       {
         heading: '适口性、质构与干湿工艺',
@@ -310,6 +347,31 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
           '哪些批次文件与留样可以随试验提供？',
         ],
       },
+      {
+        heading: '发生情景：在湿猫粮系统里分别验证油和粉体',
+        body: [
+          '示例推演，非真实客户案例。一家湿猫粮团队同时改肉泥和肉汁两个配方，收到三份样品：亚麻籽油、全脂研磨粉和研磨壳粉。团队想先把三者放进一个台面混合样里快速比较，再决定是否上产线。',
+          '台面结果回答不了真实问题。油在肉汁里可能分离或包覆不均；粉体会吸水并改变肉泥或肉块的质构；壳粉可能带来可见颗粒和粗糙感。猫在小组试吃中拒食，是对这次试验产品的信号，不等于亚麻籽在任何配方里都不合适。',
+          '再次试验前，团队应把角色写清。如果配方要的是集中脂肪流，且产线能准确计量并分散油，油是较清晰的评估路线；如果配方需要研磨籽整体的油、蛋白、纤维和体积，全脂粉才进入试验；如果目标是纤维或质构调整，壳粉应按自己的身份单独试；只有任务书明确要求更低残油时，脱脂粉才是主角。',
+          '每次只换一种形态，用同一基础配方做对照，并在真实肉泥、肉汁或杀菌工艺里跑。记录计划量、实际称量、混合顺序、加水量、热处理和成品质构；按明确方案记录采食、拒食、分离或缺失数据。猫粮不能照搬狗粮比例，也不能把试验结果写成泌尿、肾脏、消化或毛发声称；完整日粮和目标市场由营养团队与法规资料确认。',
+          '在这个情景里，我们建议先停止三样一起试的台面比较，改成单变量的产线试验。先选与配方角色一致的那一种形态，营养团队继续对完整日粮负责；出现拒食或质构漂移，应视为改变工艺或换形态的有效理由，而不是加香精把结果盖过去。供应商拿不出可重复规格和批次资料时，这次试验还不具备开始条件。',
+        ],
+        table: {
+          head: ['决策点', '我们会怎么做', '它不能证明什么'],
+          rows: [
+            ['物种任务', '先让营养团队明确猫的生命阶段、完整日粮目标和亚麻籽角色，再决定形态', '形态选择不等于营养充足性审查或兽医意见'],
+            ['工艺路线', '在真实肉泥、肉汁、包衣或杀菌系统中试验，并用同一基础配方做对照', '台面混合不能预测灌装、杀菌或包装袋表现'],
+            ['适口性', '用明确的采食/偏好方案，并记录整个试验期的拒食、质构和缺失数据', '一次小组结果不能代表所有猫或所有批次'],
+            ['标签与声称', '写任何声称之前，核对目的国原料名称、处理说明和完整日粮依据', '原料规格或 AAFCO/FEDIAF/FDA 资料不是市场批准或治疗声称'],
+            ['下一单', '放大前确认可重复形态、分析基准、包装保护和批次 COA', '一次成功试验不保证未来批次'],
+          ],
+        },
+        links: [
+          { label: '阅读宠物食品配方支柱指南', href: '/zh/resources/flaxseed-for-pet-food-guide/' },
+          { label: '了解宠物食品中纤维来源为何重要', href: '/zh/resources/flaxseed-fiber-in-pet-food/' },
+          { label: '比较宠物食品中的亚麻籽油与研磨亚麻籽', href: '/zh/resources/flaxseed-oil-vs-ground-flaxseed-in-pet-food/' },
+        ],
+      },
     ],
     faqs: [
       {
@@ -326,7 +388,7 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
       },
     ],
     related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-dog-food-formulation', 'flaxseed-oil-vs-ground-flaxseed-in-pet-food', 'flaxseed-fiber-in-pet-food'],
-    relatedProducts: ['flaxseed-oil', 'flaxseed-powder-80-mesh'],
+    relatedProducts: ['flaxseed-oil', 'full-fat-flaxseed-powder', 'flaxseed-powder-80-mesh', 'flaxseed-hull-powder'],
     pillar: 'flaxseed-pet-food',
     order: 2,
     sources: [SOURCE_AAFCO, SOURCE_FDA, SOURCE_FEDIAF, SOURCE_MOA],

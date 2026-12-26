@@ -140,12 +140,14 @@ export const EN_STANCES: Record<string, Stance> = {
     heading: 'In our view',
     paragraphs: [
       'We would separate three questions in a dog-food trial: what the form contributes analytically, how it runs on the line, and what the animals actually did under the test protocol. A palatability or stool observation is a result for that trial, not a product promise. Keep the control, actual addition rate and process settings attached. The exception is a single-batch feasibility run; it can reveal handling problems, not support a market claim.',
+      'For a first dog-food trial, we would choose one declared form that matches the formula role and compare it with the current ingredient under the planned rate and process settings. If the supplier cannot name the form, route and lot evidence, we would pause rather than fill the gap with assumptions.',
     ],
   },
   'flaxseed-in-cat-food-formulation': {
     heading: 'In our view',
     paragraphs: [
       'We would not copy a dog-food flaxseed decision into cat food. Species, life stage, aroma, texture and the complete diet change the problem, especially in wet systems where dispersion and heat exposure differ. Test the chosen form in the real product and record palatability and texture under defined methods. The exception is a bench compatibility check; it can reject an obviously poor form, but it cannot establish nutritional adequacy.',
+      'For a first cat-food trial, we would test oil and ground powder as separate routes and keep the rest of the base formula fixed. If a cat refuses the test or the texture moves, we would change one variable and rerun rather than mask the result with flavor or a process tweak. We would also keep any therapeutic claim out of the trial brief.',
     ],
   },
   'flaxseed-oil-vs-ground-flaxseed-in-pet-food': {
@@ -341,12 +343,14 @@ export const ZH_STANCES: Record<string, Stance> = {
     heading: '我们的看法',
     paragraphs: [
       '狗粮试验要分开三个问题：形态在分析上贡献什么、在产线上如何运行、动物在试验方案下实际表现如何。适口性或粪便观察是这次试验的结果，不是产品承诺。对照、实际添加量和工艺设定必须一并保存。例外是单批可行性试机；它能暴露搬运问题，不能支持市场声称。',
+      '第一次做狗粮试验时，我们会选与配方角色一致的一种明确形态，按计划比例和工艺设定与当前原料做对照。供应商说不清形态、工艺路线和批次证据时，我们宁可暂停，也不用假设把缺口补上。',
     ],
   },
   'flaxseed-in-cat-food-formulation': {
     heading: '我们的看法',
     paragraphs: [
       '我们不会把狗粮的亚麻籽决定照搬到猫粮。物种、生命阶段、气味、质构和完整日粮都会改变问题，湿粮中的分散与受热尤其不同。应在真实产品中测试选定形态，并按明确方法记录适口性和质构。例外是台面相容性检查；它可以排除明显不合适的形态，但不能证明营养完整。',
+      '第一次做猫粮试验时，我们会把油和研磨粉当成两条独立路线，其他基础配方保持不变。猫拒食或质构变化时，先改一个变量重跑，不用香精或工艺小动作掩盖结果；试验任务书里也不写治疗声称。',
     ],
   },
   'flaxseed-oil-vs-ground-flaxseed-in-pet-food': {

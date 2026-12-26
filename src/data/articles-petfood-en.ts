@@ -188,6 +188,12 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
             ['Hulls or fiber-rich fraction', 'fiber-rich bulk and texture contribution', 'Water holding, color, bulk density and extrusion behavior', 'Is the separated fraction clearly named and specified?'],
           ],
         },
+        links: [
+          { label: 'Full-fat flaxseed powder for combined oil, protein and fiber', href: '/en/products/full-fat-flaxseed-powder/' },
+          { label: '80 mesh full-fat flaxseed powder for dry blends', href: '/en/products/flaxseed-powder-80-mesh/' },
+          { label: 'Flaxseed oil for coating and liquid dosing', href: '/en/products/flaxseed-oil/' },
+          { label: 'Defatted flaxseed powder for a lower-residual-oil brief', href: '/en/products/defatted-flaxseed-powder/' },
+        ],
       },
       {
         heading: 'ALA and nutrient context',
@@ -230,6 +236,30 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
           'Keep the actual ingredient form, species, life-stage statement, translation and complete diet review aligned. A formula change from ground seed to oil, or from full-fat to defatted meal, is a label and specification change even if the short ingredient name looks similar.',
         ],
       },
+      {
+        heading: 'Possible situation: two dog-food quotes, two different ingredients',
+        body: [
+          'Illustrative situation, not a real customer case. A dry dog-food team is developing a new adult kibble and receives two offers both labelled “flaxseed”. One supplier offers an unnamed ground seed with no declared particle size or process route; the other offers a full-fat 80 mesh powder with a written process route, internal control specification and lot records. A third supplier proposes flaxseed oil for coating.',
+          'The team has not fixed the role of flaxseed in the formula. Operations likes the powder because the line already has a dry-dosing point. Sales wants an “omega-3” message. Procurement compares price per kilogram. If the team tests all three offers at once, a change in intake, stool or texture cannot be attributed to a form, a supplier or a process stage.',
+          'The useful first move is to separate identity from performance. The nutrition team defines whether the formula needs oil, protein, fiber and bulk together, a concentrated oil stream, a lower-residual-oil powder or a fiber-rich fraction. Procurement then asks each supplier to name the form and route, state analytical bases and attach a lot record. Only forms that fit the role go to a trial.',
+          'A practical trial would keep the base formula fixed, compare the current ingredient with one declared test form, and record the planned rate, weighed rate, addition point, temperature and moisture where relevant. Palatability, stool observations and finished-product texture should use defined methods. A single favorable photograph or an informal comment is not a result.',
+          'In this situation, our recommendation is to start with the full-fat 80 mesh powder when the formula needs the combined seed contribution and the line can control dust and flow; test oil only when the role is a concentrated fat stream and dosing or coating is under control; ask for a defatted powder only when the brief explicitly requires lower residual oil. If a supplier cannot name the form, process route, analytical basis and lot, we would pause rather than “test anyway”.',
+        ],
+        table: {
+          head: ['Decision point', 'What we would do', 'What it does not prove'],
+          rows: [
+            ['Formula role', 'Ask nutrition to define oil-only, combined oil/protein/fiber/bulk, lower residual oil or fiber/texture role before sampling', 'A defined role is a trial target, not proof that the complete diet is adequate'],
+            ['Supplier identity', 'Require form, process route, mesh or fraction, analytical basis and lot code in writing', 'A name such as “flaxseed meal” does not distinguish full-fat from cake-derived or defatted powder'],
+            ['Trial design', 'Hold the base formula and process settings fixed; compare control and one test form at the nutrition team’s planned rate', 'One trial cannot predict every lot, line or dog group'],
+            ['Observation', 'Use a stated intake/palatability protocol and a defined stool scale; keep refusals, missing data and process problems', 'A palatability or stool observation is not a health outcome or a label claim'],
+            ['Scale-up', 'Confirm repeatable specification, packaging protection, lot COA and destination label wording before the next order', 'A successful small trial does not create a certificate, market approval or guaranteed performance'],
+          ],
+        },
+        links: [
+          { label: 'Read the pet-food formulation pillar', href: '/en/resources/flaxseed-for-pet-food-guide/' },
+          { label: 'Continue with flaxseed fiber in pet food', href: '/en/resources/flaxseed-fiber-in-pet-food/' },
+        ],
+      },
     ],
     faqs: [
       {
@@ -245,8 +275,8 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
         a: 'No. Heat, moisture and oxygen exposure during extrusion and later coating or storage still require control and measurement.',
       },
     ],
-    related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-cat-food-formulation', 'flaxseed-oil-vs-ground-flaxseed-in-pet-food'],
-    relatedProducts: ['full-fat-flaxseed-powder', 'flaxseed-oil'],
+    related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-cat-food-formulation', 'flaxseed-oil-vs-ground-flaxseed-in-pet-food', 'flaxseed-fiber-in-pet-food'],
+    relatedProducts: ['full-fat-flaxseed-powder', 'flaxseed-powder-80-mesh', 'flaxseed-oil', 'defatted-flaxseed-powder'],
     pillar: 'flaxseed-pet-food',
     order: 1,
     sources: [SOURCE_AAFCO, SOURCE_FDA, SOURCE_FEDIAF, SOURCE_MOA],
@@ -281,6 +311,13 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
             ['Hulls or fiber-rich fraction', 'fiber-rich bulk and texture modification', 'Water holding, grittiness, color and effect on loaf or kibble structure', 'Is the fraction separated and named distinctly from whole powder?'],
           ],
         },
+        links: [
+          { label: 'Full-fat flaxseed powder for oil, protein, fiber and bulk', href: '/en/products/full-fat-flaxseed-powder/' },
+          { label: '80 mesh full-fat flaxseed powder for dry cat-food blends', href: '/en/products/flaxseed-powder-80-mesh/' },
+          { label: 'Flaxseed oil for gravy, emulsion or coating routes', href: '/en/products/flaxseed-oil/' },
+          { label: 'Milled hull powder for fiber and texture evaluation', href: '/en/products/flaxseed-hull-powder/' },
+          { label: 'Defatted flaxseed powder for a lower-oil brief', href: '/en/products/defatted-flaxseed-powder/' },
+        ],
       },
       {
         heading: 'Palatability, texture and dry or wet processes',
@@ -327,6 +364,31 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
           'What lot documents and retained sample can accompany the trial?',
         ],
       },
+      {
+        heading: 'Possible situation: testing oil and powder in a wet cat-food system',
+        body: [
+          'Illustrative situation, not a real customer case. A wet cat-food team is reformulating a pate and a gravy and receives three samples: flaxseed oil, a full-fat ground powder and a milled hull powder. The team wants to compare them quickly in one bench mix before a plant trial.',
+          'The first bench mix does not answer the real question. Oil can separate or coat unevenly in a gravy; powder can absorb water and alter loaf or pate texture; hull powder can add visible specks and grittiness. A cat’s refusal in a small panel is a signal about the test product, not proof that the ingredient is unsuitable in every formula.',
+          'The team should name the role before testing again. If the formula needs a concentrated fat stream and the line can dose and disperse oil accurately, oil is the cleaner route to evaluate. If the formula needs the combined oil, protein, fiber and bulk of ground seed, the full-fat powder belongs in the trial. If the goal is texture or fiber modification, the hull fraction should be tested as its own identity. A defatted powder is relevant only when the brief calls for less residual oil.',
+          'Test one form at a time against the same base formula and run the actual pate, gravy or retort process. Record the planned and weighed amount, mixing order, water addition, thermal process and finished texture. Measure palatability under a stated protocol and keep refusal, separation and missing data in the record. Do not copy a dog-food rate or turn the result into a urinary, kidney, digestive or coat claim.',
+          'Our recommendation for this situation is to stop the three-way bench comparison and run a single-variable plant trial. Start with the form that matches the formula role, keep the nutrition team responsible for the complete diet, and treat a refusal or a texture drift as a valid reason to change the process or the form. If the supplier cannot provide a repeatable specification and lot records, the trial is not ready.',
+        ],
+        table: {
+          head: ['Decision point', 'What we would do', 'What it does not prove'],
+          rows: [
+            ['Species brief', 'Have the nutrition team define the cat’s life stage, complete-diet target and flaxseed role before choosing a form', 'A form choice is not a nutritional adequacy review or a veterinary opinion'],
+            ['Process route', 'Run the chosen form in the real pate, gravy, coating or retort system with a control from the same base', 'A bench mix cannot predict filling, retort or pouch behavior'],
+            ['Palatability', 'Use a stated intake/preference protocol and record refusals, texture and missing data for the whole test period', 'One panel result does not establish acceptance across cats or batches'],
+            ['Label and claims', 'Check the destination ingredient name, treatment statement and complete-diet support before writing any claim', 'An ingredient specification or an AAFCO/FEDIAF/FDA reference is not a market approval or therapeutic claim'],
+            ['Next order', 'Confirm repeatable form, analytical basis, packaging protection and lot COA before scaling', 'A successful trial does not guarantee future lots'],
+          ],
+        },
+        links: [
+          { label: 'Read the pet-food formulation pillar', href: '/en/resources/flaxseed-for-pet-food-guide/' },
+          { label: 'See why fiber source matters in pet food', href: '/en/resources/flaxseed-fiber-in-pet-food/' },
+          { label: 'Compare flaxseed oil with ground flaxseed', href: '/en/resources/flaxseed-oil-vs-ground-flaxseed-in-pet-food/' },
+        ],
+      },
     ],
     faqs: [
       {
@@ -343,7 +405,7 @@ export const PETFOOD_ARTICLES_EN: Record<string, ArticleContent> = {
       },
     ],
     related: ['flaxseed-for-pet-food-guide', 'flaxseed-in-dog-food-formulation', 'flaxseed-oil-vs-ground-flaxseed-in-pet-food', 'flaxseed-fiber-in-pet-food'],
-    relatedProducts: ['flaxseed-oil', 'flaxseed-powder-80-mesh'],
+    relatedProducts: ['flaxseed-oil', 'full-fat-flaxseed-powder', 'flaxseed-powder-80-mesh', 'flaxseed-hull-powder'],
     pillar: 'flaxseed-pet-food',
     order: 2,
     sources: [SOURCE_AAFCO, SOURCE_FDA, SOURCE_FEDIAF, SOURCE_MOA],
