@@ -309,6 +309,19 @@ export const EN_STANCES: Record<string, Stance> = {
       "We would pick the application before the product: a kibble line, a dough and a suspension take different forms of the same seed. Start with what the process can handle, then let the mesh or oil decision follow.",
     ],
   },
+
+  "about": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather be judged on what we can document than on a slogan. This page exists so a buyer can see who is behind the site and how the content is produced; if something here cannot be checked, it should not be here.",
+    ],
+  },
+  "editorial": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather show a correction than quietly edit. Every number on this site has a stated basis, and when a source changes we say so instead of leaving the old figure to look current.",
+    ],
+  },
 };
 
 export const ZH_STANCES: Record<string, Stance> = {

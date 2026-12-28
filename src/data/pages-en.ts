@@ -691,6 +691,13 @@ export const EN_PAGES: Record<string, PageContent> = {
         ],
       },
       {
+        heading: 'What an enquiry can and cannot settle',
+        body: [
+          'An enquiry fixes the product family, the application and the destination. It does not fix the values of the lot you will receive: those come from the internal control specification and, for a real shipment, from the certificate of analysis issued against that lot. Keeping the two apart avoids the usual disappointment of a quotation that reads like a guarantee.',
+          'If the form is still open, say so. A buyer who is choosing between 80 and 120 mesh, or between whole-seed and kernel oil, gets a more useful reply from two options with their trade-offs than from a single price.',
+        ],
+      },
+      {
         heading: 'What happens next',
         body: [
           'The enquiry is checked against the product’s supply status and the available documentation. If the product identity is not clear, the first reply should be a clarification, not a price. If the destination requirement is unclear, it should be separated from the China-side quotation.',
