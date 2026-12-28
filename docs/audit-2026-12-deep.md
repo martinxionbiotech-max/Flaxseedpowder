@@ -115,3 +115,10 @@
 `site-audit.py` 自身输出：click depth 0:1 / 1:38 / 2:91 / 3:55；meta 185/185；JSON-LD 页 185/185；`pages with an explicit stance 82/185`（该脚本只计英文措辞）。
 
 剩余：7 个英文法务页 + `/en/`、`/en/contact/`、`/en/corrections/` 无立场（按口径不加）；ZH 同类 13 页；近重复的结构底是共享内控参数表。
+
+
+## Round 4 — 全体补齐（2026-12-28 晚）
+
+- 立场覆盖：**英文 92/92、中文 92/92**（法务页、contact、corrections、首页也补齐；中文三个自定义页 specifications/process/haccp 补 `StanceBlock`）
+- 中文 description 越界清零（`/zh/about` 81→78、`/zh/cookies` 95→79），`site-audit.py` 的 CJK 60–80 规则同步修正（脚本已改为按语言判定）
+- 复测：`description out of range (per-script rule): 0`；EN 中位 1,452 词 / min 729；ZH 中位 213（脚本词）/ 92 min；title / desc / canonical 重复 0
