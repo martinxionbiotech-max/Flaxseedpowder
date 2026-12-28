@@ -302,6 +302,13 @@ export const EN_STANCES: Record<string, Stance> = {
       "We would start a food project from the label, not the specification: what the pack can claim decides whether full-fat, defatted or gum is the right input. Then the numbers, not before.",
     ],
   },
+
+  "applications": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would pick the application before the product: a kibble line, a dough and a suspension take different forms of the same seed. Start with what the process can handle, then let the mesh or oil decision follow.",
+    ],
+  },
 };
 
 export const ZH_STANCES: Record<string, Stance> = {
