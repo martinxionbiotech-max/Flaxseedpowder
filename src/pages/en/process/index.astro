@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import StanceBlock from '../../../components/StanceBlock.astro';
+import { EN_STANCES } from '../../../data/stances';
 import ProcessPage from '../../../components/ProcessPage.astro';
 ---
 <BaseLayout
@@ -15,4 +17,5 @@ import ProcessPage from '../../../components/ProcessPage.astro';
   breadcrumbs={[{ name: 'Home', href: '/en/' }, { name: 'Process routes', href: '/en/process/' }]}
 >
   <ProcessPage lang="en" />
+  <StanceBlock stance={EN_STANCES['process']} lang="en" />
 </BaseLayout>

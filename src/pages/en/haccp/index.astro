@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import StanceBlock from '../../../components/StanceBlock.astro';
+import { EN_STANCES } from '../../../data/stances';
 import HaccpPage from '../../../components/HaccpPage.astro';
 ---
 <BaseLayout
@@ -15,4 +17,5 @@ import HaccpPage from '../../../components/HaccpPage.astro';
   breadcrumbs={[{ name: 'Home', href: '/en/' }, { name: 'HACCP', href: '/en/haccp/' }]}
 >
   <HaccpPage lang="en" />
+  <StanceBlock stance={EN_STANCES['haccp']} lang="en" />
 </BaseLayout>

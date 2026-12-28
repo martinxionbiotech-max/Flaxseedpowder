@@ -265,6 +265,43 @@ export const EN_STANCES: Record<string, Stance> = {
       "A lab result is only as good as the sample it came from. We would rather report the sampling plan than a single number, because the plan is what the buyer can repeat.",
     ],
   },
+
+  "specifications": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would read a specification sheet as a statement of intent, not a result. The 15 sheets share one control frame on purpose: it lets a buyer compare identities line by line, and it makes the columns that differ — oil, ALA, mesh, colour — stand out rather than hide.",
+    ],
+  },
+  "process": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather a buyer see which step makes which identity than memorise product names. Pressing, dehulling and milling each change the specification; once the route is clear, the quote stops being a name and starts being a set of measurable conditions.",
+    ],
+  },
+  "haccp": {
+    heading: 'In our view',
+    paragraphs: [
+      "A HACCP plan is only credible when the CCP logic can be argued from the hazard. We would show the nine core products in one frame and let a buyer challenge the decision at each step, rather than hand over a certificate and ask for trust.",
+    ],
+  },
+  "products": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would not let a product grid stand in for a specification. Each tile here points to a distinct identity and its own sheet; the question to bring is which form your process can actually take, not which one is cheapest per tonne.",
+    ],
+  },
+  "resources": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather be read against our own method than against a headline number. Each note states what it is based on and where it stops; where the industry has no settled answer, we say so instead of filling the gap.",
+    ],
+  },
+  "food-applications": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would start a food project from the label, not the specification: what the pack can claim decides whether full-fat, defatted or gum is the right input. Then the numbers, not before.",
+    ],
+  },
 };
 
 export const ZH_STANCES: Record<string, Stance> = {
