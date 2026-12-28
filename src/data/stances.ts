@@ -204,6 +204,67 @@ export const EN_STANCES: Record<string, Stance> = {
       'We would rather publish a specification with a visible boundary than a precise-looking number without a method. Buyers should ask for the controlled specification and the corresponding lot COA, then check whether the basis and method match. If a supplier cannot produce both, treat that as buying information rather than arguing about the decimal.',
     ],
   },
+
+  "standards": {
+    heading: 'In our view',
+    paragraphs: [
+      "We work from the route first, then the standard: a limit that applies to whole seed does not transfer to hulls or to gum. When a customer sends a specification we check which product identity it was written for before we check the number.",
+    ],
+  },
+  "packaging-logistics": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather change the bag than argue about a rejected lot. Barrier, headspace and container temperature decide whether a lot arrives as it left, and those three are cheaper to fix than a claim.",
+    ],
+  },
+  "quality-assurance": {
+    heading: 'In our view',
+    paragraphs: [
+      "A specification sheet is what we intend to make; a COA is what one lot measured. We keep the two apart in every conversation, because merging them is how buyers end up releasing on paper alone.",
+    ],
+  },
+  "export-supply": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would settle the destination market and its paperwork before the price. A quotation that ignores the import rule is cheap only until the container reaches the port.",
+    ],
+  },
+  "technical-data": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would send the method and the basis with the number. A result without a method is a marketing line, and we would rather the buyer check our figure than trust it.",
+    ],
+  },
+  "product-chain": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would not let a buyer quote a powder as a seed. Each step of the chain — pressing, dehulling, milling — makes a different product with its own specification, and the price follows the step, not the name.",
+    ],
+  },
+  "factory": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather show a buyer the line than describe it. What we would not claim is a certified scope we cannot put in a document; location and process are facts, certificates are not ours to invent.",
+    ],
+  },
+  "manufacturing-quality": {
+    heading: 'In our view',
+    paragraphs: [
+      "Custom milling is an agreement about particle size, moisture and packaging, not a discount on the standard grade. We would write those three into the specification before quoting a custom run.",
+    ],
+  },
+  "certifications": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would only list a certificate with its scope and issuing body. If a document cannot be produced on request, it should not appear on this site, and it does not.",
+    ],
+  },
+  "rnd-lab": {
+    heading: 'In our view',
+    paragraphs: [
+      "A lab result is only as good as the sample it came from. We would rather report the sampling plan than a single number, because the plan is what the buyer can repeat.",
+    ],
+  },
 };
 
 export const ZH_STANCES: Record<string, Stance> = {
