@@ -39,4 +39,28 @@ export const PRODUCT_NOTE: Record<string, ProductNote> = {
     en: 'Hull powder suits low-dose fibre addition where a flake would not disperse. Ask the mesh and run a simple hydration check at your dose — that answers more than the sheet does. Keep it as its own line item: it is a different identity from whole hulls, and quoting it on the hulls sheet will misstate the particle form.',
     zh: '壳粉适合低添加量的纤维补充，尤其是片状壳分散不开的时候。问清目数，在你的添加量下做一次简单的水化试验——比看规格书有用。把它单独列项：它与整壳是两个身份，按壳的规格书报壳粉会把粒径形态说错。',
   },
+  'flaxseed-kernel': {
+    en: 'Buy the kernel when you want the seed without its fibrous coat — for a smoother flour, a lighter colour, or as the feedstock for kernel oil. Ask how the hull was separated and whether the lot is whole or broken kernel: that record is the identity. Compare it with whole seed by yield, not by price per tonne.',
+    zh: '想要去掉纤维外皮的籽时就买籽仁——做更细腻的粉、更浅的颜色，或作为压榨籽仁油的原料。要问清壳是怎么分离的、这批是完整仁还是碎仁：那份记录就是身份。和整籽比的时候看出成率，不要比每吨单价。',
+  },
+  'full-fat-flaxseed-powder': {
+    en: 'This is the default when the buyer wants the whole seed in a powder: oil retained, nothing removed. It suits bakery premixes, toppers and supplements. Ask for moisture and the peroxide figure, and plan storage for an oil-bearing powder. Do not compare it on price alone with defatted powder — different products.',
+    zh: '买方想要整籽的粉末形态时就选它：油保留、什么都没去掉。适合烘焙预拌、顶料和补充剂。要水分与过氧化值，并按含油粉体来安排储存。不要单拿价格去和脱脂粉比——不是同一种产品。',
+  },
+  'defatted-flaxseed-powder': {
+    en: 'Choose it when the formulation needs protein and fibre but not the oil — a low-fat bake, a protein-forward recipe, a binder where free oil would cut shelf life. Ask which extraction route was used and whether residual oil is on the sheet. Never substitute it for full-fat powder by weight: the label nutrition changes.',
+    zh: '配方需要蛋白和纤维、不需要油时选它——低脂烘焙、蛋白导向的配方，或游离油会缩短保质期的黏结体系。要问清提取路线、规格书上有没有残油。不要按重量当全脂粉替代：标签营养会变。',
+  },
+  'flaxseed-cake': {
+    en: 'Cake is the pressed solid: more oil than defatted powder, less than whole seed, at a lower price than either. Ask for residual oil and press route, and whether the lot is sold as-is or to be milled. In feed it is bought for protein, fibre and leftover energy — confirm which of those you are paying for.',
+    zh: '饼是压榨后的固体：油比脱脂粉多、比整籽少，价格比两者都低。要残油数字和压榨路线，并确认是原样卖还是要再磨。饲料里买的是蛋白、纤维和剩下的能量——确认你到底在为什么付钱。',
+  },
+  'flaxseed-cake-powder': {
+    en: 'Milled cake: same origin as the cake, but now the particle size is the product. Feed mills order it because it disperses in a mixer. Ask the mesh and whether the lot came from one press run or a blend — a blend can hide residual-oil variation. If you need a guaranteed low oil figure, do not assume it; cake powder is pressed, not specified, to a number.',
+    zh: '磨细的饼：和饼同源，但粒径成了产品本身。饲料厂下它是因为它在混合机里分散得开。要目数，并问是单次压榨磨的还是拼配的——拼配会掩盖残油波动。要一个确定很低的含油量就别想当然：饼粉是压榨出来的，不是按数字做出来的。',
+  },
+  'flaxseed-gum': {
+    en: 'Gum is bought for what it does to water — thickening, stabilising, holding moisture — not for oil or protein. Ask for extraction route, viscosity spec and microbiological limits first. Check the destination\'s regulatory category before assuming food or feed: the same powder can be a thickener in one market and a novel ingredient in another.',
+    zh: '买胶是为了它对水的作用——增稠、稳定、持水——不是为油或蛋白。先要提取路线、黏度指标与微生物限值。先确认目的国的法规归类再假定食品或饲料：同一份粉在一个市场是增稠剂，在另一个市场可能是新原料。',
+  },
 };
