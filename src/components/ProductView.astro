@@ -7,6 +7,7 @@ import { PRODUCT_READING } from '../data/productReading';
 import { PRODUCT_FAQS, PRODUCT_OIL_STATUS } from '../data/productDetails';
 import { productStatusLabel } from '../data/productMaster';
 import { getSpecification } from '../data/specifications';
+import { PRODUCT_NOTE } from '../data/productNote';
 import { PRICE_RANGE, SPEC_COMMERCIAL } from '../data/specifications';
 import { EN_ARTICLES } from '../data/articles-en';
 import { ZH_ARTICLES } from '../data/articles-zh';
@@ -138,6 +139,7 @@ const detailNotes: Record<string, { en: string; zh: string }> = {
     zh: '亚麻籽胶是功能性组分，不是带一个通用黏度值的即用增稠剂。浓度、温度和测定方法是结果的一部分；食品或宠物食品用途还需要对应的微生物和纯度文件。',
   },
 };
+const productNote = PRODUCT_NOTE[product.slug];
 const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
   ? { en: product.identityCaution, zh: product.identityCautionZh ?? product.identityCaution }
   : undefined);
@@ -332,6 +334,13 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
       <section class="content-section">
         <h2>{isZh ? '这个形态的边界' : 'What this form is not'}</h2>
         <p>{isZh ? boundaryNote.zh : boundaryNote.en}</p>
+      </section>
+    )}
+
+    {productNote && (
+      <section class="content-section">
+        <h2>{isZh ? '什么时候选它，什么时候别选' : 'When to choose it — and when not to'}</h2>
+        <p>{isZh ? productNote.zh : productNote.en}</p>
       </section>
     )}
 
