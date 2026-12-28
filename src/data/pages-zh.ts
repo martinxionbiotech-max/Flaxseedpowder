@@ -2,7 +2,7 @@ import type { PageContent } from './types';
 
 export const ZH_PAGES: Record<string, PageContent> = {
   home: {
-    title: 'DINWEYS | 中国亚麻籽原料生产商与供应商',
+    title: 'DINWEYS | 中国亚麻籽原料生产商与供应商：粉、饼、油、胶',
     description:
       'DINWEYS 在中国生产 15 个亚麻籽原料身份，涵盖整粒籽、40/80/120 目全脂粉、皮壳、饼、油、胶、籽仁与饼研磨粉，面向宠物食品与食品级评估。',
     h1: '专业宠物食品加工用亚麻籽原料制造商',
@@ -110,7 +110,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   products: {
-    title: '亚麻籽产品与全产业链 | DINWEYS',
+    title: '亚麻籽产品与全产业链：从整籽到粉、饼、油与胶 | DINWEYS',
     description:
       'DINWEYS 亚麻籽产品共 15 个身份：整粒籽、40/80/120 目全脂粉、皮壳、饼、油、胶、籽仁和饼研磨粉，分别对应不同起始组分、规格与采购问题。',
     h1: '覆盖亚麻籽全产业链的产品目录',
@@ -188,7 +188,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'product-chain': {
-    title: '亚麻籽全产业链 | DINWEYS',
+    title: '亚麻籽全产业链：种植、压榨、研磨与包装环节 | DINWEYS',
     description:
       '从整粒亚麻籽到油、饼、籽仁、皮壳、胶与粉体：DINWEYS 梳理三条加工链、现有产品页、家族页与已有内控规格的延伸身份。',
     h1: '亚麻籽全产业链：每个身份都从起始组分开始',
@@ -276,7 +276,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   applications: {
-    title: '宠物食品用亚麻籽原料 | DINWEYS',
+    title: '宠物食品用亚麻籽原料：粉、油、壳与胶的选择 | DINWEYS',
     description:
       '亚麻籽原料在干粮、湿粮、零食、烘焙和食品配方中的选择思路：先看形态、目数、油脂与纤维角色，再讨论添加；每个形态分开写，不提供通用比例。',
     h1: '宠物食品用亚麻籽原料',
@@ -351,7 +351,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'manufacturing-quality': {
-    title: '亚麻籽加工生产商 | DINWEYS',
+    title: '亚麻籽加工生产商：代工、定制目数与包装能力 | DINWEYS',
     description:
       '走进 2 万平方米、308 名员工的亚麻籽工厂：15 个产品身份（11 项核心、3 项产业链延伸）的工艺路线、质量控制、研发实验室与认证边界。',
     h1: '中国的亚麻籽加工生产商',
@@ -444,7 +444,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'export-supply': {
-    title: '中国亚麻籽原料出口商 | DINWEYS',
+    title: '中国亚麻籽原料出口商：单证、装柜与目的国准入 | DINWEYS',
     description:
       '亚麻籽原料出口询盘的准备顺序：产品身份、目的国与进口商、出口路线、单证、包装和贸易条件，避免把单证清单写成每单必然，逐项说明适用条件。',
     h1: '中国亚麻籽原料出口商',
@@ -525,7 +525,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   about: {
-    title: '关于 DINWEYS | 亚麻籽工厂',
+    title: '关于 DINWEYS | 张家口亚麻籽原料工厂、团队与供应能力',
     description:
       'DINWEYS 是张家口鼎维生物科技有限公司旗下亚麻籽品牌：2 万平方米工厂、308 名员工、研发部门与实验室、ISO 体系认证、食品与饲料生产许可证及海关备案。',
     h1: '张家口亚麻籽工厂：把产品、工艺和质量放在同一处',
@@ -606,7 +606,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
 
 
   resources: {
-    title: '亚麻籽原料采购笔记',
+    title: '亚麻籽原料采购笔记：粉体、COA、饼粕与宠粮',
     description:
       '按支柱组织的亚麻籽采购笔记：粉体与目数，质量与 COA，中国采购，饼、粕与油，宠物食品，以及壳、胶、籽仁与仁油组分，六组按采购决策顺序排列。',
     h1: '亚麻籽原料采购笔记',
@@ -671,7 +671,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   contact: {
-    title: '联系 DINWEYS | 亚麻籽原料询盘',
+    title: '联系 DINWEYS | 发亚麻籽原料询盘：规格、数量与目的国',
     description:
       '准备 DINWEYS 亚麻籽原料询盘：产品形态、应用、数量、目的国和所需资料。先把这些信息写清，再进入规格与报价讨论；信息越具体，回复越快。',
     h1: '把产品形态和目的国说清楚，再谈报价',
@@ -749,7 +749,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'quality-assurance': {
-    title: '亚麻籽原料质量保证与文件',
+    title: '亚麻籽原料质量保证与文件：规格书、COA 与留样',
     description:
       '如何阅读亚麻籽原料的质量文件：原料、过程控制、成品检测、批次记录，以及一张证书或 COA 不能证明的事情；本站不发布虚构认证。',
     h1: '质量文件不是一张证书，而是一条证据链',
@@ -826,7 +826,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'packaging-logistics': {
-    title: '亚麻籽原料包装与物流',
+    title: '亚麻籽原料包装与物流：25 公斤、托盘与装柜',
     description:
       '亚麻籽原料包装与物流：标准 25 公斤食品级包装、OEM 选项、阻隔要求、托盘、装柜和储存安排，以及到货后的验收要点与异常处理。',
     h1: '包装从产品出发，标准从 25 公斤开始',
@@ -907,7 +907,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'technical-data': {
-    title: '亚麻籽技术资料与 COA 申请',
+    title: '亚麻籽技术资料与 COA 申请：规格书、检测与样品',
     description:
       '如何申请和比较亚麻籽 TDS、规格书与 COA：三类文件分别回答什么，邮件申请要写哪些信息，以及本站页面上不提供哪些资料。',
     h1: 'TDS、规格书、COA，分别解决什么问题',
@@ -994,7 +994,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'food-applications': {
-    title: '食品级亚麻籽原料',
+    title: '食品级亚麻籽原料：整籽、粉、油与胶的合规路径',
     description:
       'DINWEYS 食品级亚麻籽原料：棕色/黄金亚麻籽、40/80/120 目粉、亚麻籽皮、饼、油和胶。食品用途报价前要核对哪些文件与边界。',
     h1: '食品级是一个使用场景，不是一张万能证书',
@@ -1071,7 +1071,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   standards: {
-    title: '亚麻籽产品标准与合规路径',
+    title: '亚麻籽产品标准与合规路径：国标、药典与目的国规则',
     description:
       '按产品梳理中国亚麻籽标准：亚麻籽、40/80/120 目粉、皮、饼、油和胶分别对应 GB、LS/T、NY/T 的哪些要求，以及哪些只是行业标准。',
     h1: '哪个产品，适用哪一类标准？',
@@ -1157,7 +1157,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   factory: {
-    title: '张家口亚麻籽工厂',
+    title: '张家口亚麻籽工厂：位置、产线与可参观环节',
     description:
       '走进 DINWEYS 张家口亚麻籽工厂：2 万平方米厂区、4,000 平方米加工线、308 名员工，覆盖清理、脱壳、研磨、压榨和包装。',
     h1: '走进 2 万平方米亚麻籽工厂',
@@ -1252,7 +1252,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   certifications: {
-    title: '认证、许可证与海关备案',
+    title: '认证、许可证与海关备案：范围与可核验文件',
     description:
       'DINWEYS 公司资质：ISO 体系认证、食品生产许可证、饲料生产许可证、中国海关备案、统一社会信用代码与法定主体信息。',
     h1: '认证、许可证与海关备案',
@@ -1346,7 +1346,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   'rnd-lab': {
-    title: '亚麻籽研发与实验室',
+    title: '亚麻籽研发与实验室：检测项目、方法与设备',
     description:
       'DINWEYS 研发与实验室：15 名以上技术专家、3 名博士级专家，支持产品开发、工艺优化、应用试验和亚麻籽质量问题的根因分析。',
     h1: '产品背后的研发与实验室',
@@ -1419,7 +1419,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   editorial: {
-    title: '编辑标准与更正政策',
+    title: '编辑标准与更正政策：作者、来源与更正流程',
     description:
       'DINWEYS 如何研究、撰写、审核和更正亚麻籽内容：技术作者、标准引用、产品数据分层与更正流程，每条更正都会留下公开记录。',
     h1: 'DINWEYS 如何研究和审核内容',
@@ -1484,7 +1484,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   methodology: {
-    title: 'DINWEYS 如何描述亚麻籽数据',
+    title: 'DINWEYS 如何描述亚麻籽数据：口径、基准与边界说明',
     description:
       'DINWEYS 亚麻籽数据方法：标准限值、公司规格与批次 COA 各说明什么、不能说明什么，以及买方如何复现或质疑一个数值。',
     h1: '我们如何描述亚麻籽数据',
@@ -1576,7 +1576,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   corrections: {
-    title: '更正与内容更新',
+    title: '更正与内容更新：公开日志、日期与影响范围',
     description:
       'DINWEYS 更正政策：如何报告标准、产品声称或公司事实中的错误，响应时限，以及公开更正日志的更新方式与时间点，并说明由谁复核。',
     h1: '更正与内容更新',

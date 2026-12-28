@@ -4,7 +4,7 @@ const UPDATED = '2026-12-06';
 
 export const LEGAL_ZH: Record<string, PageContent> = {
   privacy: {
-    title: '隐私政策',
+    title: '隐私政策 — 询盘资料的收集、处理与保存',
     description:
       'DINWEYS 隐私政策：说明静态企业网站实际处理的访问与邮件数据、处理目的与法律依据、保存期限、共享与跨境安排、安全措施以及个人权利行使方式。',
     h1: '隐私政策',
@@ -124,7 +124,7 @@ export const LEGAL_ZH: Record<string, PageContent> = {
   },
 
   terms: {
-    title: '使用条款',
+    title: '使用条款 — 报价、交付与站内内容的使用',
     description:
       'DINWEYS 企业网站使用条款：说明网站的信息性质、报价与合同边界、规格与 COA、标准引用、允许使用、知识产权、责任限制和中国法律适用。',
     h1: '使用条款',
@@ -256,7 +256,7 @@ export const LEGAL_ZH: Record<string, PageContent> = {
   },
 
   cookies: {
-    title: 'Cookie 政策',
+    title: 'Cookie 政策 — 统计、广告与本地存储',
     description:
       'chinaflaxseed.com 的 Cookie 政策：说明本站不使用第一方统计或广告 Cookie，以及 Cloudflare 托管与安全服务可能设置的必要 Cookie 和浏览器控制方式。',
     h1: 'Cookie 政策',
@@ -329,7 +329,7 @@ export const LEGAL_ZH: Record<string, PageContent> = {
   },
 
   accessibility: {
-    title: '无障碍声明',
+    title: '无障碍声明 — 可访问性、改进计划与反馈',
     description:
       'chinaflaxseed.com 无障碍声明：说明 WCAG 2.2 AA 目标、已实施的语义结构与键盘支持、已知限制、反馈渠道、响应时限和复核日期。',
     h1: '无障碍声明',
@@ -394,7 +394,7 @@ export const LEGAL_ZH: Record<string, PageContent> = {
   },
 
   disclaimer: {
-    title: '免责声明',
+    title: '免责声明 — 技术数据、使用边界与责任限制',
     description:
       'DINWEYS 产品与技术资料免责声明：本站信息不构成专业意见、COA 或保证，不能替代目的地市场核查、法规确认和买方自身风险评估。',
     h1: '免责声明',
@@ -479,7 +479,7 @@ export const LEGAL_ZH: Record<string, PageContent> = {
   },
 
   compliance: {
-    title: '监管合规',
+    title: '监管合规 — 适用法规、海关备案与核查路径',
     description:
       '面向亚麻籽原料买方的监管合规说明：食品、饲料与食品添加剂路径，中国标准引用，许可证范围，出口文件、污染物、可追溯性和买方责任。',
     h1: '监管合规',
@@ -596,7 +596,7 @@ export const LEGAL_ZH: Record<string, PageContent> = {
   },
 
   declarations: {
-    title: '声明',
+    title: '声明 — 适用范围、产品声称与限制条件说明',
     description:
       'DINWEYS 声明页：汇总公司核验、产品标准、证书与许可、包装、MOQ、保质期、原产地、可提供文件以及本站不作出的声称。',
     h1: '声明',
