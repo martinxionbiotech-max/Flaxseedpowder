@@ -49,6 +49,7 @@ const faqPages = nodes.filter(({ node }) => isType(node, 'FAQPage'));
 
 check(parseErrors.length === 0, `JSON-LD parse errors: ${parseErrors.join(' | ')}`);
 check(products.length === 30, `expected 30 Product nodes, found ${products.length}`);
+// 182 = 185 pages minus the three root pages (/, /en/, /zh/). The roots sit at the top of the hierarchy, so they intentionally emit no BreadcrumbList; the >=2 item rule below is what keeps a one-item trail from being shipped.
 check(breadcrumbs.length === 182, `expected 182 BreadcrumbList nodes, found ${breadcrumbs.length}`);
 check(websites.length === 185, `expected 185 WebSite nodes, found ${websites.length}`);
 check(faqPages.length === 94, `expected 94 FAQPage nodes, found ${faqPages.length}`);

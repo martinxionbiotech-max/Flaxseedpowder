@@ -52,3 +52,10 @@ Two ways forward:
 2. **Per-identity narrative** — add a 120–180 word "identity" section per spec page (what changes in milling, dosing, labelling, sample handling for that mesh/colour/hull fraction). 15 identities × 2 languages = 30 sections; this is writing work, not a template change.
 
 No edits made yet. Recommendation: do option 2 for the 8 classes that share a factory (brown/golden; 40/80/120 mesh; oil/kernel-oil; hull/hull-powder), leaving the rest.
+
+
+## Breadcrumb policy for the three root pages (2026-12-28)
+
+`/`, `/en/` and `/zh/` emit no BreadcrumbList (182 of 185 pages do). Decision: leave it that way rather than relax the `>= 2 items` gate in `scripts/verify-schema.mjs`.
+
+Reason: a one-item BreadcrumbList (only "Home") is not eligible for a breadcrumb rich result and is ignored by Google; it would add JSON-LD with no user-visible gain while weakening the gate that catches truncated trails.
