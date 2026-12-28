@@ -278,7 +278,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   applications: {
     title: '宠物食品用亚麻籽原料 | DINWEYS',
     description:
-      '亚麻籽原料在干粮、湿粮、零食、烘焙和食品配方中的选择思路：先看形态、目数、油脂与纤维角色，再讨论添加，不提供通用比例。',
+      '亚麻籽原料在干粮、湿粮、零食、烘焙和食品配方中的选择思路：先看形态、目数、油脂与纤维角色，再讨论添加；每个形态分开写，不提供通用比例。',
     h1: '宠物食品用亚麻籽原料',
     eyebrow: '应用领域 · 中国亚麻籽原料',
     intro:
@@ -446,7 +446,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   'export-supply': {
     title: '中国亚麻籽原料出口商 | DINWEYS',
     description:
-      '亚麻籽原料出口询盘的准备顺序：产品身份、目的国与进口商、出口路线、单证、包装和贸易条件，避免把单证清单写成每单必然。',
+      '亚麻籽原料出口询盘的准备顺序：产品身份、目的国与进口商、出口路线、单证、包装和贸易条件，避免把单证清单写成每单必然，逐项说明适用条件。',
     h1: '中国亚麻籽原料出口商',
     eyebrow: '出口供应 · 中国亚麻籽原料',
     intro:
@@ -673,7 +673,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   contact: {
     title: '联系 DINWEYS | 亚麻籽原料询盘',
     description:
-      '准备 DINWEYS 亚麻籽原料询盘：产品形态、应用、数量、目的国和所需资料。先把这些信息写清，再进入规格与报价讨论。',
+      '准备 DINWEYS 亚麻籽原料询盘：产品形态、应用、数量、目的国和所需资料。先把这些信息写清，再进入规格与报价讨论；信息越具体，回复越快。',
     h1: '把产品形态和目的国说清楚，再谈报价',
     eyebrow: '联系 / 询盘',
     intro:
@@ -828,7 +828,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   'packaging-logistics': {
     title: '亚麻籽原料包装与物流',
     description:
-      '亚麻籽原料包装与物流：标准 25 公斤食品级包装、OEM 选项、阻隔要求、托盘、装柜和储存安排。',
+      '亚麻籽原料包装与物流：标准 25 公斤食品级包装、OEM 选项、阻隔要求、托盘、装柜和储存安排，以及到货后的验收要点与异常处理。',
     h1: '包装从产品出发，标准从 25 公斤开始',
     eyebrow: '包装与物流',
     intro:
@@ -1421,7 +1421,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   editorial: {
     title: '编辑标准与更正政策',
     description:
-      'DINWEYS 如何研究、撰写、审核和更正亚麻籽内容：技术作者、标准引用、产品数据分层与更正流程。',
+      'DINWEYS 如何研究、撰写、审核和更正亚麻籽内容：技术作者、标准引用、产品数据分层与更正流程，每条更正都会留下公开记录。',
     h1: 'DINWEYS 如何研究和审核内容',
     eyebrow: '编辑标准',
     intro:
@@ -1578,7 +1578,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   corrections: {
     title: '更正与内容更新',
     description:
-      'DINWEYS 更正政策：如何报告标准、产品声称或公司事实中的错误，响应时限，以及公开更正日志。',
+      'DINWEYS 更正政策：如何报告标准、产品声称或公司事实中的错误，响应时限，以及公开更正日志的更新方式与时间点。',
     h1: '更正与内容更新',
     eyebrow: '更正',
     intro:
