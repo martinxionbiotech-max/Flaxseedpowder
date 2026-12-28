@@ -532,6 +532,13 @@ export const EN_PAGES: Record<string, PageContent> = {
       'DINWEYS is the flaxseed ingredient brand of Zhangjiakou Dingwei Biotechnology Co., Ltd. The company operates a 20,000 m² manufacturing site in Zhangjiakou, Hebei, with 308 employees, a dedicated R&D department and laboratory, and integrated flaxseed processing lines.',
     sections: [
       {
+        heading: 'How company facts are stated',
+        body: [
+          'The figures on this page are the ones a buyer can ask to verify: location, floor area, staff count and registration numbers. Where a claim depends on a document, we name the document rather than describing it in adjectives.',
+          'We would not put a certificate number on the site that we cannot produce a scan for. If a scope is pending or restricted, the wording says so.',
+        ],
+      },
+      {
         heading: 'Company at a glance',
         body: ['These are the company facts we use across the site. Certificate numbers and scope are available for buyer verification.'],
         table: {
@@ -1360,6 +1367,13 @@ export const EN_PAGES: Record<string, PageContent> = {
       'The R&D department and laboratory support product development and continuous process optimization. The team works across product form, particle size, oil exposure, application fit and the quality questions that come back from customers.',
     sections: [
       {
+        heading: 'What the lab can and cannot tell a buyer',
+        body: [
+          'A laboratory result describes the sample that was submitted, not the lot that will ship. We would rather show the sampling step than a single number, because a buyer who knows how the sample was taken can judge whether a result is worth quoting in a contract.',
+          'Where a method is not standardised for flaxseed fractions, the report should say so. A method name copied from a different matrix is how two laboratories end up reporting figures that cannot be compared.',
+        ],
+      },
+      {
         heading: 'The technical team',
         body: [
           'The company’s technical team includes 15+ experts, with 3 doctoral-level specialists. The team sits alongside production and quality rather than in a separate sales function.',
@@ -1432,6 +1446,13 @@ export const EN_PAGES: Record<string, PageContent> = {
     intro:
       'DINWEYS publishes technical buying notes, product specifications and standards maps. This page explains who writes them, which sources are used, how product data is separated from marketing copy, and how corrections are handled.',
     sections: [
+      {
+        heading: 'How an article is changed after publication',
+        body: [
+          'When a figure moves, the old one is not deleted quietly: the page keeps the date of the change, and the correction log records what was wrong and what replaced it.',
+          'We would rather a buyer find a visible correction than a silent edit. A site that never corrects is usually a site that never checks.',
+        ],
+      },
       {
         heading: 'Who writes and reviews',
         body: [
@@ -1591,6 +1612,13 @@ export const EN_PAGES: Record<string, PageContent> = {
     intro:
       'Technical pages go stale when a standard is replaced, a specification is revised or a company fact changes. This page defines how DINWEYS corrects, clarifies, updates or retracts published content, and how to report a problem.',
     sections: [
+      {
+        heading: 'What counts as a correction',
+        body: [
+          'We treat a correction as a change to a statement of fact: a number, a standard reference, a company detail or a method name. Reformatting a table or tightening a sentence is not logged.',
+          'If a reader reports an error, the page is checked against its source before anything changes. Where the source cannot be produced, the sentence goes.',
+        ],
+      },
       {
         heading: 'Four kinds of change',
         body: ['Not every edit is a correction. The label matters because it tells the reader whether the original statement was wrong, incomplete, outdated or withdrawn.'],
