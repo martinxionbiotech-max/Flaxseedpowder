@@ -527,7 +527,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   about: {
     title: '关于 DINWEYS | 张家口亚麻籽原料工厂、团队与供应能力',
     description:
-      'DINWEYS 是张家口鼎维生物科技有限公司旗下亚麻籽品牌：2 万平方米工厂、308 名员工、研发部门与实验室、ISO 体系认证、食品与饲料生产许可证及海关备案。',
+      'DINWEYS 是张家口鼎维生物科技有限公司旗下亚麻籽品牌：2 万平方米工厂、308 名员工、研发部门与实验室、ISO 认证、食品与饲料生产许可证及海关备案。',
     h1: '张家口亚麻籽工厂：把产品、工艺和质量放在同一处',
     eyebrow: '关于 DINWEYS',
     intro:

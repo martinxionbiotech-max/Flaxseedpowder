@@ -258,7 +258,7 @@ export const LEGAL_ZH: Record<string, PageContent> = {
   cookies: {
     title: 'Cookie 政策 — 统计、广告与本地存储',
     description:
-      'chinaflaxseed.com 的 Cookie 政策：说明本站不使用第一方统计或广告 Cookie，以及 Cloudflare 托管与安全服务可能设置的必要 Cookie 和浏览器控制方式。',
+      'chinaflaxseed.com Cookie 政策：本站不用统计或广告 Cookie；Cloudflare 可能设置必要 Cookie，文中说明控制方式。',
     h1: 'Cookie 政策',
     eyebrow: '法律与合规',
     intro:
