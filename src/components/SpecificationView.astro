@@ -5,7 +5,7 @@ import { SPEC_NOTES } from '../data/specNotes';
 import { SPEC_RELEASE } from '../data/specRelease';
 import { SPEC_DIFFERENTIATION } from '../data/specDifferentiation';
 import { SPEC_IDENTITY } from '../data/specIdentity';
-import { SPEC_STANCE_EN } from '../data/specStance';
+import { SPEC_STANCE_EN, SPEC_STANCE_ZH } from '../data/specStance';
 import { SPEC_COMMERCIAL } from '../data/specifications';
 import ReferenceLinks from './ReferenceLinks.astro';
 interface Props { spec: Specification; lang: Lang }
@@ -22,7 +22,7 @@ const note = SPEC_NOTES[spec.slug];
 const releaseChecks = SPEC_RELEASE[spec.slug];
 const reviewNotes = SPEC_DIFFERENTIATION[spec.slug];
 const identityNote = SPEC_IDENTITY[spec.slug];
-const specStance = SPEC_STANCE_EN[spec.slug];
+const specStance = isZh ? SPEC_STANCE_ZH[spec.slug] : SPEC_STANCE_EN[spec.slug];
 const standardCodes = spec.standard.match(/(?:GB(?:\/T)?|LS\/T|NY\/T)\s*\d+(?:\.\d+)?(?:-\d{4})?/g) || [spec.standard];
 const versionLabel = spec.version;
 ---
@@ -92,7 +92,7 @@ const versionLabel = spec.version;
       </section>
     )}
 
-    {!isZh && specStance && (
+    {specStance && (
       <section class="content-section">
         <h2>{specStance.heading}</h2>
         {specStance.paragraphs.map((para) => <p>{para}</p>)}

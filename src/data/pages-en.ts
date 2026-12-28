@@ -721,6 +721,13 @@ export const EN_PAGES: Record<string, PageContent> = {
         },
       },
       {
+        heading: 'How the quotation is built',
+        body: [
+          'A quotation is written against the product identity, the packaging and the Incoterm you name. It states the specification it assumes and the documents that will travel with the shipment, so that a comparison between two suppliers is a comparison of the same scope.',
+          'If the brief changes afterwards — a different mesh, a different port, an extra certificate — expect the price to move. That is not a negotiating position; it follows from the fact that a different specification is a different product.',
+        ],
+      },
+      {
         heading: 'Company contact',
         body: ['Use the direct contact channel below. The site does not use a form and does not collect personal data.'],
         table: {
@@ -1366,6 +1373,14 @@ export const EN_PAGES: Record<string, PageContent> = {
     intro:
       'The R&D department and laboratory support product development and continuous process optimization. The team works across product form, particle size, oil exposure, application fit and the quality questions that come back from customers.',
     sections: [
+      {
+        heading: 'Where the lab stops and the line starts',
+        body: [
+          'A bench result can tell you what a sample does. It cannot tell you what a production run will do at your throughput, in your climate and after six weeks at sea. That is what a trial run is for: the same specification, measured again on the line.',
+          'We keep those two conversations separate on purpose. A buyer who asks only for a lab report and never for a trial run is testing a sample; a buyer who asks for both is qualifying a supplier.',
+        ],
+      },
+
       {
         heading: 'What the lab can and cannot tell a buyer',
         body: [
