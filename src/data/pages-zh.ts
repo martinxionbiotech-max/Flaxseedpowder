@@ -608,7 +608,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   resources: {
     title: '亚麻籽原料采购笔记',
     description:
-      '按支柱组织的亚麻籽采购笔记：粉体与目数，质量与 COA，中国采购，饼、粕与油，宠物食品，以及壳、胶、籽仁与仁油组分。',
+      '按支柱组织的亚麻籽采购笔记：粉体与目数，质量与 COA，中国采购，饼、粕与油，宠物食品，以及壳、胶、籽仁与仁油组分，六组按采购决策顺序排列。',
     h1: '亚麻籽原料采购笔记',
     eyebrow: '行业知识',
     intro:
@@ -1578,7 +1578,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   corrections: {
     title: '更正与内容更新',
     description:
-      'DINWEYS 更正政策：如何报告标准、产品声称或公司事实中的错误，响应时限，以及公开更正日志的更新方式与时间点。',
+      'DINWEYS 更正政策：如何报告标准、产品声称或公司事实中的错误，响应时限，以及公开更正日志的更新方式与时间点，并说明由谁复核。',
     h1: '更正与内容更新',
     eyebrow: '更正',
     intro:

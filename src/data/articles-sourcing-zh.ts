@@ -34,7 +34,7 @@ export const SOURCING_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'china-flaxseed-sourcing-guide',
     title: '中国亚麻籽采购：供应商审核指南',
     description:
-      '按需求定义、文件预审、样品与规格对齐、工厂工艺证据、商务发运条件五个阶段审核中国亚麻籽供应商，并核对同一产品身份。',
+      '按需求定义、文件预审、样品与规格对齐、工厂工艺证据、商务发运条件五个阶段审核中国亚麻籽供应商，并核对同一产品身份。每一阶段都给出要看的文件和问法。',
     h1: '中国亚麻籽采购：供应商审核指南',
     eyebrow: '支柱指南',
     intro:
@@ -284,7 +284,7 @@ export const SOURCING_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-factory-audit-questions',
     title: '亚麻籽工厂审核问题',
     description:
-      '按接收、清理、脱壳、研磨或压榨、筛分、金属探测、包装、仓储和留样走线审核亚麻籽工厂，并区分记录、参观和销售说法。',
+      '按接收、清理、脱壳、研磨或压榨、筛分、金属探测、包装、仓储和留样走线审核亚麻籽工厂，并区分记录、参观和销售说法。问题按产线顺序排列，可直接带去验厂。',
     h1: '亚麻籽工厂审核问题',
     eyebrow: '采购章节',
     intro:
@@ -372,7 +372,7 @@ export const SOURCING_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-moq-packaging-lead-time',
     title: '亚麻籽 MOQ、包装与交期',
     description:
-      '把亚麻籽 MOQ、包装与交期作为同一套商务条件核对，并用明确标注的示意算术比较包装和运输的经手负担，不虚构价格。',
+      '把亚麻籽 MOQ、包装与交期作为同一套商务条件核对，并用明确标注的示意算术比较包装和运输的经手负担，不虚构价格。附示意算术示例。',
     h1: '亚麻籽 MOQ、包装与交期',
     eyebrow: '采购章节',
     intro:

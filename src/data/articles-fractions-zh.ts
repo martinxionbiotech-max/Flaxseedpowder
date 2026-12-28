@@ -50,7 +50,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-fractions-guide',
     title: '亚麻籽组分：壳、胶与籽仁',
     description:
-      '按起始物料、分离路线、物理形态和规格定义，比较亚麻籽壳、壳粉、胶、籽仁与仁油，避免只凭名称采购。',
+      '按起始物料、分离路线、物理形态和规格定义，比较亚麻籽壳、壳粉、胶、籽仁与仁油，避免只凭名称采购。附五类组分的规格对照表。',
     h1: '亚麻籽组分：壳、胶与籽仁',
     eyebrow: '支柱指南',
     intro:
@@ -190,7 +190,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-hulls-fiber-specification',
     title: '亚麻籽壳：纤维与规格',
     description:
-      '亚麻籽壳、壳粉与全籽粉是不同身份。采购时核对分离路线、纤维基准、粒径方法与外来物控制，不把名称当作纤维保证。',
+      '亚麻籽壳、壳粉与全籽粉是不同身份。采购时核对分离路线、纤维基准、粒径方法与外来物控制，不把名称当作纤维保证。附取样与外来物检查要点。',
     h1: '亚麻籽壳：纤维与规格',
     eyebrow: '组分规格',
     intro:
@@ -283,7 +283,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-gum-viscosity-grade',
     title: '亚麻籽胶：黏度、等级与功能',
     description:
-      '比较亚麻籽胶的提取身份、黏度条件、纯度、微生物与食品添加剂路径。黏度数值必须连同浓度、温度和测量方法一起核对。',
+      '比较亚麻籽胶的提取身份、黏度条件、纯度、微生物与食品添加剂路径。黏度数值必须连同浓度、温度和测量方法一起核对。附黏度核对清单。',
     h1: '亚麻籽胶：黏度、等级与功能',
     eyebrow: '组分功能',
     intro:
@@ -385,7 +385,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-kernel-vs-whole-seed',
     title: '亚麻籽仁与整粒亚麻籽',
     description:
-      '整粒亚麻籽与脱壳籽仁在身份、残壳、碎仁、油脂基准和得率上不同。采购应同时比较组分、工艺和检测方法。',
+      '整粒亚麻籽与脱壳籽仁在身份、残壳、碎仁、油脂基准和得率上不同。采购应同时比较组分、工艺和检测方法。附出成率与残壳的算法示例。',
     h1: '亚麻籽仁与整粒亚麻籽',
     eyebrow: '组分身份',
     intro:
@@ -479,7 +479,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-kernel-oil-vs-seed-oil',
     title: '亚麻籽仁油与全籽油',
     description:
-      '仁油与全籽油从不同组分和工艺开始。比较起始物料、提取精制、AV、PV、ALA、水分、杂质与放行规格，不用名称替代证据。',
+      '仁油与全籽油从不同组分和工艺开始。比较起始物料、提取精制、AV、PV、ALA、水分、杂质与放行规格，不用名称替代证据。附两份规格书应逐项对比的字段。',
     h1: '亚麻籽仁油与全籽油',
     eyebrow: '油品规格',
     intro:
@@ -571,7 +571,7 @@ export const FRACTIONS_ARTICLES_ZH: Record<string, ArticleContent> = {
     slug: 'flaxseed-hull-powder-vs-hulls',
     title: '亚麻籽壳粉与亚麻籽壳',
     description:
-      '亚麻籽壳与壳粉在粒径、粉尘、流动、纤维基准、取样和包装上不同。采购应核对筛分方法、纯度与批次证据。',
+      '亚麻籽壳与壳粉在粒径、粉尘、流动、纤维基准、取样和包装上不同。采购应核对筛分方法、纯度与批次证据。附筛分方法、纯度与批次证据核对项。',
     h1: '亚麻籽壳粉与亚麻籽壳',
     eyebrow: '物理形态',
     intro:
