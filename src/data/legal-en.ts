@@ -4,7 +4,7 @@ const UPDATED = '2026-12-06';
 
 export const LEGAL_EN: Record<string, PageContent> = {
   privacy: {
-    title: 'Privacy Policy',
+    title: 'Privacy Policy — Inquiry Data Handling',
     description:
       'Privacy Policy for DINWEYS: data in this static B2B site, email enquiries, legal bases, retention, processors, transfers, security and your rights.',
     h1: 'Privacy Policy',
@@ -136,7 +136,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
   },
 
   terms: {
-    title: 'Terms of Use',
+    title: 'Terms of Use — Quotations and Site Content',
     description:
       'Terms of Use for the DINWEYS B2B site: information-only content, quotations, standards, acceptable use, intellectual property, liability and PRC law.',
     h1: 'Terms of Use',
@@ -273,7 +273,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
   },
 
   cookies: {
-    title: 'Cookie Policy',
+    title: 'Cookie Policy — Analytics and Storage',
     description:
       'Cookie Policy for chinaflaxseed.com: no first-party analytics or advertising cookies, plus essential Cloudflare security cookies and browser controls.',
     h1: 'Cookie Policy',
@@ -418,7 +418,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
   },
 
   disclaimer: {
-    title: 'Disclaimer',
+    title: 'Disclaimer — Technical Data and Use Limits',
     description:
       'Disclaimer for DINWEYS technical information: not professional advice, not a COA or warranty, and no substitute for destination-market verification.',
     h1: 'Disclaimer',
@@ -620,7 +620,7 @@ export const LEGAL_EN: Record<string, PageContent> = {
   },
 
   declarations: {
-    title: 'Declarations',
+    title: 'Declarations — Scope, Claims and Limits',
     description:
       'DINWEYS declarations: company verification, product standards, certificates, packaging, MOQ, shelf life, origin, documents and claims we do not make.',
     h1: 'Declarations',

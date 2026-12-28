@@ -16,7 +16,7 @@ const path = `/zh/products/${product.slug}/`;
 const pending = product.status === 'pending';
 const baseDesc = product.summaryZh.replace(/\s+/g, '').replace(/[。.]+$/, '').slice(0, 78);
 const description = `${baseDesc}${baseDesc.length < 60 ? '，具体以规格书与批次 COA 为准' : ''}。`;
-const seoTitle = `宠物食品用${product.nameZh} | DINWEYS`;
+const seoTitle = `宠物食品用${product.nameZh}：规格、目数与用途 | DINWEYS`;
 const productImages = [product.image, ...(product.gallery ?? [])].filter(Boolean).map((image) => `${SITE.url}${image!.src}`);
 const productFaqs = PRODUCT_FAQS[product.slug] ?? [];
 const faqSchema = productFaqs.length > 0 ? {
