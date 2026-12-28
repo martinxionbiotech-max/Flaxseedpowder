@@ -322,6 +322,68 @@ export const EN_STANCES: Record<string, Stance> = {
       "We would rather show a correction than quietly edit. Every number on this site has a stated basis, and when a source changes we say so instead of leaving the old figure to look current.",
     ],
   },
+
+  "privacy": {
+    heading: 'In our view',
+    paragraphs: [
+      "We keep the privacy policy to the data an enquiry actually carries: what you send us, why we need it and how long it stays. If a clause cannot be explained in one sentence, it should not be in the policy.",
+    ],
+  },
+  "terms": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather a term be boring than clever. Prices, lead times and specifications are what a quotation says they are; this page only sets the frame in which that quotation is read.",
+    ],
+  },
+  "cookies": {
+    heading: 'In our view',
+    paragraphs: [
+      "We do not run an advertising or profiling stack, and the cookie policy says what is stored. If a tool cannot be described in plain words, it does not belong on the site.",
+    ],
+  },
+  "accessibility": {
+    heading: 'In our view',
+    paragraphs: [
+      "We treat an accessible page as part of the technical work, not a disclaimer. Where something does not work with a keyboard or a screen reader, we would rather fix the template than explain the limitation.",
+    ],
+  },
+  "disclaimer": {
+    heading: 'In our view',
+    paragraphs: [
+      "A technical page is a starting point for a specification conversation, not a warranty for a lot. We would rather state the boundary than let a reader infer a promise.",
+    ],
+  },
+  "compliance": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather say which market a rule applies to than imply one answer for all. Where a requirement depends on the importer or the end use, the page says so.",
+    ],
+  },
+  "declarations": {
+    heading: 'In our view',
+    paragraphs: [
+      "A declaration is worth only what can be produced on request. We would rather list fewer claims and keep the documents behind them than widen the list.",
+    ],
+  },
+  "contact": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather answer a vague enquiry with two clarifying questions than with a price. A quotation built on a guessed product form wastes both sides time.",
+    ],
+  },
+  "corrections": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather publish that a number changed than let an old figure stand. A correction that is visible is cheaper than a reputation that is quietly wrong.",
+    ],
+  },
+
+  "home": {
+    heading: 'In our view',
+    paragraphs: [
+      "We would rather a buyer leave this site knowing which questions to ask their supplier than remembering our brand name. The specifications, the methods and the corrections are here so that the questions can be checked, not just read.",
+    ],
+  },
 };
 
 export const ZH_STANCES: Record<string, Stance> = {
@@ -638,6 +700,68 @@ export const ZH_STANCES: Record<string, Stance> = {
     heading: '我们的观点',
     paragraphs: [
       "我们更愿意公开更正，而不是悄悄改。站上每个数字都有出处；来源变了就说明变更，而不是留着旧数字装作还新。",
+    ],
+  },
+
+  "privacy": {
+    heading: '我们的观点',
+    paragraphs: [
+      "隐私政策只写询盘真正带着的数据：你发了什么、我们为什么需要、留多久。一句话解释不清的条款，就不该出现在政策里。",
+    ],
+  },
+  "terms": {
+    heading: '我们的观点',
+    paragraphs: [
+      "条款我们宁愿平淡，不玩聪明。价格、交期和规格以报价单为准；这一页只界定报价被怎么读。",
+    ],
+  },
+  "cookies": {
+    heading: '我们的观点',
+    paragraphs: [
+      "我们没上广告或画像工具，Cookie 政策写清存了什么。说不明白的工具，就不该在站上。",
+    ],
+  },
+  "accessibility": {
+    heading: '我们的观点',
+    paragraphs: [
+      "我们把无障碍当作技术活的一部分，不是免责声明。键盘或读屏走不通，我们宁愿改模板，也不解释限制。",
+    ],
+  },
+  "disclaimer": {
+    heading: '我们的观点',
+    paragraphs: [
+      "技术页是规格沟通的起点，不是某一批货的保证。我们宁愿把边界写清，也不让读者读出一个承诺。",
+    ],
+  },
+  "compliance": {
+    heading: '我们的观点',
+    paragraphs: [
+      "我们宁愿说清哪条规则适用于哪个市场，也不暗示一个答案管所有人。要求取决于进口商或终用途的，页面就直说。",
+    ],
+  },
+  "declarations": {
+    heading: '我们的观点',
+    paragraphs: [
+      "声明的价值只在于能不能随时拿出文件。我们宁愿少列几条，也不把清单拉长。",
+    ],
+  },
+  "contact": {
+    heading: '我们的观点',
+    paragraphs: [
+      "含糊的询单，我们宁愿回两个澄清问题，也不回一个价格。按猜的形态报价，浪费双方时间。",
+    ],
+  },
+  "corrections": {
+    heading: '我们的观点',
+    paragraphs: [
+      "我们宁愿公开某个数字改过，也不让旧数字留着。看得见的更正，比悄悄错掉的名声便宜。",
+    ],
+  },
+
+  "home": {
+    heading: '我们的观点',
+    paragraphs: [
+      "买方离开本站时记住的应该是一串要问供应商的问题，而不是我们的品牌名。规格、方法和更正都摆在这里，是为了让这些问题能被核对，而不只是被读过。",
     ],
   },
 };

@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import StanceBlock from '../../../components/StanceBlock.astro';
+import { ZH_STANCES } from '../../../data/stances';
 import SpecIndex from '../../../components/SpecIndex.astro';
 ---
 <BaseLayout
@@ -15,4 +17,5 @@ import SpecIndex from '../../../components/SpecIndex.astro';
   breadcrumbs={[{ name: '首页', href: '/zh/' }, { name: '产品规格书', href: '/zh/specifications/' }]}
 >
   <SpecIndex lang="zh" />
+  <StanceBlock stance={ZH_STANCES['specifications']} lang="zh" />
 </BaseLayout>
