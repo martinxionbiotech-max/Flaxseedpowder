@@ -8,7 +8,7 @@ import { PRODUCT_FAQS, PRODUCT_OIL_STATUS } from '../data/productDetails';
 import { productStatusLabel } from '../data/productMaster';
 import { getSpecification } from '../data/specifications';
 import { PRODUCT_NOTE } from '../data/productNote';
-import { PRODUCT_STANCE_EN } from '../data/productStance';
+import { PRODUCT_STANCE_EN, PRODUCT_STANCE_ZH } from '../data/productStance';
 import { PRICE_RANGE, SPEC_COMMERCIAL } from '../data/specifications';
 import { EN_ARTICLES } from '../data/articles-en';
 import { ZH_ARTICLES } from '../data/articles-zh';
@@ -141,7 +141,7 @@ const detailNotes: Record<string, { en: string; zh: string }> = {
   },
 };
 const productNote = PRODUCT_NOTE[product.slug];
-const productStance = PRODUCT_STANCE_EN[product.slug];
+const productStance = isZh ? PRODUCT_STANCE_ZH[product.slug] : PRODUCT_STANCE_EN[product.slug];
 const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
   ? { en: product.identityCaution, zh: product.identityCautionZh ?? product.identityCaution }
   : undefined);
@@ -346,7 +346,7 @@ const boundaryNote = detailNotes[product.slug] ?? (product.identityCaution
       </section>
     )}
 
-    {!isZh && productStance && (
+    {productStance && (
       <section class="content-section">
         <h2>{productStance.heading}</h2>
         {productStance.paragraphs.map((para) => <p>{para}</p>)}
