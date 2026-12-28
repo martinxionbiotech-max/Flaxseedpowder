@@ -32,7 +32,7 @@ const SOURCE_AAFCO = {
 export const SOURCING_ARTICLES_ZH: Record<string, ArticleContent> = {
   'china-flaxseed-sourcing-guide': {
     slug: 'china-flaxseed-sourcing-guide',
-    title: '中国亚麻籽采购：供应商审核指南',
+    title: '中国亚麻籽采购：供应商审核指南与样品核对',
     description:
       '按需求定义、文件预审、样品与规格对齐、工厂工艺证据、商务发运条件五个阶段审核中国亚麻籽供应商，并核对同一产品身份。每一阶段都给出要看的文件和问法。',
     h1: '中国亚麻籽采购：供应商审核指南',
@@ -184,7 +184,7 @@ export const SOURCING_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-supplier-document-pack': {
     slug: 'flaxseed-supplier-document-pack',
-    title: '亚麻籽供应商文件包',
+    title: '亚麻籽供应商文件包：清单、责任、版本与核对',
     description:
       '建立亚麻籽供应商文件包：营业执照、TDS、受控规格、批次 COA、许可范围、原产地、装箱单与目的国文件，并核对同一产品身份。',
     h1: '亚麻籽供应商文件包',
@@ -282,7 +282,7 @@ export const SOURCING_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-factory-audit-questions': {
     slug: 'flaxseed-factory-audit-questions',
-    title: '亚麻籽工厂审核问题',
+    title: '亚麻籽工厂审核问题：产线走线、记录与参观边界',
     description:
       '按接收、清理、脱壳、研磨或压榨、筛分、金属探测、包装、仓储和留样走线审核亚麻籽工厂，并区分记录、参观和销售说法。问题按产线顺序排列，可直接带去验厂。',
     h1: '亚麻籽工厂审核问题',
@@ -370,7 +370,7 @@ export const SOURCING_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-moq-packaging-lead-time': {
     slug: 'flaxseed-moq-packaging-lead-time',
-    title: '亚麻籽 MOQ、包装与交期',
+    title: '亚麻籽 MOQ、包装与交期：商务条件核对',
     description:
       '把亚麻籽 MOQ、包装与交期作为同一套商务条件核对，并用明确标注的示意算术比较包装和运输的经手负担，不虚构价格。附示意算术示例。',
     h1: '亚麻籽 MOQ、包装与交期',

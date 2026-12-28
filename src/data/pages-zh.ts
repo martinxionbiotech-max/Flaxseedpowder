@@ -1484,7 +1484,7 @@ export const ZH_PAGES: Record<string, PageContent> = {
   },
 
   methodology: {
-    title: 'DINWEYS 如何描述亚麻籽数据：口径、基准与边界说明',
+    title: 'DINWEYS 如何描述亚麻籽数据：口径、基准、边界与来源说明',
     description:
       'DINWEYS 亚麻籽数据方法：标准限值、公司规格与批次 COA 各说明什么、不能说明什么，以及买方如何复现或质疑一个数值。',
     h1: '我们如何描述亚麻籽数据',

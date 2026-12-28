@@ -28,7 +28,7 @@ const SOURCE_GB13078 = {
 export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
   'flaxseed-for-pet-food-guide': {
     slug: 'flaxseed-for-pet-food-guide',
-    title: '宠物食品用亚麻籽：配方指南',
+    title: '宠物食品用亚麻籽：形态选择、配方与试验指南',
     description:
       '按营养角色、工艺阶段、稳定性、标签和可测量试验结果，选择研磨、脱脂、油脂或纤维型亚麻籽原料。并给出配方试验的设计与记录格式。',
     h1: '宠物食品用亚麻籽：配方指南',
@@ -150,7 +150,7 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-in-dog-food-formulation': {
     slug: 'flaxseed-in-dog-food-formulation',
-    title: '狗粮配方中的亚麻籽',
+    title: '狗粮配方中的亚麻籽：形态、挤压、包衣与试验',
     description:
       '比较狗粮中的亚麻籽形态，理解 ALA 营养背景、挤压与包衣影响，并用可测量记录设计配方试验。附挤压、包衣与储存的差异说明。',
     h1: '狗粮配方中的亚麻籽',
@@ -270,7 +270,7 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-in-cat-food-formulation': {
     slug: 'flaxseed-in-cat-food-formulation',
-    title: '猫粮配方中的亚麻籽',
+    title: '猫粮配方中的亚麻籽：形态、适口性、工艺与试验',
     description:
       '从猫的物种营养、适口性与质构、干湿工艺和可测量试验记录出发，评估猫粮中的亚麻籽形态。附适口性试验设计与记录要点表，附示例记录。',
     h1: '猫粮配方中的亚麻籽',
@@ -396,7 +396,7 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-oil-vs-ground-flaxseed-in-pet-food': {
     slug: 'flaxseed-oil-vs-ground-flaxseed-in-pet-food',
-    title: '宠物食品中油与研磨亚麻籽的选择',
+    title: '宠物食品中油与研磨亚麻籽：怎么选、怎么试',
     description:
       '按 ALA 形态、纤维、体积、氧化暴露、搬运、标签和工艺阶段，比较宠物食品中的亚麻籽油与研磨亚麻籽。附工艺阶段选择要点。',
     h1: '宠物食品中油与研磨亚麻籽的选择',
@@ -479,7 +479,7 @@ export const PETFOOD_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-fiber-in-pet-food': {
     slug: 'flaxseed-fiber-in-pet-food',
-    title: '宠物食品中的亚麻籽纤维',
+    title: '宠物食品中的亚麻籽纤维：纯度、粒度与持水',
     description:
       '从纤维基准、纯度、粒度、持水和工艺影响比较亚麻籽皮壳、整粉与其他纤维，不作消化道疾病或治疗声称。附纤维、纯度与持水的核对项。',
     h1: '宠物食品中的亚麻籽纤维',

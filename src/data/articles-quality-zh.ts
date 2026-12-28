@@ -56,7 +56,7 @@ const SOURCE_FDA = {
 export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
   'flaxseed-quality-safety-guide': {
     slug: 'flaxseed-quality-safety-guide',
-    title: '亚麻籽质量、安全与 COA',
+    title: '亚麻籽质量、安全与 COA：五层证据分开看',
     description:
       '区分产品身份、规格、批次 COA、证明文件与目的国准入，再核对亚麻籽污染物、取样留样以及食品、饲料或添加剂路径，不提供通用限值。',
     h1: '亚麻籽质量、安全与 COA',
@@ -180,7 +180,7 @@ export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-contaminants-testing': {
     slug: 'flaxseed-contaminants-testing',
-    title: '亚麻籽污染物检测：要测什么',
+    title: '亚麻籽污染物检测：要测什么、按什么方法与取样',
     description:
       '按产品路线、目的国和方法设计亚麻籽污染物检测：真菌毒素、重金属、农药残留、异物和微生物，不套用通用限值。附取样点与检测方法清单。',
     h1: '亚麻籽污染物检测：要测什么',
@@ -259,7 +259,7 @@ export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-sampling-retained-samples': {
     slug: 'flaxseed-sampling-retained-samples',
-    title: '亚麻籽取样与留样',
+    title: '亚麻籽取样与留样：批次、缩分、标识与仲裁样',
     description:
       '约定可辩护的亚麻籽取样计划：批次定义、取样点、缩分、标识、储存、留样期限和争议用仲裁样。附留样期限、标识与仲裁样条款清单。',
     h1: '亚麻籽取样与留样',
@@ -340,7 +340,7 @@ export const QUALITY_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-food-feed-grade-paths': {
     slug: 'flaxseed-food-feed-grade-paths',
-    title: '食品、饲料还是添加剂：亚麻籽路径',
+    title: '食品、饲料还是添加剂：亚麻籽的三种合规路径',
     description:
       '按身份、标准、声明、客户单证和目的国核对，区分亚麻籽食品、饲料和亚麻籽胶添加剂路径。附各路径的单证与标签差异对照表，按路径分列。',
     h1: '食品、饲料还是添加剂：亚麻籽路径',

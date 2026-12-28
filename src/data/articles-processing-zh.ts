@@ -32,7 +32,7 @@ const SOURCE_AAFCO = {
 export const PROCESSING_ARTICLES_ZH: Record<string, ArticleContent> = {
   'flaxseed-cake-meal-oil-guide': {
     slug: 'flaxseed-cake-meal-oil-guide',
-    title: '亚麻籽饼、粕与油：工艺指南',
+    title: '亚麻籽饼、粕与油：工艺路线、规格与报价指南',
     description:
       '按工艺路线、分析基准、油脂质量与储存条件区分亚麻籽压榨饼、压榨粕、脱脂粕，以及原油、过滤油和精炼油。并列出报价时必须写清的规格字段。',
     h1: '亚麻籽饼、粕与油：工艺指南',
@@ -158,7 +158,7 @@ export const PROCESSING_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'expeller-pressed-vs-defatted-flaxseed-meal': {
     slug: 'expeller-pressed-vs-defatted-flaxseed-meal',
-    title: '压榨粕与脱脂粕的区别',
+    title: '压榨粕与脱脂粕的区别：工艺、残油、检测与用途',
     description:
       '按工艺路线、残油、蛋白与水分基准、脱脂声明核验和包装氧化暴露，比较亚麻籽压榨粕与脱脂粕。附残油、蛋白与氧化暴露的对照要点。',
     h1: '压榨粕与脱脂粕的区别',
@@ -246,7 +246,7 @@ export const PROCESSING_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-oil-av-pv-ala': {
     slug: 'flaxseed-oil-av-pv-ala',
-    title: '亚麻籽油质量：AV、PV 与 ALA',
+    title: '亚麻籽油质量：AV、PV、水分与 ALA',
     description:
       '理解亚麻籽油酸价、过氧化值、水分、不溶性杂质和 ALA 脂肪酸组成，并核对方法、基准和取样点。附取样点与检测方法对照表。',
     h1: '亚麻籽油质量：AV、PV 与 ALA',
@@ -335,7 +335,7 @@ export const PROCESSING_ARTICLES_ZH: Record<string, ArticleContent> = {
 
   'flaxseed-oil-storage-packaging': {
     slug: 'flaxseed-oil-storage-packaging',
-    title: '亚麻籽油的储存与包装',
+    title: '亚麻籽油的储存与包装：避光、顶空、温度与到货',
     description:
       '从氧气、光照、温度、顶空和包装屏障建立亚麻籽油储存控制框架，不发布没有产品证据的保质期。附到货验收与暂存核对清单表，含温度记录。',
     h1: '亚麻籽油的储存与包装',

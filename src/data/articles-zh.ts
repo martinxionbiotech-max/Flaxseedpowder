@@ -41,7 +41,7 @@ const SOURCE_OIL = {
 export const ZH_ARTICLES: Record<string, ArticleContent> = {
   'flaxseed-powder-vs-meal': {
     slug: 'flaxseed-powder-vs-meal',
-    title: '全脂亚麻籽粉和亚麻籽粕的区别',
+    title: '全脂亚麻籽粉和亚麻籽粕的区别：工艺与指标',
     description:
       '全脂亚麻籽粉和亚麻籽粕不是可以随手互换的名称。采购前要分清整粒研磨、压榨和脱脂路线，以及油脂保留、物理形态和规格口径的差异。',
     h1: '全脂粉和亚麻籽粕，差的不只是一个字',
@@ -143,7 +143,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'read-flaxseed-coa': {
     slug: 'read-flaxseed-coa',
-    title: '如何阅读亚麻籽原料 COA',
+    title: '如何阅读亚麻籽原料 COA：身份、方法与基准',
     description:
       '拿到亚麻籽原料 COA 后先看什么：产品身份、批次、检测方法、结果基准、规格类型，以及一份 COA 不能证明的事情。附 COA 逐项核对清单。',
     h1: '拿到 COA，先别急着看结果',
@@ -256,7 +256,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'full-fat-flaxseed-specifications': {
     slug: 'full-fat-flaxseed-specifications',
-    title: '全脂亚麻籽粉要看哪些规格',
+    title: '全脂亚麻籽粉要看哪些规格：脂肪、粒度与氧化',
     description:
       '全脂亚麻籽粉不能只看蛋白。脂肪、水分、粒度、氧化指标和检测基准同样决定采购判断；本文给出规格核对顺序。附规格核对顺序表。',
     h1: '全脂亚麻籽粉的规格，不要只看脂肪',
@@ -356,7 +356,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'press-cake-vs-meal': {
     slug: 'press-cake-vs-meal',
-    title: '亚麻籽压榨饼和压榨粕的区别',
+    title: '亚麻籽压榨饼和压榨粕的区别：形态、取样与包装',
     description:
       '压榨饼和压榨粕来自同一压榨步骤，却是不同的物理产品。形态、后续处理、取样、残油和包装都会影响报价与使用方式。附形态与取样差异说明。',
     h1: '压榨饼和压榨粕：形态不同，报价基础也不同',
@@ -467,7 +467,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'china-flaxseed-supplier-checklist': {
     slug: 'china-flaxseed-supplier-checklist',
-    title: '向中国亚麻籽供应商提问的清单',
+    title: '向中国亚麻籽供应商提问的清单：身份、文件与样品',
     description:
       '评估中国亚麻籽原料供应商时，先问产品身份、工艺、规格、文件、包装、目的国和样品条款；本文给出可直接使用的采购提问清单。清单按身份、文件、样品、包装和目的国排序。',
     h1: '向中国亚麻籽供应商提问的清单',
@@ -574,7 +574,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'flaxseed-powder-guide': {
     slug: 'flaxseed-powder-guide',
-    title: '亚麻籽粉与目数：采购指南',
+    title: '亚麻籽粉与目数：采购指南、规格字段与提问顺序',
     description:
       '从产品身份、目数检测、应用选择、规格字段到供应商问题，按采购决策顺序梳理亚麻籽粉，并说明包装与工艺适配要核对什么。附向供应商提问的顺序。',
     h1: '亚麻籽粉与目数：采购指南',
@@ -709,7 +709,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'flaxseed-powder-mesh-selection': {
     slug: 'flaxseed-powder-mesh-selection',
-    title: '40、80、120 目亚麻籽粉怎么选',
+    title: '40、80、120 目亚麻籽粉怎么选：用途与试验',
     description:
       '比较 40、80、120 目亚麻籽粉的常见用途、扬尘流动、试验问题和包装条件，并说明为什么不能只凭目数完成采购选择。附三种目数的对照表。',
     h1: '40、80、120 目亚麻籽粉怎么选',
@@ -793,7 +793,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'flaxseed-powder-flow-dust-dispersion': {
     slug: 'flaxseed-powder-flow-dust-dispersion',
-    title: '亚麻籽粉的粒度、流动性与扬尘',
+    title: '亚麻籽粉的粒度、流动性与扬尘：同目数差异',
     description:
       '解释两个同为 80 目的亚麻籽粉批次为何表现不同，列出筛组、堆积密度、流动和扬尘观察项，并给出干混试验设计框架。附干混试验设计框架。',
     h1: '亚麻籽粉的粒度、流动性与扬尘',
@@ -869,7 +869,7 @@ export const ZH_ARTICLES: Record<string, ArticleContent> = {
 
   'flaxseed-powder-oxidation-storage': {
     slug: 'flaxseed-powder-oxidation-storage',
-    title: '亚麻籽粉的氧化与储存',
+    title: '亚麻籽粉的氧化与储存：含油粉与脱脂粉的暴露差异',
     description:
       '区分含油粉与脱脂粉的氧化暴露，梳理包装阻隔、光照、温度、顶空和暂存控制，并给出到货与储存核对清单。附到货与储存核对清单。',
     h1: '亚麻籽粉的氧化与储存',
